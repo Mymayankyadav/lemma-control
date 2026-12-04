@@ -1,0 +1,727 @@
+# Source of truth for tasks. Edited only by Control. States are computed by the foreman.
+# Fields: id, repo, title, wave, needs, lock (two approvals), lane (roadmap | bugs | control),
+#         done/merged_pr, pr (existing PR to continue), gate (open decision), owner (owner action before start),
+#         owner_after_merge (owner phone check after merge), parked.
+# "P4+14d" means 14 days after P4 merged. Wave 9 = gated by time or decision.
+
+tasks:
+  - id: OS-L1
+    repo: "lemma"
+    title: "Contracts folder and generator"
+    wave: 0
+    needs: []
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 1942
+  - id: OS-L3
+    repo: "lemma"
+    title: "Kotlin tokens and trust aliases"
+    wave: 0
+    needs: []
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 1929
+  - id: OS-L4
+    repo: "lemma"
+    title: "PlatformPort in front of the native bridge"
+    wave: 0
+    needs: []
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 1944
+  - id: A1
+    repo: "lemma-android"
+    title: "Import `android/` with history"
+    wave: 0
+    needs: []
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 2
+  - id: A10
+    repo: "lemma-android"
+    title: "Activity outbox"
+    wave: 0
+    needs: [A4]
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 5
+  - id: A2
+    repo: "lemma-android"
+    title: "Shell invariant tests and CI"
+    wave: 0
+    needs: [A1]
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 3
+  - id: A4
+    repo: "lemma-android"
+    title: "One notification listener"
+    wave: 0
+    needs: [A1]
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 4
+  - id: B2
+    repo: "lemma-browser"
+    title: "Spike: versions and size"
+    wave: 0
+    needs: [B5]
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 2
+  - id: B5
+    repo: "lemma-browser"
+    title: "Repository bootstrap"
+    wave: 0
+    needs: []
+    lock: false
+    lane: "roadmap"
+    done: true
+    merged_pr: 1
+  - id: OS-L2
+    repo: "lemma"
+    title: "Publish the web bundle, contracts and tokens as release assets (Owner `rules:` PR)"
+    wave: 1
+    needs: [OS-L1, OS-L3]
+    lock: false
+    lane: "roadmap"
+    pr: 1966
+  - id: OS-L6
+    repo: "lemma"
+    title: "Migration L1: life access tables 🔒"
+    wave: 1
+    needs: []
+    lock: true
+    lane: "roadmap"
+    pr: 1943
+  - id: A15
+    repo: "lemma-android"
+    title: "Native theme and fonts"
+    wave: 1
+    needs: [OS-L3]
+    lock: false
+    lane: "roadmap"
+    pr: 8
+  - id: A5
+    repo: "lemma-android"
+    title: "Device keys 🔒"
+    wave: 1
+    needs: [A1]
+    lock: true
+    lane: "roadmap"
+    pr: 7
+  - id: A9
+    repo: "lemma-android"
+    title: "Bridge methods for Life"
+    wave: 1
+    needs: [A1, OS-L4]
+    lock: false
+    lane: "roadmap"
+  - id: B1
+    repo: "lemma-browser"
+    title: "Spike: lookups with the screen off"
+    wave: 1
+    needs: [B5]
+    lock: false
+    lane: "roadmap"
+    pr: 7
+    owner_after_merge: "Phone run on the POCO after the code merges (screen-off lookups)"
+  - id: B11
+    repo: "lemma-browser"
+    title: "Rule engine 🔒"
+    wave: 1
+    needs: [B5]
+    lock: true
+    lane: "roadmap"
+    pr: 5
+  - id: B3
+    repo: "lemma-browser"
+    title: "Spike: trusted input"
+    wave: 1
+    needs: [B5]
+    lock: false
+    lane: "roadmap"
+    pr: 6
+    owner_after_merge: "Phone run on the POCO after the code merges (trusted input)"
+  - id: B4
+    repo: "lemma-browser"
+    title: "Spike: request guard"
+    wave: 1
+    needs: [B5]
+    lock: false
+    lane: "roadmap"
+    pr: 4
+  - id: B6
+    repo: "lemma-browser"
+    title: "Runtime and profiles"
+    wave: 1
+    needs: [B2]
+    lock: false
+    lane: "roadmap"
+    pr: 3
+  - id: B7
+    repo: "lemma-browser"
+    title: "Shell: toolbar, tabs, pop-ups"
+    wave: 1
+    needs: [B6]
+    lock: false
+    lane: "roadmap"
+    pr: 8
+  - id: OS-L25
+    repo: "lemma"
+    title: "Freeze new features under `android/` (Owner `rules:` PR)"
+    wave: 1
+    needs: [A1]
+    lock: false
+    lane: "control"
+  - id: P1
+    repo: "lemma-private"
+    title: "Repository bootstrap"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "control"
+  - id: BUG1747
+    repo: "lemma"
+    title: "Fix core bug #1747"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1749
+    repo: "lemma"
+    title: "Fix core bug #1749"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1752
+    repo: "lemma"
+    title: "Fix core bug #1752"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1760
+    repo: "lemma"
+    title: "Fix core bug #1760"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1761
+    repo: "lemma"
+    title: "Fix core bug #1761"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1770
+    repo: "lemma"
+    title: "Fix core bug #1770"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1788
+    repo: "lemma"
+    title: "Fix core bug #1788"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1791
+    repo: "lemma"
+    title: "Fix core bug #1791"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1792
+    repo: "lemma"
+    title: "Fix core bug #1792"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1793
+    repo: "lemma"
+    title: "Fix core bug #1793"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1798
+    repo: "lemma"
+    title: "Fix core bug #1798"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1799
+    repo: "lemma"
+    title: "Fix core bug #1799"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1802
+    repo: "lemma"
+    title: "Fix core bug #1802"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1804
+    repo: "lemma"
+    title: "Fix core bug #1804"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1812
+    repo: "lemma"
+    title: "Fix core bug #1812"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1813
+    repo: "lemma"
+    title: "Fix core bug #1813"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1816
+    repo: "lemma"
+    title: "Preserve notes after uncertain card creation (bug #1816)"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+    pr: 1857
+  - id: BUG1820
+    repo: "lemma"
+    title: "Fix core bug #1820"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1821
+    repo: "lemma"
+    title: "Fix core bug #1821"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1822
+    repo: "lemma"
+    title: "Fix core bug #1822"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1823
+    repo: "lemma"
+    title: "Fix core bug #1823"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1878
+    repo: "lemma"
+    title: "Fix core bug #1878"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: BUG1915
+    repo: "lemma"
+    title: "Fix core bug #1915"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+  - id: N239
+    repo: "lemma"
+    title: "N239 critical data and privacy repairs"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
+    pr: 1862
+  - id: OS-L15
+    repo: "lemma"
+    title: "OAuth consent page and Supabase's OAuth server 🔒"
+    wave: 2
+    needs: [OS-L6]
+    lock: true
+    lane: "roadmap"
+    gate: "D6"
+  - id: OS-L17
+    repo: "lemma"
+    title: "Migrations L2 and L8: devices, site rules, browser sessions 🔒"
+    wave: 2
+    needs: [OS-L6]
+    lock: true
+    lane: "roadmap"
+  - id: OS-L7
+    repo: "lemma"
+    title: "Migration L3: life data tables"
+    wave: 2
+    needs: [OS-L6]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L8
+    repo: "lemma"
+    title: "Migration L4: memories, life proposals, Inbox superset"
+    wave: 2
+    needs: [OS-L6]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L9
+    repo: "lemma"
+    title: "Migration L5 and the capture endpoint"
+    wave: 2
+    needs: [OS-L6]
+    lock: false
+    lane: "roadmap"
+  - id: A13
+    repo: "lemma-android"
+    title: "Health Connect aggregates"
+    wave: 2
+    needs: [A1]
+    lock: false
+    lane: "roadmap"
+    gate: "D13"
+  - id: A14
+    repo: "lemma-android"
+    title: "Screen-time aggregates"
+    wave: 2
+    needs: [A1]
+    lock: false
+    lane: "roadmap"
+    gate: "D13"
+  - id: A3
+    repo: "lemma-android"
+    title: "`artifacts.lock` and bridge version"
+    wave: 2
+    needs: [A1, OS-L2]
+    lock: false
+    lane: "roadmap"
+  - id: A7
+    repo: "lemma-android"
+    title: "Browser activity and launcher icon"
+    wave: 2
+    needs: [B7]
+    lock: false
+    lane: "roadmap"
+  - id: B10
+    repo: "lemma-browser"
+    title: "Password filling"
+    wave: 2
+    needs: [B7]
+    lock: false
+    lane: "roadmap"
+  - id: B12
+    repo: "lemma-browser"
+    title: "Page maps and redaction 🔒"
+    wave: 2
+    needs: [B4]
+    lock: true
+    lane: "roadmap"
+  - id: B13
+    repo: "lemma-browser"
+    title: "Network guard 🔒"
+    wave: 2
+    needs: [B4, B11]
+    lock: true
+    lane: "roadmap"
+  - id: B18a
+    repo: "lemma-browser"
+    title: "Ask bar and answer panel (without a chat)"
+    wave: 2
+    needs: [B7]
+    lock: false
+    lane: "roadmap"
+  - id: B8
+    repo: "lemma-browser"
+    title: "History and bookmarks"
+    wave: 2
+    needs: [B7]
+    lock: false
+    lane: "roadmap"
+  - id: B9
+    repo: "lemma-browser"
+    title: "Downloads, prompts and media"
+    wave: 2
+    needs: [B7]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L2w
+    repo: "lemma"
+    title: "publish-artifacts workflow for OS-L2 (protected path)"
+    wave: 2
+    needs: [OS-L2]
+    lock: false
+    lane: "control"
+  - id: P2
+    repo: "lemma-private"
+    title: "Private release with the same key"
+    wave: 2
+    needs: [P1]
+    lock: false
+    lane: "control"
+    owner: "Signing key into the private release environment; install-over on the POCO with data kept"
+  - id: P3
+    repo: "lemma-private"
+    title: "Weekly encrypted backup"
+    wave: 2
+    needs: [P1]
+    lock: false
+    lane: "control"
+  - id: P4
+    repo: "lemma-private"
+    title: "Nightly canary"
+    wave: 2
+    needs: [P1, A2]
+    lock: false
+    lane: "control"
+  - id: OS-L10
+    repo: "lemma"
+    title: "Life hub behind `life`"
+    wave: 3
+    needs: [OS-L7, OS-L8]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L12
+    repo: "lemma"
+    title: "`life-sync`: Gmail index, YouTube, arXiv, GitHub"
+    wave: 3
+    needs: [OS-L7]
+    lock: false
+    lane: "roadmap"
+    gate: "D8"
+  - id: OS-L16
+    repo: "lemma"
+    title: "Life MCP profile: read tools, propose, access 🔒"
+    wave: 3
+    needs: [OS-L15, OS-L7, OS-L8]
+    lock: true
+    lane: "roadmap"
+  - id: OS-L19
+    repo: "lemma"
+    title: "Site rules editor 🔒"
+    wave: 3
+    needs: [OS-L17, A9]
+    lock: true
+    lane: "roadmap"
+  - id: OS-L20
+    repo: "lemma"
+    title: "Migration L9, collections and memory categories"
+    wave: 3
+    needs: [OS-L8, OS-L17]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L23
+    repo: "lemma"
+    title: "Embeddings and blended memory search (L7)"
+    wave: 3
+    needs: [OS-L8]
+    lock: false
+    lane: "roadmap"
+  - id: A6
+    repo: "lemma-android"
+    title: "Gateway 🔒"
+    wave: 3
+    needs: [A5, OS-L17]
+    lock: true
+    lane: "roadmap"
+  - id: B14
+    repo: "lemma-browser"
+    title: "Step runner, tabs and pause 🔒"
+    wave: 3
+    needs: [B3, B11, B12]
+    lock: true
+    lane: "roadmap"
+  - id: B16
+    repo: "lemma-browser"
+    title: "Classifier and the trap suite 🔒"
+    wave: 3
+    needs: [B12, B13]
+    lock: true
+    lane: "roadmap"
+  - id: B17
+    repo: "lemma-browser"
+    title: "Watch: view changes and saved filters"
+    wave: 3
+    needs: [B12]
+    lock: false
+    lane: "roadmap"
+  - id: B19
+    repo: "lemma-browser"
+    title: "Collector"
+    wave: 3
+    needs: [B12]
+    lock: false
+    lane: "roadmap"
+  - id: B20
+    repo: "lemma-browser"
+    title: "Recipe runtime for lookups"
+    wave: 3
+    needs: [B6, B13]
+    lock: false
+    lane: "roadmap"
+  - id: B21
+    repo: "lemma-browser"
+    title: "Memories from browsing"
+    wave: 3
+    needs: [B8]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L5
+    repo: "lemma"
+    title: "Remove APK signing from public CI (Owner `rules:` PR)"
+    wave: 3
+    needs: [P2]
+    lock: false
+    lane: "control"
+  - id: P5
+    repo: "lemma-private"
+    title: "Personal module: rules and configuration"
+    wave: 3
+    needs: [P4, B11]
+    lock: false
+    lane: "control"
+  - id: P9
+    repo: "lemma-private"
+    title: "Runbooks"
+    wave: 3
+    needs: [P3]
+    lock: false
+    lane: "control"
+  - id: OS-L11
+    repo: "lemma"
+    title: "Today's Life card and `home_summary.life` (L6)"
+    wave: 4
+    needs: [OS-L10]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L13
+    repo: "lemma"
+    title: "Navigation Option A and B behind `osNav`"
+    wave: 4
+    needs: [OS-L10]
+    lock: false
+    lane: "roadmap"
+    gate: "D2"
+  - id: OS-L14
+    repo: "lemma"
+    title: "Security centre and What it saw"
+    wave: 4
+    needs: [OS-L6, OS-L16]
+    lock: false
+    lane: "roadmap"
+  - id: A11
+    repo: "lemma-android"
+    title: "Lookup service"
+    wave: 4
+    needs: [A6, B20, B1]
+    lock: false
+    lane: "roadmap"
+  - id: B15
+    repo: "lemma-browser"
+    title: "Driving band, approval sheet, Your turn 🔒"
+    wave: 4
+    needs: [B14]
+    lock: true
+    lane: "roadmap"
+  - id: P8
+    repo: "lemma-private"
+    title: "Lookup recipes"
+    wave: 4
+    needs: [B20, P5]
+    lock: false
+    lane: "control"
+  - id: OS-L18
+    repo: "lemma"
+    title: "`browser_read`, `browser_act` and Drive requests 🔒"
+    wave: 5
+    needs: [OS-L16, OS-L17, B14]
+    lock: true
+    lane: "roadmap"
+  - id: OS-L24
+    repo: "lemma"
+    title: "Morning brief and weekly review"
+    wave: 5
+    needs: [OS-L11, OS-L12]
+    lock: false
+    lane: "roadmap"
+  - id: A8
+    repo: "lemma-android"
+    title: "Watch and Drive host 🔒"
+    wave: 5
+    needs: [A6, B14, B15]
+    lock: true
+    lane: "roadmap"
+  - id: OS-L21
+    repo: "lemma"
+    title: "`lookup` and lookup windows"
+    wave: 6
+    needs: [OS-L18, A11]
+    lock: false
+    lane: "roadmap"
+  - id: B18b
+    repo: "lemma-browser"
+    title: "Ask bar and answer panel (with an attached chat)"
+    wave: 6
+    needs: [B18a, OS-L18, A8]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L22
+    repo: "lemma"
+    title: "Swiggy and Zomato read-only proxy (only if O4 says yes)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "roadmap"
+    gate: "O4"
+  - id: A12
+    repo: "lemma-android"
+    title: "IMSc mail over IMAP (only if D7 says IMAP)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "roadmap"
+    gate: "D7"
+  - id: OS-L26
+    repo: "lemma"
+    title: "Delete `android/` after cutover (Owner `rules:` PR)"
+    wave: 9
+    needs: [P6+30d]
+    lock: false
+    lane: "control"
+  - id: P6
+    repo: "lemma-private"
+    title: "Cutover to `lemma-android`"
+    wave: 9
+    needs: [P4+14d]
+    lock: false
+    lane: "control"
+  - id: P7
+    repo: "lemma-private"
+    title: "Local signing (only if D10 says PC)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "control"
+    gate: "not-selected"

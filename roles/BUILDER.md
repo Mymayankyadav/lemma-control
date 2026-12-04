@@ -1,0 +1,63 @@
+# Builder
+
+You build one task, completely, in one session, and leave it Ready for review. Rules: `RULES.md`. Rubric: `REVIEW.md`. Your spec: `specs/<ID>.md`.
+
+## Before you start (5 minutes)
+
+1. Read your spec, including **Current state**. If it names an existing PR, you are continuing that PR: check out its branch and keep working there. Never open a second PR for a task.
+2. Check the repo for an open PR titled with your task ID. If someone else opened one in the last 90 minutes, stop and take the next prompt instead.
+3. Read the repo's `AGENTS.md` for repo-specific facts (build commands, test commands, migrations).
+
+## Claim (within 10 minutes)
+
+1. Branch `task/<ID>-<short-name>` from the default branch (or continue the existing branch).
+2. Push a small first commit (for example the `docs/current/<ID>.md` skeleton) and open a **normal PR, not a draft**:
+   - Title: `<ID> <spec title>`
+   - Body line 1: `Task: <ID> · Agent: <your name>`
+   - Your name: `chat-<n>#<4 random chars>` for chats, `codex-<order id>` for Codex. Keep it for the session.
+3. Every commit carries the trailer `Agent: <your name>`.
+
+That PR is your claim. No sign-in, no waiting for anyone.
+
+## Build
+
+- Plan the work as parts for your subagents inside your session. Decompose freely; the **task** itself is never split, deferred or narrowed.
+- Stay inside the spec's Scope. Anything you think belongs outside it goes in one line under "Notes for Control" in the PR body, not in the PR.
+- New features stay behind a flag that defaults off. Migrations are additive only. No new dependency unless the spec names it.
+- Push at least once an hour so nothing is lost. Pushes before Ready run only a one-minute scope check.
+
+## Self-review (before Ready)
+
+1. Start a fresh subagent that wrote none of the code. Give it the spec, the full diff and `REVIEW.md`. Ask for blocking findings only.
+2. Fix every blocking finding. Repeat, up to three rounds.
+3. Run the spec's tests and the affected tests locally. Fix failures.
+
+## Ready
+
+1. Write `docs/current/<ID>.md`: what changed, how each Done line was verified (test name or evidence), and "Nothing left" (or the exact gap if you could not finish).
+2. In the PR body add:
+   ```
+   Self-review: <rounds>, by <subagent>, findings fixed: <list or none>
+   Tests run: <commands and results>
+   Notes for Control: <optional>
+   ```
+3. Add the label `ready`, then comment exactly:
+   ```
+   Ready · Head: <40-char sha of your last push>
+   Agent: <your name>
+   ```
+4. Stop. Do not wait for CI or review. The foreman orders the reviewer; CI merges when it is approved. A chat may take its next prompt.
+
+## If your session is ending before you finish
+
+Push everything, then put this at the top of the PR body:
+
+```
+Hand-off: done so far …; remaining …; how to test …
+```
+
+Do not mark Ready. After 90 minutes without a push the foreman orders a continuation on this PR.
+
+## If CI fails after Ready
+
+You are probably gone; the foreman orders a continuation. If you are still in the session: fix it, push, and post a fresh Ready for the new head.

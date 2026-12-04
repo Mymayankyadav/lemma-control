@@ -1,0 +1,91 @@
+# Foreman · specification
+
+The foreman is a deterministic script. It replaces the CEO, the orchestrator and Dot's judgement. It reads the board and live GitHub state, computes each task's state, and writes outputs. It never changes rules, specs, code, labels on product PRs, or merges anything.
+
+## Runtime
+
+- Python 3.12, standard library + `PyYAML`. Package `foreman/` with `__main__.py`.
+- Commands: `python -m foreman run` (CI), `python -m foreman status` (read-only report for Control), `python -m foreman --dry-run run` (prints what it would write).
+- Workflow `.github/workflows/foreman.yml`: `schedule: '*/5 * * * *'`, `workflow_dispatch`, `concurrency: {group: foreman, cancel-in-progress: false}`, permissions `contents: write, issues: write`. Uses `GITHUB_TOKEN` for writes to this repo; reads the public product repos through the REST API (the same token works for public data). For `lemma-private` tasks it reads nothing; those tasks are Control-lane and their state comes from `tasks.yaml` only.
+- Keep API calls low: use conditional requests (ETag) and one list call per repo for open PRs; fetch comments and check runs only for PRs whose `updated_at` changed since the last run (cache in `foreman/state.json`, committed by the workflow). If rate limits bite, run every 10 minutes.
+
+## Inputs
+
+1. `board/tasks.yaml` and `board/settings.yaml` from this repo.
+2. For each product repo: open PRs, recently closed/merged PRs (last 7 days), for each relevant PR its head SHA, `draft`, labels, commits (with `Agent:` trailers), issue comments, check runs on the head, last push time.
+3. `main` status of each product repo (latest workflow conclusion on the default branch).
+4. Order issues in this repo (label `order`) and their comments.
+
+## Matching PRs to tasks
+
+A PR belongs to task `<ID>` if its title starts with `<ID> ` or body line 1 contains `Task: <ID>`. Tasks may also carry `pr:` in `tasks.yaml` for in-flight PRs created under the old process (their titles may not follow the new rule). Two open PRs for one task: the older one wins; the foreman lists the newer one under escalations.
+
+## Task states (computed; never hand-edited)
+
+Evaluate in this order; the first that matches wins.
+
+| State | Condition |
+| --- | --- |
+| `done` | `done: true` in tasks.yaml, or a merged PR for the task |
+| `parked` | `gate:` names an open decision (D2, D6, …) or `parked: true` |
+| `owner` | `owner:` names an Owner action not yet marked done (phone check, key, install) |
+| `control` | `lane: control` (Control does it with Mayank; listed, never ordered) |
+| `waiting` | any `needs:` task is not `done` (a `needs` on a time gate like `P4+14d` counts days since that task merged) |
+| `spec-question` | latest verdict on the PR is `Spec question` and Control has not answered (answer = spec commit newer than the verdict) |
+| `merging` | Ready + required approvals + green checks on the same head (gate will merge) |
+| `red` | Ready on head H and a required check failed on H |
+| `review` | Ready on head H, checks green or running, approvals on H fewer than required |
+| `fixing` | latest verdict is `Fixed, re-review` on head H (a fresh reviewer is needed for H) |
+| `rework` | latest verdict is `Rework` and no push since |
+| `stalled` | open PR, no Ready on the current head, last push older than `stall_minutes` |
+| `building` | open PR, not stalled |
+| `ready` | no open PR, all needs done |
+
+Required approvals: 2 if `lock: true`, else 1. An approval counts only if its first line is `Approve`, it names the current head and an order ID that exists, and its agent name appears in no commit trailer of the PR.
+
+## Orders (only in `mode: live`)
+
+Each order is an issue in this repo with labels `order` + one of `order-builder`, `order-reviewer`, `order-continue`, `order-debugger`. Title: `<order id> · <role> · <task id>`. Body: the rendered template from `templates/`. Order IDs: `B-<task>-<n>`, `R-<task>-<head7>-<n>`, `C-<task>-<n>`, `D-<task>-<n>`.
+
+| State | Order filed |
+| --- | --- |
+| `ready` for ≥ `chat_window_minutes` (0 if `codex_first`), not `chats_only`, under builder cap | builder order (`order-builder.md`) |
+| `stalled` or `rework` | continue order (`order-continue.md`) with the findings or hand-off |
+| `red` with fewer than `ci_repairs_before_debugger` failed repairs on the same check | continue order with reason "CI failed: <check>" |
+| `red` with that many failed repairs | debugger order (`order-debugger.md`) |
+| `review` or `fixing`, under reviewer cap | one reviewer order per missing approval for the head |
+
+Rules:
+- Never two open orders for the same task and role. Reviews are filed before builders when caps are tight.
+- Close an order issue when its purpose is met: builder/continue/debugger when the PR gets a new push or Ready; reviewer when a verdict for its order ID appears or the head moves.
+- Order with no `LAUNCHED`/`FAILED` comment after `launch_timeout_minutes`, or launched with no PR activity/verdict after `silent_minutes`: close it, file once more with the next `<n>`. A second miss: escalation to Control.
+- Only comments by `crew_login` count as `LAUNCHED`/`FAILED`.
+- Respect `codex_orders_per_day`.
+
+## Bugs lane
+
+Tasks with `lane: bugs` compete for builder slots: of every `bug_share` builder orders filed, one goes to the top ready bug (if any). Chat prompts list bugs after roadmap tasks in the same ratio.
+
+## Priority
+
+Within ready tasks: lower `wave` first; then tasks that unblock the most downstream tasks (count transitive dependents); then `priority:` if set; then ID.
+
+## Outputs
+
+1. `BOARD.md` (committed) and the body of issue #1 `Board`: one table per wave with ID, title, repo, state, PR, next action, age in state; then Owner queue, Control lane, escalations.
+2. Body of issue #2 `Prompts`: for each `ready` task inside its chat window and each `stalled` task with no open order, a heading and a fenced block with the rendered `chat-builder.md`. Top line: "Open N chats now".
+3. Digest comment on issue #3 at the times in `settings.yaml` (IST): merged since last digest, counts per state, ready-and-unstaffed number, owner queue, escalations, Codex orders today/cap. `@Mymayankyadav` only if the owner queue gained an item, there is a new escalation, or a `main` is red; an urgent comment (outside digest times) only for a red `main` over 30 minutes.
+4. `foreman/state.json` (cache and counters).
+
+## Escalations (listed for Control; mentioned to the Owner per settings)
+
+- 3 review rounds on a task without approval.
+- `spec-question` verdicts.
+- Two open PRs for one task.
+- An order missed twice by Dot.
+- A product `main` red for more than 30 minutes.
+- A task in `building` for more than 6 hours.
+
+## Tests
+
+Unit tests with recorded API fixtures for every state in the table, every order rule, caps, the bug share, re-filing, and the digest mention rule. A `--dry-run` against live GitHub must print a board Control can check by hand during the shadow hour.
