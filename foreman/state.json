@@ -69,8 +69,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "47d96538bfa3d463",
-  "prompts": "4c9f1c7afebaefde"
+  "board": "027d92c7071cc2f4",
+  "prompts": "39a07bc3503af2ef"
  },
  "main_red_since": {},
  "merged": {
@@ -83,6 +83,11 @@
    "at": "2026-12-02T13:38:00+00:00",
    "pr": 1,
    "repo": "lemma-browser"
+  },
+  "BUG1752": {
+   "at": "2026-12-04T18:09:37+00:00",
+   "pr": 1970,
+   "repo": "lemma"
   }
  },
  "orders": {
@@ -603,8 +608,8 @@
    "state": "merging"
   },
   "BUG1752": {
-   "since": "2026-12-04T17:09:05.679246+00:00",
-   "state": "merging"
+   "since": "2026-12-04T18:13:36.572693+00:00",
+   "state": "done"
   },
   "BUG1760": {
    "since": "2026-12-04T17:01:28.677557+00:00",
