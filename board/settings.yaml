@@ -20,6 +20,8 @@ timing:
   silent_minutes: 45    # LAUNCHED but no PR activity or verdict -> re-file once
   review_rounds_escalate: 3
   ci_repairs_before_debugger: 2
+  main_red_alert_minutes: 30
+  building_escalate_hours: 6
 
 models:
   builder: GPT-6.2 Sol Max
@@ -32,6 +34,21 @@ models:
 digest:
   times_ist: ["09:00", "21:00"]
   mention_owner_only_for: [owner_queue_new, escalation, main_red]
+
+control_repo: Mymayankyadav/lemma-control
+issues: {board: 1, prompts: 2, digest: 3}
+
+# Checks that must be green on a PR's head before the gate merges it.
+required_checks:
+  lemma: [scope, fast-gate]
+  lemma-android: [gate, pr-gate, full-e2e]
+  lemma-browser: [gate, pr-gate, full-e2e]
+
+# Workflows whose latest push run on main decides "main is red" ([] = every push-triggered workflow).
+main_workflows:
+  lemma: [CI, Supabase]
+  lemma-android: []
+  lemma-browser: []
 
 repos:
   lemma: Mymayankyadav/lemma

@@ -1,0 +1,203 @@
+"""Compute each task's state from a World. Pure apart from the `state` dict it updates
+(remembered merges, time in state, CI failure history)."""
+from __future__ import annotations
+
+from datetime import datetime, timedelta
+
+from . import parse
+from .model import PR, TaskView, World
+
+PR_STATES = ("spec-question", "merging", "red", "review", "fixing", "rework", "stalled", "building")
+
+
+def _iso(d: datetime) -> str:
+    return d.isoformat()
+
+
+def dependents(tasks: dict[str, dict]) -> dict[str, int]:
+    """Number of tasks that transitively need each task."""
+    direct: dict[str, set[str]] = {tid: set() for tid in tasks}
+    for tid, t in tasks.items():
+        for n in t.get("needs", []):
+            base, _ = parse.parse_need(n)
+            if base in direct:
+                direct[base].add(tid)
+    memo: dict[str, set[str]] = {}
+
+    def walk(tid: str, stack: frozenset) -> set[str]:
+        if tid in memo:
+            return memo[tid]
+        out: set[str] = set()
+        for d in direct.get(tid, ()):
+            if d in stack:
+                continue
+            out |= {d} | walk(d, stack | {d})
+        memo[tid] = out
+        return out
+
+    return {tid: len(walk(tid, frozenset({tid}))) for tid in tasks}
+
+
+def priority_key(tasks: dict[str, dict], deps: dict[str, int]):
+    def key(tid: str):
+        t = tasks[tid]
+        prio = t.get("priority")
+        return (int(t.get("wave", 9)), -deps.get(tid, 0), prio if isinstance(prio, int) else 999,
+                parse.natural_key(tid))
+    return key
+
+
+def count_approvals(pr: PR, known_orders: set[str]) -> int:
+    ids = {v.order_id for v in pr.verdicts
+           if v.kind == "approve" and v.head == pr.head and v.order_id in known_orders
+           and v.order_id.startswith("R-") and v.agent not in pr.trailers}
+    return len(ids)
+
+
+def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[str, str]]]:
+    s = world.settings
+    timing = s["timing"]
+    now = world.now
+    tasks = world.tasks
+    merged_mem = state.setdefault("merged", {})
+    prev = state.setdefault("tasks", {})
+    ci_fail = state.setdefault("ci_failures", {})
+    known_orders = set(state.get("orders", {})) | {o.order_id for o in world.orders}
+    escalations: list[tuple[str, str]] = []
+
+    # A merged `revert #<pr>` undoes that PR: its task is open again (RULES 11).
+    for tid, m in list(merged_mem.items()):
+        if (m["repo"], m["pr"]) in world.reverted:
+            del merged_mem[tid]
+    for tid, lst in world.prs.items():
+        for p in lst:
+            if (p.repo, p.number) in world.reverted:
+                p.state = "reverted"
+            elif p.state == "merged" and tid not in merged_mem:
+                merged_mem[tid] = {"repo": p.repo, "pr": p.number, "at": _iso(p.merged_at)}
+
+    def done_at(tid: str) -> datetime | None:
+        if tid in merged_mem:
+            return parse.ts(merged_mem[tid]["at"])
+        d = tasks.get(tid, {}).get("done_at")
+        return parse.ts(str(d) + ("T00:00:00+00:00" if len(str(d)) == 10 else "")) if d else None
+
+    def is_done(tid: str) -> bool:
+        return bool(tasks.get(tid, {}).get("done")) or tid in merged_mem
+
+    def need_ok(need: str) -> bool:
+        base, days = parse.parse_need(need)
+        if base not in tasks or not is_done(base):
+            return False
+        if days:
+            at = done_at(base)
+            return bool(at) and now >= at + timedelta(days=days)
+        return True
+
+    views: dict[str, TaskView] = {}
+    for tid, t in tasks.items():
+        lst = world.prs.get(tid, [])
+        open_prs = [p for p in lst if p.state == "open"]
+        merged = [p for p in lst if p.state == "merged"]
+        v = TaskView(id=tid, task=t, required=2 if t.get("lock") else 1)
+        v.pr = open_prs[0] if open_prs else (merged[0] if merged else None)
+        v.extra_prs = open_prs[1:]
+        for extra in v.extra_prs:
+            escalations.append((f"dup:{tid}:{extra.number}",
+                                f"{tid}: two open PRs (#{open_prs[0].number} wins, #{extra.number} is extra)"))
+        for n in t.get("needs", []):
+            if parse.parse_need(n)[0] not in tasks:
+                escalations.append((f"deps:{tid}:{n}", f"{tid}: unknown dependency `{n}` in tasks.yaml"))
+        v.missing_needs = [n for n in t.get("needs", []) if not need_ok(n)]
+        pr = open_prs[0] if open_prs else None
+
+        if is_done(tid):
+            v.state = "done"
+        elif t.get("parked") or t.get("gate"):
+            v.state = "parked"
+        elif t.get("owner") and not t.get("owner_done"):
+            v.state = "owner"
+        elif t.get("lane") == "control":
+            v.state = "control"
+        elif v.missing_needs:
+            v.state = "waiting"
+        elif pr is None:
+            v.state = "ready"
+        else:
+            v.state = _pr_state(v, pr, world, known_orders, timing, now)
+
+        if v.pr and v.pr.state == "open":
+            v.rounds = sum(1 for x in v.pr.verdicts if x.kind in ("fixed", "rework"))
+        if v.state == "red":
+            heads = ci_fail.setdefault(tid, {}).setdefault(v.failed_check, [])
+            if pr.head not in heads:
+                heads.append(pr.head)
+        elif v.state == "done":
+            ci_fail.pop(tid, None)
+
+        p = prev.get(tid)
+        if p and p.get("state") == v.state:
+            v.since = parse.ts(p["since"])
+        else:
+            v.since = now
+            prev[tid] = {"state": v.state, "since": _iso(now)}
+
+        if v.state in PR_STATES and v.state != "merging" and v.rounds >= timing["review_rounds_escalate"]:
+            escalations.append((f"rounds:{tid}:{v.rounds}",
+                                f"{tid}: {v.rounds} review rounds without approval (PR #{pr.number})"))
+        if v.state == "spec-question":
+            last = pr.verdicts[-1]
+            escalations.append((f"spec:{tid}:{_iso(last.at)}",
+                                f"{tid}: spec question from {last.agent} on PR #{pr.number}"))
+        if v.state == "building" and now - v.since > timedelta(hours=timing["building_escalate_hours"]):
+            escalations.append((f"long:{tid}:{prev[tid]['since']}",
+                                f"{tid}: building for more than {timing['building_escalate_hours']} hours"))
+        views[tid] = v
+
+    for tid in list(prev):
+        if tid not in tasks:
+            del prev[tid]
+
+    red_since = state.setdefault("main_red_since", {})
+    for repo, red in world.main_red.items():
+        if red:
+            red_since.setdefault(repo, _iso(now))
+            since = parse.ts(red_since[repo])
+            if now - since > timedelta(minutes=timing["main_red_alert_minutes"]):
+                escalations.append((f"main:{repo}:{red_since[repo]}", f"{repo}: `main` red since {red_since[repo][:16]}Z"))
+        else:
+            red_since.pop(repo, None)
+
+    return views, escalations
+
+
+def failed_repairs(state: dict, tid: str, check: str) -> int:
+    heads = state.get("ci_failures", {}).get(tid, {}).get(check, [])
+    return max(0, len(heads) - 1)
+
+
+def _pr_state(v: TaskView, pr: PR, world: World, known: set[str], timing: dict, now: datetime) -> str:
+    latest = pr.verdicts[-1] if pr.verdicts else None
+    if latest and latest.kind == "spec":
+        answered = world.spec_changed.get(v.id)
+        if not (answered and answered > latest.at):
+            return "spec-question"
+    if any(r.head == pr.head for r in pr.readies):
+        names = world.settings.get("required_checks", {}).get(pr.repo) or sorted(pr.checks)
+        failed = [n for n in names if pr.checks.get(n) == "failure"]
+        v.approvals = count_approvals(pr, known)
+        if failed:
+            v.failed_check = failed[0]
+            return "red"
+        if v.approvals >= v.required:
+            return "merging"
+        return "review"
+    if latest and latest.head == pr.head and latest.kind == "fixed":
+        v.approvals = count_approvals(pr, known)
+        return "fixing"
+    if latest and latest.head == pr.head and latest.kind == "rework":
+        return "rework"
+    last = pr.last_push or pr.created_at
+    if now - last > timedelta(minutes=timing["stall_minutes"]):
+        return "stalled"
+    return "building"

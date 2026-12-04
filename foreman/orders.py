@@ -1,0 +1,277 @@
+"""Decide which order issues to close, re-file and file. Pure: returns actions; cli.py applies them."""
+from __future__ import annotations
+
+import re
+from collections import Counter
+from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
+
+from .engine import failed_repairs, priority_key, dependents
+from .model import Order, TaskView, World
+
+IST = timezone(timedelta(hours=5, minutes=30))
+BUILD_KINDS = ("builder", "continue", "debugger")
+PREFIX = {"builder": "B", "continue": "C", "debugger": "D", "reviewer": "R"}
+
+
+@dataclass
+class Action:
+    op: str  # "file" | "close"
+    kind: str
+    task: str
+    order_id: str
+    head: str | None = None
+    issue: int | None = None
+    reason: str = ""
+    refile_of: str | None = None
+    fields: dict = field(default_factory=dict)
+
+
+def _group(kind: str) -> str:
+    return "review" if kind == "reviewer" else "build"
+
+
+def ist_date(now: datetime) -> str:
+    return now.astimezone(IST).strftime("%Y-%m-%d")
+
+
+def next_order_id(state: dict, kind: str, task: str, head: str | None, taken: set[str] = frozenset()) -> str:
+    """Next free ID: counters live in state.json; IDs already used by any known order are skipped."""
+    key = f"{PREFIX[kind]}-{task}" + (f"-{head[:7]}" if kind == "reviewer" and head else "")
+    counters = state.setdefault("counters", {})
+    n = counters.get(key, 0) + 1
+    while f"{key}-{n}" in taken or f"{key}-{n}" in state.get("orders", {}):
+        n += 1
+    counters[key] = n
+    return f"{key}-{n}"
+
+
+def purpose_met(o: Order, meta: dict, v: TaskView | None) -> str | None:
+    """Reason the order is no longer needed, or None."""
+    if v is None:
+        return "task no longer on the board"
+    if o.kind == "builder":
+        if v.state != "ready":
+            return f"task is now {v.state}" + (f" (PR #{v.pr.number})" if v.pr else "")
+        return None
+    if o.kind in ("continue", "debugger"):
+        if v.state not in ("stalled", "rework", "red"):
+            return f"task is now {v.state}"
+        if meta.get("head") and v.head and v.head != meta["head"]:
+            return f"PR head moved to {v.head[:7]}"
+        return None
+    # reviewer
+    if v.pr and any(x.order_id == o.order_id for x in v.pr.verdicts):
+        return "verdict posted"
+    if v.state not in ("review", "fixing"):
+        return f"task is now {v.state}"
+    if meta.get("head") and v.head != meta["head"]:
+        return f"PR head moved to {(v.head or '')[:7]}"
+    return None
+
+
+def _missed(o: Order, v: TaskView | None, timing: dict, now: datetime) -> str | None:
+    if o.failed_at:
+        return f"Dot reported FAILED: {o.failed_reason or 'no reason'}"
+    if o.launched_at is None:
+        if now - o.created_at > timedelta(minutes=timing["launch_timeout_minutes"]):
+            return f"not launched within {timing['launch_timeout_minutes']} minutes"
+        return None
+    if now - o.launched_at > timedelta(minutes=timing["silent_minutes"]):
+        if v and v.pr and v.pr.state == "open" and v.pr.updated_at > o.launched_at:
+            return None
+        return f"launched but silent for {timing['silent_minutes']} minutes"
+    return None
+
+
+def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = "") -> dict:
+    s = world.settings
+    m = s["models"]
+    t = v.task
+    pr = v.pr if (v.pr and v.pr.state == "open") else None
+    f = {
+        "id": v.id, "repo": t["repo"], "title": t.get("title", ""), "pr": pr.number if pr else "",
+        "head": v.head or "", "reason": reason,
+        "builder_model": m["builder"], "builder_effort": m["builder_effort"], "builder_subagents": m["builder_subagents"],
+        "reviewer_model": m["reviewer"], "reviewer_effort": m["reviewer_effort"], "reviewer_subagents": m["reviewer_subagents"],
+        "pr_title": pr_title(v),
+        "continuation_line": continuation_line(v), "findings_block": "", "prior_rounds_line": "",
+        "check": v.failed_check or "", "runs": "",
+    }
+    if pr and pr.handoff:
+        f["findings_block"] = f"Hand-off note from the last builder: {pr.handoff}"
+    if v.state == "rework" and pr and pr.verdicts:
+        last = pr.verdicts[-1]
+        f["findings_block"] = (f"Your brief is the Rework verdict by {last.agent} (order {last.order_id}) "
+                               f"on head {last.head[:7]}: fix every finding it lists.")
+    if kind == "debugger" and v.failed_check:
+        heads = state.get("ci_failures", {}).get(v.id, {}).get(v.failed_check, [])
+        f["runs"] = ", ".join(h[:7] for h in heads)
+    if kind == "reviewer" and pr and pr.verdicts:
+        f["prior_rounds_line"] = (f"This PR has {len(pr.verdicts)} earlier verdict(s); the latest is "
+                                  f"'{pr.verdicts[-1].kind}' by {pr.verdicts[-1].agent}. Read them first.")
+    return f
+
+
+def pr_title(v: TaskView) -> str:
+    """Title the builder must use: `<ID> <title>`, or core's `bug #<n> <summary>` for bug tasks."""
+    m = re.fullmatch(r"BUG(\d+)", v.id)
+    if m and v.lane == "bugs":
+        return f"bug #{m.group(1)} <one-line summary of the fix>"
+    return f"{v.id} {v.task.get('title', '')}"
+
+
+def continuation_line(v: TaskView) -> str:
+    pr = v.pr if (v.pr and v.pr.state == "open") else None
+    if pr:
+        return (f"This continues PR #{pr.number} (branch `{pr.branch}`): check out that branch, "
+                f"read its description, hand-off note and every verdict first. Do not open a new PR.")
+    return ""
+
+
+def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Action], list[tuple[str, str]]]:
+    s = world.settings
+    timing, caps = s["timing"], s["caps"]
+    now = world.now
+    meta_all = state.setdefault("orders", {})
+    blocked = state.setdefault("blocked", {})
+    daily = state.setdefault("daily", {})
+    if daily.get("date") != ist_date(now):
+        daily.clear()
+        daily.update({"date": ist_date(now), "count": 0})
+    actions: list[Action] = []
+    escalations: list[tuple[str, str]] = []
+    alive: list[Order] = []
+    taken = set(meta_all) | {o.order_id for o in world.orders}
+
+    # Unblock: a twice-missed (task, group) is retried only after its state or head changes.
+    for key, mark in list(blocked.items()):
+        tid = key.split("|")[0]
+        v = views.get(tid)
+        if v is None or f"{v.state}:{v.head}" != mark:
+            del blocked[key]
+
+    # 1. Existing open orders: close when done, re-file once when missed, then escalate.
+    refiles: list[tuple[Order, str]] = []
+    for o in [o for o in world.orders if o.open]:
+        meta = meta_all.get(o.order_id, {})
+        v = views.get(o.task)
+        reason = purpose_met(o, meta, v)
+        if reason:
+            actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=reason))
+            continue
+        miss = _missed(o, v, timing, now)
+        if miss:
+            actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=miss))
+            if meta.get("refile_of"):
+                escalations.append((f"missed:{o.order_id}",
+                                    f"{o.task}: order {o.order_id} missed twice ({miss}); give the prompt to a chat"))
+                blocked[f"{o.task}|{_group(o.kind)}"] = f"{v.state}:{v.head}"
+            else:
+                refiles.append((o, miss))
+            continue
+        alive.append(o)
+
+    build_open = sum(1 for o in alive if o.kind in BUILD_KINDS)
+    review_open = sum(1 for o in alive if o.kind == "reviewer")
+    build_tasks = {o.task for o in alive if o.kind in BUILD_KINDS}
+    review_heads = Counter((o.task, meta_all.get(o.order_id, {}).get("head")) for o in alive if o.kind == "reviewer")
+
+    def can_file() -> bool:
+        return daily["count"] < caps["codex_orders_per_day"]
+
+    def file(kind: str, v: TaskView, reason: str = "", refile_of: str | None = None) -> None:
+        oid = next_order_id(state, kind, v.id, v.head, taken)
+        actions.append(Action("file", kind, v.id, oid, head=v.head, reason=reason, refile_of=refile_of,
+                              fields=dict(fields_for(kind, v, world, state, reason), order_id=oid)))
+        daily["count"] += 1
+
+    order = sorted(views, key=priority_key(world.tasks, dependents(world.tasks)))
+    live = [views[t] for t in order]
+
+    # Re-files keep their slot (the missed order was already counted against the caps).
+    for o, miss in refiles:
+        v = views[o.task]
+        if not can_file():
+            break
+        file(o.kind, v, reason=f"Re-filed: {o.order_id} {miss}", refile_of=o.order_id)
+        if o.kind in BUILD_KINDS:
+            build_open += 1
+            build_tasks.add(v.id)
+        else:
+            review_open += 1
+            review_heads[(v.id, v.head)] += 1
+
+    # 2. Reviews first.
+    for v in live:
+        if v.state not in ("review", "fixing") or f"{v.id}|review" in blocked:
+            continue
+        need = (v.required - v.approvals) - review_heads[(v.id, v.head)]
+        while need > 0 and review_open < caps["codex_reviewers"] and can_file():
+            file("reviewer", v)
+            review_open += 1
+            review_heads[(v.id, v.head)] += 1
+            need -= 1
+
+    if s.get("chats_only"):
+        return actions, escalations
+
+    # 3. Continuations of existing PRs, then new builders.
+    for v in live:
+        if build_open >= caps["codex_builders"] or not can_file():
+            break
+        if v.state not in ("stalled", "rework", "red") or v.id in build_tasks or f"{v.id}|build" in blocked:
+            continue
+        if v.state == "red":
+            if failed_repairs(state, v.id, v.failed_check) >= timing["ci_repairs_before_debugger"]:
+                file("debugger", v, reason=f"CI failed: {v.failed_check}")
+            else:
+                file("continue", v, reason=f"CI failed: {v.failed_check}")
+        elif v.state == "rework":
+            file("continue", v, reason="Rework requested by the reviewer")
+        else:
+            file("continue", v, reason=f"Stalled: no push for {timing['stall_minutes']} minutes and no Ready")
+        build_open += 1
+        build_tasks.add(v.id)
+
+    window = 0 if s.get("codex_first") else s["chat_window_minutes"]
+    eligible = [v for v in live if v.state == "ready" and v.id not in build_tasks
+                and f"{v.id}|build" not in blocked and v.since and now - v.since >= timedelta(minutes=window)]
+    roadmap = [v for v in eligible if v.lane != "bugs"]
+    bugs = [v for v in eligible if v.lane == "bugs"]
+    share = int(s.get("bug_share") or 0)
+    while build_open < caps["codex_builders"] and can_file() and (roadmap or bugs):
+        slot = state.get("builder_slots", 0)
+        want_bug = share > 0 and slot % share == share - 1
+        if bugs and share > 0 and (want_bug or not roadmap):
+            v = bugs.pop(0)
+        elif roadmap:
+            v = roadmap.pop(0)
+        else:
+            break
+        file("builder", v)
+        state["builder_slots"] = slot + 1
+        build_open += 1
+        build_tasks.add(v.id)
+    return actions, escalations
+
+
+def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list[Order]) -> list[TaskView]:
+    """Ready tasks and stalled PRs no open order covers, roadmap and bugs interleaved by bug_share."""
+    covered = {o.task for o in open_orders if o.kind in BUILD_KINDS}
+    order = sorted(views, key=priority_key(world.tasks, dependents(world.tasks)))
+    picks = [views[t] for t in order if views[t].state in ("ready", "stalled") and t not in covered]
+    roadmap = [v for v in picks if v.lane != "bugs"]
+    bugs = [v for v in picks if v.lane == "bugs"]
+    share = int(world.settings.get("bug_share") or 0)
+    out: list[TaskView] = []
+    i = 0
+    while roadmap or bugs:
+        if bugs and share > 0 and (i % share == share - 1 or not roadmap):
+            out.append(bugs.pop(0))
+        elif roadmap:
+            out.append(roadmap.pop(0))
+        else:
+            break
+        i += 1
+    return out

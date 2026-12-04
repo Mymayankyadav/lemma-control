@@ -1,0 +1,213 @@
+"""Read live GitHub state into a World. Only reads; never writes."""
+from __future__ import annotations
+
+import re
+from collections import defaultdict
+from datetime import datetime, timedelta
+
+from . import parse
+from .gh import GitHub, GitHubError
+from .model import PR, Order, Ready, Verdict, World
+
+RECENT_DAYS = 7
+FAILED = {"failure", "timed_out", "startup_failure", "action_required", "error"}
+PASSED = {"success", "neutral", "skipped"}
+REVERT = re.compile(r"^revert #(\d+)\b", re.IGNORECASE)
+
+
+def _slim_body(body: str) -> str:
+    """Keep only what the foreman reads from a PR body: line 1 and the hand-off line."""
+    keep = [parse.first_line(body)]
+    h = parse.handoff(body)
+    if h is not None:
+        keep.append(f"Hand-off: {h}")
+    return "\n".join(keep)
+
+
+def slim_prs(data: list) -> list:
+    return [{
+        "number": p["number"], "title": p.get("title") or "", "body": _slim_body(p.get("body") or ""),
+        "state": p["state"], "draft": bool(p.get("draft")), "head": p["head"]["sha"],
+        "branch": p["head"]["ref"], "labels": [l["name"] for l in p.get("labels", [])],
+        "created_at": p["created_at"], "updated_at": p["updated_at"], "merged_at": p.get("merged_at"),
+    } for p in (data or [])]
+
+
+def trusted_logins(settings: dict) -> set[str]:
+    return {x for x in (settings.get("owner_login"), settings.get("crew_login")) if x and x != "CHANGE-ME"}
+
+
+def _pr_from(slim: dict, repo: str) -> PR:
+    return PR(repo=repo, number=slim["number"], title=slim["title"], body=slim["body"],
+              state="merged" if slim.get("merged_at") else slim["state"], draft=slim["draft"],
+              head=slim["head"], branch=slim["branch"], labels=slim["labels"],
+              created_at=parse.ts(slim["created_at"]), updated_at=parse.ts(slim["updated_at"]),
+              merged_at=parse.ts(slim.get("merged_at")), handoff=parse.handoff(slim["body"]))
+
+
+def _details_to_cache(pr: PR) -> dict:
+    return {
+        "updated_at": pr.updated_at.isoformat(), "head": pr.head,
+        "last_push": pr.last_push.isoformat() if pr.last_push else None,
+        "trailers": sorted(pr.trailers),
+        "readies": [[r.head, r.agent, r.author, r.at.isoformat()] for r in pr.readies],
+        "verdicts": [[v.kind, v.order_id, v.head, v.agent, v.author, v.at.isoformat()] for v in pr.verdicts],
+    }
+
+
+def _details_from_cache(pr: PR, c: dict) -> None:
+    pr.last_push = parse.ts(c.get("last_push"))
+    pr.trailers = set(c.get("trailers", []))
+    pr.readies = [Ready(h, a, au, parse.ts(t)) for h, a, au, t in c.get("readies", [])]
+    pr.verdicts = [Verdict(k, o, h, a, au, parse.ts(t)) for k, o, h, a, au, t in c.get("verdicts", [])]
+
+
+def fetch_details(gh: GitHub, full: str, pr: PR, trusted: set[str]) -> None:
+    for c in gh.list(f"repos/{full}/issues/{pr.number}/comments"):
+        author = (c.get("user") or {}).get("login", "")
+        if author not in trusted:
+            continue
+        at = parse.ts(c["created_at"])
+        body = c.get("body") or ""
+        r = parse.parse_ready(body)
+        if r:
+            pr.readies.append(Ready(r[0], r[1], author, at))
+            continue
+        v = parse.parse_verdict(body)
+        if v:
+            pr.verdicts.append(Verdict(v[0], v[1], v[2], v[3], author, at))
+    commits = gh.list(f"repos/{full}/pulls/{pr.number}/commits", max_pages=3)
+    for c in commits:
+        pr.trailers |= parse.commit_trailers(c["commit"].get("message", ""))
+    head = next((c for c in commits if c["sha"] == pr.head), commits[-1] if commits else None)
+    if head:
+        pr.last_push = parse.ts(head["commit"]["committer"]["date"])
+    pr.readies.sort(key=lambda r: r.at)
+    pr.verdicts.sort(key=lambda v: v.at)
+
+
+def fetch_checks(gh: GitHub, full: str, sha: str) -> dict[str, str]:
+    out: dict[str, tuple[int, str]] = {}
+    for run in gh.list(f"repos/{full}/commits/{sha}/check-runs", key="check_runs", max_pages=3):
+        if run.get("status") != "completed":
+            result = "pending"
+        elif run.get("conclusion") in PASSED:
+            result = "success"
+        elif run.get("conclusion") in FAILED:
+            result = "failure"
+        else:  # cancelled (superseded) and anything unknown count as not finished
+            result = "pending"
+        prev = out.get(run["name"])
+        if prev is None or run["id"] > prev[0]:
+            out[run["name"]] = (run["id"], result)
+    checks = {name: r for name, (_, r) in out.items()}
+    status = gh.get(f"repos/{full}/commits/{sha}/status") or {}
+    for s in status.get("statuses", []):  # newest first
+        if s["context"] in checks:
+            continue
+        checks[s["context"]] = {"success": "success", "pending": "pending"}.get(s["state"], "failure")
+    return checks
+
+
+def main_is_red(gh: GitHub, full: str, workflows: list[str] | None) -> bool:
+    data = gh.get(f"repos/{full}/actions/runs", {"branch": "main", "event": "push", "per_page": 30}) or {}
+    latest: dict[str, dict] = {}
+    for run in data.get("workflow_runs", []):  # newest first
+        if run.get("status") != "completed":
+            continue
+        if workflows and run["name"] not in workflows:
+            continue
+        latest.setdefault(run["name"], run)
+    return any(r.get("conclusion") in FAILED for r in latest.values())
+
+
+def collect_orders(gh: GitHub, control: str, crew: str) -> list[Order]:
+    orders: list[Order] = []
+    for issue in gh.list(f"repos/{control}/issues", {"labels": "order", "state": "open"}):
+        if "pull_request" in issue:
+            continue
+        t = parse.order_title(issue["title"])
+        if not t:
+            continue
+        o = Order(issue=issue["number"], order_id=t[0], kind=t[1], task=t[2], open=True,
+                  created_at=parse.ts(issue["created_at"]))
+        if issue.get("comments"):
+            for c in gh.list(f"repos/{control}/issues/{issue['number']}/comments"):
+                if (c.get("user") or {}).get("login") != crew:
+                    continue
+                lc = parse.launch_comment(c.get("body") or "")
+                if lc and lc[0] == "launched" and o.launched_at is None:
+                    o.launched_at, o.launch_url = parse.ts(c["created_at"]), lc[1]
+                elif lc and lc[0] == "failed":
+                    o.failed_at, o.failed_reason = parse.ts(c["created_at"]), lc[1]
+        orders.append(o)
+    return orders
+
+
+def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dict, now: datetime) -> World:
+    trusted = trusted_logins(settings)
+    pr_map = {(t["repo"], int(t["pr"])): tid for tid, t in tasks.items() if t.get("pr")}
+    cache = cache_store.setdefault("prs", {})
+    seen_keys: set[str] = set()
+    prs: dict[str, list[PR]] = defaultdict(list)
+    main_red: dict[str, bool] = {}
+    notes: list[str] = []
+    reverted: set[tuple[str, int]] = set()
+    if settings.get("crew_login", "CHANGE-ME") == "CHANGE-ME":
+        notes.append("crew_login is not set in board/settings.yaml: only the Owner's Ready and verdict "
+                     "comments count, and Dot's LAUNCHED comments cannot be read.")
+    cutoff = now - timedelta(days=RECENT_DAYS)
+    for short, full in settings.get("repos", {}).items():
+        if short == "lemma-private":
+            continue  # private: Control-lane tasks only; state comes from tasks.yaml
+        try:
+            open_prs = gh.get_cached(f"repos/{full}/pulls", {"state": "open", "per_page": 100}, slim=slim_prs)
+            closed = gh.get_cached(f"repos/{full}/pulls",
+                                   {"state": "closed", "sort": "updated", "direction": "desc", "per_page": 100},
+                                   slim=slim_prs)
+        except GitHubError as e:
+            notes.append(f"{short}: could not list PRs ({e})")
+            continue
+        merged = [p for p in closed if p.get("merged_at") and parse.ts(p["merged_at"]) >= cutoff]
+        for p in merged:
+            m = REVERT.match(p["title"])
+            if m:
+                reverted.add((short, int(m.group(1))))
+        for slim in open_prs + merged:
+            tid = parse.task_for_pr(slim["title"], slim["body"], short, tasks, pr_map, slim["number"])
+            if not tid:
+                continue
+            pr = _pr_from(slim, short)
+            if pr.state == "open":
+                key = f"{short}#{pr.number}"
+                seen_keys.add(key)
+                c = cache.get(key)
+                if c and c.get("updated_at") == pr.updated_at.isoformat() and c.get("head") == pr.head:
+                    _details_from_cache(pr, c)
+                else:
+                    fetch_details(gh, full, pr, trusted)
+                    cache[key] = _details_to_cache(pr)
+                if any(r.head == pr.head for r in pr.readies):
+                    pr.checks = fetch_checks(gh, full, pr.head)
+            prs[tid].append(pr)
+        try:
+            main_red[short] = main_is_red(gh, full, settings.get("main_workflows", {}).get(short))
+        except GitHubError as e:
+            notes.append(f"{short}: could not read main status ({e})")
+            main_red[short] = False
+    for key in list(cache):
+        if key not in seen_keys:
+            del cache[key]
+    control = settings["control_repo"]
+    orders = collect_orders(gh, control, settings.get("crew_login", ""))
+    spec_changed: dict[str, datetime] = {}
+    for tid, lst in prs.items():
+        open_prs = [p for p in lst if p.state == "open"]
+        if open_prs and open_prs[0].verdicts and open_prs[0].verdicts[-1].kind == "spec":
+            commits = gh.get(f"repos/{control}/commits", {"path": f"specs/{tid}.md", "per_page": 1}) or []
+            if commits:
+                spec_changed[tid] = parse.ts(commits[0]["commit"]["committer"]["date"])
+    for lst in prs.values():
+        lst.sort(key=lambda p: (p.state != "open", p.created_at))
+    return World(now=now, tasks=tasks, settings=settings, prs=dict(prs), main_red=main_red,
+                 orders=orders, spec_changed=spec_changed, notes=notes, reverted=reverted)

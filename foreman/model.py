@@ -1,0 +1,105 @@
+"""Plain data the foreman works on. Collected from GitHub, then judged by engine.py."""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from datetime import datetime
+
+
+@dataclass
+class Ready:
+    head: str
+    agent: str | None
+    author: str
+    at: datetime
+
+
+@dataclass
+class Verdict:
+    kind: str  # approve | fixed | rework | spec
+    order_id: str
+    head: str
+    agent: str
+    author: str
+    at: datetime
+
+
+@dataclass
+class PR:
+    repo: str  # short name, e.g. "lemma-browser"
+    number: int
+    title: str
+    body: str
+    state: str  # open | merged | closed
+    draft: bool
+    head: str
+    branch: str
+    labels: list[str]
+    created_at: datetime
+    updated_at: datetime
+    merged_at: datetime | None = None
+    last_push: datetime | None = None
+    trailers: set[str] = field(default_factory=set)
+    readies: list[Ready] = field(default_factory=list)
+    verdicts: list[Verdict] = field(default_factory=list)
+    # check name -> success | failure | pending, for the current head (only fetched after Ready)
+    checks: dict[str, str] = field(default_factory=dict)
+    handoff: str | None = None
+
+    @property
+    def url(self) -> str:
+        return f"https://github.com/Mymayankyadav/{self.repo}/pull/{self.number}"
+
+
+@dataclass
+class Order:
+    issue: int
+    order_id: str
+    kind: str  # builder | reviewer | continue | debugger
+    task: str
+    open: bool
+    created_at: datetime
+    launched_at: datetime | None = None
+    launch_url: str | None = None
+    failed_at: datetime | None = None
+    failed_reason: str | None = None
+
+
+@dataclass
+class World:
+    now: datetime
+    tasks: dict[str, dict]  # id -> task dict from tasks.yaml, in file order
+    settings: dict
+    prs: dict[str, list[PR]]  # task id -> PRs (open, and merged in the last 7 days)
+    main_red: dict[str, bool]  # repo short name -> True if main is red now
+    orders: list[Order]
+    spec_changed: dict[str, datetime] = field(default_factory=dict)  # task -> last commit to specs/<id>.md
+    notes: list[str] = field(default_factory=list)  # collection warnings, shown on the board
+    reverted: set[tuple[str, int]] = field(default_factory=set)  # (repo, pr) undone by a merged `revert #<pr>`
+
+
+@dataclass
+class TaskView:
+    id: str
+    task: dict
+    state: str = ""
+    pr: PR | None = None
+    next_action: str = ""
+    since: datetime | None = None
+    approvals: int = 0
+    required: int = 1
+    rounds: int = 0
+    failed_check: str | None = None
+    missing_needs: list[str] = field(default_factory=list)
+    extra_prs: list[PR] = field(default_factory=list)
+
+    @property
+    def repo(self) -> str:
+        return self.task["repo"]
+
+    @property
+    def lane(self) -> str:
+        return self.task.get("lane", "roadmap")
+
+    @property
+    def head(self) -> str | None:
+        return self.pr.head if self.pr else None

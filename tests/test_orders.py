@@ -1,0 +1,225 @@
+"""Order rules, caps, bug share and re-filing (foreman/SPEC.md, Orders and Bugs lane)."""
+import unittest
+from datetime import timedelta
+
+from foreman.engine import compute
+from foreman.orders import chat_prompt_list, plan
+from tests.helpers import NOW, order, pr, ready, sha, task, tasks, verdict, world
+
+
+def run_plan(w, st=None):
+    st = st if st is not None else {}
+    views, _ = compute(w, st)
+    acts, esc = plan(views, w, st)
+    return acts, esc, st, views
+
+
+def filed(acts):
+    return [(a.kind, a.task) for a in acts if a.op == "file"]
+
+
+def closed(acts):
+    return [(a.order_id, a.reason) for a in acts if a.op == "close"]
+
+
+def aged_ready(*ids, minutes=31):
+    """State dict where the tasks became ready `minutes` ago."""
+    return {"tasks": {i: {"state": "ready", "since": (NOW - timedelta(minutes=minutes)).isoformat()} for i in ids}}
+
+
+class BuilderOrders(unittest.TestCase):
+    def test_ready_task_waits_for_the_chat_window(self):
+        ts = tasks(task("A9"))
+        self.assertEqual(filed(run_plan(world(ts), aged_ready("A9", minutes=29))[0]), [])
+        self.assertEqual(filed(run_plan(world(ts), aged_ready("A9", minutes=31))[0]), [("builder", "A9")])
+
+    def test_codex_first_skips_the_window(self):
+        self.assertEqual(filed(run_plan(world(tasks(task("A9")), codex_first=True))[0]), [("builder", "A9")])
+
+    def test_chats_only_files_no_builders_but_keeps_reviews(self):
+        h = sha(1)
+        ts = tasks(task("A9"), task("B4"))
+        w = world(ts, {"B4": [pr(1, head=h, readies=[ready(h)])]}, chats_only=True)
+        self.assertEqual(filed(run_plan(w, aged_ready("A9"))[0]), [("reviewer", "B4")])
+
+    def test_builder_cap(self):
+        ts = tasks(*[task(f"B{i}") for i in range(10, 16)])
+        acts = run_plan(world(ts), aged_ready(*ts))[0]
+        self.assertEqual(len(filed(acts)), 4)
+
+    def test_open_orders_count_against_the_cap_and_block_duplicates(self):
+        ts = tasks(*[task(f"B{i}") for i in range(10, 16)])
+        open_ = [order("B-B10-1", "builder", "B10"), order("B-B11-1", "builder", "B11")]
+        acts = run_plan(world(ts, orders=open_), aged_ready(*ts))[0]
+        self.assertEqual(filed(acts), [("builder", "B12"), ("builder", "B13")])
+
+    def test_daily_cap(self):
+        ts = tasks(task("A9"), task("B4"))
+        st = aged_ready("A9", "B4")
+        st["daily"] = {"date": "2026-12-04", "count": 39}
+        self.assertEqual(len(filed(run_plan(world(ts), st)[0])), 1)
+
+    def test_order_ids_count_up_per_task(self):
+        st = aged_ready("A9")
+        st["counters"] = {"B-A9": 2}
+        acts = run_plan(world(tasks(task("A9"))), st)[0]
+        self.assertEqual(acts[0].order_id, "B-A9-3")
+        from foreman import config, render
+        body = render.order_body(config.load_templates(), "builder", acts[0].fields)
+        self.assertTrue(body.startswith("Model: GPT-6.2 Sol Max · Effort: max · Subagents: 3\n"))
+        self.assertIn("Order B-A9-3: you are a Lemma builder. Task A9 in Mymayankyadav/lemma-browser.", body)
+        self.assertIn("Your agent name is codex-B-A9-3.", body)
+        self.assertNotIn("{", body)
+
+
+class Titles(unittest.TestCase):
+    def test_bug_tasks_use_cores_bug_title(self):
+        from foreman import config, render
+        ts = tasks(task("BUG1747", repo="lemma", lane="bugs"), task("A9", title="Bridge methods for Life"))
+        acts = run_plan(world(ts, codex_first=True))[0]
+        bodies = {a.task: render.order_body(config.load_templates(), "builder", a.fields) for a in acts}
+        self.assertIn('the PR "bug #1747 <one-line summary of the fix>"', bodies["BUG1747"])
+        self.assertIn('the PR "A9 Bridge methods for Life"', bodies["A9"])
+
+
+class BugShare(unittest.TestCase):
+    def _slots(self, share, n_roadmap=6, n_bugs=6, cap=6):
+        ts = tasks(*[task(f"R{i}", wave=1) for i in range(1, n_roadmap + 1)],
+                   *[task(f"BUG{i}", repo="lemma", lane="bugs", wave=1) for i in range(1, n_bugs + 1)])
+        w = world(ts, bug_share=share, caps={"codex_builders": cap})
+        return [t for _, t in filed(run_plan(w, aged_ready(*ts))[0])]
+
+    def test_one_in_three_slots_goes_to_bugs(self):
+        got = self._slots(3)
+        self.assertEqual([t.startswith("BUG") for t in got], [False, False, True, False, False, True])
+
+    def test_zero_share_never_files_bugs(self):
+        self.assertTrue(all(not t.startswith("BUG") for t in self._slots(0, n_roadmap=2)))
+
+    def test_bugs_take_free_slots_when_no_roadmap_task_is_ready(self):
+        self.assertEqual(self._slots(3, n_roadmap=0, cap=2), ["BUG1", "BUG2"])
+
+    def test_chat_prompts_interleave_in_the_same_ratio(self):
+        ts = tasks(*[task(f"R{i}") for i in range(1, 5)], *[task(f"BUG{i}", repo="lemma", lane="bugs") for i in (1, 2)])
+        w = world(ts)
+        views = compute(w, {})[0]
+        self.assertEqual([v.id for v in chat_prompt_list(views, w, [])], ["R1", "R2", "BUG1", "R3", "R4", "BUG2"])
+
+
+class ContinuationAndReview(unittest.TestCase):
+    def test_stalled_gets_a_continuation(self):
+        acts = run_plan(world(tasks(task("B6")), {"B6": [pr(3, pushed=120)]}))[0]
+        self.assertEqual(filed(acts), [("continue", "B6")])
+        self.assertIn("This continues PR #3", acts[0].fields["continuation_line"])
+
+    def test_rework_continuation_carries_the_findings(self):
+        h = sha(4)
+        p = pr(4, head=h, verdicts=[verdict("rework", "R-B4-x-1", h)])
+        acts = run_plan(world(tasks(task("B4")), {"B4": [p]}))[0]
+        self.assertEqual(filed(acts), [("continue", "B4")])
+        self.assertIn("Rework verdict", acts[0].fields["findings_block"])
+
+    def _red(self, failed_heads):
+        h = sha(5)
+        p = pr(5, head=h, readies=[ready(h)], checks={"gate": "success", "pr-gate": "failure"})
+        st = {"ci_failures": {"B4": {"pr-gate": failed_heads}}}
+        return run_plan(world(tasks(task("B4")), {"B4": [p]}), st)[0]
+
+    def test_red_gets_continue_then_debugger_after_two_failed_repairs(self):
+        self.assertEqual(filed(self._red([])), [("continue", "B4")])
+        self.assertEqual(filed(self._red([sha(1)])), [("continue", "B4")])
+        acts = self._red([sha(1), sha(2)])
+        self.assertEqual(filed(acts), [("debugger", "B4")])
+        self.assertEqual(acts[0].reason, "CI failed: pr-gate")
+
+    def test_review_files_one_order_per_missing_approval(self):
+        h = sha(6)
+        p = pr(6, head=h, readies=[ready(h)])
+        acts = run_plan(world(tasks(task("B11", lock=True)), {"B11": [p]}))[0]
+        self.assertEqual(filed(acts), [("reviewer", "B11"), ("reviewer", "B11")])
+        self.assertEqual([a.order_id for a in acts], [f"R-B11-{h[:7]}-1", f"R-B11-{h[:7]}-2"])
+        st = {"orders": {f"R-B11-{h[:7]}-1": {"head": h}}}
+        acts = run_plan(world(tasks(task("B11", lock=True)), {"B11": [p]},
+                              orders=[order(f"R-B11-{h[:7]}-1", "reviewer", "B11")]), st)[0]
+        self.assertEqual(len(filed(acts)), 1)
+
+    def test_fixing_needs_a_fresh_reviewer(self):
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("fixed", "R-B4-x-1", h)])
+        self.assertEqual(filed(run_plan(world(tasks(task("B4")), {"B4": [p]}))[0]), [("reviewer", "B4")])
+
+    def test_reviews_are_filed_before_builders_when_the_daily_cap_is_tight(self):
+        h = sha(8)
+        ts = tasks(task("A9", wave=0), task("B4", wave=3))
+        st = aged_ready("A9")
+        st["daily"] = {"date": "2026-12-04", "count": 39}
+        acts = run_plan(world(ts, {"B4": [pr(8, head=h, readies=[ready(h)])]}), st)[0]
+        self.assertEqual(filed(acts), [("reviewer", "B4")])
+
+    def test_reviewer_cap(self):
+        ts = tasks(*[task(f"B{i}") for i in range(20, 25)])
+        prs = {f"B{i}": [pr(i, head=sha(i % 10), readies=[ready(sha(i % 10))])] for i in range(20, 25)}
+        self.assertEqual(len(filed(run_plan(world(ts, prs))[0])), 3)
+
+
+class Closing(unittest.TestCase):
+    def test_builder_order_closes_when_a_pr_appears(self):
+        w = world(tasks(task("A9")), {"A9": [pr(9, pushed=1)]}, orders=[order("B-A9-1", "builder", "A9")])
+        self.assertEqual([o for o, _ in closed(run_plan(w)[0])], ["B-A9-1"])
+
+    def test_reviewer_order_closes_on_its_verdict_or_a_new_head(self):
+        h = sha(1)
+        oid = f"R-B4-{h[:7]}-1"
+        p = pr(1, head=h, readies=[ready(h)], verdicts=[verdict("rework", oid, h)])
+        w = world(tasks(task("B4")), {"B4": [p]}, orders=[order(oid, "reviewer", "B4")])
+        self.assertEqual(closed(run_plan(w, {"orders": {oid: {"head": h}}})[0]), [(oid, "verdict posted")])
+        moved = pr(1, head=sha(2), readies=[ready(sha(2))])
+        w = world(tasks(task("B4")), {"B4": [moved]}, orders=[order(oid, "reviewer", "B4")])
+        self.assertIn("head moved", closed(run_plan(w, {"orders": {oid: {"head": h}}})[0])[0][1])
+
+    def test_continue_order_closes_when_the_head_moves(self):
+        w = world(tasks(task("B6")), {"B6": [pr(3, head=sha(2), pushed=100)]}, orders=[order("C-B6-1", "continue", "B6")])
+        acts = run_plan(w, {"orders": {"C-B6-1": {"head": sha(1)}}})[0]
+        self.assertEqual([o for o, _ in closed(acts)], ["C-B6-1"])
+
+
+class Refiling(unittest.TestCase):
+    def test_not_launched_is_refiled_once(self):
+        w = world(tasks(task("A9")), orders=[order("B-A9-1", "builder", "A9", created=31)])
+        acts, esc, st, _ = run_plan(w, aged_ready("A9"))
+        self.assertEqual([o for o, _ in closed(acts)], ["B-A9-1"])
+        refile = [a for a in acts if a.op == "file"][0]
+        self.assertEqual((refile.order_id, refile.refile_of), ("B-A9-2", "B-A9-1"))
+        self.assertIn("Re-filed: B-A9-1 not launched", refile.reason)
+        self.assertEqual(esc, [])
+
+    def test_failed_launch_is_refiled(self):
+        w = world(tasks(task("A9")), orders=[order("B-A9-1", "builder", "A9", created=5, failed=2)])
+        acts = run_plan(w, aged_ready("A9"))[0]
+        self.assertEqual(filed(acts), [("builder", "A9")])
+        self.assertIn("FAILED", closed(acts)[0][1])
+
+    def test_launched_but_silent_is_refiled_unless_the_pr_moved(self):
+        p = pr(3, pushed=120, updated=120)
+        w = world(tasks(task("B6")), {"B6": [p]}, orders=[order("C-B6-1", "continue", "B6", created=60, launched=50)])
+        st = {"orders": {"C-B6-1": {"head": p.head}}}
+        self.assertEqual(filed(run_plan(w, st)[0]), [("continue", "B6")])
+        p2 = pr(3, pushed=120, updated=20)
+        w = world(tasks(task("B6")), {"B6": [p2]}, orders=[order("C-B6-1", "continue", "B6", created=60, launched=50)])
+        self.assertEqual(run_plan(w, {"orders": {"C-B6-1": {"head": p2.head}}})[0], [])
+
+    def test_second_miss_escalates_and_blocks_until_the_task_changes(self):
+        w = world(tasks(task("A9")), orders=[order("B-A9-2", "builder", "A9", created=31)])
+        st = aged_ready("A9")
+        st["orders"] = {"B-A9-2": {"refile_of": "B-A9-1"}}
+        acts, esc, st, _ = run_plan(w, st)
+        self.assertEqual(filed(acts), [])
+        self.assertEqual([k for k, _ in esc], ["missed:B-A9-2"])
+        acts, _, st, _ = run_plan(world(tasks(task("A9"))), st)  # still ready, still blocked
+        self.assertEqual(filed(acts), [])
+        run_plan(world(tasks(task("A9")), {"A9": [pr(9)]}), st)  # a PR appears: unblocked
+        self.assertEqual(st["blocked"], {})
+
+
+if __name__ == "__main__":
+    unittest.main()

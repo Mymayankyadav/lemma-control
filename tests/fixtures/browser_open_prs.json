@@ -1,0 +1,110 @@
+[
+ {
+  "number": 8,
+  "title": "B7 \u00b7 Add the manual personal and private tab tray",
+  "body": "## Scope",
+  "state": "open",
+  "draft": true,
+  "head": {
+   "sha": "4752051276906bfd18b490b41118b2065f2d09a8",
+   "ref": "b7/l71-b7-manual"
+  },
+  "labels": [],
+  "created_at": "2026-12-03T17:32:22Z",
+  "updated_at": "2026-12-03T18:40:18Z",
+  "merged_at": null,
+  "user": {
+   "login": "Mymayankyadav"
+  }
+ },
+ {
+  "number": 7,
+  "title": "B1 \u00b7 Observe the passive Gecko fixture lifecycle",
+  "body": "## B1 passive Android fixture",
+  "state": "open",
+  "draft": true,
+  "head": {
+   "sha": "589d352ba8325f792ecdababc559a329b3d89ad8",
+   "ref": "b1/exam-feature-beta-b1-reuse-browser-seat-20261203"
+  },
+  "labels": [],
+  "created_at": "2026-12-03T07:09:20Z",
+  "updated_at": "2026-12-03T07:53:54Z",
+  "merged_at": null,
+  "user": {
+   "login": "Mymayankyadav"
+  }
+ },
+ {
+  "number": 6,
+  "title": "B3 \u00b7 Measure owned-view input on a loopback fixture",
+  "body": "## B3 local input fixture",
+  "state": "open",
+  "draft": true,
+  "head": {
+   "sha": "d27c73104362b99e1b28f1cedc5c42e5d48e73cb",
+   "ref": "b3/exam-feature-beta-b3-reuse-browser-seat"
+  },
+  "labels": [],
+  "created_at": "2026-12-03T06:07:33Z",
+  "updated_at": "2026-12-03T06:50:44Z",
+  "merged_at": null,
+  "user": {
+   "login": "Mymayankyadav"
+  }
+ },
+ {
+  "number": 5,
+  "title": "B11 \u00b7 Implement the pure browser rule engine",
+  "body": "Agent: chat-438003#abf8 \u00b7 Item: B11",
+  "state": "open",
+  "draft": true,
+  "head": {
+   "sha": "b08f629240de79c58cddb958f903f3fddcdaf97d",
+   "ref": "b11/exam-feature-beta-b11-reuse-core-seat"
+  },
+  "labels": [],
+  "created_at": "2026-12-03T05:51:50Z",
+  "updated_at": "2026-12-03T10:06:17Z",
+  "merged_at": null,
+  "user": {
+   "login": "Mymayankyadav"
+  }
+ },
+ {
+  "number": 4,
+  "title": "B4 \u00b7 Test a fail-closed request guard on loopback fixtures",
+  "body": "Agent: chat-438003#abf8 \u00b7 Item: B4",
+  "state": "open",
+  "draft": true,
+  "head": {
+   "sha": "768b89a5da4a0ccf564d6064c54af4ad437d8686",
+   "ref": "b4/exam-feature-beta-b4-reuse-core-seat"
+  },
+  "labels": [],
+  "created_at": "2026-12-03T05:12:35Z",
+  "updated_at": "2026-12-03T07:28:35Z",
+  "merged_at": null,
+  "user": {
+   "login": "Mymayankyadav"
+  }
+ },
+ {
+  "number": 3,
+  "title": "B6 \u00b7 Own Gecko runtime and separate browser profiles",
+  "body": "## B6 browser profile prototype",
+  "state": "open",
+  "draft": true,
+  "head": {
+   "sha": "5a49717a343971b53f8e962564f03a6148c44407",
+   "ref": "b6/exam-browser-b6-20261202"
+  },
+  "labels": [],
+  "created_at": "2026-12-02T14:45:57Z",
+  "updated_at": "2026-12-04T09:55:02Z",
+  "merged_at": null,
+  "user": {
+   "login": "Mymayankyadav"
+  }
+ }
+]
