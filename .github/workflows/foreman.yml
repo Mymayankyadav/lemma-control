@@ -4,7 +4,7 @@ name: foreman
 # (Settings → Secrets and variables → Actions → Variables), so nothing runs while the repo is private.
 on:
   schedule:
-    - cron: '2-59/5 * * * *'   # every 5 minutes, off the busy top of the hour
+    - cron: '3-59/5 * * * *'   # every 5 minutes, off the busy top of the hour
   workflow_dispatch:
 
 concurrency:
