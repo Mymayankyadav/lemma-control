@@ -93,7 +93,13 @@
    "title": "Screen-time aggregates"
   },
   "A15": {
-   "dependencies": [],
+   "dependencies": [
+    "com.android.tools.build:gradle (Android Gradle plugin)",
+    "org.jetbrains.kotlin (Kotlin)",
+    "androidx.compose.ui:ui",
+    "androidx.compose.foundation:foundation",
+    "androidx.activity:activity-compose (fixture)"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -248,6 +254,7 @@
    "repo": "lemma-browser",
    "scope": [
     "spikes/b1/**",
+    "sample/**",
     "docs/spikes/B1.md"
    ],
    "scope_open": false,
@@ -289,6 +296,7 @@
    "repo": "lemma-browser",
    "scope": [
     "rules/**",
+    "settings.gradle",
     "tests/**",
     "test/**",
     "testing/**",
@@ -623,6 +631,8 @@
    "repo": "lemma-browser",
    "scope": [
     "spikes/b3/**",
+    "sample/**",
+    "testing/**",
     "docs/spikes/B3.md"
    ],
    "scope_open": false,
@@ -630,7 +640,10 @@
    "title": "Spike: trusted input"
   },
   "B4": {
-   "dependencies": [],
+   "dependencies": [
+    "org.mozilla.geckoview:geckoview",
+    "org.jetbrains.kotlin:kotlin-stdlib (spike pins)"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -667,6 +680,7 @@
    "repo": "lemma-browser",
    "scope": [
     "browser-core/**",
+    "sample/**",
     "tests/**",
     "test/**",
     "testing/**",
@@ -685,7 +699,9 @@
    "title": "Runtime and profiles"
   },
   "B7": {
-   "dependencies": [],
+   "dependencies": [
+    "junit:junit (tests only)"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -693,6 +709,9 @@
    "repo": "lemma-browser",
    "scope": [
     "browser-shell/**",
+    "browser-core/**",
+    "sample/**",
+    "settings.gradle",
     "tests/**",
     "test/**",
     "testing/**",
