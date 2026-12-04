@@ -13,6 +13,16 @@ RECENT_DAYS = 7
 FAILED = {"failure", "timed_out", "startup_failure", "action_required", "error"}
 PASSED = {"success", "neutral", "skipped"}
 REVERT = re.compile(r"^revert #(\d+)\b", re.IGNORECASE)
+# Commits CI pushes onto a builder's PR (e.g. "ci: merge main (bookkeeping only: NEXT.md)") are not builder work:
+# they must not reset the stall clock.
+CI_LOGINS = {"lemma-ci", "github-actions[bot]"}
+CI_COMMIT = re.compile(r"^ci: merge main\b", re.IGNORECASE)
+CACHE_VERSION = 2  # bump when what fetch_details derives changes, so cached PR details are fetched again
+
+
+def is_ci_commit(c: dict) -> bool:
+    logins = {(c.get("author") or {}).get("login"), (c.get("committer") or {}).get("login")}
+    return bool(logins & CI_LOGINS) or bool(CI_COMMIT.match((c.get("commit") or {}).get("message", "")))
 
 
 def _slim_body(body: str) -> str:
@@ -47,7 +57,7 @@ def _pr_from(slim: dict, repo: str) -> PR:
 
 def _details_to_cache(pr: PR) -> dict:
     return {
-        "updated_at": pr.updated_at.isoformat(), "head": pr.head,
+        "v": CACHE_VERSION, "updated_at": pr.updated_at.isoformat(), "head": pr.head,
         "last_push": pr.last_push.isoformat() if pr.last_push else None,
         "trailers": sorted(pr.trailers),
         "readies": [[r.head, r.agent, r.author, r.at.isoformat()] for r in pr.readies],
@@ -79,9 +89,10 @@ def fetch_details(gh: GitHub, full: str, pr: PR, trusted: set[str]) -> None:
     commits = gh.list(f"repos/{full}/pulls/{pr.number}/commits", max_pages=3)
     for c in commits:
         pr.trailers |= parse.commit_trailers(c["commit"].get("message", ""))
-    head = next((c for c in commits if c["sha"] == pr.head), commits[-1] if commits else None)
-    if head:
-        pr.last_push = parse.ts(head["commit"]["committer"]["date"])
+    # the newest builder commit (oldest-first list); CI's merge-main commits do not count as builder activity
+    work = next((c for c in reversed(commits) if not is_ci_commit(c)), None)
+    if work:
+        pr.last_push = parse.ts(work["commit"]["committer"]["date"])
     pr.readies.sort(key=lambda r: r.at)
     pr.verdicts.sort(key=lambda v: v.at)
 
@@ -182,7 +193,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
                 key = f"{short}#{pr.number}"
                 seen_keys.add(key)
                 c = cache.get(key)
-                if c and c.get("updated_at") == pr.updated_at.isoformat() and c.get("head") == pr.head:
+                if c and c.get("v") == CACHE_VERSION and c.get("updated_at") == pr.updated_at.isoformat() and c.get("head") == pr.head:
                     _details_from_cache(pr, c)
                 else:
                     fetch_details(gh, full, pr, trusted)

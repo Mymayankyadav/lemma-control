@@ -106,6 +106,24 @@ class Collection(unittest.TestCase):
         self.assertGreater(first, 0)
         self.assertEqual(sum(1 for g in gh2.gets if g.endswith("/comments") and "/lemma/" in g), 0)
 
+    def test_ci_merge_main_commits_do_not_reset_the_stall_clock(self):
+        h = sha(1)
+        r = self.routes()
+        ci = api_commit(sha(7), 2, "ci: merge main (bookkeeping only: NEXT.md)")
+        ci["author"] = {"login": "lemma-ci"}
+        r["repos/Mymayankyadav/lemma/pulls/1943/commits"] = [api_commit(sha(6), 200, "work\n\nAgent: chat-9#zz11"), ci]
+        w = collect(FakeGitHub(r), settings(), self.board_tasks(), {}, NOW)
+        self.assertEqual(w.prs["OS-L6"][0].last_push, ago(200).replace(microsecond=0))
+
+    def test_cache_entries_from_an_older_version_are_fetched_again(self):
+        cache = {}
+        collect(FakeGitHub(self.routes()), settings(), self.board_tasks(), cache, NOW)
+        del cache["prs"]["lemma#1943"]["v"]  # same updated_at and head, written before CACHE_VERSION
+        gh = FakeGitHub(self.routes())
+        collect(gh, settings(), self.board_tasks(), cache, NOW)
+        self.assertGreater(sum(1 for g in gh.gets if g.endswith("/1943/comments")), 0)
+        self.assertEqual(cache["prs"]["lemma#1943"]["v"], 2)
+
     def test_main_red_uses_the_latest_completed_run_per_workflow(self):
         r = self.routes()
         r["repos/Mymayankyadav/lemma/actions/runs"] = {"workflow_runs": [
