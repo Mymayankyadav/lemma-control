@@ -67,7 +67,7 @@ class BuilderOrders(unittest.TestCase):
         from foreman import config, render
         body = render.order_body(config.load_templates(), "builder", acts[0].fields)
         self.assertTrue(body.startswith("Model: GPT-6.2 Sol Max · Effort: max\n"))
-        self.assertIn("Use 3 subagents inside this task", body)
+        self.assertNotIn("subagent", body.lower())
         self.assertIn("Order B-A9-3: you are a Lemma builder. Task A9 in Mymayankyadav/lemma-browser.", body)
         self.assertIn("Your agent name is codex-B-A9-3.", body)
         self.assertNotIn("{", body)
