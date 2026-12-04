@@ -873,7 +873,7 @@
   },
   "BUG1788": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -1702,6 +1702,7 @@
     "supabase/migrations/*_life_01_access.sql",
     "docs/v6/capability-registry/**",
     "supabase/tests/life_01_access.sql",
+    "tests/mcp/sql/life-01-access.mjs",
     "docs/current/OS-L6.md"
    ],
    "scope_open": false,
