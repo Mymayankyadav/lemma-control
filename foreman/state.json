@@ -116,7 +116,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "3c2974eb655381c2",
+  "board": "06e406cec6cd2db7",
   "prompts": "3f631f65613ccca0"
  },
  "main_red_since": {},
@@ -360,6 +360,7 @@
    "head": null,
    "issue": 103,
    "kind": "builder",
+   "launched": "2026-12-04T21:32:50+00:00",
    "refile_of": null,
    "task": "OS-F1"
   },
@@ -368,6 +369,7 @@
    "head": null,
    "issue": 104,
    "kind": "builder",
+   "launched": "2026-12-04T21:33:08+00:00",
    "refile_of": null,
    "task": "OS-L15"
   },
@@ -385,6 +387,7 @@
    "head": "3dcb3e669d7581f7e66b768f98b871015cbfa410",
    "issue": 100,
    "kind": "continue",
+   "launched": "2026-12-04T21:31:45+00:00",
    "refile_of": null,
    "task": "A15"
   },
@@ -556,6 +559,7 @@
    "head": "7b568d886b09c235138bb03a7bbbfc1f336b019f",
    "issue": 101,
    "kind": "continue",
+   "launched": "2026-12-04T21:32:09+00:00",
    "refile_of": null,
    "task": "BUG1812"
   },
@@ -948,6 +952,7 @@
    "head": "f63f0e6a3bc430b6d492576a47c706b9bcd684d6",
    "issue": 97,
    "kind": "reviewer",
+   "launched": "2026-12-04T21:30:44+00:00",
    "refile_of": null,
    "task": "BUG1770"
   },
@@ -1065,6 +1070,7 @@
    "head": "b44f599a311861b4d21efe6ed6ba099015d908f6",
    "issue": 98,
    "kind": "reviewer",
+   "launched": "2026-12-04T21:31:01+00:00",
    "refile_of": null,
    "task": "BUG1813"
   },
@@ -1073,6 +1079,7 @@
    "head": "adfce1e3343c2acdcf43145326206162e4f8d029",
    "issue": 99,
    "kind": "reviewer",
+   "launched": "2026-12-04T21:31:19+00:00",
    "refile_of": null,
    "task": "BUG1816"
   },
@@ -1081,6 +1088,7 @@
    "head": "acfcb50c7031d56f252adde9f4e06acdf44ba9d0",
    "issue": 102,
    "kind": "reviewer",
+   "launched": "2026-12-04T21:32:30+00:00",
    "refile_of": null,
    "task": "BUG1820"
   },
@@ -1266,8 +1274,8 @@
    "state": "review"
   },
   "B4": {
-   "since": "2026-12-04T21:28:19.895026+00:00",
-   "state": "building"
+   "since": "2026-12-04T21:33:07.819830+00:00",
+   "state": "review"
   },
   "B5": {
    "since": "2026-12-04T11:37:24.793483+00:00",
