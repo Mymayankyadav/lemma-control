@@ -4,7 +4,8 @@
  "ci_failures": {
   "B11": {
    "full-e2e": [
-    "3ac0fb7b8fd32a75c4827f01328432db6d13f034"
+    "3ac0fb7b8fd32a75c4827f01328432db6d13f034",
+    "9c65209207383a3d97e3c6428a39219dbdbe1759"
    ]
   },
   "BUG1770": {
@@ -39,7 +40,7 @@
   "C-A15": 1,
   "C-A9": 1,
   "C-B1": 1,
-  "C-B11": 3,
+  "C-B11": 4,
   "C-B4": 3,
   "C-B6": 2,
   "C-BUG1816": 1,
@@ -52,7 +53,7 @@
   "R-B1-27cc4df": 2,
   "R-B11-3ac0fb7": 2,
   "R-B11-9c65209": 2,
-  "R-B3-0ab1120": 3,
+  "R-B3-0ab1120": 4,
   "R-BUG1747-da3b981": 1,
   "R-BUG1749-4d1f485": 1,
   "R-BUG1752-a0e5f63": 1,
@@ -60,7 +61,7 @@
   "R-OS-L6-4b8250a": 2
  },
  "daily": {
-  "count": 12,
+  "count": 14,
   "date": "2026-12-05"
  },
  "digest": {
@@ -79,7 +80,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "ec6864a356fd0284",
+  "board": "c12a85baa0ef973f",
   "prompts": "d8f887bb639f0e86"
  },
  "main_red_since": {},
@@ -309,6 +310,14 @@
    "refile_of": null,
    "task": "B11"
   },
+  "C-B11-4": {
+   "filed": "2026-12-04T19:22:16.451131+00:00",
+   "head": "9c65209207383a3d97e3c6428a39219dbdbe1759",
+   "issue": 58,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "B11"
+  },
   "C-B4-1": {
    "closed": "2026-12-04T15:42:30.996250+00:00",
    "filed": "2026-12-04T15:33:31.762873+00:00",
@@ -413,6 +422,7 @@
    "head": "9222a0105174537cde54f14341695c108db69510",
    "issue": 56,
    "kind": "reviewer",
+   "launched": "2026-12-04T19:20:48+00:00",
    "refile_of": null,
    "task": "A15"
   },
@@ -450,6 +460,7 @@
    "head": "27cc4df954a77dd6057ac82ba7ad546f2981b830",
    "issue": 55,
    "kind": "reviewer",
+   "launched": "2026-12-04T19:20:32+00:00",
    "refile_of": null,
    "task": "B1"
   },
@@ -512,11 +523,20 @@
    "task": "B3"
   },
   "R-B3-0ab1120-3": {
+   "closed": "2026-12-04T19:22:16.451131+00:00",
    "filed": "2026-12-04T19:07:10.995803+00:00",
    "head": "0ab11203064e8d3694809698cbf46d4a7bddc9ef",
    "issue": 54,
    "kind": "reviewer",
    "launched": "2026-12-04T19:10:45+00:00",
+   "refile_of": null,
+   "task": "B3"
+  },
+  "R-B3-0ab1120-4": {
+   "filed": "2026-12-04T19:22:16.451131+00:00",
+   "head": "0ab11203064e8d3694809698cbf46d4a7bddc9ef",
+   "issue": 57,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "B3"
   },
@@ -645,8 +665,8 @@
    "state": "waiting"
   },
   "B11": {
-   "since": "2026-12-04T19:17:15.513774+00:00",
-   "state": "merging"
+   "since": "2026-12-04T19:22:16.451131+00:00",
+   "state": "red"
   },
   "B12": {
    "since": "2026-12-04T11:37:24.793483+00:00",
