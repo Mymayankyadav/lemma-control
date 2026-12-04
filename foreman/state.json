@@ -2,13 +2,13 @@
  "blocked": {},
  "ci_failures": {},
  "counters": {
-  "C-B11": 1,
-  "C-B4": 1,
-  "C-B6": 1,
+  "C-B11": 2,
+  "C-B4": 2,
+  "C-B6": 2,
   "C-OS-L6": 1
  },
  "daily": {
-  "count": 4,
+  "count": 7,
   "date": "2026-12-04"
  },
  "digest": {
@@ -27,7 +27,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "bb08303cec6c4f18",
+  "board": "a7bd5c94f7d76cc7",
   "prompts": "e1d75dd2f8fb9884"
  },
  "main_red_since": {},
@@ -45,6 +45,7 @@
  },
  "orders": {
   "C-B11-1": {
+   "closed": "2026-12-04T15:42:30.996250+00:00",
    "filed": "2026-12-04T15:33:31.762873+00:00",
    "head": "b08f629240de79c58cddb958f903f3fddcdaf97d",
    "issue": 7,
@@ -52,7 +53,16 @@
    "refile_of": null,
    "task": "B11"
   },
+  "C-B11-2": {
+   "filed": "2026-12-04T15:42:30.996250+00:00",
+   "head": "b08f629240de79c58cddb958f903f3fddcdaf97d",
+   "issue": 9,
+   "kind": "continue",
+   "refile_of": "C-B11-1",
+   "task": "B11"
+  },
   "C-B4-1": {
+   "closed": "2026-12-04T15:42:30.996250+00:00",
    "filed": "2026-12-04T15:33:31.762873+00:00",
    "head": "768b89a5da4a0ccf564d6064c54af4ad437d8686",
    "issue": 5,
@@ -60,12 +70,29 @@
    "refile_of": null,
    "task": "B4"
   },
+  "C-B4-2": {
+   "filed": "2026-12-04T15:42:30.996250+00:00",
+   "head": "768b89a5da4a0ccf564d6064c54af4ad437d8686",
+   "issue": 11,
+   "kind": "continue",
+   "refile_of": "C-B4-1",
+   "task": "B4"
+  },
   "C-B6-1": {
+   "closed": "2026-12-04T15:42:30.996250+00:00",
    "filed": "2026-12-04T15:33:31.762873+00:00",
    "head": "5a49717a343971b53f8e962564f03a6148c44407",
    "issue": 6,
    "kind": "continue",
    "refile_of": null,
+   "task": "B6"
+  },
+  "C-B6-2": {
+   "filed": "2026-12-04T15:42:30.996250+00:00",
+   "head": "5a49717a343971b53f8e962564f03a6148c44407",
+   "issue": 10,
+   "kind": "continue",
+   "refile_of": "C-B6-1",
    "task": "B6"
   },
   "C-OS-L6-1": {
