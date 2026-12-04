@@ -49,7 +49,10 @@
    "title": "Lookup service"
   },
   "A12": {
-   "dependencies": [],
+   "bundle": "AF2",
+   "dependencies": [
+    "org.eclipse.angus:angus-mail (IMAP only; decided in D7 on 5 Dec 2026)"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -64,7 +67,10 @@
    "title": "IMSc mail over IMAP (only if D7 says IMAP)"
   },
   "A13": {
-   "dependencies": [],
+   "bundle": "AF2",
+   "dependencies": [
+    "androidx.health.connect:connect-client (decided in D13 on 5 Dec 2026)"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -79,6 +85,7 @@
    "title": "Health Connect aggregates"
   },
   "A14": {
+   "bundle": "AF2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -273,6 +280,33 @@
     "the messaging service"
    ],
    "title": "Gateway, Watch and Drive host, lookup service 🔒"
+  },
+  "AF2": {
+   "dependencies": [
+    "androidx.health.connect:connect-client (decided in D13 on 5 Dec 2026)",
+    "org.eclipse.angus:angus-mail (IMAP only; decided in D7 on 5 Dec 2026)"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "members": [
+    "A13",
+    "A14",
+    "A12"
+   ],
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "health/**",
+    "docs/current/A13.md",
+    "usage/**",
+    "docs/current/A14.md",
+    "mail/**",
+    "docs/current/A12.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Phone data: Health Connect, screen time and IMSc mail"
   },
   "B1": {
    "dependencies": [],
@@ -1398,7 +1432,10 @@
    "lock": false,
    "members": [
     "OS-L10",
-    "OS-L11"
+    "OS-L13",
+    "OS-L11",
+    "OS-L12",
+    "OS-L24"
    ],
    "pr": null,
    "repo": "lemma",
@@ -1419,14 +1456,21 @@
     "**/*.test.*",
     "**/*.spec.*",
     "docs/current/OS-L10.md",
+    "docs/current/OS-L13.md",
     "supabase/migrations/**",
-    "docs/current/OS-L11.md"
+    "docs/current/OS-L11.md",
+    "supabase/functions/life-sync/**",
+    "docs/current/OS-L12.md",
+    "src/features/life/brief/**",
+    "docs/current/OS-L24.md"
    ],
    "scope_open": false,
    "scope_unreadable": [
-    "Today feature files"
+    "shell navigation files",
+    "Today feature files",
+    "integrations settings UI"
    ],
-   "title": "Life hub and Today's Life card"
+   "title": "Life hub, navigation, Today's Life card, life-sync and the morning brief"
   },
   "OS-F3": {
    "dependencies": [],
@@ -1582,6 +1626,7 @@
    "title": "Today's Life card and `home_summary.life` (L6)"
   },
   "OS-L12": {
+   "bundle": "OS-F2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1611,6 +1656,7 @@
    "title": "`life-sync`: Gmail index, YouTube, arXiv, GitHub"
   },
   "OS-L13": {
+   "bundle": "OS-F2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1928,6 +1974,7 @@
    "title": "Embeddings and blended memory search (L7)"
   },
   "OS-L24": {
+   "bundle": "OS-F2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
