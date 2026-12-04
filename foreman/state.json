@@ -66,11 +66,12 @@
   "R-BUG1761-1f359c5": 1,
   "R-BUG1770-6d69789": 1,
   "R-BUG1788-706ad82": 1,
+  "R-BUG1791-da9d2ce": 1,
   "R-OS-L2-9354abb": 1,
   "R-OS-L6-4b8250a": 2
  },
  "daily": {
-  "count": 26,
+  "count": 27,
   "date": "2026-12-05"
  },
  "digest": {
@@ -89,7 +90,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "aa07e33861915c9f",
+  "board": "9e4d1d36cba46a56",
   "prompts": "f278314de67fecfc"
  },
  "main_red_since": {},
@@ -473,6 +474,7 @@
    "head": "3dcb3e669d7581f7e66b768f98b871015cbfa410",
    "issue": 67,
    "kind": "reviewer",
+   "launched": "2026-12-04T20:10:19+00:00",
    "refile_of": null,
    "task": "A15"
   },
@@ -540,6 +542,7 @@
    "head": "be2b9ee824753aaa9252692a5086cef494ac4616",
    "issue": 66,
    "kind": "reviewer",
+   "launched": "2026-12-04T20:10:05+00:00",
    "refile_of": null,
    "task": "B1"
   },
@@ -572,6 +575,7 @@
    "task": "B11"
   },
   "R-B11-6c405d4-2": {
+   "closed": "2026-12-04T20:12:33.367580+00:00",
    "filed": "2026-12-04T19:52:34.501310+00:00",
    "head": "6c405d44b6130a3e92d788d54c09cb3c29f09710",
    "issue": 65,
@@ -682,6 +686,7 @@
    "head": "8b6aa006037dcd2d8d5462461866d42001f3c6cc",
    "issue": 68,
    "kind": "reviewer",
+   "launched": "2026-12-04T20:10:34+00:00",
    "refile_of": null,
    "task": "BUG1760"
   },
@@ -700,6 +705,7 @@
    "head": "6d6978979bd6582f217e30a1d114acb296ac85dc",
    "issue": 69,
    "kind": "reviewer",
+   "launched": "2026-12-04T20:10:49+00:00",
    "refile_of": null,
    "task": "BUG1770"
   },
@@ -708,8 +714,17 @@
    "head": "706ad82c1e3b0ca5d3f4db163f3bff168d158721",
    "issue": 70,
    "kind": "reviewer",
+   "launched": "2026-12-04T20:11:04+00:00",
    "refile_of": null,
    "task": "BUG1788"
+  },
+  "R-BUG1791-da9d2ce-1": {
+   "filed": "2026-12-04T20:12:33.367580+00:00",
+   "head": "da9d2cea85c21ee061ba5e3b643c29c232396b53",
+   "issue": 71,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "BUG1791"
   },
   "R-OS-L2-9354abb-1": {
    "closed": "2026-12-04T16:52:35.188380+00:00",
@@ -809,8 +824,8 @@
    "state": "waiting"
   },
   "B11": {
-   "since": "2026-12-04T19:42:24.620463+00:00",
-   "state": "review"
+   "since": "2026-12-04T20:12:33.367580+00:00",
+   "state": "merging"
   },
   "B12": {
    "since": "2026-12-04T11:37:24.793483+00:00",
