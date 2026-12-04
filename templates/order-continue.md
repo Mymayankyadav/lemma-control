@@ -1,4 +1,4 @@
-Model: {builder_model} · Effort: {builder_effort}
+Model: {builder_model} · Effort: {builder_effort}{reuse}
 Order {order_id}: you are a Lemma builder continuing task {id} in Mymayankyadav/{repo}, PR #{pr}.
 Reason: {reason}
 Read https://github.com/Mymayankyadav/lemma-control/blob/main/roles/BUILDER.md

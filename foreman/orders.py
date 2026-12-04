@@ -96,8 +96,12 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         "reviewer_model": m["reviewer"], "reviewer_effort": m["reviewer_effort"], "reviewer_subagents": m["reviewer_subagents"],
         "pr_title": pr_title(v),
         "continuation_line": continuation_line(v), "findings_block": "", "prior_rounds_line": "",
-        "check": v.failed_check or "", "runs": "",
+        "check": v.failed_check or "", "runs": "", "reuse": "",
     }
+    if kind == "continue" and pr:
+        prev = reusable_order(state, v.id)
+        if prev:
+            f["reuse"] = f" · Reuse: #{prev['issue']}"
     if pr and pr.handoff:
         f["findings_block"] = f"Hand-off note from the last builder: {pr.handoff}"
     if v.state == "rework" and pr and pr.verdicts:
@@ -111,6 +115,16 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         f["prior_rounds_line"] = (f"This PR has {len(pr.verdicts)} earlier verdict(s); the latest is "
                                   f"'{pr.verdicts[-1].kind}' by {pr.verdicts[-1].agent}. Read them first.")
     return f
+
+
+def reusable_order(state: dict, tid: str) -> dict | None:
+    """The newest launched builder or continue order of the task: Dot sends a continuation into its finished
+    work task, which already knows the PR. Debuggers are fresh eyes and reviewers must be independent of the
+    code, so neither is ever reused or offered for reuse."""
+    cands = [m for m in state.get("orders", {}).values()
+             if m.get("task") == tid and m.get("kind") in ("builder", "continue") and m.get("issue")]
+    # launched ones first (older orders were filed before the foreman kept that mark: Dot checks the issue itself)
+    return max(cands, key=lambda m: (bool(m.get("launched")), m.get("filed") or "")) if cands else None
 
 
 def pr_title(v: TaskView) -> str:
@@ -155,6 +169,8 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     refiles: list[tuple[Order, str]] = []
     for o in [o for o in world.orders if o.open]:
         meta = meta_all.get(o.order_id, {})
+        if o.launched_at and o.order_id in meta_all and not meta.get("launched"):
+            meta["launched"] = o.launched_at.isoformat()  # its work task can take a later continuation
         v = views.get(o.task)
         reason = purpose_met(o, meta, v)
         if reason:

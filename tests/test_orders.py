@@ -4,7 +4,7 @@ from datetime import timedelta
 
 from foreman.engine import compute
 from foreman.orders import chat_prompt_list, plan
-from tests.helpers import NOW, order, pr, ready, sha, task, tasks, verdict, world
+from tests.helpers import NOW, ago, order, pr, ready, sha, task, tasks, verdict, world
 
 
 def run_plan(w, st=None):
@@ -289,3 +289,60 @@ class OpenPrLimits(unittest.TestCase):
         acts, _, _, views = run_plan(self.lim_world(ts, 22, prs=prs_), {})
         self.assertEqual(views["BUG1"].state, "review")
         self.assertEqual(filed(acts), [("reviewer", "BUG1")])
+
+
+class WorkTaskReuse(unittest.TestCase):
+    """A continuation goes back into the finished work task that built the PR (`Reuse: #<issue>` on line 1)."""
+
+    def stalled(self, kind="builder", launched=True, extra=None):
+        ts = tasks(task("BUG1", repo="lemma"))
+        w = world(ts, {"BUG1": [pr(1, repo="lemma", pushed=200)]})
+        st = {"orders": {"B-BUG1-1": {"task": "BUG1", "kind": kind, "issue": 20, "filed": ago(300).isoformat(),
+                                      **({"launched": ago(295).isoformat()} if launched else {})}}}
+        st["orders"].update(extra or {})
+        return w, st
+
+    def first_line(self, w, st, kind):
+        acts = run_plan(w, st)[0]
+        a = next(a for a in acts if a.op == "file" and a.kind == kind)
+        from foreman.config import load_templates
+        from foreman.render import order_body
+        return a, order_body(load_templates(), kind, a.fields).splitlines()[0]
+
+    def test_continue_names_the_work_task_that_built_the_pr(self):
+        w, st = self.stalled()
+        a, line = self.first_line(w, st, "continue")
+        self.assertTrue(line.endswith(" · Reuse: #20"), line)
+
+    def test_newest_launched_build_order_wins(self):
+        w, st = self.stalled(extra={
+            "C-BUG1-1": {"task": "BUG1", "kind": "continue", "issue": 31, "filed": ago(100).isoformat(),
+                         "launched": ago(99).isoformat()},
+            "C-BUG1-2": {"task": "BUG1", "kind": "continue", "issue": 35, "filed": ago(60).isoformat()},
+            "R-BUG1-x-1": {"task": "BUG1", "kind": "reviewer", "issue": 40, "filed": ago(10).isoformat(),
+                           "launched": ago(9).isoformat()}})
+        self.assertTrue(self.first_line(w, st, "continue")[1].endswith(" · Reuse: #31"))
+
+    def test_older_orders_without_the_launched_mark_still_count(self):
+        w, st = self.stalled(launched=False)
+        self.assertTrue(self.first_line(w, st, "continue")[1].endswith(" · Reuse: #20"))
+
+    def test_no_earlier_order_means_a_new_work_task(self):
+        w, _ = self.stalled()
+        line = self.first_line(w, {}, "continue")[1]
+        self.assertNotIn("Reuse", line)
+
+    def test_reviewers_never_reuse(self):
+        h = sha(1)
+        ts = tasks(task("BUG1", repo="lemma"))
+        w = world(ts, {"BUG1": [pr(1, repo="lemma", head=h, readies=[ready(h)])]})
+        st = {"orders": {"B-BUG1-1": {"task": "BUG1", "kind": "builder", "issue": 20, "filed": ago(300).isoformat(),
+                                      "launched": ago(295).isoformat()}}}
+        self.assertNotIn("Reuse", self.first_line(w, st, "reviewer")[1])
+
+    def test_launch_is_remembered_on_the_open_order(self):
+        ts = tasks(task("BUG1", repo="lemma"))
+        w = world(ts, orders=[order("B-BUG1-1", "builder", "BUG1", issue=20, launched=2)])
+        st = {"orders": {"B-BUG1-1": {"task": "BUG1", "kind": "builder", "issue": 20, "filed": ago(5).isoformat()}}}
+        run_plan(w, st)
+        self.assertEqual(st["orders"]["B-BUG1-1"]["launched"], ago(2).isoformat())
