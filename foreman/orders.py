@@ -199,14 +199,16 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     review_heads = Counter((o.task, meta_all.get(o.order_id, {}).get("head")) for o in alive if o.kind == "reviewer")
 
     limits = s.get("max_open_prs") or {}
-    headroom = int(s.get("open_pr_headroom") or 0)
+    headroom = int(s.get("open_pr_headroom") or 0)  # bugs lane
+    roadmap_headroom = int(s.get("roadmap_open_pr_headroom", headroom) or 0)  # roadmap tasks: the critical path
     repo_of = lambda tid: world.tasks.get(tid, {}).get("repo")
     pending = Counter(repo_of(o.task) for o in alive if o.kind == "builder")  # PRs about to open
 
     def has_room(v: TaskView) -> bool:
         """A new builder opens a PR: only while the repo stays `open_pr_headroom` below its limit."""
         limit = limits.get(v.repo)
-        return limit is None or world.open_counts.get(v.repo, 0) + pending[v.repo] < int(limit) - headroom
+        room = roadmap_headroom if v.lane != "bugs" else headroom
+        return limit is None or world.open_counts.get(v.repo, 0) + pending[v.repo] < int(limit) - room
 
     def can_file() -> bool:
         return daily["count"] < caps["codex_orders_per_day"]

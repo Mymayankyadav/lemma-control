@@ -22,6 +22,7 @@ DEFAULTS = {
     "bug_share": 3,
     "max_open_prs": {},
     "open_pr_headroom": 2,
+    "roadmap_open_pr_headroom": 2,
     "timing": {
         "stall_minutes": 90,
         "launch_timeout_minutes": 30,

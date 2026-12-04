@@ -362,3 +362,13 @@ class AnsweredSpecQuestion(unittest.TestCase):
         a = next(a for a in acts if a.op == "file")
         self.assertEqual((a.kind, a.reason), ("continue", "Control answered the spec question"))
         self.assertIn("specs/A5.md", a.fields["findings_block"])
+
+
+class RoadmapBeforeBugs(unittest.TestCase):
+    def test_roadmap_builders_keep_starting_where_bug_builders_stop(self):
+        ts = tasks(task("OS-L7", repo="lemma"), task("BUG9", repo="lemma", lane="bugs"))
+        w = world(ts, max_open_prs={"lemma": 20}, open_pr_headroom=10, roadmap_open_pr_headroom=2)
+        w.open_counts = {"lemma": 15}
+        self.assertEqual(filed(run_plan(w, aged_ready("OS-L7", "BUG9"))[0]), [("builder", "OS-L7")])
+        w.open_counts = {"lemma": 18}
+        self.assertEqual(filed(run_plan(w, aged_ready("OS-L7", "BUG9"))[0]), [])
