@@ -1,5 +1,6 @@
-Model: {builder_model} · Effort: {builder_effort} · Subagents: {builder_subagents}
+Model: {builder_model} · Effort: {builder_effort}
 Order {order_id}: you are a Lemma builder. Task {id} in Mymayankyadav/{repo}.
+Use {builder_subagents} subagents inside this task for the work.
 Read https://github.com/Mymayankyadav/lemma-control/blob/main/roles/BUILDER.md
 and https://github.com/Mymayankyadav/lemma-control/blob/main/specs/{id}.md
 {continuation_line}
