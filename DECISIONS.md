@@ -33,6 +33,7 @@ Mayank confirmed OP1–OP7 as written on 4 December 2026.
 | B6-profiles | Personal browsing stays Standard; Strict AI lookup runs lazily in a separate Android process with separate Gecko storage (approved 2 Dec) |
 | B6/B7-tabs | Required flows: an authorised AI session can open tabs in its own session; the user can attach an AI to a selected tab via explicit transfer into an isolated AI tab, with visible control state and Take back / Stop (2 Dec) |
 | B7-marker | Kotlin Android Gradle plugin marker resolves from Maven Central, same version and pin (3 Dec) |
+| BETA-FLAGS | Beta testing shows every feature (Mayank, 5 Dec 2026). Each new feature flag in core `src/flags.ts` defaults off in `FLAG_DEFAULTS` and is `true` in `betaDefaults`, which a device uses when Settings › Beta testing is on. Normal installs keep the defaults until the feature's Harden. Browser and Android features have no flags: they reach testers in the beta app |
 | BETA6 | Retired: Android #6 (beta integration build) is closed and the beta upstream watcher is removed from `lemma-private` (4 Dec) |
 | Deps-4dec | Approved dependencies: B4 GeckoView and `kotlin-stdlib` at the spike's pins; B7 `junit:junit` for tests; A15 the Android Gradle plugin, Kotlin, Compose UI and foundation, and `activity-compose` for its fixture (4 Dec) |
 | Scope-4dec | Scope widened: B1 `sample/**`; B3 `sample/**` and `testing/**`; B6 `sample/**`; B7 `browser-core/**`, `sample/**` and `settings.gradle`; B11 `settings.gradle` (4 Dec) |

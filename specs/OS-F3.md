@@ -29,7 +29,7 @@ Order: OS-L16 first (the Life MCP profile, on OS-L15's OAuth server), then OS-L1
 - One commit or more per member, each message starting with the member ID (for example `OS-L16: …`), so reviewers can follow the parts. Every commit carries `Agent: <your name>`.
 - The PR body has one section per member: how each Done line is met and which tests prove it.
 - Write one `docs/current/<member>.md` note per member that changes what exists.
-- New features stay behind their flags in the default-off state (Build stage), exactly as each member spec names them.
+- New features stay behind their flags in the default-off state (Build stage), exactly as each member spec names them, and each new flag is `true` in `betaDefaults` in `src/flags.ts` so beta testing devices see it (DECISIONS.md BETA-FLAGS).
 - Post Ready only when every member is complete. If your session ends first: push, and write the hand-off note naming the members that are complete and the next one to build; the continuation finishes the rest in this same PR.
 - Reviewers: review against every member spec and REVIEW.md. A blocking finding in any member is a blocking finding for the bundle.
 

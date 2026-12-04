@@ -20,3 +20,5 @@ Not: Navigation (OS-L13), MCP, Today.
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - The original wording "needs your review" or "Owner `rules:` PR" is replaced by RULES.md: 🔒 tasks get two independent reviews; protected paths are Control-lane.
 - Dependencies: only those named in this spec or approved in `DECISIONS.md` (D5).
+
+- Control, 5 Dec 2026 (BETA-FLAGS): also add `life: true` to `betaDefaults` in `src/flags.ts`, so beta testing devices (Settings › Beta testing) see this feature; `FLAG_DEFAULTS` keeps `life: false`.

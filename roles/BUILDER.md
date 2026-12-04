@@ -24,7 +24,7 @@ That PR is your claim. No sign-in, no waiting for anyone.
 - Plan the work as parts for your subagents inside your session. Decompose freely; the **task** itself is never split, deferred or narrowed.
 - A bundle task (its spec lists members, e.g. `OS-F1`) is built whole in its one PR: every member's Done, in the order the bundle spec gives, one or more commits per member starting with the member ID. Never open a PR for a member.
 - Stay inside the spec's Scope. Anything you think belongs outside it goes in one line under "Notes for Control" in the PR body, not in the PR.
-- New features stay behind a flag that defaults off. Migrations are additive only. No new dependency unless the spec names it.
+- New features stay behind a flag that defaults off; in core, add each new flag as `true` to `betaDefaults` in `src/flags.ts` too, so beta testing devices see it (DECISIONS.md BETA-FLAGS). Migrations are additive only. No new dependency unless the spec names it.
 - Push at least once an hour so nothing is lost. Pushes before Ready run only a one-minute scope check.
 
 ## Self-review (before Ready)

@@ -33,7 +33,7 @@ There is no CEO, orchestrator, grant, sign-in, heartbeat, generation or STOP_REQ
 | 9 | 🔒 tasks need two approvals from two different reviewer orders on the same head | Gate |
 | 10 | Merging is automatic (squash) when Ready, the required approvals and green checks all name the same head. Nobody merges product PRs by hand. Any push voids earlier Ready and approvals | Ruleset and merge bot |
 | 11 | A red `main` reverts the culprit and reopens its task. Migrations fix forward (they are already deployed) | CI |
-| 12 | Features ship behind flags that default off. Migrations are additive only | Gate |
+| 12 | Features ship behind flags that default off. In core each new flag is also `true` in `betaDefaults` (`src/flags.ts`), so beta testing devices see it (DECISIONS.md BETA-FLAGS). Migrations are additive only | Gate |
 | 13 | An open PR with no push for 90 minutes and no Ready is stalled. The foreman orders a continuation on the same PR and branch | Foreman |
 | 14 | Only five things wait for Mayank: phone checks, secrets/signing/release, turning a feature on, product decisions, spending. Nothing else may wait for his approval | Foreman's owner queue |
 | 15 | Dot launches orders exactly as written and does nothing else | Dot has no write access here; the foreman reads only `LAUNCHED`/`FAILED` comments from the crew account |

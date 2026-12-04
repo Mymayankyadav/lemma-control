@@ -29,7 +29,7 @@ Order: B16 (classifier and the trap suite), B17 (Watch: view changes and saved f
 - One commit or more per member, each message starting with the member ID (for example `B16: …`), so reviewers can follow the parts. Every commit carries `Agent: <your name>`.
 - The PR body has one section per member: how each Done line is met and which tests prove it.
 - Write one `docs/current/<member>.md` note per member that changes what exists.
-- New features stay behind their flags in the default-off state (Build stage), exactly as each member spec names them.
+- No feature flags in this repo unless a member spec names one: these features reach testers in the beta app (DECISIONS.md BETA-FLAGS).
 - Post Ready only when every member is complete. If your session ends first: push, and write the hand-off note naming the members that are complete and the next one to build; the continuation finishes the rest in this same PR.
 - Reviewers: review against every member spec and REVIEW.md. A blocking finding in any member is a blocking finding for the bundle.
 

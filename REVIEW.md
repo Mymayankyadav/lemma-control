@@ -19,7 +19,7 @@ Builders use this for their self-review before Ready. Reviewers use it for their
 | B5 | Security invariant at risk | See `RULES.md`; anything that weakens the rule engine, guard, approvals or redaction |
 | B6 | Non-additive migration | Drop, rename, type change, row update, policy change |
 | B7 | Unlisted dependency | New npm/Gradle/Action dependency the spec does not name |
-| B8 | Feature not behind a default-off flag | New user-visible behaviour active by default |
+| B8 | Feature not behind a default-off flag | New user-visible behaviour active by default. A new core flag that is `true` in `betaDefaults` is required (BETA-FLAGS), not a finding; one missing from `betaDefaults` is |
 | B9 | Secrets or personal data committed | Keys, tokens, cookies, real account data in fixtures |
 
 Everything else (naming, style, structure you would have done differently, nice-to-haves) is **not** blocking. Put it under "Notes" in the verdict; Control may turn it into a task later.
