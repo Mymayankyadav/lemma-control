@@ -366,7 +366,6 @@ tasks:
     needs: [OS-L6]
     lock: true
     lane: "roadmap"
-    gate: "D6"
   - id: OS-L17
     repo: "lemma"
     title: "Migrations L2 and L8: devices, site rules, browser sessions 🔒"

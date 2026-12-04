@@ -25,6 +25,7 @@ Mayank confirmed OP1–OP7 as written on 4 December 2026.
 | D3 | Keep Capacitor as the workspace host; native modules behind PlatformPort |
 | D4 | Jetpack Compose for native screens |
 | D5 | GeckoView, the selected Mozilla Android Components (plan §05.2), Room, Kotlin coroutines and Compose are approved dependencies |
+| D6 | OAuth for Life MCP clients runs through Supabase Auth's OAuth 2.1 server, with Lemma's own consent page (Mayank, 5 Dec 2026). Owner step: turn the OAuth server on in the Supabase dashboard and set the consent page URL |
 | D10 | Sign production APKs in protected private GitHub Actions with the original release identity, from Owner-controlled tags only. Local signing (P7) not selected |
 | D12 | Weekly encrypted backups; private release assets kept 90 days; quarterly copy with Mayank |
 | D15 | MPL-2.0 for `lemma-browser` |
@@ -41,7 +42,6 @@ Mayank confirmed OP1–OP7 as written on 4 December 2026.
 | ID | Question | Blocks |
 | --- | --- | --- |
 | D2 | Navigation Option A or B | OS-L13 |
-| D6 | OAuth through Supabase Auth's OAuth server | OS-L15 → OS-L16, OS-L14, OS-L18, OS-L21 |
 | D7 | IMSc mail route (Gmail API or IMAP on phone) | A12 |
 | D8 | Which integrations `life-sync` covers | OS-L12 → OS-L24 |
 | D13 | Health Connect and screen-time collection | A13, A14 |
