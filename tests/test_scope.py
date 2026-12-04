@@ -48,6 +48,9 @@ class TasksJson(unittest.TestCase):
         self.assertTrue(data["B11"]["lock"])
         self.assertTrue(data["BUG1747"]["scope_open"])
         self.assertTrue(data["OS-L1"]["done"])
+        # the gates map an in-flight PR (pre-v4 title) to its task by `pr`
+        self.assertEqual(data["OS-L6"]["pr"], 1943)
+        self.assertIsNone(data["A9"]["pr"])
         self.assertEqual(data["A9"]["scope"], ["bridge/**", "docs/current/A9.md"])
         self.assertEqual(TEST_GLOBS[0], "tests/**")
 

@@ -1,7 +1,7 @@
 """Turn each spec's `Scope:` line into globs, and publish board/tasks.json for the product-repo gates.
 
 The gates (Node, no YAML dependency) read board/tasks.json from raw.githubusercontent.com. It carries what a gate
-needs per task: repo, lane, lock, done, the Scope globs, whether Scope is open (bugs lane), the parts of the Scope
+needs per task: repo, lane, lock, done, the PR it continues (`pr`), the Scope globs, whether Scope is open (bugs lane), the parts of the Scope
 line the parser could not read (the gate then reports, instead of failing), and named dependencies.
 """
 from __future__ import annotations
@@ -84,5 +84,6 @@ def tasks_json(tasks: dict[str, dict], views: dict, root: Path) -> str:
             "done": bool(v.state == "done") if v else bool(t.get("done")),
             "scope": globs, "scope_open": lane == "bugs", "scope_unreadable": unreadable,
             "dependencies": dependencies_line(text),
+            "pr": t.get("pr"),
         }
     return json.dumps({"version": 1, "tasks": out}, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
