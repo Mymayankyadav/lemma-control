@@ -2,6 +2,11 @@
  "blocked": {},
  "builder_slots": 17,
  "ci_failures": {
+  "B11": {
+   "full-e2e": [
+    "3ac0fb7b8fd32a75c4827f01328432db6d13f034"
+   ]
+  },
   "BUG1770": {
    "scope": [
     "6d6978979bd6582f217e30a1d114acb296ac85dc"
@@ -69,7 +74,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "027d92c7071cc2f4",
+  "board": "f7f6dfa0a36f3808",
   "prompts": "39a07bc3503af2ef"
  },
  "main_red_since": {},
@@ -520,8 +525,8 @@
    "state": "waiting"
   },
   "B11": {
-   "since": "2026-12-04T16:46:43.155519+00:00",
-   "state": "merging"
+   "since": "2026-12-04T18:22:03.554640+00:00",
+   "state": "red"
   },
   "B12": {
    "since": "2026-12-04T11:37:24.793483+00:00",
