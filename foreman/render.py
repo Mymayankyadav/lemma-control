@@ -166,8 +166,12 @@ def prompts(views: dict[str, TaskView], world: World, picks: list[TaskView], tem
     from .orders import fields_for
     ready = sum(1 for v in picks if v.state == "ready")
     stalled = len(picks) - ready
+    now_n = min(len(picks), int(world.settings.get("chats_at_once", 6)))
+    more = (f" Blocks {now_n + 1}–{len(picks)} are next: open one when a chat finishes; Codex takes what waits past "
+            f"the chat window.") if len(picks) > now_n else ""
     lines = ["# Prompts", "",
-             f"**Open {len(picks)} chats now.** {ready} ready task(s) and {stalled} stalled PR(s) have no builder.",
+             f"**Open {now_n} chat{'s' if now_n != 1 else ''} now** (blocks 1–{now_n}).{more} "
+             f"{ready} ready task(s) and {stalled} stalled PR(s) have no builder.",
              "", "One block per chat. Paste it whole; the chat claims the task by opening or continuing its PR. "
              "A task leaves this list as soon as its PR moves or a Codex order covers it.", ""]
     for i, v in enumerate(picks, 1):

@@ -106,6 +106,19 @@ class BugShare(unittest.TestCase):
         self.assertEqual([v.id for v in chat_prompt_list(views, w, [])], ["R1", "R2", "BUG1", "R3", "R4", "BUG2"])
 
 
+class PromptsHeader(unittest.TestCase):
+    def test_asks_for_at_most_chats_at_once(self):
+        from foreman import render
+        ts = tasks(*[task(f"R{i}") for i in range(1, 10)])
+        w = world(ts, chats_at_once=6)
+        views = compute(w, {})[0]
+        picks = chat_prompt_list(views, w, [])
+        text = render.prompts(views, w, picks, {"chat-builder": "x"})
+        self.assertIn("**Open 6 chats now** (blocks 1–6). Blocks 7–9 are next", text)
+        few = render.prompts(views, w, picks[:2], {"chat-builder": "x"})
+        self.assertIn("**Open 2 chats now** (blocks 1–2). 2 ready", few)
+
+
 class ContinuationAndReview(unittest.TestCase):
     def test_stalled_gets_a_continuation(self):
         acts = run_plan(world(tasks(task("B6")), {"B6": [pr(3, pushed=120)]}))[0]

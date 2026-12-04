@@ -17,6 +17,7 @@ DEFAULTS = {
     "chat_window_minutes": 30,
     "codex_first": False,
     "chats_only": False,
+    "chats_at_once": 6,
     "caps": {"codex_builders": 4, "codex_reviewers": 3, "codex_orders_per_day": 40},
     "bug_share": 3,
     "timing": {
