@@ -1,11 +1,12 @@
 {
  "blocked": {},
- "builder_slots": 3,
+ "builder_slots": 4,
  "ci_failures": {},
  "counters": {
   "B-BUG1749": 1,
   "B-BUG1752": 1,
   "B-BUG1760": 1,
+  "B-BUG1761": 1,
   "C-A15": 1,
   "C-B1": 1,
   "C-B11": 2,
@@ -15,10 +16,11 @@
   "C-N239": 1,
   "C-OS-L2": 1,
   "C-OS-L6": 3,
-  "R-BUG1747-da3b981": 1
+  "R-BUG1747-da3b981": 1,
+  "R-OS-L6-4b8250a": 2
  },
  "daily": {
-  "count": 17,
+  "count": 20,
   "date": "2026-12-04"
  },
  "digest": {
@@ -37,8 +39,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "455473a4dc5965ac",
-  "prompts": "cfc5259243b92c75"
+  "board": "9e081c940eb4fe92",
+  "prompts": "c359e224570f2fea"
  },
  "main_red_since": {},
  "merged": {
@@ -77,6 +79,14 @@
    "kind": "builder",
    "refile_of": null,
    "task": "BUG1760"
+  },
+  "B-BUG1761-1": {
+   "filed": "2026-12-04T16:21:09.447552+00:00",
+   "head": null,
+   "issue": 24,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "BUG1761"
   },
   "C-A15-1": {
    "closed": "2026-12-04T16:06:05.452981+00:00",
@@ -151,6 +161,7 @@
    "task": "B6"
   },
   "C-BUG1816-1": {
+   "closed": "2026-12-04T16:21:09.447552+00:00",
    "filed": "2026-12-04T16:06:05.452981+00:00",
    "head": "8df29774817684ee425b7abc46a2a108f5e0f29b",
    "issue": 16,
@@ -199,6 +210,22 @@
    "kind": "reviewer",
    "refile_of": null,
    "task": "BUG1747"
+  },
+  "R-OS-L6-4b8250a-1": {
+   "filed": "2026-12-04T16:21:09.447552+00:00",
+   "head": "4b8250ab3a9fb8ba52f0e225e9dd20134f6cac83",
+   "issue": 22,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "OS-L6"
+  },
+  "R-OS-L6-4b8250a-2": {
+   "filed": "2026-12-04T16:21:09.447552+00:00",
+   "head": "4b8250ab3a9fb8ba52f0e225e9dd20134f6cac83",
+   "issue": 23,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "OS-L6"
   }
  },
  "tasks": {
@@ -415,8 +442,8 @@
    "state": "ready"
   },
   "BUG1816": {
-   "since": "2026-12-04T11:37:24.793483+00:00",
-   "state": "stalled"
+   "since": "2026-12-04T16:21:09.447552+00:00",
+   "state": "building"
   },
   "BUG1820": {
    "since": "2026-12-04T11:37:24.793483+00:00",
@@ -491,8 +518,8 @@
    "state": "waiting"
   },
   "OS-L2": {
-   "since": "2026-12-04T16:11:04.997602+00:00",
-   "state": "building"
+   "since": "2026-12-04T16:21:09.447552+00:00",
+   "state": "review"
   },
   "OS-L20": {
    "since": "2026-12-04T11:37:24.793483+00:00",
@@ -539,8 +566,8 @@
    "state": "control"
   },
   "OS-L6": {
-   "since": "2026-12-04T16:16:22.543492+00:00",
-   "state": "building"
+   "since": "2026-12-04T16:21:09.447552+00:00",
+   "state": "review"
   },
   "OS-L7": {
    "since": "2026-12-04T11:37:24.793483+00:00",
