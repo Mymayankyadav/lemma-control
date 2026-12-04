@@ -5,6 +5,8 @@ import argparse
 import copy
 import hashlib
 import json
+import os
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -17,6 +19,19 @@ from .model import Order, World
 from .orders import IST, Action, chat_prompt_list, plan
 
 DIGEST_GRACE = timedelta(hours=2)
+
+
+def sync_checkout(root: Path) -> None:
+    """In Actions, start from the newest main, not the commit the run was triggered on.
+
+    A queued run checks out the SHA from its trigger time; if an earlier run pushed state.json meanwhile, this run would
+    plan from stale state and its push would conflict (4 Dec: an order's re-file record was lost that way)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true" or root != config.ROOT or not (root / ".git").exists():
+        return
+    r = subprocess.run(["git", "-C", str(root), "pull", "-q", "--ff-only", "origin", "main"],
+                       capture_output=True, text=True)
+    if r.returncode:
+        print(f"::warning::could not update to the newest main: {r.stderr.strip()[:300]}")
 
 
 def _hash(text: str) -> str:
@@ -97,6 +112,8 @@ def digest_posts(views, world: World, state: dict, escalations, picks, oq_keys: 
 
 def run(args, root: Path = config.ROOT, gh: GitHub | None = None, now: datetime | None = None) -> int:
     now = now or datetime.now(timezone.utc)
+    if args.command == "run" and not args.dry_run:
+        sync_checkout(root)
     settings = config.load_settings(root)
     tasks = config.load_tasks(root)
     templates = config.load_templates(root)

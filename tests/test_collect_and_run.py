@@ -140,6 +140,23 @@ class Collection(unittest.TestCase):
         self.assertTrue(any("crew_login" in n for n in w.notes))
 
 
+class SyncCheckout(unittest.TestCase):
+    def test_only_runs_in_actions_on_the_real_checkout(self):
+        import os
+        from unittest import mock
+        from foreman import cli, config
+        with mock.patch.object(cli.subprocess, "run") as run, mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+            cli.sync_checkout(Path("/tmp/not-the-foreman"))
+            run.assert_not_called()
+        with mock.patch.object(cli.subprocess, "run") as run, mock.patch.dict(os.environ, {"GITHUB_ACTIONS": ""}):
+            cli.sync_checkout(config.ROOT)
+            run.assert_not_called()
+        with mock.patch.object(cli.subprocess, "run") as run, mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+            run.return_value.returncode = 0
+            cli.sync_checkout(config.ROOT)
+            self.assertEqual(run.call_args[0][0][-5:], ["pull", "-q", "--ff-only", "origin", "main"])
+
+
 class Digest(unittest.TestCase):
     def test_digest_slots_in_ist(self):
         times = ["09:00", "21:00"]
