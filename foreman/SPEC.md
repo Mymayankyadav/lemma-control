@@ -26,7 +26,8 @@ Evaluate in this order; the first that matches wins.
 
 | State | Condition |
 | --- | --- |
-| `done` | `done: true` in tasks.yaml, or a merged PR for the task |
+| `done` | `done: true` in tasks.yaml, or a merged PR for the task, or (for a bundle member) its bundle is done |
+| `bundled` | `bundle:` (set from a bundle's `members`) and that bundle is not done: the bundle is ordered and built, never the member |
 | `parked` | `gate:` names an open decision (D2, D6, …) or `parked: true` |
 | `owner` | `owner:` names an Owner action not yet marked done (phone check, key, install) |
 | `control` | `lane: control` (Control does it with Mayank; listed, never ordered) |
@@ -42,6 +43,10 @@ Evaluate in this order; the first that matches wins.
 | `ready` | no open PR, all needs done |
 
 Required approvals: 2 if `lock: true`, else 1. An approval counts only if its first line is `Approve`, it names the current head and an order ID that exists, and its agent name appears in no commit trailer of the PR.
+
+## Bundles
+
+A task with `members: [..]` in tasks.yaml is a bundle: one builder builds all members in one PR titled `<bundle ID> <title>`. On load (`config.apply_bundles`) each member gets `bundle: <ID>`; the bundle's `needs` become its own plus every member need from outside the bundle, and it is 🔒 when any member is. Members and the bundle must be in the same repo; a task is in at most one bundle. A need on a member is met when its bundle merges, and counts toward the bundle's priority. `board/tasks.json` publishes the bundle with the union of the members' Scope globs, unreadable Scope phrases and Dependencies, plus `docs/current/<member>.md`, and lists `members`; each member carries `bundle`. Orders for a bundle carry a line naming the members (`bundle_line`). A member with its own open PR is escalated. A revert of the bundle reopens it and its members.
 
 ## Orders (only in `mode: live`)
 

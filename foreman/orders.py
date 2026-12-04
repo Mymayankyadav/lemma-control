@@ -97,6 +97,7 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         "pr_title": pr_title(v),
         "continuation_line": continuation_line(v), "findings_block": "", "prior_rounds_line": "",
         "check": v.failed_check or "", "runs": "", "reuse": "",
+        "bundle_line": bundle_line(kind, v),
     }
     if kind == "continue" and pr:
         prev = reusable_order(state, v.id)
@@ -130,6 +131,19 @@ def reusable_order(state: dict, tid: str) -> dict | None:
              if m.get("task") == tid and m.get("kind") in ("builder", "continue") and m.get("issue")]
     # launched ones first (older orders were filed before the foreman kept that mark: Dot checks the issue itself)
     return max(cands, key=lambda m: (bool(m.get("launched")), m.get("filed") or "")) if cands else None
+
+
+def bundle_line(kind: str, v: TaskView) -> str:
+    """For a bundle: which member specs the order covers. Empty for a plain task."""
+    members = v.task.get("members") or []
+    if not members:
+        return ""
+    names = ", ".join(members)
+    if kind == "reviewer":
+        return (f"Task {v.id} is a bundle of {names}, built in this one PR. Review it against every member spec "
+                f"(specs/<member>.md, linked from specs/{v.id}.md): every member's Done must be met.")
+    return (f"Task {v.id} is a bundle of {names}: build all of them in this one PR, in the order specs/{v.id}.md "
+            f"gives. Read each member spec (specs/<member>.md) and meet every member's Done. Do not open a PR per member.")
 
 
 def pr_title(v: TaskView) -> str:

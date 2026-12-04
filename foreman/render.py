@@ -11,7 +11,7 @@ from .orders import IST, Action, BUILD_KINDS
 
 WAVE_TITLES = {0: "Done before go-live", 1: "Wave 1 · now", 9: "Gated by time or decision"}
 STATE_ORDER = ["building", "stalled", "review", "fixing", "rework", "red", "merging", "spec-question",
-               "ready", "waiting", "owner", "parked", "control", "done"]
+               "ready", "waiting", "bundled", "owner", "parked", "control", "done"]
 
 
 class _Blank(dict):
@@ -51,7 +51,7 @@ def next_action(v: TaskView, orders: list[Order], settings: dict) -> str:
     if st == "done":
         if t.get("owner_after_merge") and not t.get("owner_after_merge_done"):
             return f"Owner: {t['owner_after_merge']}"
-        return "—"
+        return f"Done in bundle {t['bundle']}" if t.get("bundle") and not t.get("done") else "—"
     if st == "parked":
         return "Not selected" if t.get("gate") == "not-selected" else f"Owner decision {t.get('gate') or '(parked)'}"
     if st == "owner":
@@ -60,6 +60,8 @@ def next_action(v: TaskView, orders: list[Order], settings: dict) -> str:
         return "Control with Mayank" + (f", after {', '.join(v.missing_needs)}" if v.missing_needs else " (ready)")
     if st == "waiting":
         return "Needs " + ", ".join(v.missing_needs)
+    if st == "bundled":
+        return f"Built in bundle {t['bundle']}"
     if st == "spec-question":
         return "Control answers the spec question"
     if st == "merging":

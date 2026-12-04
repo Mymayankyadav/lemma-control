@@ -724,3 +724,60 @@ tasks:
     lock: false
     lane: "control"
     gate: "not-selected"
+
+# Bundles (5 Dec 2026): one builder builds every member in one PR titled `<bundle ID> <title>`; members show
+# "bundled" and are done when the bundle merges. Needs and 🔒 come from the members (foreman/config.py).
+  - id: OS-F1
+    repo: "lemma"
+    title: "Life data layer: migrations L2 to L5, L8, L9, embeddings and capture 🔒"
+    wave: 2
+    members: [OS-L7, OS-L8, OS-L17, OS-L9, OS-L20, OS-L23]
+    lane: "roadmap"
+  - id: OS-F2
+    repo: "lemma"
+    title: "Life hub and Today's Life card"
+    wave: 3
+    members: [OS-L10, OS-L11]
+    lane: "roadmap"
+  - id: OS-F3
+    repo: "lemma"
+    title: "Life MCP profile, Security centre and site rules 🔒"
+    wave: 3
+    members: [OS-L16, OS-L14, OS-L19]
+    lane: "roadmap"
+  - id: OS-F4
+    repo: "lemma"
+    title: "Browser tools and lookup in MCP 🔒"
+    wave: 5
+    members: [OS-L18, OS-L21]
+    lane: "roadmap"
+  - id: BF1
+    repo: "lemma-browser"
+    title: "Browser shell: history, downloads, passwords, Ask bar, memories from browsing"
+    wave: 2
+    members: [B8, B9, B10, B18a, B21]
+    lane: "roadmap"
+  - id: BF2
+    repo: "lemma-browser"
+    title: "Page maps, step runner and driving 🔒"
+    wave: 2
+    members: [B12, B14, B15]
+    lane: "roadmap"
+  - id: BF3
+    repo: "lemma-browser"
+    title: "Network guard and lookup recipes 🔒"
+    wave: 2
+    members: [B13, B20]
+    lane: "roadmap"
+  - id: BF4
+    repo: "lemma-browser"
+    title: "Classifier and trap suite, Watch, Collector 🔒"
+    wave: 3
+    members: [B16, B17, B19]
+    lane: "roadmap"
+  - id: AF1
+    repo: "lemma-android"
+    title: "Gateway, Watch and Drive host, lookup service 🔒"
+    wave: 4
+    members: [A6, A8, A11]
+    lane: "roadmap"

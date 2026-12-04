@@ -23,7 +23,7 @@ There is no CEO, orchestrator, grant, sign-in, heartbeat, generation or STOP_REQ
 | # | Rule | Enforced by |
 | --- | --- | --- |
 | 1 | Only Control changes this rulebook, `REVIEW.md`, `roles/`, `board/`, `specs/`, `templates/` and Dot's instructions, and only when Mayank asks | Write access: only Mayank's account can write to `lemma-control` |
-| 2 | Each task is one PR in its repo, titled `<ID> <title>`, with `Task: <ID>` on line 1 of the body. Opening it claims the task. One open PR per task | Gate |
+| 2 | Each task is one PR in its repo, titled `<ID> <title>`, with `Task: <ID>` on line 1 of the body. Opening it claims the task. One open PR per task. A bundle (a task with `members` in `board/tasks.yaml`, e.g. `OS-F1`) is one task: one PR builds all its members, its Scope is the union of theirs, and its members are done when it merges; nobody opens a PR for a single member | Gate |
 | 3 | A PR changes only paths in its task's Scope and never a protected path: `.github/**`, `ci/**`, `scripts/ci/**`, `AGENTS.md`, test budgets and thresholds. Control's `rules:` PRs are the only exception | Gate (author must be `Mymayankyadav` for `rules:` PRs) |
 | 4 | The builder delivers every Done line and every listed test. No splitting, deferring, narrowing or "follow-up" for listed items | Review: a missing Done line blocks |
 | 5 | No new dependency (npm, Gradle, GitHub Action) unless the spec names it | Gate: lockfile and Gradle checks |

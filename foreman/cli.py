@@ -146,7 +146,8 @@ def run(args, root: Path = config.ROOT, gh: GitHub | None = None, now: datetime 
     published = json.loads(scope.tasks_json(tasks, views, root))["tasks"]
     scope_todo = [f"{tid}: " + "; ".join(f"`{u}`" for u in d["scope_unreadable"])
                   for tid, d in published.items()
-                  if d["scope_unreadable"] and not d["done"] and not d["scope_open"] and d["lane"] != "control"]
+                  if d["scope_unreadable"] and not d["done"] and not d["scope_open"] and d["lane"] != "control"
+                  and not d.get("bundle")]
     board = render.board(views, world, open_orders, escalations, planned=actions, scope_todo=scope_todo)
     if hashes.get("board") != _hash(board) or args.dry_run:
         hashes["board"] = _hash(board)

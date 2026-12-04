@@ -6,6 +6,8 @@ from pathlib import Path
 
 import yaml
 
+from .parse import parse_need
+
 ROOT = Path(__file__).resolve().parent.parent
 
 DEFAULTS = {
@@ -66,7 +68,38 @@ def load_tasks(root: Path = ROOT) -> dict[str, dict]:
         if t["id"] in tasks:
             raise ValueError(f"duplicate task id {t['id']} in tasks.yaml")
         tasks[t["id"]] = t
+    apply_bundles(tasks)
     return tasks
+
+
+def apply_bundles(tasks: dict[str, dict]) -> None:
+    """A bundle is a task with `members`: one builder builds them all in one PR. Each member gets `bundle: <id>`
+    (the foreman then never orders it on its own, and it is done when the bundle merges). The bundle needs what its
+    members need from outside the bundle, and is 🔒 when any member is."""
+    for bid, b in tasks.items():
+        members = [str(m) for m in (b.get("members") or [])]
+        if not members:
+            continue
+        b["members"] = members
+        needs = list(b.get("needs") or [])
+        for m in members:
+            mt = tasks.get(m)
+            if mt is None:
+                raise ValueError(f"bundle {bid}: unknown member {m}")
+            if mt.get("members"):
+                raise ValueError(f"bundle {bid}: member {m} is itself a bundle")
+            if mt.get("bundle") and mt["bundle"] != bid:
+                raise ValueError(f"bundle {bid}: {m} is already in bundle {mt['bundle']}")
+            if mt.get("repo") != b.get("repo"):
+                raise ValueError(f"bundle {bid}: member {m} is in {mt.get('repo')}, the bundle in {b.get('repo')}")
+            mt["bundle"] = bid
+            for n in mt.get("needs", []):
+                base = parse_need(n)[0]
+                if base not in members and n not in needs and base != bid:
+                    needs.append(n)
+        b["needs"] = needs
+        if any(tasks[m].get("lock") for m in members):
+            b["lock"] = True
 
 
 def load_templates(root: Path = ROOT) -> dict[str, str]:

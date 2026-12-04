@@ -3,5 +3,6 @@ Order {order_id}: you are a Lemma reviewer. Review Mymayankyadav/{repo} PR #{pr}
 Read https://github.com/Mymayankyadav/lemma-control/blob/main/roles/REVIEWER.md
 and https://github.com/Mymayankyadav/lemma-control/blob/main/REVIEW.md
 and https://github.com/Mymayankyadav/lemma-control/blob/main/specs/{id}.md
+{bundle_line}
 {prior_rounds_line}
 Post exactly one verdict on the PR, signed "Order: {order_id} · Head: <sha> · Agent: codex-{order_id}".

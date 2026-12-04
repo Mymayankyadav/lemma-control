@@ -71,19 +71,40 @@ def parse_scope(line: str | None) -> tuple[list[str], list[str]]:
     return globs, unreadable
 
 
+def _spec(root: Path, tid: str) -> tuple[list[str], list[str], list[str]]:
+    """(Scope globs, unreadable Scope phrases, Dependencies) from specs/<tid>.md."""
+    spec = root / "specs" / f"{tid}.md"
+    text = spec.read_text() if spec.exists() else ""
+    globs, unreadable = parse_scope(scope_line(text))
+    return globs, unreadable, dependencies_line(text)
+
+
+def _union(*lists: list[str]) -> list[str]:
+    out: list[str] = []
+    for lst in lists:
+        out += [x for x in lst if x not in out]
+    return out
+
+
 def tasks_json(tasks: dict[str, dict], views: dict, root: Path) -> str:
     out = {}
     for tid, t in tasks.items():
-        spec = root / "specs" / f"{tid}.md"
-        text = spec.read_text() if spec.exists() else ""
-        globs, unreadable = parse_scope(scope_line(text))
+        globs, unreadable, deps = _spec(root, tid)
+        # A bundle may change what any member may change (and each member's docs/current note), plus its own Scope.
+        for m in t.get("members") or []:
+            mg, mu, md = _spec(root, m)
+            globs, unreadable, deps = _union(globs, mg, [f"docs/current/{m}.md"]), _union(unreadable, mu), _union(deps, md)
         lane = t.get("lane", "roadmap")
         v = views.get(tid)
         out[tid] = {
             "repo": t["repo"], "title": t.get("title", ""), "lane": lane, "lock": bool(t.get("lock")),
             "done": bool(v.state == "done") if v else bool(t.get("done")),
             "scope": globs, "scope_open": lane == "bugs", "scope_unreadable": unreadable,
-            "dependencies": dependencies_line(text),
+            "dependencies": deps,
             "pr": t.get("pr"),
         }
+        if t.get("members"):
+            out[tid]["members"] = list(t["members"])
+        if t.get("bundle"):
+            out[tid]["bundle"] = t["bundle"]
     return json.dumps({"version": 1, "tasks": out}, indent=1, ensure_ascii=False, sort_keys=True) + "\n"

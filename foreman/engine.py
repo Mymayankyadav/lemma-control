@@ -7,6 +7,7 @@ from datetime import datetime, timedelta
 from . import parse
 from .model import PR, TaskView, World
 
+# "bundled": a member of a bundle that has not merged yet; the bundle is built and ordered, never the member.
 PR_STATES = ("spec-question", "merging", "red", "review", "fixing", "rework", "stalled", "building")
 
 
@@ -22,6 +23,9 @@ def dependents(tasks: dict[str, dict]) -> dict[str, int]:
             base, _ = parse.parse_need(n)
             if base in direct:
                 direct[base].add(tid)
+                owner = tasks[base].get("bundle")  # what waits on a member waits on its bundle
+                if owner in direct and owner != tid and t.get("bundle") != owner:
+                    direct[owner].add(tid)
     memo: dict[str, set[str]] = {}
 
     def walk(tid: str, stack: frozenset) -> set[str]:
@@ -79,11 +83,18 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
     def done_at(tid: str) -> datetime | None:
         if tid in merged_mem:
             return parse.ts(merged_mem[tid]["at"])
+        b = tasks.get(tid, {}).get("bundle")
+        if b in merged_mem:
+            return parse.ts(merged_mem[b]["at"])
         d = tasks.get(tid, {}).get("done_at")
         return parse.ts(str(d) + ("T00:00:00+00:00" if len(str(d)) == 10 else "")) if d else None
 
     def is_done(tid: str) -> bool:
-        return bool(tasks.get(tid, {}).get("done")) or tid in merged_mem
+        t = tasks.get(tid, {})
+        if t.get("done") or tid in merged_mem:
+            return True
+        b = t.get("bundle")
+        return bool(b) and b != tid and (bool(tasks.get(b, {}).get("done")) or b in merged_mem)
 
     def need_ok(need: str) -> bool:
         base, days = parse.parse_need(need)
@@ -108,11 +119,18 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
         for n in t.get("needs", []):
             if parse.parse_need(n)[0] not in tasks:
                 escalations.append((f"deps:{tid}:{n}", f"{tid}: unknown dependency `{n}` in tasks.yaml"))
-        v.missing_needs = [n for n in t.get("needs", []) if not need_ok(n)]
+        v.missing_needs = [n + (f" (in {tasks[parse.parse_need(n)[0]]['bundle']})"
+                                if tasks.get(parse.parse_need(n)[0], {}).get("bundle") else "")
+                           for n in t.get("needs", []) if not need_ok(n)]
         pr = open_prs[0] if open_prs else None
+        if t.get("bundle") and open_prs and not is_done(tid):
+            escalations.append((f"bundled-pr:{tid}:{open_prs[0].number}",
+                                f"{tid}: has its own open PR #{open_prs[0].number} but is in bundle {t['bundle']}"))
 
         if is_done(tid):
             v.state = "done"
+        elif t.get("bundle"):
+            v.state = "bundled"
         elif t.get("parked") or t.get("gate"):
             v.state = "parked"
         elif t.get("owner") and not t.get("owner_done"):
