@@ -12,7 +12,7 @@ Stage: Life data · Status: open · Needs: OS-L6 · Assigned: —
 
 Done = `memories`, `life_proposals`, and `inbox_items_v` replaced by a compatible superset of study, money and life rows. The PR carries "Replaces view: inbox_items_v (compatible superset; reviewer verified)".
 Tests: SQL: study and money rows unchanged in the view; existing Inbox e2e unchanged; life rows appear.
-Scope: migration, registry, supabase/tests/life_04_memory_inbox.sql, Inbox adapter types, docs/current/OS-L8.md.
+Scope: supabase/migrations/**, docs/v6/capability-registry/**, supabase/tests/life_04_memory_inbox.sql, Inbox adapter types, docs/current/OS-L8.md.
 Not: Memory UI, embeddings.
 
 ## Notes

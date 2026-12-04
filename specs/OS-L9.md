@@ -12,7 +12,7 @@ Stage: Life data · Status: open · Needs: OS-L6 · Assigned: —
 
 Done = `life_health_daily`, `life_usage_daily`, `life_capture_tokens`. Edge Function `capture` takes text, a URL or a file with a hashed per-device token and creates an Inbox capture item; Settings lists and revokes tokens; docs include the Apple Shortcut.
 Tests: SQL; function tests for hashing, revocation and size limits; e2e for the Settings list.
-Scope: migration, supabase/functions/capture/**, the Settings section, tests, docs/current/OS-L9.md, docs/guide shortcut page.
+Scope: supabase/migrations/**, supabase/functions/capture/**, the Settings section, tests, docs/current/OS-L9.md, docs/guide shortcut page.
 Not: Health or usage collection.
 
 ## Notes

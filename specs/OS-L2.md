@@ -12,7 +12,7 @@ Stage: Foundations · Status: open · Needs: OS-L1, OS-L3 · Assigned: —
 
 Done = A `publish-artifacts` workflow (nightly and on dispatch) builds `dist-android/lemma` with `vite build --mode android`, packs the contracts and `LemmaTokens.kt`, writes `SHA256SUMS`, attests build provenance and publishes release `web-YYYY.MM.DD`.
 Tests: One dispatch run; `gh attestation verify` of an asset pasted in the PR; existing workflows unchanged.
-Scope: .github/workflows/publish-artifacts.yml (from `templates/ci/lemma-publish-artifacts.yml`), scripts/release/pack-artifacts.mjs, docs/current/OS-L2.md.
+Scope: .github/workflows/publish-artifacts.yml (from `templates/ci/lemma-publish-artifacts.yml`), scripts/release/pack-artifacts.mjs, tests/unit/release/**, docs/current/OS-L2.md.
 Not: Android build, signing, Pages or Supabase workflows.
 
 ## Notes

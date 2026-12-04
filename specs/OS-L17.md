@@ -12,7 +12,7 @@ Stage: Drive · Status: open · Needs: OS-L6 · Assigned: —
 
 Done = `life_device_keys`, `life_device_commands`, `life_device_results`, `life_site_groups`, `life_site_rules` (owner only, OAuth tokens refused), `life_browser_sessions`, `life_browser_events`, `life_browser_steps` with a check that no `order` or `payment` step can be `allowed`; purge jobs; `life_stop_all()` ends browser sessions.
 Tests: SQL: RLS, the check constraint, purges, Stop.
-Scope: migrations (from `templates/sql/life_08_browser.sql`), registry, supabase/tests/life_02_devices.sql and life_08_browser.sql, docs/current/OS-L17.md.
+Scope: supabase/migrations/** (from `templates/sql/life_08_browser.sql`), docs/v6/capability-registry/**, supabase/tests/life_02_devices.sql, supabase/tests/life_08_browser.sql, docs/current/OS-L17.md.
 Not: Edge Function code.
 
 ## Notes

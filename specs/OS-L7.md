@@ -12,7 +12,7 @@ Stage: Life data · Status: open · Needs: OS-L6 · Assigned: —
 
 Done = `life_sources`, `life_sites`, `life_activity_items`, `life_mail_messages` with dedupe keys and expiry; `life_command` covers owner actions on them.
 Tests: SQL: RLS; a notification and a mail about the same order merge by `dedupe_key`; command receipts.
-Scope: migration, registry, supabase/tests/life_03_data.sql, docs/current/OS-L7.md.
+Scope: supabase/migrations/**, docs/v6/capability-registry/**, supabase/tests/life_03_data.sql, docs/current/OS-L7.md.
 Not: Sync jobs, UI.
 
 ## Notes

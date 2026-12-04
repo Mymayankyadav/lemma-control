@@ -132,12 +132,13 @@
    "pr": null,
    "repo": "lemma-android",
    "scope": [
+    "buildSrc/**",
+    "gradle/artifacts.gradle.kts",
     "artifacts.lock",
     "docs/current/A3.md"
    ],
    "scope_open": false,
    "scope_unreadable": [
-    "buildSrc or gradle/artifacts.gradle.kts",
     "bridge version check"
    ],
    "title": "`artifacts.lock` and bridge version"
@@ -1177,6 +1178,7 @@
    "pr": null,
    "repo": "lemma",
    "scope": [
+    "supabase/migrations/**",
     "tests/**",
     "test/**",
     "testing/**",
@@ -1193,7 +1195,6 @@
    ],
    "scope_open": false,
    "scope_unreadable": [
-    "migration",
     "Today feature files"
    ],
    "title": "Today's Life card and `home_summary.life` (L6)"
@@ -1338,14 +1339,14 @@
    "pr": null,
    "repo": "lemma",
    "scope": [
+    "supabase/migrations/**",
+    "docs/v6/capability-registry/**",
+    "supabase/tests/life_02_devices.sql",
+    "supabase/tests/life_08_browser.sql",
     "docs/current/OS-L17.md"
    ],
    "scope_open": false,
-   "scope_unreadable": [
-    "migrations",
-    "registry",
-    "supabase/tests/life_02_devices.sql and life_08_browser.sql"
-   ],
+   "scope_unreadable": [],
    "title": "Migrations L2 and L8: devices, site rules, browser sessions 🔒"
   },
   "OS-L18": {
@@ -1414,6 +1415,7 @@
    "scope": [
     ".github/workflows/publish-artifacts.yml",
     "scripts/release/pack-artifacts.mjs",
+    "tests/unit/release/**",
     "docs/current/OS-L2.md"
    ],
    "scope_open": false,
@@ -1428,6 +1430,7 @@
    "pr": null,
    "repo": "lemma",
    "scope": [
+    "supabase/migrations/**",
     "src/features/life/web/**",
     "src/features/life/memory/**",
     "tests/**",
@@ -1446,7 +1449,6 @@
    ],
    "scope_open": false,
    "scope_unreadable": [
-    "migration",
     "the MCP search filter"
    ],
    "title": "Migration L9, collections and memory categories"
@@ -1513,6 +1515,7 @@
    "pr": null,
    "repo": "lemma",
    "scope": [
+    "supabase/migrations/**",
     "supabase/functions/embed/**",
     "tests/**",
     "test/**",
@@ -1530,7 +1533,6 @@
    ],
    "scope_open": false,
    "scope_unreadable": [
-    "migration",
     "the search query"
    ],
    "title": "Embeddings and blended memory search (L7)"
@@ -1679,13 +1681,12 @@
    "repo": "lemma",
    "scope": [
     "supabase/migrations/*_life_01_access.sql",
+    "docs/v6/capability-registry/**",
     "supabase/tests/life_01_access.sql",
     "docs/current/OS-L6.md"
    ],
    "scope_open": false,
-   "scope_unreadable": [
-    "the registry JSON"
-   ],
+   "scope_unreadable": [],
    "title": "Migration L1: life access tables 🔒"
   },
   "OS-L7": {
@@ -1696,14 +1697,13 @@
    "pr": null,
    "repo": "lemma",
    "scope": [
+    "supabase/migrations/**",
+    "docs/v6/capability-registry/**",
     "supabase/tests/life_03_data.sql",
     "docs/current/OS-L7.md"
    ],
    "scope_open": false,
-   "scope_unreadable": [
-    "migration",
-    "registry"
-   ],
+   "scope_unreadable": [],
    "title": "Migration L3: life data tables"
   },
   "OS-L8": {
@@ -1714,13 +1714,13 @@
    "pr": null,
    "repo": "lemma",
    "scope": [
+    "supabase/migrations/**",
+    "docs/v6/capability-registry/**",
     "supabase/tests/life_04_memory_inbox.sql",
     "docs/current/OS-L8.md"
    ],
    "scope_open": false,
    "scope_unreadable": [
-    "migration",
-    "registry",
     "Inbox adapter types"
    ],
    "title": "Migration L4: memories, life proposals, Inbox superset"
@@ -1733,6 +1733,7 @@
    "pr": null,
    "repo": "lemma",
    "scope": [
+    "supabase/migrations/**",
     "supabase/functions/capture/**",
     "tests/**",
     "test/**",
@@ -1750,7 +1751,6 @@
    ],
    "scope_open": false,
    "scope_unreadable": [
-    "migration",
     "the Settings section",
     "docs/guide shortcut page"
    ],

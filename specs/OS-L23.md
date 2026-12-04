@@ -12,7 +12,7 @@ Stage: Memory · Status: open · Needs: OS-L8 · Assigned: —
 
 Done = pgvector column and index on memories; a database webhook calls an Edge Function using Supabase's built-in `gte-small`; `life_search(kinds: memory)` blends text rank and similarity.
 Tests: Function test with fixed vectors; ranking test.
-Scope: migration, supabase/functions/embed/**, the search query, tests, docs/current/OS-L23.md.
+Scope: supabase/migrations/**, supabase/functions/embed/**, the search query, tests, docs/current/OS-L23.md.
 Not: Mail bodies.
 
 ## Notes

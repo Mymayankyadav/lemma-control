@@ -12,7 +12,7 @@ Stage: Life data · Status: open · Needs: N296 merged · Assigned: —
 
 Done = `life_clients`, `life_grants`, `life_grant_uses`, `life_access_requests`, `life_policy` with owner RLS, revokes of browser writes, OAuth-client tokens refused, fixed scope list, expiry bounds, capability-registry entries, and `life_stop_all()`.
 Tests: SQL on the Postgres 17 job: RLS per role, revokes, scope and expiry checks, `life_stop_all()` ends everything in one transaction.
-Scope: supabase/migrations/*_life_01_access.sql (from `templates/sql/life_01_access.sql`), the registry JSON, supabase/tests/life_01_access.sql, docs/current/OS-L6.md.
+Scope: supabase/migrations/*_life_01_access.sql (from `templates/sql/life_01_access.sql`), docs/v6/capability-registry/**, supabase/tests/life_01_access.sql, docs/current/OS-L6.md.
 Not: Edge Functions, UI.
 
 ## Notes
