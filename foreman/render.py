@@ -53,6 +53,8 @@ def next_action(v: TaskView, orders: list[Order], settings: dict) -> str:
             return f"Owner: {t['owner_after_merge']}"
         return f"Done in bundle {t['bundle']}" if t.get("bundle") and not t.get("done") else "—"
     if st == "parked":
+        if isinstance(t.get("parked"), str) and not t.get("gate"):
+            return t["parked"]  # a reason Control wrote, e.g. "Skipped for the beta"
         return "Not selected" if t.get("gate") == "not-selected" else f"Owner decision {t.get('gate') or '(parked)'}"
     if st == "owner":
         return f"Owner: {t['owner']}"

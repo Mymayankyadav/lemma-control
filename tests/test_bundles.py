@@ -85,6 +85,14 @@ class States(unittest.TestCase):
         self.assertEqual(deps["BF2"], 1)  # B16, through member B12; its own members do not count
 
 
+class ParkedReason(unittest.TestCase):
+    def test_a_written_reason_is_shown(self):
+        ts = bundled(task("OS-L22", parked="Skipped for the beta"))
+        views, _ = compute(world(ts), {})
+        self.assertEqual((views["OS-L22"].state, render.next_action(views["OS-L22"], [], {})),
+                         ("parked", "Skipped for the beta"))
+
+
 class Orders(unittest.TestCase):
     def test_the_bundle_gets_the_builder_not_its_members(self):
         w = world(base(), codex_first=True)

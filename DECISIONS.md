@@ -34,16 +34,17 @@ Mayank confirmed OP1–OP7 as written on 4 December 2026.
 | B6/B7-tabs | Required flows: an authorised AI session can open tabs in its own session; the user can attach an AI to a selected tab via explicit transfer into an isolated AI tab, with visible control state and Take back / Stop (2 Dec) |
 | B7-marker | Kotlin Android Gradle plugin marker resolves from Maven Central, same version and pin (3 Dec) |
 | BETA-FLAGS | Beta testing shows every feature (Mayank, 5 Dec 2026). Each new feature flag in core `src/flags.ts` defaults off in `FLAG_DEFAULTS` and is `true` in `betaDefaults`, which a device uses when Settings › Beta testing is on. Normal installs keep the defaults until the feature's Harden. Browser and Android features have no flags: they reach testers in the beta app |
+| D2 | Navigation Option A is the default when `osNav` is on; Option B stays selectable in Settings › Beta while testing (Mayank, 5 Dec 2026). OS-L13 unparked, built in OS-F2 |
+| D7 | IMSc mail comes in through the phone route: A12, read-only IMAP on the phone, with Eclipse Angus Mail approved for it (Mayank, 5 Dec 2026). Built in AF2; the Owner checks the real account on the phone after merge |
+| D8 | `life-sync` covers all four sources: Gmail index (read-only), YouTube search cache, arXiv saved queries, GitHub activity (Mayank, 5 Dec 2026). OS-L12 and the morning brief OS-L24 built in OS-F2. Owner step after merge: the Google, YouTube and GitHub keys as Supabase secrets |
+| D13 | Health Connect (sleep, steps, exercise) and screen-time aggregates, each off until the user turns it on, one row per day (Mayank, 5 Dec 2026). The Health Connect client library is approved for A13. A13 and A14 built in AF2 |
+| O4 | Swiggy and Zomato are skipped for the beta; revisit after it (Mayank, 5 Dec 2026). OS-L22 parked. Deliveries reach Lemma from order notifications and order mail |
+| BETA-APP | The beta is a separate app beside the current one: the canary (`io.github.mymayankyadav.lemma.canary`, P4), built from `lemma-android` main and signed with its own canary key, not the production key (Mayank, 5 Dec 2026) |
+| GH-PRO | GitHub Pro not now (Mayank, 5 Dec 2026): CI stays at 20 concurrent jobs |
 | BETA6 | Retired: Android #6 (beta integration build) is closed and the beta upstream watcher is removed from `lemma-private` (4 Dec) |
 | Deps-4dec | Approved dependencies: B4 GeckoView and `kotlin-stdlib` at the spike's pins; B7 `junit:junit` for tests; A15 the Android Gradle plugin, Kotlin, Compose UI and foundation, and `activity-compose` for its fixture (4 Dec) |
 | Scope-4dec | Scope widened: B1 `sample/**`; B3 `sample/**` and `testing/**`; B6 `sample/**`; B7 `browser-core/**`, `sample/**` and `settings.gradle`; B11 `settings.gradle` (4 Dec) |
 
 ## Open product decisions (owner queue)
 
-| ID | Question | Blocks |
-| --- | --- | --- |
-| D2 | Navigation Option A or B | OS-L13 |
-| D7 | IMSc mail route (Gmail API or IMAP on phone) | A12 |
-| D8 | Which integrations `life-sync` covers | OS-L12 → OS-L24 |
-| D13 | Health Connect and screen-time collection | A13, A14 |
-| O4 | Swiggy/Zomato builder access | OS-L22 |
+None open (5 Dec 2026).

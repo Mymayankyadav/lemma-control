@@ -20,3 +20,4 @@ Not: Storing mail bodies, IMAP, Swiggy or Zomato.
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - The original wording "needs your review" or "Owner `rules:` PR" is replaced by RULES.md: 🔒 tasks get two independent reviews; protected paths are Control-lane.
 - Dependencies: only those named in this spec or approved in `DECISIONS.md` (D5).
+- Control, 5 Dec 2026: D8 decided all four sources (Gmail index, YouTube, arXiv, GitHub). Build and test against recorded fixtures; no live keys exist yet. docs/current/OS-L12.md lists exactly which secrets the Owner sets and where; until Google verifies the app, Gmail runs in Testing mode (listed test users, reconnect every 7 days).

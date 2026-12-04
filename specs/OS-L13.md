@@ -22,3 +22,4 @@ Not: Screen redesigns.
 - Dependencies: only those named in this spec or approved in `DECISIONS.md` (D5).
 
 - Control, 5 Dec 2026 (BETA-FLAGS): also add `osNav: true` to `betaDefaults` in `src/flags.ts`, so beta testing devices (Settings › Beta testing) see this feature; `FLAG_DEFAULTS` keeps `osNav: false`.
+- Control, 5 Dec 2026: D2 decided Option A as the default, with Option B selectable in Settings › Beta (as Done says).

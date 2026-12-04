@@ -401,7 +401,6 @@ tasks:
     needs: [A1]
     lock: false
     lane: "roadmap"
-    gate: "D13"
   - id: A14
     repo: "lemma-android"
     title: "Screen-time aggregates"
@@ -409,7 +408,6 @@ tasks:
     needs: [A1]
     lock: false
     lane: "roadmap"
-    gate: "D13"
   - id: A3
     repo: "lemma-android"
     title: "`artifacts.lock` and bridge version"
@@ -509,7 +507,7 @@ tasks:
     needs: [OS-L7]
     lock: false
     lane: "roadmap"
-    gate: "D8"
+    owner_after_merge: "Live keys for life-sync: a Google OAuth client (Gmail read-only, in Testing mode with you as a test user), a YouTube Data API key and a GitHub token, saved as Supabase secrets as docs/current/OS-L12.md says; then connect them in Settings › Integrations"
   - id: OS-L16
     repo: "lemma"
     title: "Life MCP profile: read tools, propose, access 🔒"
@@ -622,7 +620,6 @@ tasks:
     needs: [OS-L10]
     lock: false
     lane: "roadmap"
-    gate: "D2"
   - id: OS-L14
     repo: "lemma"
     title: "Security centre and What it saw"
@@ -693,7 +690,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
-    gate: "O4"
+    parked: "Skipped for the beta (O4, Mayank 5 Dec 2026); revisit after the beta"
   - id: A12
     repo: "lemma-android"
     title: "IMSc mail over IMAP (only if D7 says IMAP)"
@@ -701,7 +698,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
-    gate: "D7"
+    owner_after_merge: "Phone check: sign in to IMSc mail in the beta app and confirm it syncs on campus and off campus"
   - id: OS-L26
     repo: "lemma"
     title: "Delete `android/` after cutover (Owner `rules:` PR)"
@@ -735,9 +732,9 @@ tasks:
     lane: "roadmap"
   - id: OS-F2
     repo: "lemma"
-    title: "Life hub and Today's Life card"
+    title: "Life hub, navigation, Today's Life card, life-sync and the morning brief"
     wave: 3
-    members: [OS-L10, OS-L11]
+    members: [OS-L10, OS-L13, OS-L11, OS-L12, OS-L24]
     lane: "roadmap"
   - id: OS-F3
     repo: "lemma"
@@ -780,4 +777,10 @@ tasks:
     title: "Gateway, Watch and Drive host, lookup service 🔒"
     wave: 4
     members: [A6, A8, A11]
+    lane: "roadmap"
+  - id: AF2
+    repo: "lemma-android"
+    title: "Phone data: Health Connect, screen time and IMSc mail"
+    wave: 2
+    members: [A13, A14, A12]
     lane: "roadmap"
