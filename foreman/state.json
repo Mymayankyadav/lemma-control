@@ -1,8 +1,8 @@
 {
  "ci_failures": {},
  "hashes": {
-  "board": "bd900445e698c161",
-  "prompts": "1d9e87beef91cb9f"
+  "board": "9d0d1c6219d3df7e",
+  "prompts": "c9c8c552d4ad9d41"
  },
  "main_red_since": {},
  "merged": {
@@ -307,8 +307,8 @@
    "state": "waiting"
   },
   "OS-L2": {
-   "since": "2026-12-04T11:37:24.793483+00:00",
-   "state": "stalled"
+   "since": "2026-12-04T13:57:45.604717+00:00",
+   "state": "building"
   },
   "OS-L20": {
    "since": "2026-12-04T11:37:24.793483+00:00",
@@ -355,8 +355,8 @@
    "state": "control"
   },
   "OS-L6": {
-   "since": "2026-12-04T11:37:24.793483+00:00",
-   "state": "stalled"
+   "since": "2026-12-04T13:57:45.604717+00:00",
+   "state": "building"
   },
   "OS-L7": {
    "since": "2026-12-04T11:37:24.793483+00:00",
