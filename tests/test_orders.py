@@ -346,3 +346,19 @@ class WorkTaskReuse(unittest.TestCase):
         st = {"orders": {"B-BUG1-1": {"task": "BUG1", "kind": "builder", "issue": 20, "filed": ago(5).isoformat()}}}
         run_plan(w, st)
         self.assertEqual(st["orders"]["B-BUG1-1"]["launched"], ago(2).isoformat())
+
+
+class AnsweredSpecQuestion(unittest.TestCase):
+    def test_answer_sends_the_builder_back_not_another_reviewer(self):
+        h = sha(1)
+        ts = tasks(task("A5", repo="lemma-browser"))
+        p = pr(7, head=h, readies=[ready(h, at=120)], checks={"gate": "success", "pr-gate": "success"},
+               verdicts=[verdict("spec", "R-A5-1-1", h, at=60)])
+        w = world(ts, {"A5": [p]})
+        self.assertEqual(run_plan(w, {})[3]["A5"].state, "spec-question")
+        w = world(ts, {"A5": [p]}, spec_changed={"A5": ago(10)})
+        acts, _, _, views = run_plan(w, {})
+        self.assertEqual(views["A5"].state, "rework")
+        a = next(a for a in acts if a.op == "file")
+        self.assertEqual((a.kind, a.reason), ("continue", "Control answered the spec question"))
+        self.assertIn("specs/A5.md", a.fields["findings_block"])

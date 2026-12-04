@@ -182,6 +182,8 @@ def _pr_state(v: TaskView, pr: PR, world: World, known: set[str], timing: dict, 
         answered = world.spec_changed.get(v.id)
         if not (answered and answered > latest.at):
             return "spec-question"
+        if latest.head == pr.head:
+            return "rework"  # answered: the builder applies the answer (not another review of the same head)
     if any(x.kind == "rework" and x.head == pr.head for x in pr.verdicts):
         return "rework"  # a Rework on this head outranks its Ready until the builder pushes
     if any(r.head == pr.head for r in pr.readies):

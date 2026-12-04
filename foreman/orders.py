@@ -106,8 +106,13 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         f["findings_block"] = f"Hand-off note from the last builder: {pr.handoff}"
     if v.state == "rework" and pr and pr.verdicts:
         last = pr.verdicts[-1]
-        f["findings_block"] = (f"Your brief is the Rework verdict by {last.agent} (order {last.order_id}) "
-                               f"on head {last.head[:7]}: fix every finding it lists.")
+        if last.kind == "spec":
+            f["findings_block"] = (f"Control answered the spec question by {last.agent} (order {last.order_id}) on head "
+                                   f"{last.head[:7]}: read the newest Control note in specs/{v.id}.md, apply the answer and "
+                                   f"fix every finding that verdict lists.")
+        else:
+            f["findings_block"] = (f"Your brief is the Rework verdict by {last.agent} (order {last.order_id}) "
+                                   f"on head {last.head[:7]}: fix every finding it lists.")
     if kind == "debugger" and v.failed_check:
         heads = state.get("ci_failures", {}).get(v.id, {}).get(v.failed_check, [])
         f["runs"] = ", ".join(h[:7] for h in heads)
@@ -258,7 +263,8 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
             else:
                 file("continue", v, reason=f"CI failed: {v.failed_check}")
         elif v.state == "rework":
-            file("continue", v, reason="Rework requested by the reviewer")
+            spec = bool(v.pr and v.pr.verdicts and v.pr.verdicts[-1].kind == "spec")
+            file("continue", v, reason="Control answered the spec question" if spec else "Rework requested by the reviewer")
         else:
             file("continue", v, reason=f"Stalled: no push for {timing['stall_minutes']} minutes and no Ready")
         build_open += 1

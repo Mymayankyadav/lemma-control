@@ -31,7 +31,7 @@ Evaluate in this order; the first that matches wins.
 | `owner` | `owner:` names an Owner action not yet marked done (phone check, key, install) |
 | `control` | `lane: control` (Control does it with Mayank; listed, never ordered) |
 | `waiting` | any `needs:` task is not `done` (a `needs` on a time gate like `P4+14d` counts days since that task merged) |
-| `spec-question` | latest verdict on the PR is `Spec question` and Control has not answered (answer = spec commit newer than the verdict) |
+| `spec-question` | latest verdict on the PR is `Spec question` and Control has not answered (answer = spec commit newer than the verdict); once answered on the same head the task is `rework`: a continuation applies the answer |
 | `merging` | Ready + required approvals + green checks on the same head (gate will merge) |
 | `red` | Ready on head H and a required check failed on H |
 | `review` | Ready on head H, checks green or running, approvals on H fewer than required |
