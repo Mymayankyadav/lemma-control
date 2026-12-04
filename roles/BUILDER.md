@@ -14,7 +14,7 @@ You build one task, completely, in one session, and leave it Ready for review. R
 2. Push a small first commit (for example the `docs/current/<ID>.md` skeleton) and open a **normal PR, not a draft**:
    - Title: `<ID> <spec title>`
    - Body line 1: `Task: <ID> · Agent: <your name>`
-   - Your name: `chat-<n>#<4 random chars>` for chats, `codex-<order id>` for Codex. Keep it for the session.
+   - Your name: `chat-<n>#<tag>` for chats, where `<n>` is 6 random digits and `<tag>` 4 random lowercase letters or digits, both chosen at your first run (so parallel chats never share a number: core CI rejects a second tag on the same `chat-<n>` within 3 hours); `codex-<order id>` for Codex. Keep it for the session.
 3. Every commit carries the trailer `Agent: <your name>`.
 
 That PR is your claim. No sign-in, no waiting for anyone.
