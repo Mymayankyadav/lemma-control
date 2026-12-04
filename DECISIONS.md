@@ -13,8 +13,9 @@ Recorded by Control on Mayank's word. Product decisions carried over from `lemma
 | OP5 | OS-L6 (core #1943) hold released: additive migration, tables unused until flags are on |
 | OP6 | Chat window 30 min; Codex caps 4 builders, 3 reviewers |
 | OP7 | Core bugs get one of every three builder slots |
+| OP8 | The crew account is `mayankyadav1999`: Write on `lemma`, `lemma-android`, `lemma-browser`; no access to `lemma-control` or `lemma-private` |
 
-(Control: confirm OP5–OP7 with Mayank in step 0 of setup and edit if he changed them.)
+Mayank confirmed OP1–OP7 as written on 4 December 2026.
 
 ## Product decisions that still apply
 
@@ -31,6 +32,9 @@ Recorded by Control on Mayank's word. Product decisions carried over from `lemma
 | B6-profiles | Personal browsing stays Standard; Strict AI lookup runs lazily in a separate Android process with separate Gecko storage (approved 2 Dec) |
 | B6/B7-tabs | Required flows: an authorised AI session can open tabs in its own session; the user can attach an AI to a selected tab via explicit transfer into an isolated AI tab, with visible control state and Take back / Stop (2 Dec) |
 | B7-marker | Kotlin Android Gradle plugin marker resolves from Maven Central, same version and pin (3 Dec) |
+| BETA6 | Retired: Android #6 (beta integration build) is closed and the beta upstream watcher is removed from `lemma-private` (4 Dec) |
+| Deps-4dec | Approved dependencies: B4 GeckoView and `kotlin-stdlib` at the spike's pins; B7 `junit:junit` for tests; A15 the Android Gradle plugin, Kotlin, Compose UI and foundation, and `activity-compose` for its fixture (4 Dec) |
+| Scope-4dec | Scope widened: B1 `sample/**`; B3 `sample/**` and `testing/**`; B6 `sample/**`; B7 `browser-core/**`, `sample/**` and `settings.gradle`; B11 `settings.gradle` (4 Dec) |
 
 ## Open product decisions (owner queue)
 
@@ -42,4 +46,3 @@ Recorded by Control on Mayank's word. Product decisions carried over from `lemma
 | D8 | Which integrations `life-sync` covers | OS-L12 → OS-L24 |
 | D13 | Health Connect and screen-time collection | A13, A14 |
 | O4 | Swiggy/Zomato builder access | OS-L22 |
-| BETA6 | Is Android #6 (beta integration build) still wanted? | Android #6 |
