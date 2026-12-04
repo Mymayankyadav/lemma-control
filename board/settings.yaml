@@ -11,7 +11,7 @@ chats_at_once: 6        # how many chats the Prompts issue asks Mayank to open a
 caps:
   codex_builders: 4     # open builder/continue/debugger orders at once
   codex_reviewers: 6    # open reviewer orders at once (Mayank, 5 Dec 2026: was 3)
-  codex_orders_per_day: 40
+  codex_orders_per_day: 80   # Mayank, 5 Dec 2026: was 40
 
 max_open_prs:           # a product repo's own open-PR limit: no new builder order or chat prompt for it past this
   lemma: 20             #   core scope MAX-OPEN-PRS (PRs whose line 1 is not Agent: ci)
