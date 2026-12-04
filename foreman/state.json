@@ -109,7 +109,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "65b902272249a5b2",
+  "board": "0717f51dc266103c",
   "prompts": "3d10eaf461a1cd3b"
  },
  "main_red_since": {},
@@ -167,6 +167,11 @@
   "BUG1802": {
    "at": "2026-12-04T20:49:38+00:00",
    "pr": 1981,
+   "repo": "lemma"
+  },
+  "BUG1804": {
+   "at": "2026-12-04T21:12:33+00:00",
+   "pr": 1982,
    "repo": "lemma"
   },
   "OS-L2": {
@@ -822,6 +827,7 @@
    "head": "488ef2c5402dbdc3bca9813c2e5bdaa859591a95",
    "issue": 96,
    "kind": "reviewer",
+   "launched": "2026-12-04T21:11:38+00:00",
    "refile_of": null,
    "task": "BUG1760"
   },
@@ -949,6 +955,7 @@
    "head": "2a21204c36788a321650c09d5fb06f97e81db8d7",
    "issue": 94,
    "kind": "reviewer",
+   "launched": "2026-12-04T21:11:05+00:00",
    "refile_of": null,
    "task": "BUG1798"
   },
@@ -997,6 +1004,7 @@
    "head": "7b568d886b09c235138bb03a7bbbfc1f336b019f",
    "issue": 95,
    "kind": "reviewer",
+   "launched": "2026-12-04T21:11:22+00:00",
    "refile_of": null,
    "task": "BUG1812"
   },
@@ -1274,8 +1282,8 @@
    "state": "done"
   },
   "BUG1804": {
-   "since": "2026-12-04T21:08:54.644949+00:00",
-   "state": "merging"
+   "since": "2026-12-04T21:15:53.546834+00:00",
+   "state": "done"
   },
   "BUG1812": {
    "since": "2026-12-04T17:15:23.113058+00:00",
