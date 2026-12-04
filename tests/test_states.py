@@ -124,6 +124,16 @@ class StateTable(unittest.TestCase):
         p = pr(5, head=h, verdicts=[verdict("fixed", "R-B4-1-1", h)])
         self.assertEqual(state_of(world(tasks(task("B4")), {"B4": [p]}), "B4")[0].state, "fixing")
 
+    def test_rework_outranks_the_ready_on_the_same_head(self):
+        # live 4 Dec: B3 kept getting reviewer orders after three Rework verdicts, because its Ready was on that head
+        h = sha(6)
+        p = pr(6, head=h, readies=[ready(h, at=60)], checks={"gate": "success", "pr-gate": "success"},
+               verdicts=[verdict("approve", "R-B4-1-1", h, at=30), verdict("rework", "R-B4-1-2", h, at=20)])
+        self.assertEqual(state_of(world(tasks(task("B4")), {"B4": [p]}), "B4")[0].state, "rework")
+        pushed = pr(6, head=sha(7), readies=[ready(h, at=60), ready(sha(7), at=1)],
+                    verdicts=[verdict("rework", "R-B4-1-2", h, at=20)])
+        self.assertEqual(state_of(world(tasks(task("B4")), {"B4": [pushed]}), "B4")[0].state, "review")
+
     def test_rework_until_next_push(self):
         h = sha(6)
         p = pr(6, head=h, verdicts=[verdict("rework", "R-B4-1-1", h)])
