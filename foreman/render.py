@@ -106,7 +106,7 @@ def owner_queue(views: dict[str, TaskView], world: World) -> list[tuple[str, str
 
 
 def board(views: dict[str, TaskView], world: World, open_orders: list[Order], escalations: list[tuple[str, str]],
-          planned: list[Action] | None = None) -> str:
+          planned: list[Action] | None = None, scope_todo: list[str] | None = None) -> str:
     by_task: dict[str, list[Order]] = defaultdict(list)
     for o in open_orders:
         by_task[o.task].append(o)
@@ -146,6 +146,11 @@ def board(views: dict[str, TaskView], world: World, open_orders: list[Order], es
               for v in sorted(ctrl, key=lambda x: (int(x.task.get('wave', 9)), x.id))] or ["- None open."]
     lines += ["", "## Escalations", ""]
     lines += [f"- {text}" for _, text in escalations] or ["- None."]
+    if scope_todo:
+        lines += ["", "## Scope lines to rewrite as globs (Control)", "",
+                  "The gate cannot read these phrases, so it reports out-of-scope paths to the reviewer instead of "
+                  "failing for these tasks.", ""]
+        lines += [f"- {x}" for x in scope_todo]
     red = [r for r, is_red in world.main_red.items() if is_red]
     lines += ["", "## `main` health", ""]
     lines += [f"- {r}: " + ("**red**" if r in red else "green") for r in sorted(world.main_red)]

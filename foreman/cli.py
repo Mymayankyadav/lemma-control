@@ -9,7 +9,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import config, render
+from . import config, render, scope
 from .collect import collect
 from .engine import compute
 from .gh import GitHub
@@ -126,13 +126,22 @@ def run(args, root: Path = config.ROOT, gh: GitHub | None = None, now: datetime 
     control = settings["control_repo"]
     hashes = state.setdefault("hashes", {})
 
-    board = render.board(views, world, open_orders, escalations, planned=actions)
+    published = json.loads(scope.tasks_json(tasks, views, root))["tasks"]
+    scope_todo = [f"{tid}: " + "; ".join(f"`{u}`" for u in d["scope_unreadable"])
+                  for tid, d in published.items()
+                  if d["scope_unreadable"] and not d["done"] and not d["scope_open"] and d["lane"] != "control"]
+    board = render.board(views, world, open_orders, escalations, planned=actions, scope_todo=scope_todo)
     if hashes.get("board") != _hash(board) or args.dry_run:
         hashes["board"] = _hash(board)
         stamped = f"_Last change: {render.ist(now)} IST. Rewritten by the foreman; do not edit._\n\n" + board
         if not args.dry_run:
             (root / "BOARD.md").write_text(stamped)
         gh.write("PATCH", f"repos/{control}/issues/{issues['board']}", {"body": stamped})
+
+    board_json = scope.tasks_json(tasks, views, root)
+    json_path = root / "board" / "tasks.json"
+    if not args.dry_run and (not json_path.exists() or json_path.read_text() != board_json):
+        json_path.write_text(board_json)
 
     prompts = render.prompts(views, world, picks, templates)
     if hashes.get("prompts") != _hash(prompts) or args.dry_run:

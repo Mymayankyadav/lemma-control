@@ -1,0 +1,1799 @@
+{
+ "tasks": {
+  "A1": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "settings.gradle",
+    "docs/current/A1.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the import"
+   ],
+   "title": "Import `android/` with history"
+  },
+  "A10": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "intake/outbox/**",
+    "docs/current/A10.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Activity outbox"
+  },
+  "A11": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "app/lookup/**",
+    "docs/current/A11.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Lookup service"
+  },
+  "A12": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "mail/**",
+    "docs/current/A12.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "IMSc mail over IMAP (only if D7 says IMAP)"
+  },
+  "A13": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "health/**",
+    "docs/current/A13.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Health Connect aggregates"
+  },
+  "A14": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "usage/**",
+    "docs/current/A14.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Screen-time aggregates"
+  },
+  "A15": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "app/theme/**",
+    "res/font/**",
+    "docs/current/A15.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Native theme and fonts"
+  },
+  "A2": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "app/src/test/**",
+    ".github/workflows/ci.yml",
+    "docs/current/A2.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Shell invariant tests and CI"
+  },
+  "A3": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "artifacts.lock",
+    "docs/current/A3.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "buildSrc or gradle/artifacts.gradle.kts",
+    "bridge version check"
+   ],
+   "title": "`artifacts.lock` and bridge version"
+  },
+  "A4": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "intake/**",
+    "docs/current/A4.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the manifest entry"
+   ],
+   "title": "One notification listener"
+  },
+  "A5": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-android",
+   "scope": [
+    "gateway/keys/**",
+    "docs/current/A5.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Device keys 🔒"
+  },
+  "A6": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-android",
+   "scope": [
+    "gateway/**",
+    "docs/current/A6.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the messaging service"
+   ],
+   "title": "Gateway 🔒"
+  },
+  "A7": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "docs/current/A7.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the manifest"
+   ],
+   "title": "Browser activity and launcher icon"
+  },
+  "A8": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/session/**",
+    "docs/current/A8.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Watch and Drive host 🔒"
+  },
+  "A9": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-android",
+   "scope": [
+    "bridge/**",
+    "docs/current/A9.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Bridge methods for Life"
+  },
+  "B1": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "spikes/b1/**",
+    "docs/spikes/B1.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Spike: lookups with the screen off"
+  },
+  "B10": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/autofill/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Password filling"
+  },
+  "B11": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-browser",
+   "scope": [
+    "rules/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Rule engine 🔒"
+  },
+  "B12": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-browser",
+   "scope": [
+    "guard-extension/pagemap/**",
+    "agent/PageMapper.kt",
+    "sanitiser/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Page maps and redaction 🔒"
+  },
+  "B13": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-browser",
+   "scope": [
+    "guard-extension/guard/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "its Kotlin host"
+   ],
+   "title": "Network guard 🔒"
+  },
+  "B14": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Step runner, tabs and pause 🔒"
+  },
+  "B15": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-browser",
+   "scope": [
+    "approvals-ui/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Driving band, approval sheet, Your turn 🔒"
+  },
+  "B16": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/classify/**",
+    "testing/traps/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Classifier and the trap suite 🔒"
+  },
+  "B17": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "guard-extension/view/**",
+    "agent/watch/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Watch: view changes and saved filters"
+  },
+  "B18a": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/ask/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Ask bar and answer panel (without a chat)"
+  },
+  "B18b": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/ask/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Ask bar and answer panel (with an attached chat)"
+  },
+  "B19": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/collect/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Collector"
+  },
+  "B2": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "spikes/b2/**",
+    "gradle/verification-metadata.xml",
+    "docs/spikes/B2.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Spike: versions and size"
+  },
+  "B20": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "lookups/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Recipe runtime for lookups"
+  },
+  "B21": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "memory-signals/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Memories from browsing"
+  },
+  "B3": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "spikes/b3/**",
+    "docs/spikes/B3.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Spike: trusted input"
+  },
+  "B4": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "spikes/b4/**",
+    "docs/spikes/B4.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Spike: request guard"
+  },
+  "B5": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the repository skeleton"
+   ],
+   "title": "Repository bootstrap"
+  },
+  "B6": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-core/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Runtime and profiles"
+  },
+  "B7": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Shell: toolbar, tabs, pop-ups"
+  },
+  "B8": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/history/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "History and bookmarks"
+  },
+  "B9": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/features/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Downloads, prompts and media"
+  },
+  "BUG1747": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1747"
+  },
+  "BUG1749": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1749"
+  },
+  "BUG1752": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1752"
+  },
+  "BUG1760": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1760"
+  },
+  "BUG1761": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1761"
+  },
+  "BUG1770": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1770"
+  },
+  "BUG1788": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1788"
+  },
+  "BUG1791": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1791"
+  },
+  "BUG1792": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1792"
+  },
+  "BUG1793": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1793"
+  },
+  "BUG1798": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1798"
+  },
+  "BUG1799": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1799"
+  },
+  "BUG1802": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1802"
+  },
+  "BUG1804": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1804"
+  },
+  "BUG1812": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1812"
+  },
+  "BUG1813": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1813"
+  },
+  "BUG1816": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the PR already touches plus what the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Preserve notes after uncertain card creation (bug #1816)"
+  },
+  "BUG1820": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1820"
+  },
+  "BUG1821": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1821"
+  },
+  "BUG1822": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1822"
+  },
+  "BUG1823": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1823"
+  },
+  "BUG1878": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1878"
+  },
+  "BUG1915": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1915"
+  },
+  "N239": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the PR already touches plus what the fix needs",
+    "outside protected paths"
+   ],
+   "title": "N239 critical data and privacy repairs"
+  },
+  "OS-L1": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "contracts/**",
+    "src/contracts/**",
+    "tests/unit/contracts/**",
+    "docs/current/OS-L1.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "a `contracts:gen` script in package.json"
+   ],
+   "title": "Contracts folder and generator"
+  },
+  "OS-L10": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "src/features/life/**",
+    "src/data/life/**",
+    "src/flags.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L10.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Life hub behind `life`"
+  },
+  "OS-L11": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L11.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "migration",
+    "Today feature files"
+   ],
+   "title": "Today's Life card and `home_summary.life` (L6)"
+  },
+  "OS-L12": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "supabase/functions/life-sync/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L12.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "integrations settings UI"
+   ],
+   "title": "`life-sync`: Gmail index, YouTube, arXiv, GitHub"
+  },
+  "OS-L13": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "src/flags.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L13.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "shell navigation files"
+   ],
+   "title": "Navigation Option A and B behind `osNav`"
+  },
+  "OS-L14": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "src/features/security/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L14.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Security centre and What it saw"
+  },
+  "OS-L15": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma",
+   "scope": [
+    "src/features/oauth-consent/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L15.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "configuration notes in docs/operations"
+   ],
+   "title": "OAuth consent page and Supabase's OAuth server 🔒"
+  },
+  "OS-L16": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma",
+   "scope": [
+    "tests/mcp/life/**",
+    "docs/current/OS-L16.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "supabase/functions/mcp/life-profile.ts and helpers",
+    "docs/guide connector setup"
+   ],
+   "title": "Life MCP profile: read tools, propose, access 🔒"
+  },
+  "OS-L17": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/OS-L17.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "migrations",
+    "registry",
+    "supabase/tests/life_02_devices.sql and life_08_browser.sql"
+   ],
+   "title": "Migrations L2 and L8: devices, site rules, browser sessions 🔒"
+  },
+  "OS-L18": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma",
+   "scope": [
+    "supabase/functions/mcp/browser-*.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L18.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the push function's message kinds"
+   ],
+   "title": "`browser_read`, `browser_act` and Drive requests 🔒"
+  },
+  "OS-L19": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma",
+   "scope": [
+    "src/features/security/rules/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L19.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Site rules editor 🔒"
+  },
+  "OS-L2": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    ".github/workflows/publish-artifacts.yml",
+    "scripts/release/pack-artifacts.mjs",
+    "docs/current/OS-L2.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Publish the web bundle, contracts and tokens as release assets (Owner `rules:` PR)"
+  },
+  "OS-L20": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "src/features/life/web/**",
+    "src/features/life/memory/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L20.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "migration",
+    "the MCP search filter"
+   ],
+   "title": "Migration L9, collections and memory categories"
+  },
+  "OS-L21": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "supabase/functions/mcp/lookup.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L21.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "`lookup` and lookup windows"
+  },
+  "OS-L22": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "supabase/functions/life-sync/mcp-proxy/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L22.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Swiggy and Zomato read-only proxy (only if O4 says yes)"
+  },
+  "OS-L23": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "supabase/functions/embed/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L23.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "migration",
+    "the search query"
+   ],
+   "title": "Embeddings and blended memory search (L7)"
+  },
+  "OS-L24": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "src/features/life/brief/**",
+    "src/flags.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L24.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Morning brief and weekly review"
+  },
+  "OS-L25": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/OS-L25.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the scope workflow or its configuration"
+   ],
+   "title": "Freeze new features under `android/` (Owner `rules:` PR)"
+  },
+  "OS-L26": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/OS-L26.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the paths above"
+   ],
+   "title": "Delete `android/` after cutover (Owner `rules:` PR)"
+  },
+  "OS-L2w": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "publish-artifacts workflow for OS-L2 (protected path)"
+  },
+  "OS-L3": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "scripts/tokens/kotlin.mjs",
+    "src/ui/v7/design-tokens.json",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L3.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Kotlin tokens and trust aliases"
+  },
+  "OS-L4": {
+   "dependencies": [],
+   "done": true,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "src/platform/**",
+    "docs/current/OS-L4.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "call sites that import the bridge directly"
+   ],
+   "title": "PlatformPort in front of the native bridge"
+  },
+  "OS-L5": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    ".github/workflows/android.yml",
+    "tests/unit/ci/no-signing-secrets.test.ts",
+    "docs/current/OS-L5.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "README install section"
+   ],
+   "title": "Remove APK signing from public CI (Owner `rules:` PR)"
+  },
+  "OS-L6": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "repo": "lemma",
+   "scope": [
+    "supabase/migrations/*_life_01_access.sql",
+    "supabase/tests/life_01_access.sql",
+    "docs/current/OS-L6.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the registry JSON"
+   ],
+   "title": "Migration L1: life access tables 🔒"
+  },
+  "OS-L7": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "supabase/tests/life_03_data.sql",
+    "docs/current/OS-L7.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "migration",
+    "registry"
+   ],
+   "title": "Migration L3: life data tables"
+  },
+  "OS-L8": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "supabase/tests/life_04_memory_inbox.sql",
+    "docs/current/OS-L8.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "migration",
+    "registry",
+    "Inbox adapter types"
+   ],
+   "title": "Migration L4: memories, life proposals, Inbox superset"
+  },
+  "OS-L9": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "repo": "lemma",
+   "scope": [
+    "supabase/functions/capture/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L9.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "migration",
+    "the Settings section",
+    "docs/guide shortcut page"
+   ],
+   "title": "Migration L5 and the capture endpoint"
+  },
+  "P1": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    "AGENTS.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "repository settings",
+    "CODEOWNERS"
+   ],
+   "title": "Repository bootstrap"
+  },
+  "P2": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    ".github/workflows/release.yml",
+    "release/assemble.sh"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Private release with the same key"
+  },
+  "P3": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    ".github/workflows/backup.yml",
+    "ops/restore.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Weekly encrypted backup"
+  },
+  "P4": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    ".github/workflows/canary.yml"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Nightly canary"
+  },
+  "P5": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    "personal/**"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Personal module: rules and configuration"
+  },
+  "P6": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    ".github/workflows/release.yml",
+    "release/assemble.sh"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Cutover to `lemma-android`"
+  },
+  "P7": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    "release/sign-local.sh"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the release workflow's signing step"
+   ],
+   "title": "Local signing (only if D10 says PC)"
+  },
+  "P8": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    "personal/recipes/**",
+    "personal/fixtures/**"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Lookup recipes"
+  },
+  "P9": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "repo": "lemma-private",
+   "scope": [
+    "ops/**"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Runbooks"
+  }
+ },
+ "version": 1
+}
