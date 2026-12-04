@@ -33,6 +33,7 @@
    "title": "Activity outbox"
   },
   "A11": {
+   "bundle": "AF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -182,6 +183,7 @@
    "title": "Device keys 🔒"
   },
   "A6": {
+   "bundle": "AF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -216,6 +218,7 @@
    "title": "Browser activity and launcher icon"
   },
   "A8": {
+   "bundle": "AF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -245,6 +248,32 @@
    "scope_unreadable": [],
    "title": "Bridge methods for Life"
   },
+  "AF1": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "A6",
+    "A8",
+    "A11"
+   ],
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "gateway/**",
+    "docs/current/A6.md",
+    "app/browser/session/**",
+    "docs/current/A8.md",
+    "app/lookup/**",
+    "docs/current/A11.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the messaging service"
+   ],
+   "title": "Gateway, Watch and Drive host, lookup service 🔒"
+  },
   "B1": {
    "dependencies": [],
    "done": false,
@@ -262,6 +291,7 @@
    "title": "Spike: lookups with the screen off"
   },
   "B10": {
+   "bundle": "BF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -315,6 +345,7 @@
    "title": "Rule engine 🔒"
   },
   "B12": {
+   "bundle": "BF2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -343,6 +374,7 @@
    "title": "Page maps and redaction 🔒"
   },
   "B13": {
+   "bundle": "BF3",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -371,6 +403,7 @@
    "title": "Network guard 🔒"
   },
   "B14": {
+   "bundle": "BF2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -397,6 +430,7 @@
    "title": "Step runner, tabs and pause 🔒"
   },
   "B15": {
+   "bundle": "BF2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -423,6 +457,7 @@
    "title": "Driving band, approval sheet, Your turn 🔒"
   },
   "B16": {
+   "bundle": "BF4",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -450,6 +485,7 @@
    "title": "Classifier and the trap suite 🔒"
   },
   "B17": {
+   "bundle": "BF4",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -477,6 +513,7 @@
    "title": "Watch: view changes and saved filters"
   },
   "B18a": {
+   "bundle": "BF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -529,6 +566,7 @@
    "title": "Ask bar and answer panel (with an attached chat)"
   },
   "B19": {
+   "bundle": "BF4",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -571,6 +609,7 @@
    "title": "Spike: versions and size"
   },
   "B20": {
+   "bundle": "BF3",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -597,6 +636,7 @@
    "title": "Recipe runtime for lookups"
   },
   "B21": {
+   "bundle": "BF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -730,6 +770,7 @@
    "title": "Shell: toolbar, tabs, pop-ups"
   },
   "B8": {
+   "bundle": "BF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -756,6 +797,7 @@
    "title": "History and bookmarks"
   },
   "B9": {
+   "bundle": "BF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -780,6 +822,159 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Downloads, prompts and media"
+  },
+  "BF1": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "members": [
+    "B8",
+    "B9",
+    "B10",
+    "B18a",
+    "B21"
+   ],
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/history/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/B8.md",
+    "browser-shell/features/**",
+    "docs/current/B9.md",
+    "browser-shell/autofill/**",
+    "docs/current/B10.md",
+    "browser-shell/ask/**",
+    "docs/current/B18a.md",
+    "memory-signals/**",
+    "docs/current/B21.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Browser shell: history, downloads, passwords, Ask bar, memories from browsing"
+  },
+  "BF2": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "B12",
+    "B14",
+    "B15"
+   ],
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "guard-extension/pagemap/**",
+    "agent/PageMapper.kt",
+    "sanitiser/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/B12.md",
+    "agent/**",
+    "docs/current/B14.md",
+    "approvals-ui/**",
+    "docs/current/B15.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Page maps, step runner and driving 🔒"
+  },
+  "BF3": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "B13",
+    "B20"
+   ],
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "guard-extension/guard/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/B13.md",
+    "lookups/**",
+    "docs/current/B20.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "its Kotlin host"
+   ],
+   "title": "Network guard and lookup recipes 🔒"
+  },
+  "BF4": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "B16",
+    "B17",
+    "B19"
+   ],
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/classify/**",
+    "testing/traps/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/B16.md",
+    "guard-extension/view/**",
+    "agent/watch/**",
+    "docs/current/B17.md",
+    "agent/collect/**",
+    "docs/current/B19.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Classifier and trap suite, Watch, Collector 🔒"
   },
   "BUG1747": {
    "dependencies": [],
@@ -1141,6 +1336,172 @@
    ],
    "title": "N239 critical data and privacy repairs"
   },
+  "OS-F1": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "OS-L7",
+    "OS-L8",
+    "OS-L17",
+    "OS-L9",
+    "OS-L20",
+    "OS-L23"
+   ],
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "supabase/migrations/**",
+    "docs/v6/capability-registry/**",
+    "supabase/tests/life_03_data.sql",
+    "docs/current/OS-L7.md",
+    "supabase/tests/life_04_memory_inbox.sql",
+    "docs/current/OS-L8.md",
+    "supabase/tests/life_02_devices.sql",
+    "supabase/tests/life_08_browser.sql",
+    "docs/current/OS-L17.md",
+    "supabase/functions/capture/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L9.md",
+    "src/features/life/web/**",
+    "src/features/life/memory/**",
+    "docs/current/OS-L20.md",
+    "supabase/functions/embed/**",
+    "docs/current/OS-L23.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "Inbox adapter types",
+    "the Settings section",
+    "docs/guide shortcut page",
+    "the MCP search filter",
+    "the search query"
+   ],
+   "title": "Life data layer: migrations L2 to L5, L8, L9, embeddings and capture 🔒"
+  },
+  "OS-F2": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "members": [
+    "OS-L10",
+    "OS-L11"
+   ],
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/life/**",
+    "src/data/life/**",
+    "src/flags.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L10.md",
+    "supabase/migrations/**",
+    "docs/current/OS-L11.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "Today feature files"
+   ],
+   "title": "Life hub and Today's Life card"
+  },
+  "OS-F3": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "OS-L16",
+    "OS-L14",
+    "OS-L19"
+   ],
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "tests/mcp/life/**",
+    "docs/current/OS-L16.md",
+    "src/features/security/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L14.md",
+    "src/features/security/rules/**",
+    "docs/current/OS-L19.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "supabase/functions/mcp/life-profile.ts and helpers",
+    "docs/guide connector setup"
+   ],
+   "title": "Life MCP profile, Security centre and site rules 🔒"
+  },
+  "OS-F4": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "OS-L18",
+    "OS-L21"
+   ],
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "supabase/functions/mcp/browser-*.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L18.md",
+    "supabase/functions/mcp/lookup.ts",
+    "docs/current/OS-L21.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [
+    "the push function's message kinds"
+   ],
+   "title": "Browser tools and lookup in MCP 🔒"
+  },
   "OS-L1": {
    "dependencies": [],
    "done": true,
@@ -1161,6 +1522,7 @@
    "title": "Contracts folder and generator"
   },
   "OS-L10": {
+   "bundle": "OS-F2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1190,6 +1552,7 @@
    "title": "Life hub behind `life`"
   },
   "OS-L11": {
+   "bundle": "OS-F2",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1277,6 +1640,7 @@
    "title": "Navigation Option A and B behind `osNav`"
   },
   "OS-L14": {
+   "bundle": "OS-F3",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1333,6 +1697,7 @@
    "title": "OAuth consent page and Supabase's OAuth server 🔒"
   },
   "OS-L16": {
+   "bundle": "OS-F3",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1351,6 +1716,7 @@
    "title": "Life MCP profile: read tools, propose, access 🔒"
   },
   "OS-L17": {
+   "bundle": "OS-F1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1369,6 +1735,7 @@
    "title": "Migrations L2 and L8: devices, site rules, browser sessions 🔒"
   },
   "OS-L18": {
+   "bundle": "OS-F4",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1398,6 +1765,7 @@
    "title": "`browser_read`, `browser_act` and Drive requests 🔒"
   },
   "OS-L19": {
+   "bundle": "OS-F3",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1442,6 +1810,7 @@
    "title": "Publish the web bundle, contracts and tokens as release assets (Owner `rules:` PR)"
   },
   "OS-L20": {
+   "bundle": "OS-F1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1473,6 +1842,7 @@
    "title": "Migration L9, collections and memory categories"
   },
   "OS-L21": {
+   "bundle": "OS-F4",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1527,6 +1897,7 @@
    "title": "Swiggy and Zomato read-only proxy (only if O4 says yes)"
   },
   "OS-L23": {
+   "bundle": "OS-F1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1710,6 +2081,7 @@
    "title": "Migration L1: life access tables 🔒"
   },
   "OS-L7": {
+   "bundle": "OS-F1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1727,6 +2099,7 @@
    "title": "Migration L3: life data tables"
   },
   "OS-L8": {
+   "bundle": "OS-F1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1746,6 +2119,7 @@
    "title": "Migration L4: memories, life proposals, Inbox superset"
   },
   "OS-L9": {
+   "bundle": "OS-F1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
