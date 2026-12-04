@@ -57,6 +57,7 @@ Each order is an issue in this repo with labels `order` + one of `order-builder`
 
 Rules:
 - Never two open orders for the same task and role. Reviews are filed before builders when caps are tight.
+- Open-PR limits (`max_open_prs`, e.g. core's 20 from `scope` MAX-OPEN-PRS): a new builder order is filed only while the repo's open non-CI PRs plus its open builder orders stay `open_pr_headroom` below the limit, and the Prompts issue offers no ready task of a repo at its limit. A PR whose `scope` failed only on MAX-OPEN-PRS is waiting for room, not red: it gets no continuation order, and the board names it so Control re-runs `scope` once the repo has room.
 - Close an order issue when its purpose is met: builder/continue/debugger when the PR gets a new push or Ready; reviewer when a verdict for its order ID appears or the head moves.
 - Order with no `LAUNCHED`/`FAILED` comment after `launch_timeout_minutes`, or launched with no PR activity/verdict after `silent_minutes`: close it, file once more with the next `<n>`. A second miss: escalation to Control.
 - Only comments by `crew_login` count as `LAUNCHED`/`FAILED`.

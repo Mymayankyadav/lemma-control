@@ -13,6 +13,9 @@ caps:
   codex_reviewers: 3    # open reviewer orders at once
   codex_orders_per_day: 40
 
+max_open_prs:           # a product repo's own open-PR limit: no new builder order or chat prompt for it past this
+  lemma: 20             #   core scope MAX-OPEN-PRS (PRs whose line 1 is not Agent: ci)
+open_pr_headroom: 2     # Codex builders stop this many below the limit, so chats can still open PRs
 bug_share: 3            # one of every N builder slots goes to the bugs lane (0 = never)
 
 timing:

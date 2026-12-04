@@ -33,6 +33,12 @@ def first_line(text: str | None) -> str:
     return (text or "").strip().splitlines()[0].strip() if (text or "").strip() else ""
 
 
+def line1_agent(body: str | None) -> str | None:
+    """The `Agent:` name on line 1 of a PR body, as core's scope reads it (None when there is none)."""
+    m = _AGENT.search(first_line(body))
+    return m.group(1) if m else None
+
+
 def task_for_pr(title: str, body: str | None, repo: str, tasks: dict[str, dict],
                 pr_map: dict[tuple[str, int], str], number: int) -> str | None:
     """The task a PR belongs to, or None. `pr:` in tasks.yaml wins, then the title, then body line 1."""

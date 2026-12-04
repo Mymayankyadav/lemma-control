@@ -177,6 +177,16 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     build_tasks = {o.task for o in alive if o.kind in BUILD_KINDS}
     review_heads = Counter((o.task, meta_all.get(o.order_id, {}).get("head")) for o in alive if o.kind == "reviewer")
 
+    limits = s.get("max_open_prs") or {}
+    headroom = int(s.get("open_pr_headroom") or 0)
+    repo_of = lambda tid: world.tasks.get(tid, {}).get("repo")
+    pending = Counter(repo_of(o.task) for o in alive if o.kind == "builder")  # PRs about to open
+
+    def has_room(v: TaskView) -> bool:
+        """A new builder opens a PR: only while the repo stays `open_pr_headroom` below its limit."""
+        limit = limits.get(v.repo)
+        return limit is None or world.open_counts.get(v.repo, 0) + pending[v.repo] < int(limit) - headroom
+
     def can_file() -> bool:
         return daily["count"] < caps["codex_orders_per_day"]
 
@@ -194,10 +204,14 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         v = views[o.task]
         if not can_file():
             break
+        if o.kind == "builder" and not has_room(v):
+            continue  # the task waits as ready; a new builder is filed once the repo has room
         file(o.kind, v, reason=f"Re-filed: {o.order_id} {miss}", refile_of=o.order_id)
         if o.kind in BUILD_KINDS:
             build_open += 1
             build_tasks.add(v.id)
+            if o.kind == "builder":
+                pending[v.repo] += 1
         else:
             review_open += 1
             review_heads[(v.id, v.head)] += 1
@@ -249,10 +263,13 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
             v = roadmap.pop(0)
         else:
             break
+        if not has_room(v):
+            continue  # its repo is at the open-PR limit: the slot goes to the next task
         file("builder", v)
         state["builder_slots"] = slot + 1
         build_open += 1
         build_tasks.add(v.id)
+        pending[v.repo] += 1
     return actions, escalations
 
 
@@ -260,7 +277,11 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
     """Ready tasks and stalled PRs no open order covers, roadmap and bugs interleaved by bug_share."""
     covered = {o.task for o in open_orders if o.kind in BUILD_KINDS}
     order = sorted(views, key=priority_key(world.tasks, dependents(world.tasks)))
-    picks = [views[t] for t in order if views[t].state in ("ready", "stalled") and t not in covered]
+    limits = world.settings.get("max_open_prs") or {}
+    full = {r for r, lim in limits.items() if world.open_counts.get(r, 0) >= int(lim)}
+    # a ready task opens a new PR, so none is offered for a full repo; a stalled one continues its PR
+    picks = [views[t] for t in order if t not in covered and
+             (views[t].state == "stalled" or (views[t].state == "ready" and views[t].repo not in full))]
     roadmap = [v for v in picks if v.lane != "bugs"]
     bugs = [v for v in picks if v.lane == "bugs"]
     share = int(world.settings.get("bug_share") or 0)

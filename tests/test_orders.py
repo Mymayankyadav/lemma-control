@@ -237,3 +237,55 @@ class Refiling(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OpenPrLimits(unittest.TestCase):
+    """max_open_prs / open_pr_headroom: back-pressure from a repo's own open-PR limit (core scope MAX-OPEN-PRS)."""
+
+    def lim_world(self, ts, open_count, orders=None, **kw):
+        w = world(ts, orders=orders, max_open_prs={"lemma": 20}, open_pr_headroom=2, **kw)
+        w.open_counts = {"lemma": open_count, "lemma-browser": 9}
+        return w
+
+    def test_no_builder_for_a_full_repo_but_other_repos_still_get_one(self):
+        ts = tasks(task("BUG1", repo="lemma"), task("B4"))
+        acts = run_plan(self.lim_world(ts, 18), aged_ready("BUG1", "B4"))[0]
+        self.assertEqual(filed(acts), [("builder", "B4")])
+
+    def test_room_counts_open_builder_orders_as_prs_about_to_open(self):
+        ts = tasks(*[task(f"BUG{i}", repo="lemma") for i in range(1, 6)])
+        open_ = [order("B-BUG1-1", "builder", "BUG1")]
+        acts = run_plan(self.lim_world(ts, 15, orders=open_), aged_ready(*ts))[0]
+        # 15 open + 1 order about to open a PR + 2 new = 18 = 20 - headroom
+        self.assertEqual(filed(acts), [("builder", "BUG2"), ("builder", "BUG3")])
+
+    def test_repos_without_a_limit_are_not_limited(self):
+        ts = tasks(task("B4"), task("B5"))
+        w = world(ts)
+        w.open_counts = {"lemma-browser": 500}
+        self.assertEqual(len(filed(run_plan(w, aged_ready("B4", "B5"))[0])), 2)
+
+    def test_reviews_and_continuations_ignore_the_limit(self):
+        h = sha(1)
+        ts = tasks(task("BUG1", repo="lemma"), task("BUG2", repo="lemma"))
+        prs_ = {"BUG1": [pr(1, repo="lemma", head=h, readies=[ready(h)])],
+                "BUG2": [pr(2, repo="lemma", pushed=200)]}
+        acts = run_plan(self.lim_world(ts, 25, prs=prs_), {})[0]
+        self.assertEqual(sorted(filed(acts)), [("continue", "BUG2"), ("reviewer", "BUG1")])
+
+    def test_prompts_offer_no_new_task_of_a_full_repo_but_keep_stalled_prs(self):
+        ts = tasks(task("BUG1", repo="lemma"), task("BUG2", repo="lemma"), task("B4"))
+        w = self.lim_world(ts, 20, prs={"BUG2": [pr(2, repo="lemma", pushed=200)]})
+        views = compute(w, {})[0]
+        self.assertEqual(sorted(v.id for v in chat_prompt_list(views, w, [])), ["B4", "BUG2"])
+        w.open_counts["lemma"] = 19
+        self.assertEqual(sorted(v.id for v in chat_prompt_list(views, w, [])), ["B4", "BUG1", "BUG2"])
+
+    def test_scope_failing_only_on_the_limit_is_not_red(self):
+        h = sha(1)
+        ts = tasks(task("BUG1", repo="lemma"))
+        prs_ = {"BUG1": [pr(1, repo="lemma", head=h, readies=[ready(h)],
+                            checks={"scope": "full", "fast-gate": "success"})]}
+        acts, _, _, views = run_plan(self.lim_world(ts, 22, prs=prs_), {})
+        self.assertEqual(views["BUG1"].state, "review")
+        self.assertEqual(filed(acts), [("reviewer", "BUG1")])

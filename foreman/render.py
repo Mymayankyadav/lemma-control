@@ -169,9 +169,13 @@ def prompts(views: dict[str, TaskView], world: World, picks: list[TaskView], tem
     now_n = min(len(picks), int(world.settings.get("chats_at_once", 6)))
     more = (f" Blocks {now_n + 1}–{len(picks)} are next: open one when a chat finishes; Codex takes what waits past "
             f"the chat window.") if len(picks) > now_n else ""
-    lines = ["# Prompts", "",
-             f"**Open {now_n} chat{'s' if now_n != 1 else ''} now** (blocks 1–{now_n}).{more} "
-             f"{ready} ready task(s) and {stalled} stalled PR(s) have no builder.",
+    head = (f"**Open {now_n} chat{'s' if now_n != 1 else ''} now** (blocks 1–{now_n}).{more} "
+            f"{ready} ready task(s) and {stalled} stalled PR(s) have no builder.") if picks else "**No chats needed now.**"
+    full = [f"{r} has {world.open_counts.get(r, 0)} open PRs (limit {lim})"
+            for r, lim in (world.settings.get("max_open_prs") or {}).items() if world.open_counts.get(r, 0) >= int(lim)]
+    if full:
+        head += " " + "; ".join(full) + ": its new tasks wait here until PRs merge."
+    lines = ["# Prompts", "", head,
              "", "One block per chat. Paste it whole; the chat claims the task by opening or continuing its PR. "
              "A task leaves this list as soon as its PR moves or a Codex order covers it.", ""]
     for i, v in enumerate(picks, 1):
@@ -238,5 +242,7 @@ def status(views: dict[str, TaskView], world: World, state: dict, escalations: l
         + ("; main red: " + ", ".join(x for x, red in world.main_red.items() if red)
            if any(world.main_red.values()) else ""),
         f"6. Codex orders today {state.get('daily', {}).get('count', 0)}/{caps['codex_orders_per_day']} · open "
-        f"builders {b}/{caps['codex_builders']} · reviewers {r}/{caps['codex_reviewers']} · mode {world.settings['mode']}",
+        f"builders {b}/{caps['codex_builders']} · reviewers {r}/{caps['codex_reviewers']} · mode {world.settings['mode']}"
+        + "".join(f" · open PRs {repo} {world.open_counts.get(repo, 0)}/{lim}"
+                  for repo, lim in (world.settings.get("max_open_prs") or {}).items()),
     ]) + "\n"

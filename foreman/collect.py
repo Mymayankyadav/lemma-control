@@ -12,6 +12,9 @@ from .model import PR, Order, Ready, Verdict, World
 RECENT_DAYS = 7
 FAILED = {"failure", "timed_out", "startup_failure", "action_required", "error"}
 PASSED = {"success", "neutral", "skipped"}
+# core scope titles its check `scope failed: <rule>, <rule>`. Failing only the open-PR limit is no fault of the PR:
+# it reads as "full" (waiting for room), never as red, so it gets no continuation order.
+ROOM_ONLY_TITLE = "scope failed: MAX-OPEN-PRS"
 REVERT = re.compile(r"^revert #(\d+)\b", re.IGNORECASE)
 # Commits CI pushes onto a builder's PR (e.g. "ci: merge main (bookkeeping only: NEXT.md)") are not builder work:
 # they must not reset the stall clock.
@@ -105,7 +108,7 @@ def fetch_checks(gh: GitHub, full: str, sha: str) -> dict[str, str]:
         elif run.get("conclusion") in PASSED:
             result = "success"
         elif run.get("conclusion") in FAILED:
-            result = "failure"
+            result = "full" if ((run.get("output") or {}).get("title") or "").strip() == ROOM_ONLY_TITLE else "failure"
         else:  # cancelled (superseded) and anything unknown count as not finished
             result = "pending"
         prev = out.get(run["name"])
@@ -164,6 +167,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
     main_red: dict[str, bool] = {}
     notes: list[str] = []
     reverted: set[tuple[str, int]] = set()
+    open_counts: dict[str, int] = {}
     if settings.get("crew_login", "CHANGE-ME") == "CHANGE-ME":
         notes.append("crew_login is not set in board/settings.yaml: only the Owner's Ready and verdict "
                      "comments count, and Dot's LAUNCHED comments cannot be read.")
@@ -179,6 +183,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
         except GitHubError as e:
             notes.append(f"{short}: could not list PRs ({e})")
             continue
+        open_counts[short] = sum(1 for p in open_prs if (parse.line1_agent(p["body"]) or "").lower() != "ci")
         merged = [p for p in closed if p.get("merged_at") and parse.ts(p["merged_at"]) >= cutoff]
         for p in merged:
             m = REVERT.match(p["title"])
@@ -200,6 +205,9 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
                     cache[key] = _details_to_cache(pr)
                 if any(r.head == pr.head for r in pr.readies):
                     pr.checks = fetch_checks(gh, full, pr.head)
+                    if "full" in pr.checks.values():
+                        notes.append(f"{short} #{pr.number}: `scope` failed only on the open-PR limit; it passes after a "
+                                     f"push, an edit or a `scope` re-run once {short} has room.")
             prs[tid].append(pr)
         try:
             main_red[short] = main_is_red(gh, full, settings.get("main_workflows", {}).get(short))
@@ -221,4 +229,5 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
     for lst in prs.values():
         lst.sort(key=lambda p: (p.state != "open", p.created_at))
     return World(now=now, tasks=tasks, settings=settings, prs=dict(prs), main_red=main_red,
-                 orders=orders, spec_changed=spec_changed, notes=notes, reverted=reverted)
+                 orders=orders, spec_changed=spec_changed, notes=notes, reverted=reverted,
+                 open_counts=open_counts)

@@ -96,6 +96,28 @@ class Collection(unittest.TestCase):
         self.assertEqual(p.checks, {"scope": "success", "fast-gate": "success"})  # newest run per name wins
         self.assertEqual(p.last_push, ago(20).replace(microsecond=0))
 
+    def test_scope_failing_only_on_the_open_pr_limit_reads_as_full(self):
+        h = sha(1)
+        comments = [api_comment(f"Ready · Head: {h}\nAgent: chat-9#zz11", 15)]
+        routes = self.routes(comments)
+        routes["repos/Mymayankyadav/lemma/commits/" + h + "/check-runs"] = {"check_runs": [
+            {"id": 1, "name": "scope", "status": "completed", "conclusion": "failure",
+             "output": {"title": "scope failed: MAX-OPEN-PRS"}},
+            {"id": 2, "name": "fast-gate", "status": "completed", "conclusion": "failure",
+             "output": {"title": "scope failed: MAX-OPEN-PRS, SCOPE"}}]}
+        w = collect(FakeGitHub(routes), settings(), self.board_tasks(), {}, NOW)
+        self.assertEqual(w.prs["OS-L6"][0].checks, {"scope": "full", "fast-gate": "failure"})
+        self.assertTrue(any("lemma #1943" in n and "open-PR limit" in n for n in w.notes))
+        self.assertEqual(w.open_counts["lemma"], 1)
+
+    def test_open_counts_leave_out_ci_prs(self):
+        routes = self.routes()
+        ci = api_pr(1990, "revert #1985", sha(9))
+        ci["body"] = "Task: revert #1985 · Agent: ci"
+        routes["repos/Mymayankyadav/lemma/pulls?state=open"] = routes["repos/Mymayankyadav/lemma/pulls?state=open"] + [ci]
+        w = collect(FakeGitHub(routes), settings(), self.board_tasks(), {}, NOW)
+        self.assertEqual(w.open_counts["lemma"], 1)
+
     def test_pr_details_are_cached_by_updated_at_and_head(self):
         cache = {}
         gh = FakeGitHub(self.routes())

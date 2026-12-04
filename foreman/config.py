@@ -20,6 +20,8 @@ DEFAULTS = {
     "chats_at_once": 6,
     "caps": {"codex_builders": 4, "codex_reviewers": 3, "codex_orders_per_day": 40},
     "bug_share": 3,
+    "max_open_prs": {},
+    "open_pr_headroom": 2,
     "timing": {
         "stall_minutes": 90,
         "launch_timeout_minutes": 30,

@@ -75,6 +75,7 @@ class World:
     spec_changed: dict[str, datetime] = field(default_factory=dict)  # task -> last commit to specs/<id>.md
     notes: list[str] = field(default_factory=list)  # collection warnings, shown on the board
     reverted: set[tuple[str, int]] = field(default_factory=set)  # (repo, pr) undone by a merged `revert #<pr>`
+    open_counts: dict[str, int] = field(default_factory=dict)  # repo short name -> open PRs that are not CI's own
 
 
 @dataclass
