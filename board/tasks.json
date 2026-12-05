@@ -574,6 +574,7 @@
    "title": "Ask bar and answer panel (without a chat)"
   },
   "B18b": {
+   "bundle": "BF1",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -867,7 +868,8 @@
     "B9",
     "B10",
     "B18a",
-    "B21"
+    "B21",
+    "B18b"
    ],
    "pr": null,
    "repo": "lemma-browser",
@@ -893,7 +895,8 @@
     "browser-shell/ask/**",
     "docs/current/B18a.md",
     "memory-signals/**",
-    "docs/current/B21.md"
+    "docs/current/B21.md",
+    "docs/current/B18b.md"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -1480,7 +1483,9 @@
    "members": [
     "OS-L16",
     "OS-L14",
-    "OS-L19"
+    "OS-L19",
+    "OS-L18",
+    "OS-L21"
    ],
    "pr": null,
    "repo": "lemma",
@@ -1502,48 +1507,30 @@
     "**/*.spec.*",
     "docs/current/OS-L14.md",
     "src/features/security/rules/**",
-    "docs/current/OS-L19.md"
-   ],
-   "scope_open": false,
-   "scope_unreadable": [
-    "supabase/functions/mcp/life-profile.ts and helpers",
-    "docs/guide connector setup"
-   ],
-   "title": "Life MCP profile, Security centre and site rules 🔒"
-  },
-  "OS-F4": {
-   "dependencies": [],
-   "done": false,
-   "lane": "roadmap",
-   "lock": true,
-   "members": [
-    "OS-L18",
-    "OS-L21"
-   ],
-   "pr": null,
-   "repo": "lemma",
-   "scope": [
+    "docs/current/OS-L19.md",
     "supabase/functions/mcp/browser-*.ts",
-    "tests/**",
-    "test/**",
-    "testing/**",
-    "**/tests/**",
-    "**/test/**",
-    "**/src/test/**",
-    "**/src/androidTest/**",
-    "**/src/fixtureTest/**",
-    "**/androidTest/**",
-    "**/fixtures/**",
-    "**/*.test.*",
-    "**/*.spec.*",
     "docs/current/OS-L18.md",
     "supabase/functions/mcp/lookup.ts",
     "docs/current/OS-L21.md"
    ],
    "scope_open": false,
    "scope_unreadable": [
+    "supabase/functions/mcp/life-profile.ts and helpers",
+    "docs/guide connector setup",
     "the push function's message kinds"
    ],
+   "title": "Life MCP profile, Security centre, site rules, browser tools and lookup 🔒"
+  },
+  "OS-F4": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": false,
+   "scope_unreadable": [],
    "title": "Browser tools and lookup in MCP 🔒"
   },
   "OS-L1": {
@@ -1781,7 +1768,7 @@
    "title": "Migrations L2 and L8: devices, site rules, browser sessions 🔒"
   },
   "OS-L18": {
-   "bundle": "OS-F4",
+   "bundle": "OS-F3",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1888,7 +1875,7 @@
    "title": "Migration L9, collections and memory categories"
   },
   "OS-L21": {
-   "bundle": "OS-F4",
+   "bundle": "OS-F3",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
