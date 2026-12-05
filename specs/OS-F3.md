@@ -93,3 +93,4 @@ Not: Recipes (`lemma-private`).
 
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Dependencies: only those named in a member spec or approved in `DECISIONS.md` (D5).
+- Control, 5 Dec 2026 (OS-L19): a loosening change made on the phone arrives from `rulesSet` with a `org.lemma.browser.rules/policy-edit/v1` statement and signature (specs/A9.md). Store both with the change; a loosening without a statement that verifies against the device's registered rules key is flagged unsigned, like a web-made row. Tightening needs neither.

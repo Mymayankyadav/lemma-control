@@ -71,3 +71,4 @@ Not: Recipes.
 
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Dependencies: only those named in a member spec or approved in `DECISIONS.md` (D5).
+- Control, 5 Dec 2026: when the gateway loads permanent or group rules into the phone's rule engine, it applies a loosened rule only if it carries a valid `org.lemma.browser.rules/policy-edit/v1` statement signed by this phone's rules key (specs/A9.md, A9's verifier); otherwise it keeps the prior decision and records why. Tightened rules apply as they are.
