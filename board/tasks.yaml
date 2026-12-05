@@ -779,6 +779,7 @@ tasks:
     wave: 2
     members: [B12, B14, B15]
     lane: "roadmap"
+    review_rounds_cap: 5   # Control triage 5 Dec 2026: round 3 findings are real and precise (screenshot coverage, stale tap target, request preview, redirect); see specs/BF2.md
   - id: BF3
     repo: "lemma-browser"
     title: "Network guard and lookup recipes 🔒"
