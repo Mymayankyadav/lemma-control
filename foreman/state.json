@@ -196,12 +196,13 @@
   "R-OS-L15c-ee3338d": 2,
   "R-OS-L2-9354abb": 1,
   "R-OS-L27-f407a72": 1,
+  "R-OS-L30-ac835f4": 1,
   "R-OS-L31-978c572": 1,
   "R-OS-L6-4b8250a": 2,
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 33,
+  "count": 34,
   "date": "2026-12-06"
  },
  "digest": {
@@ -224,7 +225,7 @@
   }
  },
  "hashes": {
-  "board": "91a0c2c43e32de2a",
+  "board": "da3e9d6a744c4f3b",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -2210,6 +2211,7 @@
    "task": "B11"
   },
   "R-B22-205803c-1": {
+   "closed": "2026-12-05T21:04:04.357458+00:00",
    "filed": "2026-12-05T20:42:45.073074+00:00",
    "head": "205803c566e5fc793444f0014361e4c823fd39e7",
    "issue": 284,
@@ -2219,6 +2221,7 @@
    "task": "B22"
   },
   "R-B22-205803c-2": {
+   "closed": "2026-12-05T21:04:04.357458+00:00",
    "filed": "2026-12-05T20:42:45.073074+00:00",
    "head": "205803c566e5fc793444f0014361e4c823fd39e7",
    "issue": 285,
@@ -2392,6 +2395,7 @@
    "head": "df4493d97d27ad7a2fc3814c5da1a486b2d9dd5d",
    "issue": 286,
    "kind": "reviewer",
+   "launched": "2026-12-05T21:00:50+00:00",
    "refile_of": null,
    "task": "B7"
   },
@@ -2530,6 +2534,7 @@
    "head": "54466611eac3ae5b24d2d5f55d44491f32cacac8",
    "issue": 287,
    "kind": "reviewer",
+   "launched": "2026-12-05T21:01:02+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -2538,6 +2543,7 @@
    "head": "54466611eac3ae5b24d2d5f55d44491f32cacac8",
    "issue": 288,
    "kind": "reviewer",
+   "launched": "2026-12-05T21:01:14+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -3147,11 +3153,20 @@
    "refile_of": null,
    "task": "OS-L27"
   },
+  "R-OS-L30-ac835f4-1": {
+   "filed": "2026-12-05T21:04:04.357458+00:00",
+   "head": "ac835f4d79e2269f2bf1db2f6d0822c4ffefe595",
+   "issue": 290,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "OS-L30"
+  },
   "R-OS-L31-978c572-1": {
    "filed": "2026-12-05T20:52:38.002605+00:00",
    "head": "978c5726b19a553597a26482f2a849202b30bdc2",
    "issue": 289,
    "kind": "reviewer",
+   "launched": "2026-12-05T21:01:27+00:00",
    "refile_of": null,
    "task": "OS-L31"
   },
@@ -3395,8 +3410,8 @@
    "state": "bundled"
   },
   "B22": {
-   "since": "2026-12-05T20:42:45.073074+00:00",
-   "state": "review"
+   "since": "2026-12-05T21:04:04.357458+00:00",
+   "state": "merging"
   },
   "B23": {
    "since": "2026-12-05T19:47:23.105246+00:00",
@@ -3675,8 +3690,8 @@
    "state": "done"
   },
   "OS-L30": {
-   "since": "2026-12-05T20:22:24.467963+00:00",
-   "state": "building"
+   "since": "2026-12-05T21:04:04.357458+00:00",
+   "state": "review"
   },
   "OS-L31": {
    "since": "2026-12-05T20:52:38.002605+00:00",
