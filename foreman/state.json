@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 30,
+ "builder_slots": 36,
  "ci_failures": {
   "B7": {
    "full-e2e": [
@@ -37,8 +37,11 @@
  },
  "counters": {
   "B-A16": 1,
+  "B-A18": 1,
   "B-A3": 1,
   "B-AF2": 1,
+  "B-B22": 1,
+  "B-B26": 1,
   "B-BF1": 1,
   "B-BF2": 1,
   "B-BF3": 1,
@@ -66,6 +69,9 @@
   "B-OS-L15": 1,
   "B-OS-L15b": 1,
   "B-OS-L15c": 1,
+  "B-OS-L29": 1,
+  "B-OS-L30": 1,
+  "B-OS-L31": 1,
   "C-A15": 2,
   "C-A17": 1,
   "C-A3": 6,
@@ -185,7 +191,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 15,
+  "count": 21,
   "date": "2026-12-06"
  },
  "digest": {
@@ -206,8 +212,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "99ebcb9d9e99dc95",
-  "prompts": "abe21166e71d43b8"
+  "board": "ec3607ee98b6af2a",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
   "lemma": "2026-12-05T20:15:01.007447+00:00"
@@ -389,6 +395,14 @@
    "refile_of": null,
    "task": "A16"
   },
+  "B-A18-1": {
+   "filed": "2026-12-05T20:17:24.860859+00:00",
+   "head": null,
+   "issue": 276,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "A18"
+  },
   "B-A3-1": {
    "closed": "2026-12-04T20:32:45.500088+00:00",
    "filed": "2026-12-04T20:22:36.809613+00:00",
@@ -408,6 +422,22 @@
    "launched": "2026-12-04T21:51:02+00:00",
    "refile_of": null,
    "task": "AF2"
+  },
+  "B-B22-1": {
+   "filed": "2026-12-05T20:17:24.860859+00:00",
+   "head": null,
+   "issue": 275,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "B22"
+  },
+  "B-B26-1": {
+   "filed": "2026-12-05T20:17:24.860859+00:00",
+   "head": null,
+   "issue": 277,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "B26"
   },
   "B-BF1-1": {
    "closed": "2026-12-05T17:24:39.001548+00:00",
@@ -670,6 +700,30 @@
    "launched": "2026-12-05T15:13:29+00:00",
    "refile_of": null,
    "task": "OS-L15c"
+  },
+  "B-OS-L29-1": {
+   "filed": "2026-12-05T20:17:24.860859+00:00",
+   "head": null,
+   "issue": 272,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "OS-L29"
+  },
+  "B-OS-L30-1": {
+   "filed": "2026-12-05T20:17:24.860859+00:00",
+   "head": null,
+   "issue": 273,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "OS-L30"
+  },
+  "B-OS-L31-1": {
+   "filed": "2026-12-05T20:17:24.860859+00:00",
+   "head": null,
+   "issue": 274,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "OS-L31"
   },
   "C-A15-1": {
    "closed": "2026-12-04T16:06:05.452981+00:00",
