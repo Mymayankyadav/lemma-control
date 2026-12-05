@@ -190,7 +190,7 @@
   }
  },
  "hashes": {
-  "board": "cd023d7c6c1e95ba",
+  "board": "4883873c42a84598",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -1259,10 +1259,12 @@
    "task": "BF3"
   },
   "C-BF3-5": {
+   "closed": "2026-12-05T17:34:39.382128+00:00",
    "filed": "2026-12-05T17:29:38.534862+00:00",
    "head": "ea0450937bf485b2e2a6d22defb196d026bea667",
    "issue": 250,
    "kind": "continue",
+   "launched": "2026-12-05T17:31:42+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -1550,6 +1552,7 @@
    "task": "OS-L15"
   },
   "C-OS-L15-7": {
+   "closed": "2026-12-05T17:34:39.382128+00:00",
    "filed": "2026-12-05T17:19:35.301212+00:00",
    "head": "ab66f354c5f3ad589248e7d233856243feb44f15",
    "issue": 243,
@@ -2045,6 +2048,7 @@
    "head": "f80d4aeaf7d085ad861069d4808a402d192effe5",
    "issue": 244,
    "kind": "reviewer",
+   "launched": "2026-12-05T17:30:41+00:00",
    "refile_of": null,
    "task": "B7"
   },
@@ -2093,6 +2097,7 @@
    "head": "7e746d8bc576065af3fdfcce06c0e22921dba557",
    "issue": 248,
    "kind": "reviewer",
+   "launched": "2026-12-05T17:31:15+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -2101,6 +2106,7 @@
    "head": "7e746d8bc576065af3fdfcce06c0e22921dba557",
    "issue": 249,
    "kind": "reviewer",
+   "launched": "2026-12-05T17:31:28+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -2676,6 +2682,7 @@
    "head": "ee3338d1404a07ee5c7ec2aba7c9f654e3f3c808",
    "issue": 245,
    "kind": "reviewer",
+   "launched": "2026-12-05T17:30:54+00:00",
    "refile_of": null,
    "task": "OS-L15c"
   },
@@ -2684,6 +2691,7 @@
    "head": "ee3338d1404a07ee5c7ec2aba7c9f654e3f3c808",
    "issue": 246,
    "kind": "reviewer",
+   "launched": "2026-12-05T17:31:06+00:00",
    "refile_of": null,
    "task": "OS-L15c"
   },
@@ -2750,12 +2758,6 @@
    "bases": [
     "B7"
    ]
-  },
-  "BF3": {
-   "bases": [
-    "B6"
-   ],
-   "unstacked_at": "2026-12-05T17:14:33.634805+00:00"
   },
   "BF4": {
    "bases": [
@@ -3093,8 +3095,8 @@
    "state": "bundled"
   },
   "OS-L15": {
-   "since": "2026-12-05T17:19:35.301212+00:00",
-   "state": "red"
+   "since": "2026-12-05T17:34:39.382128+00:00",
+   "state": "building"
   },
   "OS-L15b": {
    "since": "2026-12-05T11:39:20.695991+00:00",
