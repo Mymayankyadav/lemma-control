@@ -32,7 +32,7 @@ This package turns your brief into a plan you can hand to agents. **Nothing in L
 | `14`–`17` | Roadmap, testing, costs and operations, decisions and risks |
 | `18` | Added 5 Dec 2026: browser use v2 (codes and passwords filled after your passkey, passkey approvals, payments in your UPI app) and the reader (books in Original, Explained and Crash layers, read along with Claude); mocks in `mockups/v8/` |
 | `diagrams/` | Architecture, trust zones, Drive sequence and states, lookups, notification intake, repositories, navigation, roadmap (SVG, with Mermaid sources) |
-| `mockups/` | 15 HTML screens and 30 PNG renders (day and night) |
+| `mockups/` | 15 HTML screens and 30 PNG renders (day and night); `v8/` holds the 11 mocks for plan 18 |
 | `work-items/` | 71 agent-sized items for the four repos, in your `NEXT.md` format |
 | `templates/` | AGENTS.md, CI workflows, Renovate, JSON Schemas with fixtures, `PlatformPort`, SQL skeletons with checks, default site rules, Kotlin tokens |
 | `SOURCES.md` | Where the external facts come from |
