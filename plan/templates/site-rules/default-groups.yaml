@@ -1,0 +1,103 @@
+# Proposed for lemma-private: personal/rules/default-groups.yaml (item P5)
+# Validated against contracts/schemas/site-rules.schema.json. Starting rules only: you edit them in
+# Settings › Connections and security › Site rules. Fixed classes (payment, credentials, external,
+# permissions, storage) are enforced by the rule engine whatever this file says.
+version: 1
+
+defaults:            # class defaults for every site (04-security-model.md §3)
+  read: allow
+  navigate: allow
+  navigate.outside: ask
+  tabs: allow
+  view: allow
+  ui: allow
+  type.search: allow
+  type.other: ask
+  submit: ask
+  cart: ask
+  post: ask
+  send: ask
+  account.create: ask
+  account.change: block
+  delete: ask
+  upload: block
+  download: ask
+  order: hand
+  payment: hand
+  credentials: hand
+  external: block
+  permissions: block
+  storage: block
+
+groups:
+  - id: blocked-for-ai
+    name: Blocked for AI
+    sites:
+      # banks and cards
+      - onlinesbi.sbi
+      - hdfcbank.com
+      - icicibank.com
+      - axisbank.com
+      - kotak.com
+      # UPI, wallets and payment gateways
+      - paytm.com
+      - phonepe.com
+      - pay.google.com
+      - razorpay.com
+      - payu.in
+      - cashfree.com
+      - juspay.in
+      - billdesk.com
+      - ccavenue.com
+      - stripe.com
+      - paypal.com
+      # investments
+      - zerodha.com
+      - groww.in
+      # government and identity
+      - incometax.gov.in
+      - uidai.gov.in
+      - digilocker.gov.in
+      - passportindia.gov.in
+      - epfindia.gov.in
+      # password managers
+      - passwords.google.com
+      - bitwarden.com
+    rules:
+      navigate: block     # Claude cannot even open these sites
+
+  - id: commerce
+    name: Commerce
+    sites: [amazon.in, flipkart.com, zepto.com, blinkit.com, swiggy.com, zomato.com]
+    rules:
+      cart: ask
+      order: hand
+      account.change: block
+
+  - id: mail
+    name: Mail
+    sites: [mail.google.com, outlook.live.com, outlook.office.com]   # add IMSc webmail after discovery (O1)
+    rules:
+      read: allow
+      send: ask
+      delete: block
+
+  - id: social-and-media
+    name: Social and media
+    sites: [youtube.com, instagram.com, x.com, reddit.com]
+    rules:
+      post: ask
+      view: allow
+
+# Requests to these hosts are blocked while the AI is in control, whatever any rule says (network guard).
+payment_gateways:
+  - razorpay.com
+  - payu.in
+  - cashfree.com
+  - juspay.in
+  - billdesk.com
+  - ccavenue.com
+  - paytm.in
+  - phonepe.com
+  - stripe.com
+  - paypal.com

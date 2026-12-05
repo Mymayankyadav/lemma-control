@@ -1,0 +1,48 @@
+# Proposed for lemma: .github/workflows/publish-artifacts.yml (Owner `rules:` PR, item OS-L2)
+# Publishes the Android web bundle, contracts and Kotlin tokens as immutable, attested release assets.
+# lemma-android pins them by version and SHA-256 in artifacts.lock. No secrets beyond GITHUB_TOKEN.
+name: Publish artifacts
+on:
+  schedule:
+    - cron: '17 20 * * *' # 01:47 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+concurrency:
+  group: publish-artifacts
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Web bundle for the Android app
+        run: npm run build:android
+      - name: Contracts and tokens
+        run: |
+          mkdir -p out
+          npm run contracts:gen
+          node scripts/tokens/kotlin.mjs src/ui/v7/design-tokens.json out/LemmaTokens.kt
+      - name: Pack
+        run: node scripts/release/pack-artifacts.mjs out # writes out/web-bundle.tar.gz and out/contracts.tar.gz
+      - name: Checksums
+        run: cd out && sha256sum web-bundle.tar.gz contracts.tar.gz LemmaTokens.kt > SHA256SUMS
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: 'out/web-bundle.tar.gz, out/contracts.tar.gz, out/LemmaTokens.kt'
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="web-$(date -u +%Y.%m.%d)"
+          if gh release view "$TAG" > /dev/null 2>&1; then TAG="$TAG.${{ github.run_number }}"; fi
+          gh release create "$TAG" out/web-bundle.tar.gz out/contracts.tar.gz out/LemmaTokens.kt out/SHA256SUMS \
+            --title "$TAG" --notes "Web bundle, contracts and tokens for lemma-android (commit ${{ github.sha }})." --latest=false

@@ -1,0 +1,32 @@
+flowchart LR
+  subgraph Z0["Zone 0 · untrusted content"]
+    W["Web pages"]
+    M["Mail bodies"]
+    X["External MCP results"]
+  end
+  subgraph Z1["Zone 1 · AI clients"]
+    A["ChatGPT · Claude"]
+  end
+  subgraph Z2["Zone 2 · Lemma cloud"]
+    G["MCP gateway<br/>identity · grants · audit"]
+    DB[("Owner data")]
+  end
+  subgraph Z3["Zone 3 · your phone"]
+    RE["Rule engine + network guard<br/>your rules · fixed limits"]
+    PB["Your browsing<br/>AI only in Watch or Drive you start"]
+    LP["Lookup profiles<br/>read-only recipes"]
+    WS["Lemma workspace<br/>separate engine"]
+  end
+  O(("You<br/>rules · Start<br/>Take over · Stop"))
+  A -->|tool calls| G
+  G -->|sanitised results| A
+  G --> DB
+  G -->|steps + session id| RE
+  RE -->|allowed steps| PB
+  RE -->|recipes| LP
+  PB <-->|unsafe requests held or blocked| W
+  LP -->|GET reads| W
+  M -.->|parsed on the phone| RE
+  X -.->|read tools only| G
+  O -->|rules · approvals · hand-over| RE
+  O -->|approve proposals| WS

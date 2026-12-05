@@ -1,0 +1,12 @@
+flowchart TB
+  N["Notification posted<br/>Zepto · Swiggy · Amazon · bank · UPI"] --> L["LemmaNotificationListener"]
+  L --> A{"app allowlisted<br/>and intake on?"}
+  A -- no --> X1["ignored · nothing kept"]
+  A -- yes --> O{"OTP · sign-in ·<br/>hidden by Android?"}
+  O -- yes --> X2["dropped on the phone"]
+  O -- no --> R{"route"}
+  R -- money apps --> MP["MoneyMessageParser · N296"]
+  R -- commerce apps --> AP["activity parsers<br/>order · delivery · ETA"]
+  MP --> Q["encrypted outbox<br/>structured fields + hash"]
+  AP --> Q
+  Q --> S[("money_observations<br/>activity_items")]

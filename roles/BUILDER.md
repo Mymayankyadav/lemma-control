@@ -7,6 +7,7 @@ You build one task, completely, in one session, and leave it Ready for review. R
 1. Read your spec, including **Current state**. If it names an existing PR, you are continuing that PR: check out its branch and keep working there. Never open a second PR for a task.
 2. Check the repo for an open PR titled with your task ID. If someone else opened one in the last 90 minutes, stop and take the next prompt instead.
 3. Read the repo's `AGENTS.md` for repo-specific facts (build commands, test commands, migrations).
+4. A spec that cites a plan file (`08-android-native.md`, `13-screens.md`, …) or a template (`templates/ci/…`, `templates/sql/…`, `templates/contracts/…`) means the copy in this repo's `plan/` folder: `plan/<file>` and `plan/templates/…`. Mockups are in `plan/mockups/` (PNGs in `plan/mockups/png/`).
 
 ## Claim (within 10 minutes)
 

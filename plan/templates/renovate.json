@@ -1,0 +1,38 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Proposed for lemma-browser (item B5). GeckoView security releases must ship within 48 hours: no waiting, priority label, automerge when the full suite is green.",
+  "extends": ["config:recommended"],
+  "timezone": "Asia/Kolkata",
+  "schedule": ["at any time"],
+  "prHourlyLimit": 4,
+  "registryUrls": ["https://maven.mozilla.org/maven2/", "https://repo.maven.apache.org/maven2/", "https://dl.google.com/dl/android/maven2/"],
+  "packageRules": [
+    {
+      "description": "GeckoView (release channel) and Android Components move together on Mozilla's release train",
+      "matchPackageNames": ["org.mozilla.geckoview:geckoview", "/^org\\.mozilla\\.components:/"],
+      "groupName": "GeckoView and Android Components",
+      "labels": ["engine", "security-priority"],
+      "minimumReleaseAge": "0 days",
+      "automerge": true,
+      "automergeType": "pr"
+    },
+    {
+      "description": "Never follow beta or nightly engines",
+      "matchPackageNames": ["/^org\\.mozilla\\.geckoview:geckoview-(beta|nightly)/"],
+      "enabled": false
+    },
+    {
+      "description": "Everything else waits a week and never automerges a major version",
+      "matchPackageNames": ["*", "!org.mozilla.geckoview:geckoview", "!/^org\\.mozilla\\.components:/"],
+      "minimumReleaseAge": "7 days"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    }
+  ],
+  "vulnerabilityAlerts": {
+    "labels": ["security-priority"],
+    "schedule": ["at any time"]
+  }
+}

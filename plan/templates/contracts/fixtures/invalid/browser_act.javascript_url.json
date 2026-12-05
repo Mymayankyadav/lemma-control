@@ -1,0 +1,11 @@
+{
+ "tool": "browser_act",
+ "arguments": {
+  "session": "3f1d2c9a-6f4e-4b7a-9c1e-2b5d8e7f6a10",
+  "steps": [
+   {
+    "navigate": "javascript:alert(1)"
+   }
+  ]
+ }
+}

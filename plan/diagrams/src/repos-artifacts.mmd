@@ -1,0 +1,15 @@
+flowchart LR
+  subgraph PUB["Public CI · free minutes"]
+    L["lemma<br/>web · backend · MCP · contracts · tokens"]
+    B["lemma-browser<br/>Kotlin browser kit"]
+    A["lemma-android<br/>Android app · community flavour"]
+  end
+  subgraph PRIV["Private CI"]
+    P["lemma-private<br/>personal module · signing · backups"]
+  end
+  L -->|"release assets + SHA-256 + provenance<br/>web bundle · contracts · LemmaTokens.kt"| A
+  B -->|"git submodule at a tag<br/>Gradle included build"| A
+  A -->|"source tag vX.Y.Z"| P
+  P -->|"personal flavour, signed"| APK(["Lemma.apk<br/>private release"])
+  L -->|supabase.yml| SB[("Supabase")]
+  L -->|pages.yml| WEB(["Website · iPad"])

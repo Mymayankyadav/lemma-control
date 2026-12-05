@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mymayankyadav.github.io/lemma/contracts/device-command.schema.json",
+  "title": "Command from the Lemma gateway to the owner's phone",
+  "description": "Proposed for lemma: contracts/schemas/device-command.schema.json. Inserted only by service_role. The phone checks expiry, nonce, grant or session, and policy epoch before running anything, then applies its own rules.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "deviceKey", "nonce", "issuedAt", "expiresAt", "epoch", "args"],
+  "properties": {
+    "id": {"type": "string", "format": "uuid"},
+    "type": {"enum": ["recipe.run", "recipe.follow", "public.read", "site.status", "mail.body", "health.refresh",
+                      "browser.snapshot", "browser.act", "browser.tabs", "history.search"]},
+    "deviceKey": {"type": "string", "minLength": 8, "maxLength": 128},
+    "grantId": {"type": "string", "format": "uuid"},
+    "sessionId": {"type": "string", "format": "uuid"},
+    "nonce": {"type": "string", "pattern": "^[A-Za-z0-9_-]{22,64}$"},
+    "issuedAt": {"type": "string", "format": "date-time"},
+    "expiresAt": {"type": "string", "format": "date-time", "description": "At most 90 seconds after issuedAt"},
+    "epoch": {"type": "integer", "minimum": 1},
+    "args": {"type": "object"}
+  },
+  "allOf": [
+    {"if": {"properties": {"type": {"pattern": "^(browser|history)\\."}}}, "then": {"required": ["sessionId"]}},
+    {"if": {"properties": {"type": {"pattern": "^(recipe|public|site|mail|health)\\."}}}, "then": {"required": ["grantId"]}},
+    {"if": {"properties": {"type": {"const": "browser.act"}}},
+     "then": {"properties": {"args": {"$ref": "life-tools.schema.json#/$defs/browserActArgs"}}}}
+  ]
+}

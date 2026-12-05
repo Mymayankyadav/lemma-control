@@ -1,0 +1,27 @@
+# Proposed for lemma-private: personal/rules/presets.yaml (item P5)
+# Session presets offered when Drive starts. A preset can only make the site rules stricter:
+# the rule engine takes the strictest of preset, site rule and class default.
+version: 1
+presets:
+  - id: research
+    name: Research
+    summary: Read, open tabs, search and collect. Everything else is blocked for this session.
+    rules: {read: allow, navigate: allow, navigate.outside: ask, tabs: allow, view: allow, ui: allow, type.search: allow}
+    others: block
+
+  - id: shopping
+    name: Shopping
+    summary: Research, plus adding to the cart with your approval. Orders, payments and passwords are your turn.
+    rules: {read: allow, navigate: allow, navigate.outside: ask, tabs: allow, view: allow, ui: allow, type.search: allow,
+            type.other: ask, submit: ask, cart: ask, order: hand}
+    others: block
+
+  - id: errands
+    name: Errands
+    summary: Your site rules exactly as they are.
+    others: site
+
+  - id: custom
+    name: Custom
+    summary: Choose each action for this session.
+    others: site

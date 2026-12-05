@@ -1,0 +1,42 @@
+# Proposed for lemma-private: .github/workflows/backup.yml (item P3)
+# Supabase Free has no backups. Weekly dump, encrypted to your age public key, kept 90 days as private release assets.
+name: Backup
+on:
+  schedule:
+    - cron: '23 22 * * 0' # Monday 03:53 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: backup
+    steps:
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq age > /dev/null
+      # SUPABASE_DB_URL must be the *session pooler* connection string: the direct database host is IPv6-only
+      # and GitHub-hosted runners have no IPv6. pg_dump runs from the postgres image whose major version
+      # matches the project's (check Settings > Infrastructure), because an older pg_dump refuses a newer server.
+      - name: Dump and encrypt (plaintext never written to disk)
+        env:
+          DATABASE_URL: ${{ secrets.SUPABASE_DB_URL }}
+          AGE_RECIPIENT: ${{ vars.AGE_PUBLIC_KEY }}
+          PG_MAJOR: ${{ vars.PG_MAJOR || '17' }}
+        run: |
+          set -o pipefail
+          mkdir -p out
+          docker run --rm -e DATABASE_URL "postgres:$PG_MAJOR" \
+            sh -c 'pg_dump "$DATABASE_URL" --no-owner --no-privileges --schema=public --format=custom' \
+            | age -r "$AGE_RECIPIENT" > "out/lemma-$(date -u +%Y-%m-%d).dump.age"
+          test -s out/*.dump.age
+          sha256sum out/*.age > out/SHA256SUMS.txt
+      - name: Store and prune
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="backup-$(date -u +%Y-%m-%d)"
+          gh release create "$TAG" out/* --title "$TAG" --notes "Encrypted weekly backup." --latest=false
+          gh release list --limit 100 --json tagName,createdAt \
+            --jq '.[] | select(.tagName | startswith("backup-")) | select((now - (.createdAt | fromdateiso8601)) > 7776000) | .tagName' \
+            | xargs -r -n1 gh release delete --yes --cleanup-tag

@@ -1,0 +1,29 @@
+sequenceDiagram
+  autonumber
+  participant C as Claude
+  participant G as Lemma MCP · life
+  participant DB as Postgres
+  participant P as push · FCM
+  participant Ph as Phone · device gateway
+  participant B as Browser agent
+  actor Y as You
+  C->>G: lookup(zepto, search, "amul milk 1 L")
+  G->>DB: check grant · scope · time · budget
+  alt no active session
+    G->>DB: create access request
+    G->>P: approval request
+    P->>Ph: "Claude wants to search Zepto"
+    G-->>C: input_required (or approval_pending, retry in 20 s)
+    Y->>Ph: Allow 30 min
+    Ph->>DB: local approval + grant active
+    C->>G: retry lookup
+  end
+  G->>DB: device_command (nonce, expires in 90 s)
+  G->>Ph: Realtime (or FCM wake)
+  Ph->>Ph: verify command · local approval · recipe · policy
+  Ph->>B: run recipe in container ai:zepto
+  B->>B: guard · GET only · no forms · same origin
+  B-->>Ph: extracted fields
+  Ph->>Ph: sanitise · cap · untrusted envelope
+  Ph->>DB: result + audit event
+  G-->>C: structured result

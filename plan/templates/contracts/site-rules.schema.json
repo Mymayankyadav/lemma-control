@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mymayankyadav.github.io/lemma/contracts/site-rules.schema.json",
+  "title": "Lemma site rules: class defaults, site groups, payment gateways and session presets",
+  "description": "Proposed for lemma: contracts/schemas/site-rules.schema.json. Fixed classes are hard-coded in the rule engine and may only appear here with their fixed decision.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version"],
+  "properties": {
+    "version": {"const": 1},
+    "defaults": {"$ref": "#/$defs/ruleMap"},
+    "groups": {
+      "type": "array",
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "sites", "rules"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{1,39}$"},
+          "name": {"type": "string", "minLength": 1, "maxLength": 40},
+          "sites": {"type": "array", "maxItems": 500, "uniqueItems": true, "items": {"$ref": "#/$defs/site"}},
+          "rules": {"$ref": "#/$defs/ruleMap"}
+        }
+      }
+    },
+    "payment_gateways": {"type": "array", "maxItems": 200, "uniqueItems": true, "items": {"$ref": "#/$defs/site"}},
+    "presets": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "summary"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{1,23}$"},
+          "name": {"type": "string", "minLength": 1, "maxLength": 24},
+          "summary": {"type": "string", "maxLength": 120},
+          "rules": {"$ref": "#/$defs/ruleMap"},
+          "others": {"enum": ["block", "ask", "site"], "description": "Decision for classes the preset does not name; 'site' keeps the site rules"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "site": {"type": "string", "pattern": "^(?:[a-z0-9-]+\\.)+[a-z]{2,}$", "description": "Registrable domain or host, lower case"},
+    "decision": {"enum": ["allow", "ask", "block", "hand"]},
+    "class": {
+      "enum": ["read", "navigate", "navigate.outside", "tabs", "view", "ui", "type.search", "type.other", "submit", "cart", "post",
+               "send", "account.create", "account.change", "delete", "upload", "download", "order", "payment", "credentials",
+               "external", "permissions", "storage"]
+    },
+    "ruleMap": {
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/class"},
+      "additionalProperties": {"$ref": "#/$defs/decision"},
+      "properties": {
+        "payment": {"const": "hand"},
+        "credentials": {"const": "hand"},
+        "external": {"const": "block"},
+        "permissions": {"const": "block"},
+        "storage": {"const": "block"},
+        "order": {"enum": ["hand", "block"]},
+        "send": {"enum": ["ask", "block"]},
+        "account.create": {"enum": ["ask", "block"]}
+      }
+    }
+  }
+}

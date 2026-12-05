@@ -125,7 +125,6 @@ tasks:
     needs: [A1, OS-L4]
     lock: false
     lane: "roadmap"
-    parked: "Waiting for Control: the Life bridge method list (plan 08-android-native.md §2) is not in any repository"
   - id: B1
     repo: "lemma-browser"
     title: "Spike: lookups with the screen off"
@@ -472,6 +471,7 @@ tasks:
     needs: [OS-L2]
     lock: false
     lane: "control"
+    done: true   # core #1986 merged 5 Dec 2026; web-2026.12.05 published and verified by Control
   - id: P2
     repo: "lemma-private"
     title: "Private release with the same key"

@@ -1,0 +1,38 @@
+flowchart LR
+  subgraph AI["AI clients · untrusted callers"]
+    GPT[ChatGPT]
+    CL[Claude]
+    OT[Other MCP clients]
+  end
+  subgraph SB["Supabase · one project"]
+    MCP["Edge fn mcp<br/>study · tutor · money · life<br/>OAuth 2.1 + grants"]
+    DB[("Postgres + RLS<br/>study · money · life")]
+    SYNC["Edge fn life-sync<br/>tokens in Vault"]
+    PUSH["Edge fn push · FCM"]
+    RT["Realtime<br/>device channel"]
+  end
+  subgraph YOU["Your devices"]
+    BRW["Lemma browser · GeckoView<br/>agent runtime · rules · guard"]
+    AND["Android · Lemma<br/>workspace · device gateway"]
+    WEB["Website · iPad PWA<br/>Apple Shortcuts capture"]
+  end
+  subgraph OUT["Outside services"]
+    APIS["Gmail · YouTube · GitHub · arXiv<br/>Swiggy · Zomato MCP, read tools only"]
+    SITES["Websites<br/>your browsing · Watch · Drive · lookups"]
+    MAIL["IMSc mail · IMAP"]
+  end
+  GPT --> MCP
+  CL --> MCP
+  OT --> MCP
+  MCP --> DB
+  MCP -->|approval · stop| PUSH
+  PUSH --> AND
+  MCP -->|steps · lookups| RT
+  RT <--> AND
+  BRW --- AND
+  AND -->|results · intake| DB
+  WEB --> DB
+  SYNC --> APIS
+  SYNC --> DB
+  BRW --> SITES
+  AND -->|IMAP on the phone| MAIL

@@ -1,0 +1,26 @@
+gantt
+  dateFormat YYYY-MM-DD
+  axisFormat %d %b
+  title Indicative schedule · agents work in parallel, your review sets the pace
+  section 0 Foundations
+  Private signing, backups          :p0b, 2026-12-07, 14d
+  Contracts, artifacts, PlatformPort :p0c, 2026-12-07, 14d
+  Browser spikes B1–B4              :p0d, 2026-12-07, 14d
+  section 1 Android canary
+  Import, parity, canary            :p1, after p0b, 21d
+  Live with canary, cutover         :p1b, after p1, 14d
+  section 2 Life data, no AI
+  Schema, Life hub, Gmail, intake   :p2, after p0c, 28d
+  section 3 Life MCP
+  OAuth, read tools, Security       :p3, after p2, 21d
+  section 4 Everyday browser
+  Shell, tabs, history, sign-ins    :p4, after p1, 35d
+  section 5 Claude drives
+  Rules, guard, runtime, approvals  :p5, after p4, 35d
+  Watch, Ask bar, collections       :p5b, after p5, 14d
+  section 6 Unattended
+  Lookups, mail, health, usage      :p6, after p5b, 28d
+  section 7 Memory
+  Memories from browsing, briefing  :p7, after p6, 28d
+  section 8 Harden
+  Reviews, drills, budgets          :p8, after p5b, 21d

@@ -1,0 +1,13 @@
+stateDiagram-v2
+  [*] --> Requested: a chat asks
+  [*] --> Armed: you start one on the phone
+  Requested --> Armed: you tap Allow
+  Requested --> Denied: Deny or 10 min without answer
+  Armed --> Active: first command
+  Active --> Active: commands in scope
+  Active --> Expired: time box ends
+  Active --> Revoked: Stop or kill switch
+  Armed --> Expired
+  Expired --> [*]
+  Revoked --> [*]
+  Denied --> [*]

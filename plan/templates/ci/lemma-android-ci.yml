@@ -1,0 +1,41 @@
+# Proposed for lemma-android: .github/workflows/ci.yml (item A2)
+# Builds only the public `community` flavour. No signing, no personal module, no secrets.
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive # external/lemma-browser at a tag
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - name: Android SDK 36
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;36.0.0" > /dev/null
+      - name: Pinned artifacts (web bundle, contracts, tokens) with hash and provenance checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./gradlew --no-daemon fetchPinnedArtifacts
+      - name: Unit, contract and shell-invariant tests, lint, debug APK
+        run: ./gradlew --no-daemon testCommunityDebugUnitTest lintCommunityDebug assembleCommunityDebug
+      - name: APK size budget
+        run: ./gradlew --no-daemon checkApkSize
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lemma-community-debug-${{ github.run_number }}
+          path: app/build/outputs/apk/community/debug/*.apk
+          retention-days: 7

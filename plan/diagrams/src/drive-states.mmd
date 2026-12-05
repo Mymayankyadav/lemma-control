@@ -1,0 +1,24 @@
+stateDiagram-v2
+  direction LR
+  state "Requested by a chat" as Requested
+  state "Choosing rules" as Starting
+  state "Claude is driving" as Active
+  state "Waiting for you" as Ask
+  state "Your turn" as Hand
+  state "You are driving" as Paused
+  state "Ended" as Ended
+  [*] --> Requested: access request
+  [*] --> Starting: you open Let Claude drive
+  Requested --> Starting: Choose rules
+  Requested --> [*]: Not now or 10 min
+  Starting --> Active: Start and a chat attaches
+  Active --> Ask: step is Ask me
+  Ask --> Active: Allow or Block, 2 min means Block
+  Active --> Hand: pay, order, password, OTP
+  Hand --> Active: Give back to Claude
+  Active --> Paused: you touch the page, leave or lock
+  Paused --> Active: Give back
+  Active --> Ended: time box, Stop, kill switch
+  Paused --> Ended
+  Hand --> Ended
+  Ended --> [*]

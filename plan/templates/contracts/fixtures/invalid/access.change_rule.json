@@ -1,0 +1,9 @@
+{
+ "tool": "access",
+ "arguments": {
+  "op": "set_rule",
+  "site": "amazon.in",
+  "class": "order",
+  "decision": "allow"
+ }
+}

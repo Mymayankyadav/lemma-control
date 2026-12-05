@@ -1,0 +1,34 @@
+sequenceDiagram
+  autonumber
+  actor Y as You, watching
+  participant C as Claude
+  participant G as Lemma MCP · life
+  participant R as Phone · rule engine
+  participant B as Lemma browser
+  participant X as Guard extension
+  Y->>R: Let Claude drive · Shopping · Start
+  R-->>Y: band: Claude is driving · Take over · Stop
+  C->>G: browser_read(attach, K7P-2QX)
+  G-->>C: session, your task, rules summary
+  C->>G: browser_act(open Amazon and Flipkart search tabs)
+  G->>R: browser.act over Realtime
+  R->>R: classify: tabs, navigate → Allow
+  R->>B: open two tabs
+  B->>X: page requests are GET → pass
+  R-->>G: done + page maps, redacted, untrusted
+  G-->>C: results
+  C->>G: browser_act(click e13 Add to cart)
+  R->>R: classify: cart → Ask me
+  R-->>Y: sheet: Claude wants to tap Add to cart
+  G-->>C: waiting_for_owner
+  Y->>R: Allow once
+  R->>B: real tap
+  B->>X: POST add-to-cart
+  X->>R: caused by the approved step → release
+  C->>G: browser_read(next)
+  G-->>C: approval allowed · step done
+  C->>G: browser_act(click Proceed to checkout)
+  R->>R: classify: order → Hand to me
+  R-->>Y: Your turn: review and place the order yourself
+  G-->>C: handed_over
+  Note over Y,X: Payment gateways and upi: links stay blocked while Claude is in control
