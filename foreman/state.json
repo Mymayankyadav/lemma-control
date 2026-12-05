@@ -68,7 +68,7 @@
   "C-B6": 12,
   "C-B7": 7,
   "C-BF2": 5,
-  "C-BF3": 4,
+  "C-BF3": 5,
   "C-BUG1770": 1,
   "C-BUG1791": 2,
   "C-BUG1798": 2,
@@ -113,6 +113,7 @@
   "R-B7-f80d4ae": 1,
   "R-BF2-3657b2d": 2,
   "R-BF2-651e3b9": 2,
+  "R-BF2-7e746d8": 2,
   "R-BF2-83f0ee3": 2,
   "R-BF2-8ec9425": 2,
   "R-BUG1747-da3b981": 1,
@@ -166,7 +167,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 203,
+  "count": 206,
   "date": "2026-12-05"
  },
  "digest": {
@@ -189,7 +190,7 @@
   }
  },
  "hashes": {
-  "board": "20bb4e79e468c2c8",
+  "board": "cd023d7c6c1e95ba",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -1209,6 +1210,7 @@
    "task": "BF2"
   },
   "C-BF2-5": {
+   "closed": "2026-12-05T17:29:38.534862+00:00",
    "filed": "2026-12-05T17:19:35.301212+00:00",
    "head": "83f0ee37d9ab3674918fbfb26d6ea04921aaf684",
    "issue": 242,
@@ -1248,9 +1250,18 @@
    "task": "BF3"
   },
   "C-BF3-4": {
+   "closed": "2026-12-05T17:29:38.534862+00:00",
    "filed": "2026-12-05T17:24:39.001548+00:00",
    "head": "ea0450937bf485b2e2a6d22defb196d026bea667",
    "issue": 247,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "BF3"
+  },
+  "C-BF3-5": {
+   "filed": "2026-12-05T17:29:38.534862+00:00",
+   "head": "ea0450937bf485b2e2a6d22defb196d026bea667",
+   "issue": 250,
    "kind": "continue",
    "refile_of": null,
    "task": "BF3"
@@ -2074,6 +2085,22 @@
    "issue": 177,
    "kind": "reviewer",
    "launched": "2026-12-05T08:20:42+00:00",
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "R-BF2-7e746d8-1": {
+   "filed": "2026-12-05T17:29:38.534862+00:00",
+   "head": "7e746d8bc576065af3fdfcce06c0e22921dba557",
+   "issue": 248,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "R-BF2-7e746d8-2": {
+   "filed": "2026-12-05T17:29:38.534862+00:00",
+   "head": "7e746d8bc576065af3fdfcce06c0e22921dba557",
+   "issue": 249,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "BF2"
   },
@@ -2918,8 +2945,8 @@
    "state": "building"
   },
   "BF2": {
-   "since": "2026-12-05T17:19:35.301212+00:00",
-   "state": "red"
+   "since": "2026-12-05T17:29:38.534862+00:00",
+   "state": "review"
   },
   "BF3": {
    "since": "2026-12-05T16:54:32.978620+00:00",
