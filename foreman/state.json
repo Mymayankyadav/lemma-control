@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 25,
+ "builder_slots": 26,
  "ci_failures": {
   "B6": {
    "full-e2e": [
@@ -51,6 +51,7 @@
   "B-OS-F2": 1,
   "B-OS-F3": 1,
   "B-OS-L15": 1,
+  "B-OS-L15b": 1,
   "C-A15": 2,
   "C-A3": 5,
   "C-A5": 1,
@@ -146,7 +147,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 153,
+  "count": 154,
   "date": "2026-12-05"
  },
  "digest": {
@@ -167,8 +168,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "d85d960f1b310753",
-  "prompts": "c4b54b27972c5f2f"
+  "board": "129c8c4e7750e878",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
  "merged": {
@@ -535,6 +536,14 @@
    "launched": "2026-12-04T21:33:08+00:00",
    "refile_of": null,
    "task": "OS-L15"
+  },
+  "B-OS-L15b-1": {
+   "filed": "2026-12-05T10:47:31.249420+00:00",
+   "head": null,
+   "issue": 198,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "OS-L15b"
   },
   "C-A15-1": {
    "closed": "2026-12-04T16:06:05.452981+00:00",
