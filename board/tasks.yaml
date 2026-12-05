@@ -369,6 +369,13 @@ tasks:
     needs: [OS-L6]
     lock: true
     lane: "roadmap"
+  - id: OS-L15b
+    repo: "lemma"
+    title: "OAuth-client token boundary 🔒"
+    wave: 2
+    needs: []   # Control, 5 Dec 2026: found in OS-L15 (#1988); the OAuth server stays off until it merges
+    lock: true
+    lane: "roadmap"
   - id: OS-L17
     repo: "lemma"
     title: "Migrations L2 and L8: devices, site rules, browser sessions 🔒"
