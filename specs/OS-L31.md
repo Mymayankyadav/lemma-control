@@ -20,3 +20,4 @@ Not: Placing figures in the reading view (OS-L33); validating figures in the MCP
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Plan: `plan/18-browser-use-v2-and-reader.md`; decisions D21–D25 in `DECISIONS.md`.
 - No new dependencies.
+- Control triage, 5 Dec 2026, 22:20 UTC (after 3 rounds, head `1ff18aa`; cap now 5): each round found one keyboard edge case (a decimal snap step at a bound, ArrowRight from an off-grid point, a slider thumb already on its last tick), and each reviewer fixed it with a regression test, so the PR is converging. The next reviewer reviews `1ff18aa` in full. A keyboard or snapping edge case fixed in review with its regression test stays `Fixed, re-review`. The SQL failure on `fast-gate` is S0 incident #2004 on core `main` (Control fix: rules: PR #2008), not this PR: do not patch it here; once the fix is on `main`, update from `main` as the incident rules say, then post Ready.

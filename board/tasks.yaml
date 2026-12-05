@@ -801,7 +801,7 @@ tasks:
     wave: 2
     members: [B12, B14, B15]
     lane: "roadmap"
-    review_rounds_cap: 5   # Control triage 5 Dec 2026: round 3 findings are real and precise (screenshot coverage, stale tap target, request preview, redirect); see specs/BF2.md
+    review_rounds_cap: 6   # Control triage 5 Dec 2026 22:20 UTC: round 5 findings leak or misfire (hidden text in a map, a delivered write audited as unsent, a credential in the preview); see specs/BF2.md
   - id: BF3
     repo: "lemma-browser"
     title: "Network guard and lookup recipes 🔒"
@@ -849,6 +849,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
+    review_rounds_cap: 5   # Control triage 5 Dec 2026 22:20 UTC: 3 reviewers each fixed one keyboard edge case (Fixed, re-review); see specs/OS-L31.md
   - id: OS-L32
     repo: "lemma"
     title: "Library and import"
