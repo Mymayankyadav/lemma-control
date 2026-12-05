@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 21,
+ "builder_slots": 25,
  "ci_failures": {
   "B3": {
    "full-e2e": [
@@ -23,6 +23,8 @@
  "counters": {
   "B-A3": 1,
   "B-AF2": 1,
+  "B-BF2": 1,
+  "B-BF3": 1,
   "B-BUG1749": 1,
   "B-BUG1752": 1,
   "B-BUG1760": 1,
@@ -41,6 +43,8 @@
   "B-BUG1820": 1,
   "B-BUG1821": 1,
   "B-OS-F1": 1,
+  "B-OS-F2": 1,
+  "B-OS-F3": 1,
   "B-OS-L15": 1,
   "C-A15": 2,
   "C-A3": 3,
@@ -52,6 +56,7 @@
   "C-B3": 4,
   "C-B4": 4,
   "C-B6": 7,
+  "C-B7": 1,
   "C-BUG1770": 1,
   "C-BUG1791": 2,
   "C-BUG1798": 2,
@@ -125,7 +130,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 118,
+  "count": 123,
   "date": "2026-12-05"
  },
  "digest": {
@@ -146,7 +151,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "2bfee46d4ebafe0d",
+  "board": "7ea7d8e1d2831a2b",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -292,6 +297,22 @@
    "launched": "2026-12-04T21:51:02+00:00",
    "refile_of": null,
    "task": "AF2"
+  },
+  "B-BF2-1": {
+   "filed": "2026-12-05T07:16:16.549459+00:00",
+   "head": null,
+   "issue": 164,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "B-BF3-1": {
+   "filed": "2026-12-05T07:16:16.549459+00:00",
+   "head": null,
+   "issue": 165,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "BF3"
   },
   "B-BUG1749-1": {
    "filed": "2026-12-04T16:11:04.997602+00:00",
@@ -454,6 +475,22 @@
    "launched": "2026-12-04T21:32:50+00:00",
    "refile_of": null,
    "task": "OS-F1"
+  },
+  "B-OS-F2-1": {
+   "filed": "2026-12-05T07:16:16.549459+00:00",
+   "head": null,
+   "issue": 166,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "OS-F2"
+  },
+  "B-OS-F3-1": {
+   "filed": "2026-12-05T07:16:16.549459+00:00",
+   "head": null,
+   "issue": 167,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "OS-F3"
   },
   "B-OS-L15-1": {
    "closed": "2026-12-04T21:38:09.841909+00:00",
@@ -806,6 +843,14 @@
    "launched": "2026-12-05T06:31:03+00:00",
    "refile_of": null,
    "task": "B6"
+  },
+  "C-B7-1": {
+   "filed": "2026-12-05T07:16:16.549459+00:00",
+   "head": "4752051276906bfd18b490b41118b2065f2d09a8",
+   "issue": 163,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "B7"
   },
   "C-BUG1770-1": {
    "closed": "2026-12-05T05:10:35.392138+00:00",
@@ -1810,6 +1855,34 @@
    "task": "OS-L6"
   }
  },
+ "stacked": {
+  "B7": {
+   "bases": [
+    "B6"
+   ]
+  },
+  "BF2": {
+   "bases": [
+    "B3"
+   ]
+  },
+  "BF3": {
+   "bases": [
+    "B6"
+   ]
+  },
+  "OS-F2": {
+   "bases": [
+    "OS-F1"
+   ]
+  },
+  "OS-F3": {
+   "bases": [
+    "OS-L15",
+    "OS-F1"
+   ]
+  }
+ },
  "tasks": {
   "A1": {
    "since": "2026-12-04T11:37:24.793483+00:00",
@@ -1956,8 +2029,8 @@
    "state": "building"
   },
   "B7": {
-   "since": "2026-12-04T11:37:24.793483+00:00",
-   "state": "waiting"
+   "since": "2026-12-05T07:16:16.549459+00:00",
+   "state": "stalled"
   },
   "B8": {
    "since": "2026-12-04T20:37:56.522138+00:00",
@@ -1972,12 +2045,12 @@
    "state": "waiting"
   },
   "BF2": {
-   "since": "2026-12-04T20:37:56.522138+00:00",
-   "state": "waiting"
+   "since": "2026-12-05T07:16:16.549459+00:00",
+   "state": "early"
   },
   "BF3": {
-   "since": "2026-12-04T20:37:56.522138+00:00",
-   "state": "waiting"
+   "since": "2026-12-05T07:16:16.549459+00:00",
+   "state": "early"
   },
   "BF4": {
    "since": "2026-12-04T20:37:56.522138+00:00",
@@ -2084,12 +2157,12 @@
    "state": "building"
   },
   "OS-F2": {
-   "since": "2026-12-04T20:37:56.522138+00:00",
-   "state": "waiting"
+   "since": "2026-12-05T07:16:16.549459+00:00",
+   "state": "early"
   },
   "OS-F3": {
-   "since": "2026-12-04T20:37:56.522138+00:00",
-   "state": "waiting"
+   "since": "2026-12-05T07:16:16.549459+00:00",
+   "state": "early"
   },
   "OS-F4": {
    "since": "2026-12-05T05:24:18.495673+00:00",
