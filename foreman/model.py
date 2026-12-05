@@ -44,6 +44,8 @@ class PR:
     # check name -> success | failure | pending, for the current head (only fetched after Ready)
     checks: dict[str, str] = field(default_factory=dict)
     handoff: str | None = None
+    # GitHub's `mergeable` for the current head (only fetched after Ready): False = conflicts with the base branch
+    mergeable: bool | None = None
 
     @property
     def url(self) -> str:

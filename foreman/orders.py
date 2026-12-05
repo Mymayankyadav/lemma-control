@@ -323,7 +323,10 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         if v.rebase_due and v.state not in ("rework", "red"):
             file("continue", v, reason="The PRs it was built on have merged: merge main into the branch, finish and post Ready")
         elif v.state == "red":
-            if failed_repairs(state, v.id, v.failed_check) >= timing["ci_repairs_before_debugger"]:
+            if v.failed_check == "merge-conflict":  # never a debugger: main moved, nothing is broken
+                file("continue", v, reason="Conflicts with main: merge origin/main into the branch (no rebase, no "
+                                           "force-push), keep both sides' changes, re-run the affected tests, push and post Ready")
+            elif failed_repairs(state, v.id, v.failed_check) >= timing["ci_repairs_before_debugger"]:
                 file("debugger", v, reason=f"CI failed: {v.failed_check}")
             else:
                 file("continue", v, reason=f"CI failed: {v.failed_check}")

@@ -8,6 +8,7 @@ from . import parse
 from .model import PR, TaskView, World
 
 # "bundled": a member of a bundle that has not merged yet; the bundle is built and ordered, never the member.
+CONFLICT = "merge-conflict"  # pseudo-check: GitHub reports the Ready head cannot merge into the base branch
 PR_STATES = ("spec-question", "merging", "red", "review", "fixing", "rework", "stalled", "building")
 
 
@@ -255,6 +256,8 @@ def _pr_state(v: TaskView, pr: PR, world: World, known: set[str], timing: dict, 
     if any(r.head == pr.head for r in pr.readies):
         names = world.settings.get("required_checks", {}).get(pr.repo) or sorted(pr.checks)
         failed = [n for n in names if pr.checks.get(n) == "failure"]
+        if pr.mergeable is False:
+            failed.insert(0, CONFLICT)  # it cannot merge, approved or not: the builder merges main and resolves it
         v.approvals = count_approvals(pr, known)
         if failed:
             v.failed_check = failed[0]

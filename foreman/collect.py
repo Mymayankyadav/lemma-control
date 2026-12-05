@@ -123,6 +123,19 @@ def fetch_checks(gh: GitHub, full: str, sha: str) -> dict[str, str]:
     return checks
 
 
+def fetch_mergeable(gh: GitHub, full: str, pr: PR) -> bool | None:
+    """GitHub's `mergeable` for the PR (None while GitHub is still computing it, or for another head). 5 Dec 2026:
+    OS-L15 sat approved and green for hours with conflicts against main, because nothing read this."""
+    try:
+        data = gh.get(f"repos/{full}/pulls/{pr.number}") or {}
+    except GitHubError:
+        return None
+    if (data.get("head") or {}).get("sha") != pr.head:
+        return None
+    m = data.get("mergeable")
+    return m if isinstance(m, bool) else None
+
+
 def main_is_red(gh: GitHub, full: str, workflows: list[str] | None) -> bool:
     data = gh.get(f"repos/{full}/actions/runs", {"branch": "main", "event": "push", "per_page": 30}) or {}
     latest: dict[str, dict] = {}
@@ -205,6 +218,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
                     cache[key] = _details_to_cache(pr)
                 if any(r.head == pr.head for r in pr.readies):
                     pr.checks = fetch_checks(gh, full, pr.head)
+                    pr.mergeable = fetch_mergeable(gh, full, pr)
                     if "full" in pr.checks.values():
                         notes.append(f"{short} #{pr.number}: `scope` failed only on the open-PR limit; it passes after a "
                                      f"push, an edit or a `scope` re-run once {short} has room.")

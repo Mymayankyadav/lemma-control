@@ -146,6 +146,24 @@ class ContinuationAndReview(unittest.TestCase):
         self.assertEqual(filed(acts), [("debugger", "B4")])
         self.assertEqual(acts[0].reason, "CI failed: pr-gate")
 
+    def test_approved_pr_with_conflicts_gets_a_merge_main_continuation(self):
+        # 5 Dec 2026: OS-L15 sat approved and green for hours with conflicts against main.
+        h = sha(5)
+        p = pr(5, head=h, readies=[ready(h)], checks={"gate": "success"},
+               verdicts=[verdict("approve", "R-B4-x-1", h)])
+        p.mergeable = False
+        st = {"ci_failures": {"B4": {"merge-conflict": [sha(1), sha(2)]}}}
+        acts = run_plan(world(tasks(task("B4")), {"B4": [p]}), st)[0]
+        self.assertEqual(filed(acts), [("continue", "B4")])
+        self.assertIn("merge origin/main", acts[0].reason)
+
+    def test_unknown_mergeable_does_not_block_merging(self):
+        h = sha(5)
+        p = pr(5, head=h, readies=[ready(h)], checks={"gate": "success"},
+               verdicts=[verdict("approve", "R-B4-x-1", h)])
+        views, _ = compute(world(tasks(task("B4")), {"B4": [p]}), {})
+        self.assertNotEqual(views["B4"].state, "red")
+
     def test_review_files_one_order_per_missing_approval(self):
         h = sha(6)
         p = pr(6, head=h, readies=[ready(h)])
