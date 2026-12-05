@@ -22,6 +22,8 @@ That PR is your claim. No sign-in, no waiting for anyone.
 
 ## Build
 
+- Stacked start: if your order says the task builds on PRs that are not merged yet, follow its stack line exactly. Start from (or merge) the base branch, ignore only the out-of-scope report for the base's own files, and never post Ready or add `ready` while a base is unmerged. Once every base has merged, merge `origin/main` into your branch (no rebase, no force-push), re-run the tests, then post Ready.
+
 - Plan the work as parts for your subagents inside your session. Decompose freely; the **task** itself is never split, deferred or narrowed.
 - A bundle task (its spec lists members, e.g. `OS-F1`) is built whole in its one PR: every member's Done, in the order the bundle spec gives, one or more commits per member starting with the member ID. Never open a PR for a member.
 - Stay inside the spec's Scope. Anything you think belongs outside it goes in one line under "Notes for Control" in the PR body, not in the PR.

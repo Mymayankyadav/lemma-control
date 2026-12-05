@@ -287,6 +287,55 @@ class ReviewRoundCap(unittest.TestCase):
         self.assertEqual(filed(run_plan(self._w(cap=4, timing={"review_rounds_cap": 3}))[0]), [("reviewer", "B4")])
 
 
+class StackedStarts(unittest.TestCase):
+    """Mayank, 5 Dec 2026: a task whose unmet needs are open PRs in its repo starts on their branch."""
+
+    def _ts(self):
+        return tasks(task("B6", needs=["B2"]), task("B2"), task("BF3", needs=["B6"]), task("BF4", needs=["BF3"]),
+                     task("A7", repo="lemma-android", needs=["B6"]))
+
+    def _prs(self, **extra):
+        prs = {"B2": [pr(2, state="merged", merged=500)], "B6": [pr(3)]}
+        prs.update(extra)
+        return prs
+
+    def test_off_by_default(self):
+        views = run_plan(world(self._ts(), self._prs()))[3]
+        self.assertEqual(views["BF3"].state, "waiting")
+
+    def test_a_task_whose_need_is_an_open_pr_starts_stacked_at_once(self):
+        acts, _, _, views = run_plan(world(self._ts(), self._prs(), stacked_starts=True))
+        self.assertEqual(views["BF3"].state, "early")
+        self.assertEqual(views["BF3"].stack, [("B6", 3, "task/3")])
+        self.assertEqual(views["A7"].state, "waiting")  # another repo cannot stack
+        self.assertEqual(views["BF4"].state, "waiting")  # one level only: BF3 has no PR
+        self.assertIn(("builder", "BF3"), filed(acts))
+        f = [a for a in acts if a.op == "file" and a.task == "BF3"][0].fields
+        self.assertIn("start your branch from `task/3`", f["stack_line"])
+        self.assertIn("do not add `ready`", f["stack_line"])
+
+    def test_a_stacked_pr_that_waits_for_its_base_gets_no_continuation(self):
+        prs = self._prs(BF3=[pr(9, pushed=200, body="Task: BF3\nWaiting for base: #3")])
+        acts, _, _, views = run_plan(world(self._ts(), prs, stacked_starts=True))
+        self.assertEqual(views["BF3"].state, "waiting")
+        self.assertEqual(filed(acts), [])
+
+    def test_when_the_base_merges_a_continuation_takes_main(self):
+        st = {}
+        prs = self._prs(BF3=[pr(9, pushed=200, body="Waiting for base: #3")])
+        run_plan(world(self._ts(), prs, stacked_starts=True), st)
+        self.assertIn("BF3", st["stacked"])
+        prs = self._prs(B6=[pr(3, state="merged", merged=1)], BF3=[pr(9, pushed=200, body="Waiting for base: #3")])
+        acts, _, st, views = run_plan(world(self._ts(), prs, stacked_starts=True), st)
+        self.assertTrue(views["BF3"].rebase_due)
+        f = [a for a in acts if a.op == "file" and a.task == "BF3"][0]
+        self.assertEqual(f.kind, "continue")
+        self.assertIn("merge origin/main", f.fields["stack_line"])
+        prs = self._prs(B6=[pr(3, state="merged", merged=1)], BF3=[pr(9, pushed=0)])  # the builder pushed: done
+        run_plan(world(self._ts(), prs, stacked_starts=True), st)
+        self.assertNotIn("BF3", st["stacked"])
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -53,7 +53,7 @@ def purpose_met(o: Order, meta: dict, v: TaskView | None) -> str | None:
     if v.capped:
         return f"held for Control after {v.rounds} review rounds"
     if o.kind == "builder":
-        if v.state != "ready":
+        if v.state not in ("ready", "early"):
             return f"task is now {v.state}" + (f" (PR #{v.pr.number})" if v.pr else "")
         return None
     if o.kind in ("continue", "debugger"):
@@ -108,6 +108,7 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         "continuation_line": continuation_line(v), "findings_block": "", "prior_rounds_line": "",
         "check": v.failed_check or "", "runs": "", "reuse": "",
         "bundle_line": bundle_line(kind, v),
+        "stack_line": stack_line(kind, v, state),
     }
     if kind == "continue" and pr:
         prev = reusable_order(state, v.id)
@@ -141,6 +142,31 @@ def reusable_order(state: dict, tid: str) -> dict | None:
              if m.get("task") == tid and m.get("kind") in ("builder", "continue") and m.get("issue")]
     # launched ones first (older orders were filed before the foreman kept that mark: Dot checks the issue itself)
     return max(cands, key=lambda m: (bool(m.get("launched")), m.get("filed") or "")) if cands else None
+
+
+def stack_line(kind: str, v: TaskView, state: dict) -> str:
+    """Builder and continue orders of a stacked start, and of a stacked PR whose bases have merged."""
+    if kind not in ("builder", "continue"):
+        return ""
+    if v.stack:
+        first, rest = v.stack[0], v.stack[1:]
+        names = ", ".join(f"{b[0]} (PR #{b[1]}, branch `{b[2]}`)" for b in v.stack)
+        start = (f"start your branch from `{first[2]}` (`git fetch origin {first[2]}` and branch from FETCH_HEAD)"
+                 if not (v.pr and v.pr.state == "open") else f"merge `{first[2]}` into your branch")
+        more = "".join(f", then `git fetch origin {b[2]} && git merge FETCH_HEAD`" for b in rest)
+        return (f"Stacked start (Control, for the 8 Dec beta): this task builds on {names}, not merged yet. "
+                f"First {start}{more}. Open or keep your PR against `main` as usual; until the base merges, `scope` "
+                f"or the gate lists the base's files as out of scope: expected, ignore only that. Build everything, run "
+                f"the tests and the self-review, but do not add `ready` or post Ready while a base is unmerged. When "
+                f"every base PR has merged: `git fetch origin main && git merge origin/main` (no rebase, no force-push), "
+                f"fix conflicts, re-run the tests, push, then post Ready. If you finish while a base is still open: "
+                f"push, add the line `Waiting for base: {', '.join('#' + str(b[1]) for b in v.stack)}` to the PR body "
+                f"and stop; a continuation finishes once it merges.")
+    if state.get("stacked", {}).get(v.id, {}).get("unstacked_at"):
+        return ("This PR was built on other PRs that have now merged. First `git fetch origin main && git merge "
+                "origin/main` (no rebase, no force-push), fix conflicts, remove the `Waiting for base` line from the "
+                "PR body, re-run the tests; then finish and post Ready.")
+    return ""
 
 
 def bundle_line(kind: str, v: TaskView) -> str:
@@ -291,9 +317,12 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     for v in live:
         if build_open >= caps["codex_builders"] or not can_file():
             break
-        if v.state not in ("stalled", "rework", "red") or v.id in build_tasks or f"{v.id}|build" in blocked or v.capped:
+        if ((v.state not in ("stalled", "rework", "red") and not v.rebase_due) or v.id in build_tasks
+                or f"{v.id}|build" in blocked or v.capped):
             continue
-        if v.state == "red":
+        if v.rebase_due and v.state not in ("rework", "red"):
+            file("continue", v, reason="The PRs it was built on have merged: merge main into the branch, finish and post Ready")
+        elif v.state == "red":
             if failed_repairs(state, v.id, v.failed_check) >= timing["ci_repairs_before_debugger"]:
                 file("debugger", v, reason=f"CI failed: {v.failed_check}")
             else:
@@ -307,8 +336,9 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         build_tasks.add(v.id)
 
     window = 0 if s.get("codex_first") else s["chat_window_minutes"]
-    eligible = [v for v in live if v.state == "ready" and v.id not in build_tasks
-                and f"{v.id}|build" not in blocked and v.since and now - v.since >= timedelta(minutes=window)]
+    eligible = [v for v in live if v.id not in build_tasks and f"{v.id}|build" not in blocked and (
+                (v.state == "ready" and v.since and now - v.since >= timedelta(minutes=window))
+                or v.state == "early")]  # a stacked start goes to Codex at once (no chat window)
     roadmap = [v for v in eligible if v.lane != "bugs"]
     bugs = [v for v in eligible if v.lane == "bugs"]
     share = int(s.get("bug_share") or 0)
@@ -338,7 +368,7 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
     limits = world.settings.get("max_open_prs") or {}
     full = {r for r, lim in limits.items() if world.open_counts.get(r, 0) >= int(lim)}
     # a ready task opens a new PR, so none is offered for a full repo; a stalled one continues its PR
-    picks = [views[t] for t in order if t not in covered and
+    picks = [views[t] for t in order if t not in covered and not views[t].stack and
              (views[t].state == "stalled" or (views[t].state == "ready" and views[t].repo not in full))]
     roadmap = [v for v in picks if v.lane != "bugs"]
     bugs = [v for v in picks if v.lane == "bugs"]

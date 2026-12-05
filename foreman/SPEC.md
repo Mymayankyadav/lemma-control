@@ -48,6 +48,10 @@ Required approvals: 2 if `lock: true`, else 1. An approval counts only if its fi
 
 A task with `members: [..]` in tasks.yaml is a bundle: one builder builds all members in one PR titled `<bundle ID> <title>`. On load (`config.apply_bundles`) each member gets `bundle: <ID>`; the bundle's `needs` become its own plus every member need from outside the bundle, and it is 🔒 when any member is. Members and the bundle must be in the same repo; a task is in at most one bundle. A need on a member is met when its bundle merges, and counts toward the bundle's priority. `board/tasks.json` publishes the bundle with the union of the members' Scope globs, unreadable Scope phrases and Dependencies, plus `docs/current/<member>.md`, and lists `members`; each member carries `bundle`. Orders for a bundle carry a line naming the members (`bundle_line`). A member with its own open PR is escalated. A revert of the bundle reopens it and its members.
 
+## Stacked starts (Mayank, 5 Dec 2026, for the 8 Dec beta; `stacked_starts` in settings)
+
+A roadmap task in `waiting` whose every unmet need is in flight (the need's task, or its bundle, has an open PR in the same repo, is not parked, and itself waits for nothing) starts on that PR's branch instead of waiting for the merge. One level only. With no PR of its own it is `early`: a builder order goes to Codex at once (no chat window), with a stack line naming the base branches. With a PR it takes its PR state (building, stalled, rework), except that a Ready, or the PR body line `Waiting for base: …`, makes it `waiting` (no review before the base merges). When every base has merged and nobody has pushed for `rebase_quiet_minutes`, a continuation merges `main` into the branch, finishes and posts Ready. Stacked tasks are never offered as chat prompts.
+
 ## Orders (only in `mode: live`)
 
 Each order is an issue in this repo with labels `order` + one of `order-builder`, `order-reviewer`, `order-continue`, `order-debugger`. Title: `<order id> · <role> · <task id>`. Body: the rendered template from `templates/`. Order IDs: `B-<task>-<n>`, `R-<task>-<head7>-<n>`, `C-<task>-<n>`, `D-<task>-<n>`.

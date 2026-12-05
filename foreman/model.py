@@ -90,6 +90,8 @@ class TaskView:
     required: int = 1
     rounds: int = 0
     capped: bool = False  # review rounds reached the cap: no orders until Control triages
+    stack: list[tuple[str, int, str]] = field(default_factory=list)  # stacked start: (base task, PR, branch)
+    rebase_due: bool = False  # its stack bases merged and nobody has pushed since: a continuation merges main
     failed_check: str | None = None
     missing_needs: list[str] = field(default_factory=list)
     extra_prs: list[PR] = field(default_factory=list)

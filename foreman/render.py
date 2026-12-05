@@ -11,7 +11,7 @@ from .orders import IST, Action, BUILD_KINDS
 
 WAVE_TITLES = {0: "Done before go-live", 1: "Wave 1 · now", 9: "Gated by time or decision"}
 STATE_ORDER = ["building", "stalled", "review", "fixing", "rework", "red", "merging", "spec-question",
-               "ready", "waiting", "bundled", "owner", "parked", "control", "done"]
+               "ready", "early", "waiting", "bundled", "owner", "parked", "control", "done"]
 
 
 class _Blank(dict):
@@ -60,6 +60,11 @@ def next_action(v: TaskView, orders: list[Order], settings: dict) -> str:
         return f"Owner: {t['owner']}"
     if st == "control":
         return "Control with Mayank" + (f", after {', '.join(v.missing_needs)}" if v.missing_needs else " (ready)")
+    if st == "early":
+        return ("Stacked start on " + ", ".join(f"{b[0]} #{b[1]}" for b in v.stack)
+                + (f" · {oids}" if oids else " · Codex builder due"))
+    if st == "waiting" and v.stack:
+        return "Built on " + ", ".join(f"{b[0]} #{b[1]}" for b in v.stack) + "; waits for it to merge"
     if st == "waiting":
         return "Needs " + ", ".join(v.missing_needs)
     if st == "bundled":
@@ -78,6 +83,8 @@ def next_action(v: TaskView, orders: list[Order], settings: dict) -> str:
         return base + (f" · {oids}" if oids else " · reviewer order due")
     if st == "rework":
         return "Continuation with the findings" + (f" · {oids}" if oids else "")
+    if v.rebase_due and st in ("building", "stalled"):
+        return "Base merged: continuation takes main" + (f" · {oids}" if oids else "")
     if st == "stalled":
         return "Continuation" + (f" · {oids}" if oids else ": chat prompt or Codex order")
     if st == "building":

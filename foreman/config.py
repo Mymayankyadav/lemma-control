@@ -19,6 +19,7 @@ DEFAULTS = {
     "chat_window_minutes": 30,
     "codex_first": False,
     "chats_only": False,
+    "stacked_starts": False,  # Mayank, 5 Dec 2026: settings.yaml turns it on for the 8 Dec beta
     "chats_at_once": 6,
     "caps": {"codex_builders": 4, "codex_reviewers": 3, "codex_orders_per_day": 40},
     "bug_share": 3,
@@ -31,6 +32,7 @@ DEFAULTS = {
         "silent_minutes": 45,
         "review_rounds_escalate": 3,
         "review_rounds_cap": 0,  # 0 = no cap
+        "rebase_quiet_minutes": 20,
         "ci_repairs_before_debugger": 2,
         "main_red_alert_minutes": 30,
         "building_escalate_hours": 6,

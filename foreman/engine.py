@@ -105,6 +105,30 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             return bool(at) and now >= at + timedelta(days=days)
         return True
 
+    def open_pr(tid: str) -> PR | None:
+        return next((p for p in world.prs.get(tid, []) if p.state == "open"), None)
+
+    def stack_bases(tid: str, t: dict) -> list[tuple[str, int, str]] | None:
+        """Stacked start (Mayank, 5 Dec 2026, for the 8 Dec beta): a roadmap task whose every unmet need is in
+        flight in the same repo (an open PR on a task that itself waits for nothing) starts on that PR's branch
+        instead of waiting for the merge. One level only. None when it cannot stack."""
+        if not s.get("stacked_starts") or t.get("lane") != "roadmap":
+            return None
+        bases: dict[str, tuple[str, int, str]] = {}
+        for n in t.get("needs", []):
+            if need_ok(n):
+                continue
+            base, days = parse.parse_need(n)
+            owner = tasks.get(base, {}).get("bundle") or base
+            o = tasks.get(owner)
+            p = open_pr(owner)
+            if (days or not o or o.get("repo") != t.get("repo") or p is None or o.get("parked") or o.get("gate")
+                    or o.get("lane") not in ("roadmap", "bugs") or not all(need_ok(x) for x in o.get("needs", []))):
+                return None
+            bases[owner] = (owner, p.number, p.branch)
+        return list(bases.values()) or None
+
+    stacked_mem = state.setdefault("stacked", {})
     views: dict[str, TaskView] = {}
     for tid, t in tasks.items():
         lst = world.prs.get(tid, [])
@@ -137,12 +161,32 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             v.state = "owner"
         elif t.get("lane") == "control":
             v.state = "control"
+        elif v.missing_needs and (bases := stack_bases(tid, t)):
+            v.stack = bases
+            if pr is None:
+                v.state = "early"
+            else:
+                st = _pr_state(v, pr, world, known_orders, timing, now)
+                waiting_for_base = "waiting for base" in (pr.body or "").lower()
+                v.state = st if st in ("building", "stalled", "rework") and not waiting_for_base else "waiting"
         elif v.missing_needs:
             v.state = "waiting"
         elif pr is None:
             v.state = "ready"
         else:
             v.state = _pr_state(v, pr, world, known_orders, timing, now)
+
+        # Stacked starts: remember them; when the bases merge, the PR must take main before Ready.
+        if v.stack:
+            stacked_mem[tid] = {"bases": [b[0] for b in v.stack]}
+        elif tid in stacked_mem:
+            mem = stacked_mem[tid]
+            mem.setdefault("unstacked_at", _iso(now))
+            last = (pr.last_push or pr.created_at) if pr else None
+            if pr is None or v.state not in ("building", "stalled") or (last and last >= parse.ts(mem["unstacked_at"])):
+                del stacked_mem[tid]  # merged, Ready, or the builder already pushed after the bases merged
+            elif now - last > timedelta(minutes=int(timing.get("rebase_quiet_minutes", 20))):
+                v.rebase_due = True
 
         if v.pr and v.pr.state == "open":
             v.rounds = sum(1 for x in v.pr.verdicts if x.kind in ("fixed", "rework"))
