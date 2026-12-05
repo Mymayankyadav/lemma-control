@@ -6,12 +6,6 @@
  },
  "builder_slots": 21,
  "ci_failures": {
-  "B11": {
-   "full-e2e": [
-    "3ac0fb7b8fd32a75c4827f01328432db6d13f034",
-    "9c65209207383a3d97e3c6428a39219dbdbe1759"
-   ]
-  },
   "BUG1770": {
    "scope": [
     "6d6978979bd6582f217e30a1d114acb296ac85dc"
@@ -134,14 +128,24 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "f7b15f4d36f89ac0",
+  "board": "a64764c7459cc94e",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
  "merged": {
+  "B11": {
+   "at": "2026-12-05T04:34:45+00:00",
+   "pr": 5,
+   "repo": "lemma-browser"
+  },
   "B2": {
    "at": "2026-12-02T14:34:48+00:00",
    "pr": 2,
+   "repo": "lemma-browser"
+  },
+  "B4": {
+   "at": "2026-12-05T04:35:35+00:00",
+   "pr": 4,
    "repo": "lemma-browser"
   },
   "B5": {
@@ -1320,6 +1324,7 @@
    "head": "753def2b211a6f8c63892d8073e199fb65cdc503",
    "issue": 132,
    "kind": "reviewer",
+   "launched": "2026-12-05T04:30:49+00:00",
    "refile_of": null,
    "task": "BUG1798"
   },
@@ -1547,8 +1552,8 @@
    "state": "bundled"
   },
   "B11": {
-   "since": "2026-12-04T20:12:33.367580+00:00",
-   "state": "merging"
+   "since": "2026-12-05T04:35:25.938847+00:00",
+   "state": "done"
   },
   "B12": {
    "since": "2026-12-04T20:37:56.522138+00:00",
@@ -1603,8 +1608,8 @@
    "state": "review"
   },
   "B4": {
-   "since": "2026-12-04T21:48:41.534858+00:00",
-   "state": "merging"
+   "since": "2026-12-05T04:35:25.938847+00:00",
+   "state": "done"
   },
   "B5": {
    "since": "2026-12-04T11:37:24.793483+00:00",
