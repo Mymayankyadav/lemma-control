@@ -149,6 +149,8 @@
     "buildSrc/**",
     "gradle/artifacts.gradle.kts",
     "artifacts.lock",
+    "android/app/build.gradle",
+    "scripts/build-community-android.sh",
     "docs/current/A3.md"
    ],
    "scope_open": false,
@@ -1709,6 +1711,11 @@
    "repo": "lemma",
    "scope": [
     "src/features/oauth-consent/**",
+    "oauth/consent/index.html",
+    "vite.config.ts",
+    "src/flags.ts",
+    "supabase/migrations/*_life_oauth_consent.sql",
+    "docs/operations/**",
     "tests/**",
     "test/**",
     "testing/**",
@@ -1724,10 +1731,39 @@
     "docs/current/OS-L15.md"
    ],
    "scope_open": false,
-   "scope_unreadable": [
-    "configuration notes in docs/operations"
-   ],
+   "scope_unreadable": [],
    "title": "OAuth consent page and Supabase's OAuth server 🔒"
+  },
+  "OS-L15b": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "supabase/migrations/**",
+    "supabase/functions/_shared/**",
+    "supabase/functions/account-delete/**",
+    "supabase/functions/money-sync/**",
+    "supabase/functions/notify/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L15b.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "OAuth-client token boundary 🔒"
   },
   "OS-L16": {
    "bundle": "OS-F3",

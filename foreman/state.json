@@ -47,7 +47,7 @@
   "B-OS-F3": 1,
   "B-OS-L15": 1,
   "C-A15": 2,
-  "C-A3": 4,
+  "C-A3": 5,
   "C-A5": 1,
   "C-A9": 6,
   "C-AF2": 4,
@@ -68,7 +68,7 @@
   "C-OS-F1": 3,
   "C-OS-F2": 1,
   "C-OS-F3": 1,
-  "C-OS-L15": 4,
+  "C-OS-L15": 5,
   "C-OS-L2": 1,
   "C-OS-L6": 4,
   "R-A15-19765ad": 1,
@@ -139,7 +139,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 146,
+  "count": 148,
   "date": "2026-12-05"
  },
  "digest": {
@@ -160,8 +160,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "a9a515c1537c319c",
-  "prompts": "be98db34f643a86c"
+  "board": "2fecad5af84d3fe6",
+  "prompts": "c4b54b27972c5f2f"
  },
  "main_red_since": {},
  "merged": {
@@ -584,6 +584,14 @@
    "issue": 169,
    "kind": "continue",
    "launched": "2026-12-05T07:31:04+00:00",
+   "refile_of": null,
+   "task": "A3"
+  },
+  "C-A3-5": {
+   "filed": "2026-12-05T10:17:24.484237+00:00",
+   "head": "b6904cbd03788558ae8290def0d67b3cdc46d261",
+   "issue": 192,
+   "kind": "continue",
    "refile_of": null,
    "task": "A3"
   },
@@ -1134,6 +1142,7 @@
    "task": "OS-F2"
   },
   "C-OS-F3-1": {
+   "closed": "2026-12-05T10:17:24.484237+00:00",
    "filed": "2026-12-05T09:52:10.474142+00:00",
    "head": "0003c069202f413cb740392e6f315dd9a204ecf8",
    "issue": 188,
@@ -1178,6 +1187,14 @@
    "issue": 185,
    "kind": "continue",
    "launched": "2026-12-05T09:30:42+00:00",
+   "refile_of": null,
+   "task": "OS-L15"
+  },
+  "C-OS-L15-5": {
+   "filed": "2026-12-05T10:17:24.484237+00:00",
+   "head": "6f197424cde17ac84f02419e9c8ec6c1c7fd7e90",
+   "issue": 191,
+   "kind": "continue",
    "refile_of": null,
    "task": "OS-L15"
   },
@@ -2409,8 +2426,8 @@
    "state": "stalled"
   },
   "OS-F3": {
-   "since": "2026-12-05T09:52:10.474142+00:00",
-   "state": "stalled"
+   "since": "2026-12-05T10:17:24.484237+00:00",
+   "state": "building"
   },
   "OS-F4": {
    "since": "2026-12-05T05:24:18.495673+00:00",
@@ -2443,6 +2460,10 @@
   "OS-L15": {
    "since": "2026-12-05T09:26:58.019620+00:00",
    "state": "stalled"
+  },
+  "OS-L15b": {
+   "since": "2026-12-05T10:17:24.484237+00:00",
+   "state": "ready"
   },
   "OS-L16": {
    "since": "2026-12-04T20:37:56.522138+00:00",
