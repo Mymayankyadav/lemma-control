@@ -125,6 +125,7 @@ tasks:
     needs: [A1, OS-L4]
     lock: false
     lane: "roadmap"
+    parked: "Waiting for Control: the Life bridge method list (plan 08-android-native.md §2) is not in any repository"
   - id: B1
     repo: "lemma-browser"
     title: "Spike: lookups with the screen off"
@@ -412,7 +413,7 @@ tasks:
     repo: "lemma-android"
     title: "`artifacts.lock` and bridge version"
     wave: 2
-    needs: [A1, OS-L2]
+    needs: [A1, OS-L2, OS-L2w]
     lock: false
     lane: "roadmap"
   - id: A7

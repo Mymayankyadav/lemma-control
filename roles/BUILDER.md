@@ -25,6 +25,7 @@ That PR is your claim. No sign-in, no waiting for anyone.
 - A bundle task (its spec lists members, e.g. `OS-F1`) is built whole in its one PR: every member's Done, in the order the bundle spec gives, one or more commits per member starting with the member ID. Never open a PR for a member.
 - Stay inside the spec's Scope. Anything you think belongs outside it goes in one line under "Notes for Control" in the PR body, not in the PR.
 - New features stay behind a flag that defaults off; in core, add each new flag as `true` to `betaDefaults` in `src/flags.ts` too, so beta testing devices see it (DECISIONS.md BETA-FLAGS). Migrations are additive only. No new dependency unless the spec names it.
+- Codex sandboxes have no KVM: Android emulator (instrumentation) tests cannot pass there. Run everything else locally, say "device tests not runnable here (no KVM)" in the PR body, and let CI's emulator jobs (`full-e2e`, `emulator-smoke`) be the device pass. Never spend a session retrying a local emulator.
 - Push at least once an hour so nothing is lost. Pushes before Ready run only a one-minute scope check.
 
 ## Self-review (before Ready)
