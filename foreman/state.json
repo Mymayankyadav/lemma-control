@@ -209,7 +209,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "f11c3f8838735b39",
+  "board": "7d169cbe80543a32",
   "prompts": "abe21166e71d43b8"
  },
  "main_red_since": {},
@@ -441,10 +441,12 @@
    "task": "BF4"
   },
   "B-BF4-2": {
+   "closed": "2026-12-05T19:52:28.901891+00:00",
    "filed": "2026-12-05T19:47:23.105246+00:00",
    "head": null,
    "issue": 257,
    "kind": "builder",
+   "launched": "2026-12-05T19:50:34+00:00",
    "refile_of": "B-BF4-1",
    "task": "BF4"
   },
@@ -873,6 +875,7 @@
    "head": "1b2ad7190faa992e96f3f8c465580e0ea6cb5fba",
    "issue": 266,
    "kind": "continue",
+   "launched": "2026-12-05T19:52:24+00:00",
    "refile_of": null,
    "task": "AF2"
   },
@@ -1213,6 +1216,7 @@
    "head": "f80d4aeaf7d085ad861069d4808a402d192effe5",
    "issue": 263,
    "kind": "continue",
+   "launched": "2026-12-05T19:51:45+00:00",
    "refile_of": null,
    "task": "B7"
   },
@@ -1221,6 +1225,7 @@
    "head": "dc6a7e7912b8b7cc3d3b4094883cafd528e1fa87",
    "issue": 265,
    "kind": "continue",
+   "launched": "2026-12-05T19:52:10+00:00",
    "refile_of": null,
    "task": "BF1"
   },
@@ -1523,6 +1528,7 @@
    "head": "214125976ba81f1fb1b308cc58404040364ea99c",
    "issue": 264,
    "kind": "continue",
+   "launched": "2026-12-05T19:51:59+00:00",
    "refile_of": null,
    "task": "OS-F1"
   },
@@ -1599,6 +1605,7 @@
    "head": "f9a30e1e041eab64d5e9691079eab3ddd8eb7d99",
    "issue": 267,
    "kind": "continue",
+   "launched": "2026-12-05T19:52:35+00:00",
    "refile_of": null,
    "task": "OS-F3"
   },
@@ -1811,6 +1818,7 @@
    "head": "9d007e856eff19eb92581064385ef5e09f96ddfa",
    "issue": 262,
    "kind": "reviewer",
+   "launched": "2026-12-05T19:51:32+00:00",
    "refile_of": null,
    "task": "A17"
   },
@@ -2206,6 +2214,7 @@
    "head": "62ef9fdf77f1ee2ed400bd4f927419c07495ba25",
    "issue": 258,
    "kind": "reviewer",
+   "launched": "2026-12-05T19:50:46+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -2214,6 +2223,7 @@
    "head": "62ef9fdf77f1ee2ed400bd4f927419c07495ba25",
    "issue": 259,
    "kind": "reviewer",
+   "launched": "2026-12-05T19:50:56+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -2302,6 +2312,7 @@
    "head": "68d4bb6bb53b375188f3fe8f112cd4767147519a",
    "issue": 260,
    "kind": "reviewer",
+   "launched": "2026-12-05T19:51:09+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -2310,6 +2321,7 @@
    "head": "68d4bb6bb53b375188f3fe8f112cd4767147519a",
    "issue": 261,
    "kind": "reviewer",
+   "launched": "2026-12-05T19:51:20+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -3168,8 +3180,8 @@
    "state": "review"
   },
   "BF4": {
-   "since": "2026-12-05T17:14:33.634805+00:00",
-   "state": "early"
+   "since": "2026-12-05T19:52:28.901891+00:00",
+   "state": "building"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
