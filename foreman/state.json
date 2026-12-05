@@ -26,7 +26,8 @@
   },
   "BF3": {
    "pr-gate": [
-    "7e6e66a74badf8e4108534b7b9ecd14de1c7bf7d"
+    "7e6e66a74badf8e4108534b7b9ecd14de1c7bf7d",
+    "81dfca98ca73a7e348e9114ae9173a45bbfce31d"
    ]
   },
   "BUG1770": {
@@ -100,7 +101,7 @@
   "C-B7": 9,
   "C-BF1": 2,
   "C-BF2": 7,
-  "C-BF3": 8,
+  "C-BF3": 9,
   "C-BF4": 1,
   "C-BUG1770": 1,
   "C-BUG1791": 2,
@@ -139,6 +140,7 @@
   "R-B11-6c405d4": 2,
   "R-B11-9c65209": 2,
   "R-B22-205803c": 2,
+  "R-B22-aafe392": 2,
   "R-B22-d6f77f4": 2,
   "R-B3-0ab1120": 4,
   "R-B3-24296c4": 1,
@@ -221,7 +223,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 56,
+  "count": 59,
   "date": "2026-12-06"
  },
  "digest": {
@@ -244,7 +246,7 @@
   }
  },
  "hashes": {
-  "board": "b8157f1d05b2de1c",
+  "board": "aac262a33a9a9649",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -1140,6 +1142,7 @@
    "task": "B22"
   },
   "C-B22-2": {
+   "closed": "2026-12-05T22:08:01.043583+00:00",
    "filed": "2026-12-05T21:58:03.798756+00:00",
    "head": "d6f77f40a2f4628e6d5924939caf1692065d50ab",
    "issue": 308,
@@ -1597,6 +1600,14 @@
    "issue": 292,
    "kind": "continue",
    "launched": "2026-12-05T21:20:20+00:00",
+   "refile_of": null,
+   "task": "BF3"
+  },
+  "C-BF3-9": {
+   "filed": "2026-12-05T22:08:01.043583+00:00",
+   "head": "81dfca98ca73a7e348e9114ae9173a45bbfce31d",
+   "issue": 315,
+   "kind": "continue",
    "refile_of": null,
    "task": "BF3"
   },
@@ -2371,6 +2382,22 @@
    "issue": 285,
    "kind": "reviewer",
    "launched": "2026-12-05T20:51:03+00:00",
+   "refile_of": null,
+   "task": "B22"
+  },
+  "R-B22-aafe392-1": {
+   "filed": "2026-12-05T22:08:01.043583+00:00",
+   "head": "aafe392d7bfd2c6ec81f862d6f02c69886ec70fe",
+   "issue": 313,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "B22"
+  },
+  "R-B22-aafe392-2": {
+   "filed": "2026-12-05T22:08:01.043583+00:00",
+   "head": "aafe392d7bfd2c6ec81f862d6f02c69886ec70fe",
+   "issue": 314,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "B22"
   },
@@ -3644,8 +3671,8 @@
    "state": "bundled"
   },
   "B22": {
-   "since": "2026-12-05T21:58:03.798756+00:00",
-   "state": "red"
+   "since": "2026-12-05T22:08:01.043583+00:00",
+   "state": "review"
   },
   "B23": {
    "since": "2026-12-05T19:47:23.105246+00:00",
@@ -3700,8 +3727,8 @@
    "state": "rework"
   },
   "BF3": {
-   "since": "2026-12-05T21:44:59.925880+00:00",
-   "state": "building"
+   "since": "2026-12-05T22:08:01.043583+00:00",
+   "state": "red"
   },
   "BF4": {
    "since": "2026-12-05T21:58:03.798756+00:00",
