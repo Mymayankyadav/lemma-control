@@ -47,9 +47,9 @@
   "B-OS-F3": 1,
   "B-OS-L15": 1,
   "C-A15": 2,
-  "C-A3": 3,
+  "C-A3": 4,
   "C-A5": 1,
-  "C-A9": 5,
+  "C-A9": 6,
   "C-AF2": 2,
   "C-B1": 3,
   "C-B11": 4,
@@ -130,7 +130,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 123,
+  "count": 125,
   "date": "2026-12-05"
  },
  "digest": {
@@ -151,7 +151,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "7ea7d8e1d2831a2b",
+  "board": "69ac3bdc6578af0d",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -303,6 +303,7 @@
    "head": null,
    "issue": 164,
    "kind": "builder",
+   "launched": "2026-12-05T07:21:03+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -311,6 +312,7 @@
    "head": null,
    "issue": 165,
    "kind": "builder",
+   "launched": "2026-12-05T07:21:15+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -551,6 +553,14 @@
    "refile_of": null,
    "task": "A3"
   },
+  "C-A3-4": {
+   "filed": "2026-12-05T07:21:21.100190+00:00",
+   "head": "b6904cbd03788558ae8290def0d67b3cdc46d261",
+   "issue": 169,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "A3"
+  },
   "C-A5-1": {
    "closed": "2026-12-04T20:43:13.759869+00:00",
    "filed": "2026-12-04T20:17:34.514953+00:00",
@@ -608,6 +618,14 @@
    "issue": 133,
    "kind": "continue",
    "launched": "2026-12-05T04:51:21+00:00",
+   "refile_of": null,
+   "task": "A9"
+  },
+  "C-A9-6": {
+   "filed": "2026-12-05T07:21:21.100190+00:00",
+   "head": "f7e0f1e4ee77b4b120f5d3b69ab6d5a159238a3d",
+   "issue": 168,
+   "kind": "continue",
    "refile_of": null,
    "task": "A9"
   },
@@ -849,6 +867,7 @@
    "head": "4752051276906bfd18b490b41118b2065f2d09a8",
    "issue": 163,
    "kind": "continue",
+   "launched": "2026-12-05T07:20:50+00:00",
    "refile_of": null,
    "task": "B7"
   },
@@ -1332,6 +1351,7 @@
    "task": "B3"
   },
   "R-B3-600a0e7-1": {
+   "closed": "2026-12-05T07:21:21.100190+00:00",
    "filed": "2026-12-05T07:06:15.510040+00:00",
    "head": "600a0e7cc5464c6127402495bdd7fccd42e3f39f",
    "issue": 162,
@@ -1917,8 +1937,8 @@
    "state": "done"
   },
   "A3": {
-   "since": "2026-12-05T05:45:47.282673+00:00",
-   "state": "building"
+   "since": "2026-12-05T07:21:21.100190+00:00",
+   "state": "stalled"
   },
   "A4": {
    "since": "2026-12-04T11:37:24.793483+00:00",
@@ -1941,8 +1961,8 @@
    "state": "bundled"
   },
   "A9": {
-   "since": "2026-12-05T05:40:44.793738+00:00",
-   "state": "spec-question"
+   "since": "2026-12-05T07:21:21.100190+00:00",
+   "state": "rework"
   },
   "AF1": {
    "since": "2026-12-04T20:37:56.522138+00:00",
@@ -2013,8 +2033,8 @@
    "state": "bundled"
   },
   "B3": {
-   "since": "2026-12-05T07:06:15.510040+00:00",
-   "state": "review"
+   "since": "2026-12-05T07:21:21.100190+00:00",
+   "state": "merging"
   },
   "B4": {
    "since": "2026-12-05T04:35:25.938847+00:00",
