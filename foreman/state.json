@@ -179,7 +179,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "752b681c38262184",
+  "board": "a8cd6e59c9c5e15a",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -1298,6 +1298,7 @@
    "head": "28e902a2bfddc2199b58d39589946d6a1dc1ac45",
    "issue": 225,
    "kind": "continue",
+   "launched": "2026-12-05T16:10:48+00:00",
    "refile_of": null,
    "task": "OS-F1"
   },
@@ -1437,6 +1438,7 @@
    "task": "OS-L6"
   },
   "D-B6-1": {
+   "closed": "2026-12-05T16:14:13.904352+00:00",
    "filed": "2026-12-05T15:54:00.557920+00:00",
    "head": "ca5762e7a5bc2d645436d51b2d45eb904a822e01",
    "issue": 221,
@@ -2653,8 +2655,8 @@
    "state": "done"
   },
   "B6": {
-   "since": "2026-12-05T15:54:00.557920+00:00",
-   "state": "red"
+   "since": "2026-12-05T16:14:13.904352+00:00",
+   "state": "spec-question"
   },
   "B7": {
    "since": "2026-12-05T15:18:46.984184+00:00",
