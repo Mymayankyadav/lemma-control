@@ -147,7 +147,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "c8e9f47e54c28b85",
+  "board": "c121a799186f2542",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -660,6 +660,7 @@
    "task": "AF2"
   },
   "C-AF2-3": {
+   "closed": "2026-12-05T08:01:31.211735+00:00",
    "filed": "2026-12-05T07:46:27.225194+00:00",
    "head": "ef8e5ea68e58c94eb9437851b54e85393934196e",
    "issue": 173,
@@ -1197,6 +1198,7 @@
    "head": "e65c96311803528c3b34b2b8afbc99ca68c7ef67",
    "issue": 174,
    "kind": "reviewer",
+   "launched": "2026-12-05T08:00:49+00:00",
    "refile_of": null,
    "task": "A9"
   },
@@ -2021,8 +2023,8 @@
    "state": "waiting"
   },
   "AF2": {
-   "since": "2026-12-05T07:46:27.225194+00:00",
-   "state": "stalled"
+   "since": "2026-12-05T08:01:31.211735+00:00",
+   "state": "building"
   },
   "B1": {
    "since": "2026-12-05T05:30:40.251692+00:00",
