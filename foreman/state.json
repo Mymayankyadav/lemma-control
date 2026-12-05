@@ -1,9 +1,6 @@
 {
- "blocked": {
-  "A15|review": "review:648e493cb9b5be259576d65593e3e1d39f700709",
-  "B1|review": "fixing:2c8e7613243d6efb8faed3a4f8d8f568921ae3ec",
-  "B3|review": "review:73e708572160d6682a165d28b0ead968096f88d3"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 21,
  "ci_failures": {
   "BUG1770": {
@@ -55,18 +52,18 @@
   "C-OS-L6": 4,
   "R-A15-19765ad": 1,
   "R-A15-3dcb3e6": 1,
-  "R-A15-648e493": 2,
+  "R-A15-648e493": 3,
   "R-A15-9222a01": 1,
   "R-A5-036b983": 2,
   "R-A5-c2246d2": 2,
   "R-B1-27cc4df": 3,
-  "R-B1-2c8e761": 2,
+  "R-B1-2c8e761": 3,
   "R-B1-be2b9ee": 1,
   "R-B11-3ac0fb7": 2,
   "R-B11-6c405d4": 2,
   "R-B11-9c65209": 2,
   "R-B3-0ab1120": 4,
-  "R-B3-73e7085": 2,
+  "R-B3-73e7085": 3,
   "R-B4-ae85739": 1,
   "R-BUG1747-da3b981": 1,
   "R-BUG1749-4d1f485": 1,
@@ -81,7 +78,7 @@
   "R-BUG1761-1f359c5": 1,
   "R-BUG1770-59b689f": 1,
   "R-BUG1770-6d69789": 1,
-  "R-BUG1770-771ea99": 1,
+  "R-BUG1770-771ea99": 2,
   "R-BUG1770-d681669": 1,
   "R-BUG1770-f63f0e6": 1,
   "R-BUG1788-706ad82": 1,
@@ -95,19 +92,19 @@
   "R-BUG1799-5f25bf4": 1,
   "R-BUG1802-5af66ed": 1,
   "R-BUG1804-7b46083": 1,
-  "R-BUG1812-4a0ac0e": 1,
+  "R-BUG1812-4a0ac0e": 2,
   "R-BUG1812-7b568d8": 1,
   "R-BUG1813-b44f599": 1,
   "R-BUG1816-adfce1e": 1,
   "R-BUG1820-acfcb50": 1,
   "R-BUG1821-0e8df52": 1,
-  "R-N239-5bbca21": 1,
+  "R-N239-5bbca21": 2,
   "R-OS-L2-9354abb": 1,
   "R-OS-L6-4b8250a": 2,
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 89,
+  "count": 95,
   "date": "2026-12-05"
  },
  "digest": {
@@ -128,7 +125,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "df64b8fc04b623e8",
+  "board": "0aa48e6c847c4844",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -860,6 +857,14 @@
    "refile_of": "R-A15-648e493-1",
    "task": "A15"
   },
+  "R-A15-648e493-3": {
+   "filed": "2026-12-05T04:45:27.511783+00:00",
+   "head": "648e493cb9b5be259576d65593e3e1d39f700709",
+   "issue": 139,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "A15"
+  },
   "R-A15-9222a01-1": {
    "closed": "2026-12-04T19:52:34.501310+00:00",
    "filed": "2026-12-04T19:17:15.513774+00:00",
@@ -957,6 +962,14 @@
    "kind": "reviewer",
    "launched": "2026-12-04T21:51:18+00:00",
    "refile_of": "R-B1-2c8e761-1",
+   "task": "B1"
+  },
+  "R-B1-2c8e761-3": {
+   "filed": "2026-12-05T04:45:27.511783+00:00",
+   "head": "2c8e7613243d6efb8faed3a4f8d8f568921ae3ec",
+   "issue": 138,
+   "kind": "reviewer",
+   "refile_of": null,
    "task": "B1"
   },
   "R-B1-be2b9ee-1": {
@@ -1085,6 +1098,14 @@
    "kind": "reviewer",
    "launched": "2026-12-04T21:51:37+00:00",
    "refile_of": "R-B3-73e7085-1",
+   "task": "B3"
+  },
+  "R-B3-73e7085-3": {
+   "filed": "2026-12-05T04:45:27.511783+00:00",
+   "head": "73e708572160d6682a165d28b0ead968096f88d3",
+   "issue": 137,
+   "kind": "reviewer",
+   "refile_of": null,
    "task": "B3"
   },
   "R-B4-ae85739-1": {
@@ -1234,12 +1255,21 @@
    "task": "BUG1770"
   },
   "R-BUG1770-771ea99-1": {
+   "closed": "2026-12-05T04:45:27.511783+00:00",
    "filed": "2026-12-04T21:48:41.534858+00:00",
    "head": "771ea99284e60dafdab83722442665c2b74834d8",
    "issue": 114,
    "kind": "reviewer",
    "launched": "2026-12-04T21:51:53+00:00",
    "refile_of": null,
+   "task": "BUG1770"
+  },
+  "R-BUG1770-771ea99-2": {
+   "filed": "2026-12-05T04:45:27.511783+00:00",
+   "head": "771ea99284e60dafdab83722442665c2b74834d8",
+   "issue": 135,
+   "kind": "reviewer",
+   "refile_of": "R-BUG1770-771ea99-1",
    "task": "BUG1770"
   },
   "R-BUG1770-d681669-1": {
@@ -1372,12 +1402,21 @@
    "task": "BUG1804"
   },
   "R-BUG1812-4a0ac0e-1": {
+   "closed": "2026-12-05T04:45:27.511783+00:00",
    "filed": "2026-12-04T21:59:37.864518+00:00",
    "head": "4a0ac0e6c9cd2b45b7992e6f10115a35b8d4c82d",
    "issue": 116,
    "kind": "reviewer",
    "launched": "2026-12-04T22:11:32+00:00",
    "refile_of": null,
+   "task": "BUG1812"
+  },
+  "R-BUG1812-4a0ac0e-2": {
+   "filed": "2026-12-05T04:45:27.511783+00:00",
+   "head": "4a0ac0e6c9cd2b45b7992e6f10115a35b8d4c82d",
+   "issue": 134,
+   "kind": "reviewer",
+   "refile_of": "R-BUG1812-4a0ac0e-1",
    "task": "BUG1812"
   },
   "R-BUG1812-7b568d8-1": {
@@ -1431,12 +1470,21 @@
    "task": "BUG1821"
   },
   "R-N239-5bbca21-1": {
+   "closed": "2026-12-05T04:45:27.511783+00:00",
    "filed": "2026-12-04T21:38:09.841909+00:00",
    "head": "5bbca21d7a8c08aa604b4426850cf5db46e18e4d",
    "issue": 108,
    "kind": "reviewer",
    "launched": "2026-12-04T21:41:50+00:00",
    "refile_of": null,
+   "task": "N239"
+  },
+  "R-N239-5bbca21-2": {
+   "filed": "2026-12-05T04:45:27.511783+00:00",
+   "head": "5bbca21d7a8c08aa604b4426850cf5db46e18e4d",
+   "issue": 136,
+   "kind": "reviewer",
+   "refile_of": "R-N239-5bbca21-1",
    "task": "N239"
   },
   "R-OS-L2-9354abb-1": {
