@@ -173,8 +173,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "91386647f987df19",
-  "prompts": "be98db34f643a86c"
+  "board": "bb60403a836590c7",
+  "prompts": "f47fed4ba4feb94a"
  },
  "main_red_since": {},
  "merged": {
@@ -562,6 +562,7 @@
    "head": null,
    "issue": 216,
    "kind": "builder",
+   "launched": "2026-12-05T15:13:29+00:00",
    "refile_of": null,
    "task": "OS-L15c"
   },
@@ -638,6 +639,7 @@
    "head": "abcdd9bfed399c5cba48a303a02a098b8ce4e86d",
    "issue": 212,
    "kind": "continue",
+   "launched": "2026-12-05T15:12:40+00:00",
    "refile_of": null,
    "task": "A3"
   },
@@ -756,6 +758,7 @@
    "head": "d48b7d6f8af03ff8d2c546815742499b5538be26",
    "issue": 213,
    "kind": "continue",
+   "launched": "2026-12-05T15:12:56+00:00",
    "refile_of": null,
    "task": "AF2"
   },
@@ -928,6 +931,7 @@
    "head": "66adfc939615a6befd8e0a5484ad8da1462bfb76",
    "issue": 207,
    "kind": "continue",
+   "launched": "2026-12-05T15:11:35+00:00",
    "refile_of": null,
    "task": "B6"
   },
@@ -1045,6 +1049,7 @@
    "head": "7f3e652a80945496eb13312aa7a9657fb51c42cc",
    "issue": 208,
    "kind": "continue",
+   "launched": "2026-12-05T15:11:45+00:00",
    "refile_of": null,
    "task": "B7"
   },
@@ -1083,6 +1088,7 @@
    "head": "3657b2db7751d6027ba319ca4b7973e42287313f",
    "issue": 210,
    "kind": "continue",
+   "launched": "2026-12-05T15:12:11+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -1101,6 +1107,7 @@
    "head": "93e2bff40c24496e1df35285c1de02c6842a7401",
    "issue": 211,
    "kind": "continue",
+   "launched": "2026-12-05T15:12:23+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -1245,6 +1252,7 @@
    "head": "c0787ae0062d1cc0fcd7276c0542ad290388b2fb",
    "issue": 209,
    "kind": "continue",
+   "launched": "2026-12-05T15:11:58+00:00",
    "refile_of": null,
    "task": "OS-F1"
   },
@@ -1263,6 +1271,7 @@
    "head": "9ec3c51bd427850c6a1a521f0a58508ae3ad9ac6",
    "issue": 214,
    "kind": "continue",
+   "launched": "2026-12-05T15:13:09+00:00",
    "refile_of": null,
    "task": "OS-F2"
   },
@@ -1281,6 +1290,7 @@
    "head": "8613d4844cb5824ce2247baf1e41d6934d3a844c",
    "issue": 215,
    "kind": "continue",
+   "launched": "2026-12-05T15:13:19+00:00",
    "refile_of": null,
    "task": "OS-F3"
   },
@@ -2287,6 +2297,7 @@
    "head": "ab66f354c5f3ad589248e7d233856243feb44f15",
    "issue": 205,
    "kind": "reviewer",
+   "launched": "2026-12-05T15:11:13+00:00",
    "refile_of": null,
    "task": "OS-L15"
   },
@@ -2295,6 +2306,7 @@
    "head": "ab66f354c5f3ad589248e7d233856243feb44f15",
    "issue": 206,
    "kind": "reviewer",
+   "launched": "2026-12-05T15:11:25+00:00",
    "refile_of": null,
    "task": "OS-L15"
   },
@@ -2417,6 +2429,10 @@
   "A15": {
    "since": "2026-12-05T05:10:35.392138+00:00",
    "state": "done"
+  },
+  "A16": {
+   "since": "2026-12-05T15:13:45.454212+00:00",
+   "state": "ready"
   },
   "A2": {
    "since": "2026-12-04T11:37:24.793483+00:00",
