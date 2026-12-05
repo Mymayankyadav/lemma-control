@@ -151,7 +151,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "66d0d4ec4e3a821e",
+  "board": "d2c479e18795336a",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -906,6 +906,7 @@
    "head": "75e9f4814d1ecba7d75988b3d3c29424f12fcb5e",
    "issue": 180,
    "kind": "continue",
+   "launched": "2026-12-05T09:00:19+00:00",
    "refile_of": null,
    "task": "B6"
   },
@@ -920,6 +921,7 @@
    "task": "B7"
   },
   "C-BF2-1": {
+   "closed": "2026-12-05T09:01:59.283316+00:00",
    "filed": "2026-12-05T08:36:38.958230+00:00",
    "head": "651e3b983a18bc42ee5c9ba3ea18378f5255db87",
    "issue": 179,
@@ -2186,8 +2188,8 @@
    "state": "waiting"
   },
   "BF2": {
-   "since": "2026-12-05T08:36:38.958230+00:00",
-   "state": "rework"
+   "since": "2026-12-05T09:01:59.283316+00:00",
+   "state": "building"
   },
   "BF3": {
    "since": "2026-12-05T07:26:19.428225+00:00",
