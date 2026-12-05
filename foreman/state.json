@@ -111,6 +111,7 @@
   "C-OS-L15": 7,
   "C-OS-L15c": 1,
   "C-OS-L2": 1,
+  "C-OS-L30": 1,
   "C-OS-L6": 4,
   "D-B6": 1,
   "R-A15-19765ad": 1,
@@ -210,7 +211,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 39,
+  "count": 40,
   "date": "2026-12-06"
  },
  "digest": {
@@ -233,7 +234,7 @@
   }
  },
  "hashes": {
-  "board": "5c9e84162fa109d7",
+  "board": "3863e2d4eee19978",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -1113,6 +1114,7 @@
    "head": "205803c566e5fc793444f0014361e4c823fd39e7",
    "issue": 293,
    "kind": "continue",
+   "launched": "2026-12-05T21:20:32+00:00",
    "refile_of": null,
    "task": "B22"
   },
@@ -1545,6 +1547,7 @@
    "head": "54466611eac3ae5b24d2d5f55d44491f32cacac8",
    "issue": 292,
    "kind": "continue",
+   "launched": "2026-12-05T21:20:20+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -1900,6 +1903,14 @@
    "kind": "continue",
    "refile_of": null,
    "task": "OS-L2"
+  },
+  "C-OS-L30-1": {
+   "filed": "2026-12-05T21:23:12.950016+00:00",
+   "head": "ac835f4d79e2269f2bf1db2f6d0822c4ffefe595",
+   "issue": 296,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "OS-L30"
   },
   "C-OS-L6-1": {
    "filed": "2026-12-04T15:33:31.762873+00:00",
@@ -3185,6 +3196,7 @@
    "head": "33630479247b2f3eb5159a94705b4f60ef57ab86",
    "issue": 294,
    "kind": "reviewer",
+   "launched": "2026-12-05T21:20:45+00:00",
    "refile_of": null,
    "task": "OS-L29"
   },
@@ -3193,10 +3205,12 @@
    "head": "33630479247b2f3eb5159a94705b4f60ef57ab86",
    "issue": 295,
    "kind": "reviewer",
+   "launched": "2026-12-05T21:20:57+00:00",
    "refile_of": null,
    "task": "OS-L29"
   },
   "R-OS-L30-ac835f4-1": {
+   "closed": "2026-12-05T21:23:12.950016+00:00",
    "filed": "2026-12-05T21:04:04.357458+00:00",
    "head": "ac835f4d79e2269f2bf1db2f6d0822c4ffefe595",
    "issue": 290,
@@ -3210,6 +3224,7 @@
    "head": "00d40afafc05b323256d69b9adaeb096735bfbd2",
    "issue": 291,
    "kind": "reviewer",
+   "launched": "2026-12-05T21:20:07+00:00",
    "refile_of": null,
    "task": "OS-L31"
   },
@@ -3743,8 +3758,8 @@
    "state": "done"
   },
   "OS-L30": {
-   "since": "2026-12-05T21:04:04.357458+00:00",
-   "state": "review"
+   "since": "2026-12-05T21:23:12.950016+00:00",
+   "state": "rework"
   },
   "OS-L31": {
    "since": "2026-12-05T21:13:53.246033+00:00",
