@@ -150,6 +150,37 @@
    "scope_unreadable": [],
    "title": "Security centre methods: screen protection and app lock"
   },
+  "A17": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/build.gradle",
+    "android/app/src/main/AndroidManifest.xml",
+    "android/app/src/canary/**",
+    "android/app/src/main/java/**",
+    "scripts/build-community-android.sh",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/A17.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Canary build: Lemma Canary beside the real app"
+  },
   "A2": {
    "dependencies": [],
    "done": true,
@@ -2128,6 +2159,35 @@
     "the paths above"
    ],
    "title": "Delete `android/` after cutover (Owner `rules:` PR)"
+  },
+  "OS-L27": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/platform/device.ts",
+    "src/platform/auth.ts",
+    "src/platform/links.ts",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L27.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Sign-in returns to the app that started it"
   },
   "OS-L2w": {
    "dependencies": [],
