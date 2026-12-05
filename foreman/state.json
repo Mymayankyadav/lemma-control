@@ -158,23 +158,23 @@
  },
  "digest": {
   "escalations": [
-   "rounds:B1:4",
-   "rounds:B3:4",
-   "rounds:BUG1760:5",
    "rounds:BUG1770:4",
-   "missed:R-A15-648e493-2",
-   "missed:R-B3-73e7085-2",
-   "missed:R-B1-2c8e761-2"
+   "rounds:BUG1798:3",
+   "rounds:BUG1812:3",
+   "rounds:N239:3",
+   "rounds:BF2:3"
   ],
-  "last_at": "2026-12-05T03:48:34.079318+00:00",
-  "last_slot": "2026-12-05T09:00:00+05:30",
+  "last_at": "2026-12-05T15:33:59.185712+00:00",
+  "last_slot": "2026-12-05T21:00:00+05:30",
   "owner_items": [
+   "after:B1",
+   "after:B3",
    "owner:P2"
   ],
   "urgent": {}
  },
  "hashes": {
-  "board": "b974fd5a3f6b6e30",
+  "board": "37e6dedb0b0388f6",
   "prompts": "f47fed4ba4feb94a"
  },
  "main_red_since": {},
@@ -1301,6 +1301,7 @@
    "task": "OS-F3"
   },
   "C-OS-F3-2": {
+   "closed": "2026-12-05T15:33:59.185712+00:00",
    "filed": "2026-12-05T15:08:46.730425+00:00",
    "head": "8613d4844cb5824ce2247baf1e41d6934d3a844c",
    "issue": 215,
@@ -1795,6 +1796,7 @@
    "head": "ca5762e7a5bc2d645436d51b2d45eb904a822e01",
    "issue": 217,
    "kind": "reviewer",
+   "launched": "2026-12-05T15:30:52+00:00",
    "refile_of": null,
    "task": "B6"
   },
@@ -2708,8 +2710,8 @@
    "state": "building"
   },
   "OS-F3": {
-   "since": "2026-12-05T11:47:44.715948+00:00",
-   "state": "stalled"
+   "since": "2026-12-05T15:33:59.185712+00:00",
+   "state": "building"
   },
   "OS-F4": {
    "since": "2026-12-05T05:24:18.495673+00:00",
