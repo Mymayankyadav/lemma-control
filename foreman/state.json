@@ -65,7 +65,7 @@
   "C-BUG1816": 1,
   "C-N239": 3,
   "C-OS-F1": 3,
-  "C-OS-L15": 3,
+  "C-OS-L15": 4,
   "C-OS-L2": 1,
   "C-OS-L6": 4,
   "R-A15-19765ad": 1,
@@ -91,6 +91,7 @@
   "R-B6-75e9f48": 1,
   "R-B6-d31457a": 1,
   "R-BF2-651e3b9": 2,
+  "R-BF2-8ec9425": 2,
   "R-BUG1747-da3b981": 1,
   "R-BUG1749-4d1f485": 1,
   "R-BUG1752-a0e5f63": 1,
@@ -135,7 +136,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 138,
+  "count": 141,
   "date": "2026-12-05"
  },
  "digest": {
@@ -156,7 +157,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "2ce2f825e963a1be",
+  "board": "c880adb803bf776c",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -946,6 +947,7 @@
    "task": "BF2"
   },
   "C-BF2-2": {
+   "closed": "2026-12-05T09:26:58.019620+00:00",
    "filed": "2026-12-05T09:17:03.040590+00:00",
    "head": "8ec94254f0c5693e790df1fbb3503e5250f4a67c",
    "issue": 182,
@@ -1117,6 +1119,14 @@
    "issue": 171,
    "kind": "continue",
    "launched": "2026-12-05T07:40:28+00:00",
+   "refile_of": null,
+   "task": "OS-L15"
+  },
+  "C-OS-L15-4": {
+   "filed": "2026-12-05T09:26:58.019620+00:00",
+   "head": "6f197424cde17ac84f02419e9c8ec6c1c7fd7e90",
+   "issue": 185,
+   "kind": "continue",
    "refile_of": null,
    "task": "OS-L15"
   },
@@ -1549,6 +1559,22 @@
    "issue": 177,
    "kind": "reviewer",
    "launched": "2026-12-05T08:20:42+00:00",
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "R-BF2-8ec9425-1": {
+   "filed": "2026-12-05T09:26:58.019620+00:00",
+   "head": "8ec94254f0c5693e790df1fbb3503e5250f4a67c",
+   "issue": 183,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "R-BF2-8ec9425-2": {
+   "filed": "2026-12-05T09:26:58.019620+00:00",
+   "head": "8ec94254f0c5693e790df1fbb3503e5250f4a67c",
+   "issue": 184,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "BF2"
   },
@@ -2212,8 +2238,8 @@
    "state": "waiting"
   },
   "BF2": {
-   "since": "2026-12-05T09:17:03.040590+00:00",
-   "state": "red"
+   "since": "2026-12-05T09:26:58.019620+00:00",
+   "state": "review"
   },
   "BF3": {
    "since": "2026-12-05T07:26:19.428225+00:00",
@@ -2360,8 +2386,8 @@
    "state": "bundled"
   },
   "OS-L15": {
-   "since": "2026-12-05T07:56:29.581073+00:00",
-   "state": "building"
+   "since": "2026-12-05T09:26:58.019620+00:00",
+   "state": "stalled"
   },
   "OS-L16": {
    "since": "2026-12-04T20:37:56.522138+00:00",
