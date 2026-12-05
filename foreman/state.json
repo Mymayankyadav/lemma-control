@@ -3,6 +3,11 @@
  "blocked_at": {},
  "builder_slots": 21,
  "ci_failures": {
+  "B3": {
+   "full-e2e": [
+    "5fa08c838ff6084be65cee0e0af8e5d4899a5bcf"
+   ]
+  },
   "BUG1770": {
    "scope": [
     "6d6978979bd6582f217e30a1d114acb296ac85dc"
@@ -38,7 +43,7 @@
   "C-AF2": 2,
   "C-B1": 3,
   "C-B11": 4,
-  "C-B3": 2,
+  "C-B3": 3,
   "C-B4": 4,
   "C-B6": 6,
   "C-BUG1770": 1,
@@ -106,12 +111,13 @@
   "R-BUG1820-acfcb50": 1,
   "R-BUG1821-0e8df52": 1,
   "R-N239-5bbca21": 2,
+  "R-N239-b2da196": 1,
   "R-OS-L2-9354abb": 1,
   "R-OS-L6-4b8250a": 2,
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 111,
+  "count": 113,
   "date": "2026-12-05"
  },
  "digest": {
@@ -132,7 +138,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6f1769bc5ae8b5ec",
+  "board": "658abc05b6d0e919",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -663,6 +669,14 @@
    "issue": 142,
    "kind": "continue",
    "launched": "2026-12-05T05:10:51+00:00",
+   "refile_of": null,
+   "task": "B3"
+  },
+  "C-B3-3": {
+   "filed": "2026-12-05T06:05:50.916442+00:00",
+   "head": "5fa08c838ff6084be65cee0e0af8e5d4899a5bcf",
+   "issue": 157,
+   "kind": "continue",
    "refile_of": null,
    "task": "B3"
   },
@@ -1675,6 +1689,14 @@
    "refile_of": "R-N239-5bbca21-1",
    "task": "N239"
   },
+  "R-N239-b2da196-1": {
+   "filed": "2026-12-05T06:05:50.916442+00:00",
+   "head": "b2da196cc15672f4306429712d62c189af3002cb",
+   "issue": 156,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "N239"
+  },
   "R-OS-L2-9354abb-1": {
    "closed": "2026-12-04T16:52:35.188380+00:00",
    "filed": "2026-12-04T16:36:18.018443+00:00",
@@ -1853,8 +1875,8 @@
    "state": "bundled"
   },
   "B3": {
-   "since": "2026-12-05T06:00:50.292877+00:00",
-   "state": "merging"
+   "since": "2026-12-05T06:05:50.916442+00:00",
+   "state": "red"
   },
   "B4": {
    "since": "2026-12-05T04:35:25.938847+00:00",
@@ -1989,8 +2011,8 @@
    "state": "ready"
   },
   "N239": {
-   "since": "2026-12-05T05:24:18.495673+00:00",
-   "state": "building"
+   "since": "2026-12-05T06:05:50.916442+00:00",
+   "state": "review"
   },
   "OS-F1": {
    "since": "2026-12-05T05:50:54.524561+00:00",
