@@ -383,6 +383,13 @@ tasks:
     needs: []   # Control, 5 Dec 2026: the two gaps OS-L15b (#1993) left; the OAuth server stays off until it merges
     lock: true
     lane: "roadmap"
+  - id: OS-L27
+    repo: "lemma"
+    title: "Sign-in returns to the app that started it"
+    wave: 2
+    needs: []   # Control, 5 Dec 2026: the canary app (A17, P4) signs in on its own callback
+    lock: false
+    lane: "roadmap"
   - id: OS-L17
     repo: "lemma"
     title: "Migrations L2 and L8: devices, site rules, browser sessions 🔒"
@@ -416,6 +423,13 @@ tasks:
     title: "Security centre methods: screen protection and app lock"
     wave: 2
     needs: []   # Control, 5 Dec 2026: called by OS-L14 (in OS-F3); no Android task provided them
+    lock: false
+    lane: "roadmap"
+  - id: A17
+    repo: "lemma-android"
+    title: "Canary build: Lemma Canary beside the real app"
+    wave: 2
+    needs: []   # Control, 5 Dec 2026: for P4 (the 8 Dec beta app); A3 is merged
     lock: false
     lane: "roadmap"
   - id: A13
@@ -515,7 +529,7 @@ tasks:
     repo: "lemma-private"
     title: "Nightly canary"
     wave: 2
-    needs: [P1, A2]
+    needs: [A2, A17, OS-L27]   # Control, 5 Dec 2026: P1's environments wait for GitHub Pro (CANARY-KEY: plain repository secrets); the canary needs its own app ID and sign-in callback
     lock: false
     lane: "control"
   - id: OS-L10
