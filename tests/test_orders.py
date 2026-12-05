@@ -234,6 +234,28 @@ class Refiling(unittest.TestCase):
         run_plan(world(tasks(task("A9")), {"A9": [pr(9)]}), st)  # a PR appears: unblocked
         self.assertEqual(st["blocked"], {})
 
+    def test_reviewer_without_a_verdict_is_missed_after_the_review_limit_whatever_the_pr_did(self):
+        h = sha(1)
+        p = pr(1, head=h, readies=[ready(h)], updated=10)  # the PR moved after launch
+        mk = lambda launched: world(tasks(task("B4")), {"B4": [p]},
+                                    orders=[order(f"R-B4-{h[:7]}-1", "reviewer", "B4", created=launched + 1, launched=launched)])
+        st = lambda: {"orders": {f"R-B4-{h[:7]}-1": {"head": h}}}
+        self.assertEqual(closed(run_plan(mk(100), st())[0]), [])
+        acts = run_plan(mk(121), st())[0]
+        self.assertIn("no verdict for 120 minutes", closed(acts)[0][1])
+        self.assertEqual(filed(acts), [("reviewer", "B4")])
+
+    def test_a_block_expires_after_the_retry_time(self):
+        w = world(tasks(task("A9")), orders=[order("B-A9-2", "builder", "A9", created=31)])
+        st = aged_ready("A9")
+        st["orders"] = {"B-A9-2": {"refile_of": "B-A9-1"}}
+        acts, _, st, _ = run_plan(w, st)
+        self.assertIn("A9|build", st["blocked"])
+        st["blocked_at"]["A9|build"] = (NOW - timedelta(minutes=181)).isoformat()
+        acts, _, st, _ = run_plan(world(tasks(task("A9"))), st)
+        self.assertEqual(filed(acts), [("builder", "A9")])
+        self.assertEqual((st["blocked"], st["blocked_at"]), ({}, {}))
+
 
 if __name__ == "__main__":
     unittest.main()

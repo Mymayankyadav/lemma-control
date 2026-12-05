@@ -25,6 +25,8 @@ timing:
   stall_minutes: 90     # open PR, no push, no Ready -> stalled -> continuation order
   launch_timeout_minutes: 30   # order without LAUNCHED -> re-file once
   silent_minutes: 45    # LAUNCHED but no PR activity or verdict -> re-file once
+  review_silent_minutes: 120  # a reviewer order LAUNCHED with no verdict this long -> re-file once (PR activity does not count)
+  blocked_retry_minutes: 180  # a twice-missed task is tried again after this long even if nothing changed
   review_rounds_escalate: 3
   ci_repairs_before_debugger: 2
   main_red_alert_minutes: 30

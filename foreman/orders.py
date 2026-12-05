@@ -77,6 +77,14 @@ def _missed(o: Order, v: TaskView | None, timing: dict, now: datetime) -> str | 
         if now - o.created_at > timedelta(minutes=timing["launch_timeout_minutes"]):
             return f"not launched within {timing['launch_timeout_minutes']} minutes"
         return None
+    if o.kind == "reviewer":
+        # Only a verdict ends a review (purpose_met). Other PR activity (CI, the gate, a builder's comment) says nothing
+        # about whether the reviewer's work task is alive, so a review is missed after a fixed time (5 Dec 2026: three
+        # overnight reviewer orders sat "launched" for 7 hours because the PR moved after launch).
+        limit = int(timing.get("review_silent_minutes", 120))
+        if now - o.launched_at > timedelta(minutes=limit):
+            return f"launched but no verdict for {limit} minutes"
+        return None
     if now - o.launched_at > timedelta(minutes=timing["silent_minutes"]):
         if v and v.pr and v.pr.state == "open" and v.pr.updated_at > o.launched_at:
             return None
@@ -177,12 +185,21 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     alive: list[Order] = []
     taken = set(meta_all) | {o.order_id for o in world.orders}
 
-    # Unblock: a twice-missed (task, group) is retried only after its state or head changes.
+    # Unblock: a twice-missed (task, group) is retried after its state or head changes, or after
+    # `blocked_retry_minutes` (Dot or Codex may have been down; 5 Dec 2026).
+    blocked_at = state.setdefault("blocked_at", {})
+    retry = timedelta(minutes=int(timing.get("blocked_retry_minutes", 180)))
     for key, mark in list(blocked.items()):
         tid = key.split("|")[0]
         v = views.get(tid)
-        if v is None or f"{v.state}:{v.head}" != mark:
+        since = blocked_at.get(key)
+        expired = since is None or now - datetime.fromisoformat(since) >= retry  # no time: a block from before 5 Dec
+        if v is None or f"{v.state}:{v.head}" != mark or expired:
             del blocked[key]
+            blocked_at.pop(key, None)
+    for key in list(blocked_at):
+        if key not in blocked:
+            del blocked_at[key]
 
     # 1. Existing open orders: close when done, re-file once when missed, then escalate.
     refiles: list[tuple[Order, str]] = []
@@ -202,6 +219,7 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
                 escalations.append((f"missed:{o.order_id}",
                                     f"{o.task}: order {o.order_id} missed twice ({miss}); give the prompt to a chat"))
                 blocked[f"{o.task}|{_group(o.kind)}"] = f"{v.state}:{v.head}"
+                blocked_at[f"{o.task}|{_group(o.kind)}"] = now.isoformat()
             else:
                 refiles.append((o, miss))
             continue

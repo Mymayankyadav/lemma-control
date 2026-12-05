@@ -65,7 +65,7 @@ Rules:
 - Work-task reuse: a `continue` order's first line ends with `Reuse: #<issue>` naming the task's newest builder or continue order that Dot launched. Dot sends the order into that finished work task (it already knows the PR) and starts a new one only when it cannot. Reviewer and debugger orders always start a new work task.
 - Open-PR limits (`max_open_prs`, e.g. core's 20 from `scope` MAX-OPEN-PRS): a new builder order is filed only while the repo's open non-CI PRs plus its open builder orders stay `open_pr_headroom` below the limit, and the Prompts issue offers no ready task of a repo at its limit. A PR whose `scope` failed only on MAX-OPEN-PRS is waiting for room, not red: it gets no continuation order, and the board names it so Control re-runs `scope` once the repo has room.
 - Close an order issue when its purpose is met: builder/continue/debugger when the PR gets a new push or Ready; reviewer when a verdict for its order ID appears or the head moves.
-- Order with no `LAUNCHED`/`FAILED` comment after `launch_timeout_minutes`, or launched with no PR activity/verdict after `silent_minutes`: close it, file once more with the next `<n>`. A second miss: escalation to Control.
+- Order with no `LAUNCHED`/`FAILED` comment after `launch_timeout_minutes`, or launched with no PR activity/verdict after `silent_minutes` (a reviewer order: no verdict `review_silent_minutes` after launch, whatever else happened on the PR): close it, file once more with the next `<n>`. A second miss: escalation to Control, and the task gets no order of that group until its state or head changes or `blocked_retry_minutes` pass.
 - Only comments by `crew_login` count as `LAUNCHED`/`FAILED`.
 - Respect `codex_orders_per_day`.
 
