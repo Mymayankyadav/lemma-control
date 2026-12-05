@@ -75,6 +75,7 @@
   "R-BUG1760-8b6aa00": 1,
   "R-BUG1760-c9bcea4": 1,
   "R-BUG1760-d8a7c3c": 1,
+  "R-BUG1760-e8fd464": 1,
   "R-BUG1761-1f359c5": 1,
   "R-BUG1770-59b689f": 1,
   "R-BUG1770-6d69789": 1,
@@ -89,6 +90,7 @@
   "R-BUG1798-2a21204": 1,
   "R-BUG1798-65fbfaf": 1,
   "R-BUG1798-753def2": 1,
+  "R-BUG1798-e8a6ec9": 1,
   "R-BUG1799-5f25bf4": 1,
   "R-BUG1802-5af66ed": 1,
   "R-BUG1804-7b46083": 1,
@@ -104,7 +106,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 95,
+  "count": 97,
   "date": "2026-12-05"
  },
  "digest": {
@@ -125,7 +127,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "0aa48e6c847c4844",
+  "board": "61a478bbae0d3f30",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -1146,6 +1148,7 @@
    "task": "BUG1752"
   },
   "R-BUG1760-3ec2ae8-1": {
+   "closed": "2026-12-05T04:50:29.723329+00:00",
    "filed": "2026-12-05T04:25:21.692941+00:00",
    "head": "3ec2ae8b8598b19aaed0cb71d3119a3ac9188e95",
    "issue": 131,
@@ -1221,6 +1224,14 @@
    "issue": 80,
    "kind": "reviewer",
    "launched": "2026-12-04T20:42:03+00:00",
+   "refile_of": null,
+   "task": "BUG1760"
+  },
+  "R-BUG1760-e8fd464-1": {
+   "filed": "2026-12-05T04:50:29.723329+00:00",
+   "head": "e8fd4647e3fb39a40cf9bfc84062f3ef05bfa674",
+   "issue": 140,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "BUG1760"
   },
@@ -1363,11 +1374,20 @@
    "task": "BUG1798"
   },
   "R-BUG1798-753def2-1": {
+   "closed": "2026-12-05T04:50:29.723329+00:00",
    "filed": "2026-12-05T04:25:21.692941+00:00",
    "head": "753def2b211a6f8c63892d8073e199fb65cdc503",
    "issue": 132,
    "kind": "reviewer",
    "launched": "2026-12-05T04:30:49+00:00",
+   "refile_of": null,
+   "task": "BUG1798"
+  },
+  "R-BUG1798-e8a6ec9-1": {
+   "filed": "2026-12-05T04:50:29.723329+00:00",
+   "head": "e8a6ec9140a7e6c5b8be8c77e6f0728afc4ccad0",
+   "issue": 141,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "BUG1798"
   },
@@ -1749,8 +1769,8 @@
    "state": "done"
   },
   "BUG1798": {
-   "since": "2026-12-05T04:25:21.692941+00:00",
-   "state": "review"
+   "since": "2026-12-05T04:50:29.723329+00:00",
+   "state": "fixing"
   },
   "BUG1799": {
    "since": "2026-12-04T20:52:48.735189+00:00",
