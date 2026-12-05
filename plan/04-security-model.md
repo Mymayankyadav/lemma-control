@@ -1,5 +1,7 @@
 # 04 · Security model
 
+> **Amended 5 Dec 2026 (D21–D23):** `18-browser-use-v2-and-reader.md` §A1 replaces invariants I1 and I2 and the `order`, `payment`, `credentials`, `send`, `account` and `delete` rows below, and adds I11–I13. Claude still never pays and never sees a secret; Lemma fills codes and passwords after your passkey, and orders, sends and deletes need a passkey approval.
+
 You want Claude to drive the browser while you watch, with limits you set per site and per session that the chat cannot get around. This document turns that into code paths and tests.
 
 ## 1. Invariants (each has a test that fails if it breaks)

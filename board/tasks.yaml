@@ -826,3 +826,129 @@ tasks:
     wave: 2
     members: [A13, A14, A12]
     lane: "roadmap"
+  # Plan 18 (Control, 5 Dec 2026, on Mayank's word): browser use v2 and the reader. Decisions D21–D25.
+  # Reader (core, flag `reader`, on for Beta testing devices)
+  - id: OS-L29
+    repo: "lemma"
+    title: "Reader data and commands 🔒"
+    wave: 3
+    needs: []
+    lock: true
+    lane: "roadmap"
+  - id: OS-L30
+    repo: "lemma"
+    title: "Reader documents: structure from PDF, LaTeX, EPUB and Markdown"
+    wave: 3
+    needs: []
+    lock: false
+    lane: "roadmap"
+  - id: OS-L31
+    repo: "lemma"
+    title: "Interactive figure kit"
+    wave: 3
+    needs: []
+    lock: false
+    lane: "roadmap"
+  - id: OS-L32
+    repo: "lemma"
+    title: "Library and import"
+    wave: 4
+    needs: [OS-L29, OS-L30]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L33
+    repo: "lemma"
+    title: "Reading view on phone, iPad and web"
+    wave: 4
+    needs: [OS-L29, OS-L30, OS-L31]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Open the reader on the iPad website and in the beta app with Beta testing on"
+  - id: OS-L35
+    repo: "lemma"
+    title: "Claude reads along: reader tools in the Lemma connector 🔒"
+    wave: 4
+    needs: [OS-L29, OS-L31]
+    lock: true
+    lane: "roadmap"
+  - id: OS-L34
+    repo: "lemma"
+    title: "Textbook tools: search, highlights, bookmarks, notes and peeks"
+    wave: 5
+    needs: [OS-L33]
+    lock: false
+    lane: "roadmap"
+  - id: OS-L36
+    repo: "lemma"
+    title: "Ask the book and Read with Claude"
+    wave: 5
+    needs: [OS-L33, OS-L35]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Start Read with Claude on a real book and ask about a passage"
+  - id: OS-L37
+    repo: "lemma"
+    title: "Crash plans and quick checks"
+    wave: 5
+    needs: [OS-L33]
+    lock: false
+    lane: "roadmap"
+  # Browser use v2 (D21–D23)
+  - id: OS-L28
+    repo: "lemma"
+    title: "Browser use v2 in core: secure fill, passkey results and safety settings 🔒"
+    wave: 5
+    needs: [OS-F3]
+    lock: true
+    lane: "roadmap"
+  - id: B22
+    repo: "lemma-browser"
+    title: "Passkey decision and secure-fill classes in the rule engine 🔒"
+    wave: 3
+    needs: []
+    lock: true
+    lane: "roadmap"
+  - id: B26
+    repo: "lemma-browser"
+    title: "Spike: site passkeys in Lemma's browser"
+    wave: 3
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Phone run on the POCO: try a site passkey sign-in in the spike build"
+  - id: B25
+    repo: "lemma-browser"
+    title: "Passkey approval sheet 🔒"
+    wave: 5
+    needs: [B22, BF2]
+    lock: true
+    lane: "roadmap"
+  - id: B23
+    repo: "lemma-browser"
+    title: "Code and password fill with passkey 🔒"
+    wave: 5
+    needs: [B22, BF1, BF2]
+    lock: true
+    lane: "roadmap"
+  - id: B24
+    repo: "lemma-browser"
+    title: "Payment hand-over to your UPI app 🔒"
+    wave: 5
+    needs: [B22, BF2, BF3]
+    lock: true
+    lane: "roadmap"
+  - id: A18
+    repo: "lemma-android"
+    title: "Passkey approval key 🔒"
+    wave: 3
+    needs: []
+    lock: true
+    lane: "roadmap"
+  - id: A19
+    repo: "lemma-android"
+    title: "Codes, password fill and passkey approvals in the Drive host 🔒"
+    wave: 6
+    needs: [A18, AF1, B23, B24, B25]
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Phone run in the beta app: a real one-time code sign-in and a ₹1 UPI hand-over"
