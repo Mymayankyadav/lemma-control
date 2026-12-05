@@ -28,6 +28,8 @@ timing:
   review_silent_minutes: 120  # a reviewer order LAUNCHED with no verdict this long -> re-file once (PR activity does not count)
   blocked_retry_minutes: 180  # a twice-missed task is tried again after this long even if nothing changed
   review_rounds_escalate: 3
+  review_rounds_cap: 3   # Mayank, 5 Dec 2026: after this many Rework/Fixed verdicts, no more orders until Control triages
+                         #   (Control raises it per task with review_rounds_cap in tasks.yaml)
   ci_repairs_before_debugger: 2
   main_red_alert_minutes: 30
   building_escalate_hours: 6

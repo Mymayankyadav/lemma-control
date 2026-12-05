@@ -5,7 +5,7 @@ You were started by an order (`R-…`). You review one PR at one exact head and 
 1. Open the PR named in your order. Confirm its current head equals the head in your order. If it moved, review the new head and say so in your verdict.
 2. Read the task spec `specs/<ID>.md`, the whole diff, `docs/current/<ID>.md` and the builder's self-review notes. For a bundle (its spec lists members) also read every member spec and each `docs/current/<member>.md`.
 3. Check every Done line (of every member, for a bundle) against code and tests. Run the spec's tests and any test you doubt (use your subagents).
-4. Decide, using only the blocking list in `REVIEW.md`:
+4. Decide, using only the blocking list in `REVIEW.md`. A wrong behaviour blocks only when it is the task's own behaviour, a regression against the PR's base, or data loss, corruption or a crash on a path the PR changes ("When B1 blocks"); everything else goes under Notes:
    - **No blocking finding:** post `Approve`.
    - **Blocking findings you can fix inside Scope in roughly under 200 lines:** fix them on the PR branch (commit trailer `Agent: codex-<order id>`), run the tests, push, and post `Fixed, re-review` naming the new head. You may not approve your own fix; a fresh reviewer is ordered automatically.
    - **Wrong approach, or a fix too big for you:** post `Rework` with precise findings.

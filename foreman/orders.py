@@ -50,6 +50,8 @@ def purpose_met(o: Order, meta: dict, v: TaskView | None) -> str | None:
     """Reason the order is no longer needed, or None."""
     if v is None:
         return "task no longer on the board"
+    if v.capped:
+        return f"held for Control after {v.rounds} review rounds"
     if o.kind == "builder":
         if v.state != "ready":
             return f"task is now {v.state}" + (f" (PR #{v.pr.number})" if v.pr else "")
@@ -273,7 +275,7 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
 
     # 2. Reviews first.
     for v in live:
-        if v.state not in ("review", "fixing") or f"{v.id}|review" in blocked:
+        if v.state not in ("review", "fixing") or f"{v.id}|review" in blocked or v.capped:
             continue
         need = (v.required - v.approvals) - review_heads[(v.id, v.head)]
         while need > 0 and review_open < caps["codex_reviewers"] and can_file():
@@ -289,7 +291,7 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     for v in live:
         if build_open >= caps["codex_builders"] or not can_file():
             break
-        if v.state not in ("stalled", "rework", "red") or v.id in build_tasks or f"{v.id}|build" in blocked:
+        if v.state not in ("stalled", "rework", "red") or v.id in build_tasks or f"{v.id}|build" in blocked or v.capped:
             continue
         if v.state == "red":
             if failed_repairs(state, v.id, v.failed_check) >= timing["ci_repairs_before_debugger"]:

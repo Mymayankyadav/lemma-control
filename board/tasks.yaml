@@ -127,6 +127,7 @@ tasks:
     lane: "roadmap"
   - id: B1
     repo: "lemma-browser"
+    review_rounds_cap: 6   # Control triage 5 Dec 2026: approved on 2c8e761 at 04:57 UTC; its builder only has to post Ready
     title: "Spike: lookups with the screen off"
     wave: 1
     needs: [B5]
@@ -144,6 +145,7 @@ tasks:
     pr: 5
   - id: B3
     repo: "lemma-browser"
+    review_rounds_cap: 6   # Control triage 5 Dec 2026: Rework findings are real (credential field, false success); BF2 needs B3
     title: "Spike: trusted input"
     wave: 1
     needs: [B5]
@@ -217,6 +219,7 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    parked: "Parked by Mayank, 5 Dec 2026: 7 review rounds and a conflict with main; not needed for the beta. PR #1971 and its branch stay; restart from the small fix after the beta"
   - id: BUG1761
     repo: "lemma"
     title: "Fix core bug #1761"

@@ -146,6 +146,8 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
 
         if v.pr and v.pr.state == "open":
             v.rounds = sum(1 for x in v.pr.verdicts if x.kind in ("fixed", "rework"))
+            cap = int(t.get("review_rounds_cap", timing.get("review_rounds_cap", 0)) or 0)
+            v.capped = cap > 0 and v.rounds >= cap and v.state in PR_STATES and v.state != "merging"
         if v.state == "red":
             heads = ci_fail.setdefault(tid, {}).setdefault(v.failed_check, [])
             if pr.head not in heads:
@@ -162,7 +164,8 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
 
         if v.state in PR_STATES and v.state != "merging" and v.rounds >= timing["review_rounds_escalate"]:
             escalations.append((f"rounds:{tid}:{v.rounds}",
-                                f"{tid}: {v.rounds} review rounds without approval (PR #{pr.number})"))
+                                f"{tid}: {v.rounds} review rounds without approval (PR #{pr.number})"
+                                + ("; orders stopped until Control triages it" if v.capped else "")))
         if v.state == "spec-question":
             last = pr.verdicts[-1]
             escalations.append((f"spec:{tid}:{_iso(last.at)}",

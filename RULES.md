@@ -1,4 +1,4 @@
-# Lemma rules · v1.1 (5 December 2026)
+# Lemma rules · v1.2 (5 December 2026)
 
 These rules govern all four Lemma repositories: `lemma`, `lemma-android`, `lemma-browser`, `lemma-private`. They replace every earlier coordination document (board #5, `OPERATIONS.md`, `ORGANISATION.md`, `CI-POLICY.md`, the sign-in sections of each `AGENTS.md`). Each rule names what enforces it.
 
@@ -67,3 +67,4 @@ A change that makes any invariant harder to test is a blocking finding.
 
 - v1.0 · 4 December 2026 · First version, replacing board #5 and the grant protocol.
 - v1.1 · 5 December 2026 · Reviewers (and debuggers) run on GPT-6.2 Sol Max instead of GPT-6.2 Astra Max, to save Codex usage (Mayank).
+- v1.2 · 5 December 2026 · Review loops end: after three `Rework`/`Fixed, re-review` verdicts the foreman orders nothing more for the task until Control triages it; a wrong behaviour blocks only when it is the task's own behaviour, a regression against the base, or data loss or a crash on a changed path (REVIEW.md). BUG1760 parked (Mayank).

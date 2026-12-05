@@ -89,6 +89,7 @@ class TaskView:
     approvals: int = 0
     required: int = 1
     rounds: int = 0
+    capped: bool = False  # review rounds reached the cap: no orders until Control triages
     failed_check: str | None = None
     missing_needs: list[str] = field(default_factory=list)
     extra_prs: list[PR] = field(default_factory=list)

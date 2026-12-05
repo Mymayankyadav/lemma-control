@@ -14,6 +14,7 @@ Recorded by Control on Mayank's word. Product decisions carried over from `lemma
 | OP6 | Chat window 30 min; Codex caps 4 builders, 3 reviewers |
 | OP7 | Core bugs get one of every three builder slots |
 | OP8 | The crew account is `mayankyadav1999`: Write on `lemma`, `lemma-android`, `lemma-browser`; no access to `lemma-control` or `lemma-private` |
+| OP9 | Review loops (Mayank, 5 Dec 2026): a cap of three `Rework`/`Fixed, re-review` rounds per PR, then no orders until Control triages (Control may raise it per task); B1 blocks only for the task's own behaviour, a regression against the base, or data loss or a crash on a changed path (REVIEW.md); BUG1760 parked until after the beta |
 
 Mayank confirmed OP1–OP7 as written on 4 December 2026.
 

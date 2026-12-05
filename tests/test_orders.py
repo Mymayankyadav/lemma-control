@@ -257,6 +257,36 @@ class Refiling(unittest.TestCase):
         self.assertEqual((st["blocked"], st["blocked_at"]), ({}, {}))
 
 
+class ReviewRoundCap(unittest.TestCase):
+    def _w(self, cap=None, **over):
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("fixed", f"R-B4-{i}-1", h, at=10 - i) for i in range(3)])
+        t = task("B4", **({"review_rounds_cap": cap} if cap is not None else {}))
+        return world(tasks(t), {"B4": [p]}, **over)
+
+    def test_no_cap_by_default(self):
+        self.assertEqual(filed(run_plan(self._w())[0]), [("reviewer", "B4")])
+
+    def test_the_cap_stops_orders_and_holds_the_task_for_control(self):
+        from foreman.render import next_action
+        w = self._w(timing={"review_rounds_cap": 3})
+        acts, _, _, views = run_plan(w)
+        self.assertEqual(filed(acts), [])
+        self.assertTrue(views["B4"].capped)
+        self.assertEqual(next_action(views["B4"], [], w.settings), "Held for Control: 3 review rounds (cap 3)")
+
+    def test_a_held_task_closes_its_open_orders(self):
+        h = sha(7)
+        w = self._w(timing={"review_rounds_cap": 3})
+        w.orders.append(order(f"R-B4-{h[:7]}-1", "reviewer", "B4", created=5))
+        acts = run_plan(w)[0]
+        self.assertEqual(closed(acts), [(f"R-B4-{h[:7]}-1", "held for Control after 3 review rounds")])
+        self.assertEqual(filed(acts), [])
+
+    def test_control_raises_the_cap_per_task(self):
+        self.assertEqual(filed(run_plan(self._w(cap=4, timing={"review_rounds_cap": 3}))[0]), [("reviewer", "B4")])
+
+
 if __name__ == "__main__":
     unittest.main()
 

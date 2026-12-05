@@ -24,12 +24,22 @@ Builders use this for their self-review before Ready. Reviewers use it for their
 
 Everything else (naming, style, structure you would have done differently, nice-to-haves) is **not** blocking. Put it under "Notes" in the verdict; Control may turn it into a task later.
 
+### When B1 (wrong behaviour) blocks
+
+Since 5 December 2026 (Mayank), a B1 finding blocks only if it is one of:
+
+1. **The task's own behaviour:** it breaks a Done line, a listed test, or, for a bug task, the issue's reproduction.
+2. **A regression:** the same steps work on the PR's base commit and fail on the head. Name the base commit and what it did there.
+3. **Data loss, corruption or a crash** on a path the PR adds or changes.
+
+Anything else is a Note, not a Finding, however real: a problem that also happens on the base, or an edge case outside what the task asks. Give its steps under Notes so Control can file it as a bug. Each B1 finding says which of 1, 2 or 3 it is. B2 to B9 block as before.
+
 ## Verdicts
 
 First line exactly one of:
 
 - `Approve` — no blocking finding on this head.
-- `Fixed, re-review` — you found blocking findings and fixed them yourself, inside Scope, in roughly under 200 changed lines. Push your commits (trailer `Agent: <your name>`), then post the verdict naming the new head. You cannot approve it; the foreman orders a fresh reviewer.
+- `Fixed, re-review` — you found blocking findings and fixed them yourself, inside Scope, in roughly under 200 changed lines. Fix only those findings, with the smallest change; do not extend the PR into new areas. Push your commits (trailer `Agent: <your name>`), then post the verdict naming the new head. You cannot approve it; the foreman orders a fresh reviewer.
 - `Rework` — wrong approach, or the fix is too big for you. List the findings precisely; they become the next builder's brief.
 - `Spec question` — the spec is wrong or contradicts itself. Say exactly what and propose the fix. The task pauses for Control.
 
@@ -47,6 +57,6 @@ Notes: non-blocking observations
 
 ## Limits
 
-- Three review rounds without approval: the foreman escalates the task to Control.
+- Three review rounds without approval (`Rework` or `Fixed, re-review` verdicts): the foreman stops ordering builders and reviewers for the task and Control triages it. Control may allow more rounds for one task (`review_rounds_cap` in `board/tasks.yaml`).
 - Two failed CI repairs of the same check: the next order is a debugger order (root cause and a failing test first).
 - 🔒 tasks need two approvals from different orders.

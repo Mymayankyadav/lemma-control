@@ -70,6 +70,9 @@ def next_action(v: TaskView, orders: list[Order], settings: dict) -> str:
         return "Gate merges when checks pass"
     if st == "red":
         return f"Repair `{v.failed_check}`" + (f" · {oids}" if oids else "")
+    if v.capped and st in ("review", "fixing", "rework", "stalled", "red", "building"):
+        cap = t.get("review_rounds_cap", settings["timing"].get("review_rounds_cap"))
+        return f"Held for Control: {v.rounds} review rounds (cap {cap})" + (f" · {oids}" if oids else "")
     if st in ("review", "fixing"):
         base = f"Review {v.approvals}/{v.required}" + (" (fresh reviewer after a fix)" if st == "fixing" else "")
         return base + (f" · {oids}" if oids else " · reviewer order due")

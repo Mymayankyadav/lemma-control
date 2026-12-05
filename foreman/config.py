@@ -30,6 +30,7 @@ DEFAULTS = {
         "launch_timeout_minutes": 30,
         "silent_minutes": 45,
         "review_rounds_escalate": 3,
+        "review_rounds_cap": 0,  # 0 = no cap
         "ci_repairs_before_debugger": 2,
         "main_red_alert_minutes": 30,
         "building_escalate_hours": 6,
