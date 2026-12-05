@@ -128,7 +128,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "d54ed3687783a51f",
+  "board": "1dd902b904a66620",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -532,6 +532,7 @@
    "task": "A9"
   },
   "C-A9-5": {
+   "closed": "2026-12-05T05:17:46.810166+00:00",
    "filed": "2026-12-05T04:40:25.587037+00:00",
    "head": "551104acf9ed3890aa2252e509773ad2843478e8",
    "issue": 133,
@@ -570,10 +571,12 @@
    "task": "B1"
   },
   "C-B1-3": {
+   "closed": "2026-12-05T05:17:46.810166+00:00",
    "filed": "2026-12-05T05:00:31.589723+00:00",
    "head": "2c8e7613243d6efb8faed3a4f8d8f568921ae3ec",
    "issue": 143,
    "kind": "continue",
+   "launched": "2026-12-05T05:11:09+00:00",
    "refile_of": null,
    "task": "B1"
   },
@@ -630,6 +633,7 @@
    "head": "73e708572160d6682a165d28b0ead968096f88d3",
    "issue": 142,
    "kind": "continue",
+   "launched": "2026-12-05T05:10:51+00:00",
    "refile_of": null,
    "task": "B3"
   },
@@ -783,6 +787,7 @@
    "head": "4a0ac0e6c9cd2b45b7992e6f10115a35b8d4c82d",
    "issue": 145,
    "kind": "continue",
+   "launched": "2026-12-05T05:11:27+00:00",
    "refile_of": null,
    "task": "BUG1812"
   },
@@ -809,6 +814,7 @@
    "head": "5bbca21d7a8c08aa604b4426850cf5db46e18e4d",
    "issue": 146,
    "kind": "continue",
+   "launched": "2026-12-05T05:11:46+00:00",
    "refile_of": null,
    "task": "N239"
   },
@@ -1677,8 +1683,8 @@
    "state": "bundled"
   },
   "A9": {
-   "since": "2026-12-05T04:40:25.587037+00:00",
-   "state": "stalled"
+   "since": "2026-12-05T05:17:46.810166+00:00",
+   "state": "building"
   },
   "AF1": {
    "since": "2026-12-04T20:37:56.522138+00:00",
@@ -1689,8 +1695,8 @@
    "state": "building"
   },
   "B1": {
-   "since": "2026-12-05T05:00:31.589723+00:00",
-   "state": "stalled"
+   "since": "2026-12-05T05:17:46.810166+00:00",
+   "state": "merging"
   },
   "B10": {
    "since": "2026-12-04T20:37:56.522138+00:00",
