@@ -213,6 +213,7 @@
   "R-OS-L2-9354abb": 1,
   "R-OS-L27-f407a72": 1,
   "R-OS-L29-3363047": 2,
+  "R-OS-L29-54a675f": 2,
   "R-OS-L30-4239868": 1,
   "R-OS-L30-ac835f4": 1,
   "R-OS-L31-00d40af": 1,
@@ -223,7 +224,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 59,
+  "count": 61,
   "date": "2026-12-06"
  },
  "digest": {
@@ -246,7 +247,7 @@
   }
  },
  "hashes": {
-  "board": "aac262a33a9a9649",
+  "board": "e32aaca0f8f44f9c",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -1521,6 +1522,7 @@
    "head": "62ef9fdf77f1ee2ed400bd4f927419c07495ba25",
    "issue": 312,
    "kind": "continue",
+   "launched": "2026-12-05T22:11:26+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -1608,6 +1610,7 @@
    "head": "81dfca98ca73a7e348e9114ae9173a45bbfce31d",
    "issue": 315,
    "kind": "continue",
+   "launched": "2026-12-05T22:12:02+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -2390,6 +2393,7 @@
    "head": "aafe392d7bfd2c6ec81f862d6f02c69886ec70fe",
    "issue": 313,
    "kind": "reviewer",
+   "launched": "2026-12-05T22:11:38+00:00",
    "refile_of": null,
    "task": "B22"
   },
@@ -2398,6 +2402,7 @@
    "head": "aafe392d7bfd2c6ec81f862d6f02c69886ec70fe",
    "issue": 314,
    "kind": "reviewer",
+   "launched": "2026-12-05T22:11:49+00:00",
    "refile_of": null,
    "task": "B22"
   },
@@ -2586,6 +2591,7 @@
    "head": "4236d0980744a1165990eb984e6d1347e381e5fe",
    "issue": 309,
    "kind": "reviewer",
+   "launched": "2026-12-05T22:10:49+00:00",
    "refile_of": null,
    "task": "B7"
   },
@@ -3375,11 +3381,28 @@
    "refile_of": null,
    "task": "OS-L29"
   },
+  "R-OS-L29-54a675f-1": {
+   "filed": "2026-12-05T22:13:02.439275+00:00",
+   "head": "54a675fc44a71ae8e3961a94efae14ed8d0cbb37",
+   "issue": 316,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "OS-L29"
+  },
+  "R-OS-L29-54a675f-2": {
+   "filed": "2026-12-05T22:13:02.439275+00:00",
+   "head": "54a675fc44a71ae8e3961a94efae14ed8d0cbb37",
+   "issue": 317,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "OS-L29"
+  },
   "R-OS-L30-4239868-1": {
    "filed": "2026-12-05T22:03:26.333744+00:00",
    "head": "4239868d935364fcf560c2fa0f0ca71f3ff60463",
    "issue": 310,
    "kind": "reviewer",
+   "launched": "2026-12-05T22:11:01+00:00",
    "refile_of": null,
    "task": "OS-L30"
   },
@@ -3408,6 +3431,7 @@
    "head": "1ff18aab9039306cb41c6a53e89527a90aa4a21c",
    "issue": 311,
    "kind": "reviewer",
+   "launched": "2026-12-05T22:11:13+00:00",
    "refile_of": null,
    "task": "OS-L31"
   },
@@ -3939,8 +3963,8 @@
    "state": "waiting"
   },
   "OS-L29": {
-   "since": "2026-12-05T21:58:03.798756+00:00",
-   "state": "building"
+   "since": "2026-12-05T22:13:02.439275+00:00",
+   "state": "review"
   },
   "OS-L2w": {
    "since": "2026-12-05T04:40:25.587037+00:00",
