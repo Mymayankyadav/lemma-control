@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 27,
+ "builder_slots": 28,
  "ci_failures": {
   "B6": {
    "full-e2e": [
@@ -26,6 +26,7 @@
   }
  },
  "counters": {
+  "B-A16": 1,
   "B-A3": 1,
   "B-AF2": 1,
   "B-BF2": 1,
@@ -154,7 +155,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 175,
+  "count": 176,
   "date": "2026-12-05"
  },
  "digest": {
@@ -175,8 +176,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "efb9e8b32e58f778",
-  "prompts": "f47fed4ba4feb94a"
+  "board": "99ecf63c5db250d6",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
  "merged": {
@@ -322,6 +323,14 @@
   }
  },
  "orders": {
+  "B-A16-1": {
+   "filed": "2026-12-05T15:43:57.390788+00:00",
+   "head": null,
+   "issue": 220,
+   "kind": "builder",
+   "refile_of": null,
+   "task": "A16"
+  },
   "B-A3-1": {
    "closed": "2026-12-04T20:32:45.500088+00:00",
    "filed": "2026-12-04T20:22:36.809613+00:00",
@@ -1793,6 +1802,7 @@
    "task": "B6"
   },
   "R-B6-ca5762e-1": {
+   "closed": "2026-12-05T15:43:57.390788+00:00",
    "filed": "2026-12-05T15:23:50.681621+00:00",
    "head": "ca5762e7a5bc2d645436d51b2d45eb904a822e01",
    "issue": 217,
@@ -2303,6 +2313,7 @@
    "head": "686176faa1bcab2959d103f6fa352093e92a2a72",
    "issue": 218,
    "kind": "reviewer",
+   "launched": "2026-12-05T15:40:57+00:00",
    "refile_of": null,
    "task": "OS-F1"
   },
@@ -2311,6 +2322,7 @@
    "head": "686176faa1bcab2959d103f6fa352093e92a2a72",
    "issue": 219,
    "kind": "reviewer",
+   "launched": "2026-12-05T15:41:09+00:00",
    "refile_of": null,
    "task": "OS-F1"
   },
@@ -2591,8 +2603,8 @@
    "state": "done"
   },
   "B6": {
-   "since": "2026-12-05T15:23:50.681621+00:00",
-   "state": "review"
+   "since": "2026-12-05T15:43:57.390788+00:00",
+   "state": "merging"
   },
   "B7": {
    "since": "2026-12-05T15:18:46.984184+00:00",
