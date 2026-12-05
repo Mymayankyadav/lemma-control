@@ -769,6 +769,7 @@ tasks:
     wave: 2
     members: [OS-L7, OS-L8, OS-L17, OS-L9, OS-L20, OS-L23]
     lane: "roadmap"
+    review_rounds_cap: 5   # Control triage 5 Dec 2026: 2 review cycles (3 heads); findings are real schema gaps, and migrations cannot be fixed after merge
   - id: OS-F2
     repo: "lemma"
     title: "Life hub, navigation, Today's Life card, life-sync and the morning brief"
