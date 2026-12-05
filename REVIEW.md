@@ -57,6 +57,6 @@ Notes: non-blocking observations
 
 ## Limits
 
-- Three review rounds without approval (`Rework` or `Fixed, re-review` verdicts): the foreman stops ordering builders and reviewers for the task and Control triages it. Control may allow more rounds for one task (`review_rounds_cap` in `board/tasks.yaml`).
+- Three review rounds without approval (heads that got a `Rework` or `Fixed, re-review` verdict; the two reviews of a 🔒 head are one round): the foreman stops ordering builders and reviewers for the task and Control triages it. Control may allow more rounds for one task (`review_rounds_cap` in `board/tasks.yaml`).
 - Two failed CI repairs of the same check: the next order is a debugger order (root cause and a failing test first).
 - 🔒 tasks need two approvals from different orders.

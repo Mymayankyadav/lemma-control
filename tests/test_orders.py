@@ -260,7 +260,7 @@ class Refiling(unittest.TestCase):
 class ReviewRoundCap(unittest.TestCase):
     def _w(self, cap=None, **over):
         h = sha(7)
-        p = pr(7, head=h, verdicts=[verdict("fixed", f"R-B4-{i}-1", h, at=10 - i) for i in range(3)])
+        p = pr(7, head=h, verdicts=[verdict("fixed", f"R-B4-{i}-1", sha(10 + i) if i < 2 else h, at=10 - i) for i in range(3)])
         t = task("B4", **({"review_rounds_cap": cap} if cap is not None else {}))
         return world(tasks(t), {"B4": [p]}, **over)
 
@@ -282,6 +282,13 @@ class ReviewRoundCap(unittest.TestCase):
         acts = run_plan(w)[0]
         self.assertEqual(closed(acts), [(f"R-B4-{h[:7]}-1", "held for Control after 3 review rounds")])
         self.assertEqual(filed(acts), [])
+
+    def test_two_verdicts_on_one_head_are_one_round(self):
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("rework", "R-B4-a-1", sha(11)), verdict("rework", "R-B4-a-2", sha(11)),
+                                    verdict("fixed", "R-B4-b-1", h)])
+        views = run_plan(world(tasks(task("B4")), {"B4": [p]}, timing={"review_rounds_cap": 3}))[3]
+        self.assertEqual((views["B4"].rounds, views["B4"].capped), (2, False))
 
     def test_control_raises_the_cap_per_task(self):
         self.assertEqual(filed(run_plan(self._w(cap=4, timing={"review_rounds_cap": 3}))[0]), [("reviewer", "B4")])

@@ -189,7 +189,8 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
                 v.rebase_due = True
 
         if v.pr and v.pr.state == "open":
-            v.rounds = sum(1 for x in v.pr.verdicts if x.kind in ("fixed", "rework"))
+            # one round per reviewed head: a 🔒 task gets two verdicts per head (Control, 5 Dec 2026)
+            v.rounds = len({x.head for x in v.pr.verdicts if x.kind in ("fixed", "rework")})
             cap = int(t.get("review_rounds_cap", timing.get("review_rounds_cap", 0)) or 0)
             v.capped = cap > 0 and v.rounds >= cap and v.state in PR_STATES and v.state != "merging"
         if v.state == "red":
