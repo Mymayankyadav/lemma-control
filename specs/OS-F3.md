@@ -96,7 +96,7 @@ Not: Recipes (`lemma-private`).
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Dependencies: only those named in a member spec or approved in `DECISIONS.md` (D5).
 - Control, 5 Dec 2026 (OS-L19): a loosening change made on the phone arrives from `rulesSet` with a `org.lemma.browser.rules/policy-edit/v1` statement and signature (specs/A9.md). Store both with the change; a loosening without a statement that verifies against the device's registered rules key is flagged unsigned, like a web-made row. Tightening needs neither.
-- Control, 5 Dec 2026, 15:30 UTC: answers to PR #1991's hand-off. Apply the verified integration patch to the branch.
+- Control, 5 Dec 2026, 15:10 UTC: answers to PR #1991's hand-off. Apply the verified integration patch to the branch.
   - **Scope.** The bundle's own `Scope:` line above adds what the hand-off named: the five `*_life_mcp_*.sql` migrations, `mcp/index.ts` and `mcp/life-*.ts` (including `life-rules-edge.ts`), the push function's message kinds, `SettingsV7.tsx`, `src/platform/{bridge,port}.ts`, the connector guide, and the lookup command contract below. OS-L15c also edits `mcp/index.ts` (only its three browser routes); whichever merges second merges main.
   - **Replaced functions.** Replacing `lemma_life.stop_all()` compatibly is allowed: add the PR body line `Replaces function: lemma_life.stop_all (reviewer verified signature and behaviour)`. Do the same for `lemma_life.scope_max(text)` (next point).
   - **Lookup window length (OS-L21).** The plan says 15, 30 or 60 minutes, 30 by default (plan/02 §4.4, plan/04). Replace `lemma_life.scope_max` compatibly so `life.lookup` allows 60 minutes; every other scope keeps its bound. The MCP tool offers 15, 30 and 60.
