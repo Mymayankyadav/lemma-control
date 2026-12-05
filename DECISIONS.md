@@ -9,7 +9,7 @@ Recorded by Control on Mayank's word. Product decisions carried over from `lemma
 | OP1 | New coordination system per `RULES.md` v1.0; board #5 and the grant protocol retired |
 | OP2 | Agents (Dot, Codex, chats) write as the crew account; only Mayank's account writes to `lemma-control` |
 | OP3 | Owner gates are only: phone checks, secrets/signing/release, turning a feature on, product decisions, spending |
-| OP4 | 🔒 tasks merge on two independent GPT-6.2 Astra Max reviews; no per-PR Owner code review |
+| OP4 | 🔒 tasks merge on two independent reviews; no per-PR Owner code review. Reviewer model GPT-6.2 Sol Max (Mayank, 5 Dec 2026, to save usage; was GPT-6.2 Astra Max) |
 | OP5 | OS-L6 (core #1943) hold released: additive migration, tables unused until flags are on |
 | OP6 | Chat window 30 min; Codex caps 4 builders, 3 reviewers |
 | OP7 | Core bugs get one of every three builder slots |

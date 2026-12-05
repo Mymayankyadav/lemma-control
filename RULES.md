@@ -1,4 +1,4 @@
-# Lemma rules · v1.0 (4 December 2026)
+# Lemma rules · v1.1 (5 December 2026)
 
 These rules govern all four Lemma repositories: `lemma`, `lemma-android`, `lemma-browser`, `lemma-private`. They replace every earlier coordination document (board #5, `OPERATIONS.md`, `ORGANISATION.md`, `CI-POLICY.md`, the sign-in sections of each `AGENTS.md`). Each rule names what enforces it.
 
@@ -14,7 +14,7 @@ A PR is judged by the rules in force when it merges. Only Control changes this f
 | Gate | CI in each product repo | GitHub Actions and the merge bot |
 | Dot | ChatGPT agent that launches orders | the crew account |
 | Builder | an instant chat or a Codex session | the crew account |
-| Reviewer | a Codex session on GPT-6.2 Astra Max, started by an order | the crew account |
+| Reviewer | a Codex session on GPT-6.2 Sol Max, started by an order | the crew account |
 
 There is no CEO, orchestrator, grant, sign-in, heartbeat, generation or STOP_REQUEST.
 
@@ -66,3 +66,4 @@ A change that makes any invariant harder to test is a blocking finding.
 ## Changelog
 
 - v1.0 · 4 December 2026 · First version, replacing board #5 and the grant protocol.
+- v1.1 · 5 December 2026 · Reviewers (and debuggers) run on GPT-6.2 Sol Max instead of GPT-6.2 Astra Max, to save Codex usage (Mayank).

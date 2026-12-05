@@ -36,7 +36,7 @@ models:
   builder: GPT-6.2 Sol Max
   builder_effort: max
   builder_subagents: 3
-  reviewer: GPT-6.2 Astra Max
+  reviewer: GPT-6.2 Sol Max   # Mayank, 5 Dec 2026: was GPT-6.2 Astra Max (usage). Debugger orders use this model too
   reviewer_effort: max
   reviewer_subagents: 3
 
