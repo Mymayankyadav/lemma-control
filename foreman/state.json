@@ -97,7 +97,7 @@
   "C-A3": 6,
   "C-A5": 1,
   "C-A9": 6,
-  "C-AF2": 8,
+  "C-AF2": 9,
   "C-B1": 3,
   "C-B11": 4,
   "C-B22": 2,
@@ -240,7 +240,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 77,
+  "count": 78,
   "date": "2026-12-06"
  },
  "digest": {
@@ -263,7 +263,7 @@
   }
  },
  "hashes": {
-  "board": "1e65c7771ce30f75",
+  "board": "54a7c040059c5e16",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -1093,6 +1093,14 @@
    "issue": 299,
    "kind": "continue",
    "launched": "2026-12-05T21:31:14+00:00",
+   "refile_of": null,
+   "task": "AF2"
+  },
+  "C-AF2-9": {
+   "filed": "2026-12-05T23:08:20.617838+00:00",
+   "head": "59737a757e7558421e60a9be502ebb13ca6e3845",
+   "issue": 334,
+   "kind": "continue",
    "refile_of": null,
    "task": "AF2"
   },
@@ -3814,8 +3822,8 @@
    "state": "waiting"
   },
   "AF2": {
-   "since": "2026-12-05T21:38:07.853319+00:00",
-   "state": "building"
+   "since": "2026-12-05T23:08:20.617838+00:00",
+   "state": "stalled"
   },
   "B1": {
    "since": "2026-12-05T05:30:40.251692+00:00",
