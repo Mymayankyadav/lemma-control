@@ -4,7 +4,7 @@ Repo: `lemma` · Lane: roadmap · 🔒 needs two approvals: yes (OS-L18 is 🔒)
 
 ## Current state
 
-Not started. A bundle (Control, 5 Dec 2026, for the beta): it replaces one PR per member.
+Parked: folded into OS-F3 (Control, 5 Dec 2026, for the 8 Dec beta). Its members OS-L18 and OS-L21 are built in the OS-F3 PR; do not open a PR for OS-F4.
 
 ## What this task is
 

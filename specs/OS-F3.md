@@ -1,20 +1,24 @@
-# OS-F3 · Life MCP profile, Security centre and site rules 🔒
+# OS-F3 · Life MCP profile, Security centre, site rules, browser tools and lookup 🔒
 
-Repo: `lemma` · Lane: roadmap · 🔒 needs two approvals: yes (OS-L16, OS-L19 is 🔒)
+Repo: `lemma` · Lane: roadmap · 🔒 needs two approvals: yes (OS-L16, OS-L19, OS-L18 are 🔒)
 
 ## Current state
 
-Not started. A bundle (Control, 5 Dec 2026, for the beta): it replaces one PR per member.
+Not started. A bundle (Control, 5 Dec 2026, for the beta): it replaces one PR per member. Control, 5 Dec 2026 (for the 8 Dec beta): OS-F4's members OS-L18 and OS-L21 are folded in, so the MCP browser tools and `lookup` are built in this PR too; OS-F4 is parked.
 
 ## What this task is
 
-One builder builds every member below in this one PR, in this order, with no merge between them. The PR is titled `OS-F3 Life MCP profile, Security centre and site rules 🔒` and its body starts with `Task: OS-F3 · Agent: <your name>`. Never open a PR for a single member: `scope` and the gate know the members only through OS-F3.
+One builder builds every member below in this one PR, in this order, with no merge between them. The PR is titled `OS-F3 Life MCP profile, Security centre, site rules, browser tools and lookup 🔒` and its body starts with `Task: OS-F3 · Agent: <your name>`. Never open a PR for a single member: `scope` and the gate know the members only through OS-F3.
 
 1. OS-L16 · Life MCP profile: read tools, propose, access 🔒: https://github.com/Mymayankyadav/lemma-control/blob/main/specs/OS-L16.md
 2. OS-L14 · Security centre and What it saw: https://github.com/Mymayankyadav/lemma-control/blob/main/specs/OS-L14.md
 3. OS-L19 · Site rules editor 🔒: https://github.com/Mymayankyadav/lemma-control/blob/main/specs/OS-L19.md
+4. OS-L18 · `browser_read`, `browser_act` and Drive requests 🔒: https://github.com/Mymayankyadav/lemma-control/blob/main/specs/OS-L18.md
+5. OS-L21 · `lookup` and lookup windows: https://github.com/Mymayankyadav/lemma-control/blob/main/specs/OS-L21.md
 
-Needs (from outside the bundle, all merged before this starts): OS-L15, OS-L7, OS-L8, OS-L6, OS-L17, A9.
+Needs (from outside the bundle, all merged before this starts): OS-L15, OS-L7, OS-L8, OS-L6, OS-L17.
+
+Phone and browser sides (Control, 5 Dec 2026): A9 (the bridge), B14 (the step runner) and A11 (the phone's lookup service) are built in parallel in their own repos. Build against what is fixed already, not against their code: core `contracts/v1/` (`browser-act`, `browser-read`, `browser-step`, `device-command`, `device-result`, `lookup`, `site-rule` and their fixtures), the bridge methods listed in `specs/A9.md` (OS-L19 calls `rulesSet` through a bridge mock), and a fake phone in `tests/mcp` (OS-L18, OS-L21). Do not change a contract to suit this PR; a contract that cannot express what a Done line needs is a `Spec question`.
 
 ## Done
 
@@ -22,7 +26,7 @@ Done = every member's Done, Tests and Not lines, exactly as each member spec sta
 
 Paths: this PR may change the union of the members' Scopes, plus `docs/current/<member>.md` for each member and `docs/current/OS-F3.md`. `scope` and the gate enforce exactly that union (board/tasks.json).
 
-Order: OS-L16 first (the Life MCP profile, on OS-L15's OAuth server), then OS-L14 (Security centre and What it saw) and OS-L19 (site rules editor, inside the Security centre). OS-L15 records the Supabase OAuth server settings the Owner applies; OS-L16 tests run against the same local configuration.
+Order: OS-L16 first (the Life MCP profile, on OS-L15's OAuth server), then OS-L14 (Security centre and What it saw) and OS-L19 (site rules editor, inside the Security centre), then OS-L18 (browser_read, browser_act, Drive requests, on OS-L16's profile) and OS-L21 (`lookup`, reusing OS-L18's device-command relay). OS-L15 records the Supabase OAuth server settings the Owner applies; OS-L16 tests run against the same local configuration.
 
 ## How to build a bundle
 
@@ -64,6 +68,26 @@ Tests: e2e on web (tighten only); Android bridge mock (loosen calls `rulesSet`);
 Paths (member Scope): src/features/security/rules/**, tests, docs/current/OS-L19.md.
 
 Not: The rule engine (B11).
+
+### OS-L18 · `browser_read`, `browser_act` and Drive requests 🔒
+
+Done = `browser_read` (attach, next, snapshot, tabs, history) and `browser_act` (up to five steps) relay through device commands with 20 s and 25 s waits. `access(request, drive|watch)` creates a request and sends FCM `drive_request`. Attach codes are single-use and expire after 5 minutes. Step budgets. Audit rows written in the releasing transaction.
+
+Tests: tests/mcp with a fake phone: `done`, `refused`, `waiting_for_owner`, `handed_over`, `paused`, `stale_ref`; attach expiry and reuse; Stop mid-session.
+
+Paths (member Scope): supabase/functions/mcp/browser-*.ts, the push function's message kinds, tests, docs/current/OS-L18.md. Schemas from `templates/contracts/life-tools.schema.json`.
+
+Not: Rule decisions (the phone makes them).
+
+### OS-L21 · `lookup` and lookup windows
+
+Done = MCP `lookup` with sources from `access(status)`; `access(request, lookup)`; approvals through FCM; task handles for slow lookups; budgets.
+
+Tests: tests/mcp with a fake phone: approval timeout, unknown recipe, untrusted envelope present.
+
+Paths (member Scope): supabase/functions/mcp/lookup.ts, tests, docs/current/OS-L21.md.
+
+Not: Recipes (`lemma-private`).
 
 ## Notes
 

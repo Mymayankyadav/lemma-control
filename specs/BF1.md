@@ -4,7 +4,7 @@ Repo: `lemma-browser` · Lane: roadmap · 🔒 needs two approvals: no
 
 ## Current state
 
-Not started. A bundle (Control, 5 Dec 2026, for the beta): it replaces one PR per member.
+Not started. A bundle (Control, 5 Dec 2026, for the beta): it replaces one PR per member. Control, 5 Dec 2026 (for the 8 Dec beta): B18b, the Ask bar's attached-chat half, is folded in.
 
 ## What this task is
 
@@ -15,8 +15,11 @@ One builder builds every member below in this one PR, in this order, with no mer
 3. B10 · Password filling: https://github.com/Mymayankyadav/lemma-control/blob/main/specs/B10.md
 4. B18a · Ask bar and answer panel (without a chat): https://github.com/Mymayankyadav/lemma-control/blob/main/specs/B18a.md
 5. B21 · Memories from browsing: https://github.com/Mymayankyadav/lemma-control/blob/main/specs/B21.md
+6. B18b · Ask bar and answer panel (with an attached chat): https://github.com/Mymayankyadav/lemma-control/blob/main/specs/B18b.md
 
 Needs (from outside the bundle, all merged before this starts): B7.
+
+B18b without waiting for core and the phone (Control, 5 Dec 2026): an attached chat reaches the panel through the phone (A8) and core's MCP tools (OS-L18), which are built in parallel. Build against what is fixed already: the `say` step in core `contracts/v1/browser-step.schema.json` and its fixtures, and `owner_message` events as `life_browser_events` rows (`plan/09-data-model.md`). Put the hand-off behind one small interface in `browser-shell/ask/**` with a fake in tests; the phone side implements it in AF1.
 
 ## Done
 
@@ -86,6 +89,15 @@ Tests: Synthetic history; privacy test (no history rows in any upload).
 Paths (member Scope): memory-signals/**, tests.
 
 Not: Cloud processing.
+
+### B18b · Ask bar and answer panel (with an attached chat)
+
+B18a builds the first half; B18b the second: with a chat attached, typed text becomes an `owner_message` event and `say` answers appear in the panel with sources, Pin and Copy.
+
+Done = First half: text that is not an address offers "Ask Claude" and opens Claude or ChatGPT with the text typed. Second half: with a chat attached, your text becomes an `owner_message` event and `say` answers appear in the panel with sources, Pin and Copy.
+Tests: Routing tests; panel screenshot tests.
+Paths (member Scope): browser-shell/ask/**, tests, docs/current/B18b.md.
+Not: The paid API mode (D16).
 
 ## Notes
 
