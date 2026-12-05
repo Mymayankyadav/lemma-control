@@ -129,7 +129,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "29b97e7d6bd0b410",
+  "board": "45029fbf077d2b11",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -143,6 +143,11 @@
    "at": "2026-12-05T04:35:33+00:00",
    "pr": 7,
    "repo": "lemma-android"
+  },
+  "B1": {
+   "at": "2026-12-05T05:28:49+00:00",
+   "pr": 7,
+   "repo": "lemma-browser"
   },
   "B11": {
    "at": "2026-12-05T04:34:45+00:00",
@@ -980,6 +985,7 @@
    "head": "f7e0f1e4ee77b4b120f5d3b69ab6d5a159238a3d",
    "issue": 147,
    "kind": "reviewer",
+   "launched": "2026-12-05T05:30:45+00:00",
    "refile_of": null,
    "task": "A9"
   },
@@ -1705,8 +1711,8 @@
    "state": "building"
   },
   "B1": {
-   "since": "2026-12-05T05:17:46.810166+00:00",
-   "state": "merging"
+   "since": "2026-12-05T05:30:40.251692+00:00",
+   "state": "done"
   },
   "B10": {
    "since": "2026-12-04T20:37:56.522138+00:00",
