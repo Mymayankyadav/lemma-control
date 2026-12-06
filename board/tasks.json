@@ -53,7 +53,7 @@
    "dependencies": [
     "org.eclipse.angus:angus-mail (IMAP only; decided in D7 on 5 Dec 2026)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -71,7 +71,7 @@
    "dependencies": [
     "androidx.health.connect:connect-client (decided in D13 on 5 Dec 2026)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -87,7 +87,7 @@
   "A14": {
    "bundle": "AF2",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -433,7 +433,7 @@
     "androidx.health.connect:connect-client (decided in D13 on 5 Dec 2026)",
     "org.eclipse.angus:angus-mail (IMAP only; decided in D7 on 5 Dec 2026)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "members": [
