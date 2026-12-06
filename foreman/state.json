@@ -262,7 +262,7 @@
   }
  },
  "hashes": {
-  "board": "0bb43856eab0d525",
+  "board": "e8acdb3341ff4c50",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
@@ -1005,6 +1005,7 @@
    "head": "d86d988f62cdbaec8c0eb985c7cba8c46f6c6c05",
    "issue": 366,
    "kind": "continue",
+   "launched": "2026-12-06T03:11:04+00:00",
    "refile_of": null,
    "task": "A7"
   },
@@ -1782,6 +1783,7 @@
    "head": "38d4aa5ce288e9f89fee4c8a52e1a0a4ae74d620",
    "issue": 368,
    "kind": "continue",
+   "launched": "2026-12-06T03:11:31+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -1796,10 +1798,12 @@
    "task": "BF3"
   },
   "C-BF3-10": {
+   "closed": "2026-12-06T03:14:58.193367+00:00",
    "filed": "2026-12-06T03:09:49.908637+00:00",
    "head": "f1d6bf8ee451a43306f41fc8160258ba3b30eba6",
    "issue": 369,
    "kind": "continue",
+   "launched": "2026-12-06T03:11:46+00:00",
    "refile_of": null,
    "task": "BF3"
   },
@@ -2346,6 +2350,7 @@
    "head": "3412885ac78e1e3bfa1e6eb1cb44ee62e3806b1a",
    "issue": 370,
    "kind": "continue",
+   "launched": "2026-12-06T03:11:55+00:00",
    "refile_of": null,
    "task": "OS-L29"
   },
@@ -2374,6 +2379,7 @@
    "head": "75870cd55961924d4470c0d8cf3efb7222faa8a5",
    "issue": 371,
    "kind": "continue",
+   "launched": "2026-12-06T03:12:03+00:00",
    "refile_of": null,
    "task": "OS-L30"
   },
@@ -3981,6 +3987,7 @@
    "head": "2cc4e8a7dc194421ad4cdb06f488a7db2fd3569f",
    "issue": 367,
    "kind": "reviewer",
+   "launched": "2026-12-06T03:11:17+00:00",
    "refile_of": null,
    "task": "OS-L31"
   },
@@ -4309,8 +4316,8 @@
    "state": "rework"
   },
   "BF3": {
-   "since": "2026-12-05T22:43:17.203748+00:00",
-   "state": "rework"
+   "since": "2026-12-06T03:14:58.193367+00:00",
+   "state": "building"
   },
   "BF4": {
    "since": "2026-12-06T01:49:32.554244+00:00",
