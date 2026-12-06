@@ -60,7 +60,7 @@ def apply_orders(gh: GitHub, world: World, state: dict, actions: list[Action], t
             "labels": ["order", f"order-{a.kind}"]})
         number = (res or {}).get("number", 0)
         meta[a.order_id] = {"task": a.task, "kind": a.kind, "head": a.head, "filed": world.now.isoformat(),
-                            "refile_of": a.refile_of, "issue": number}
+                            "refile_of": a.refile_of, "issue": number, "ready_only": a.ready_only}
         open_orders[a.order_id] = Order(issue=number, order_id=a.order_id, kind=a.kind, task=a.task, open=True,
                                         created_at=world.now)
     return list(open_orders.values())

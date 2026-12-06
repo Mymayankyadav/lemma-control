@@ -340,6 +340,61 @@ class ReviewRoundCap(unittest.TestCase):
     def test_control_raises_the_cap_per_task(self):
         self.assertEqual(filed(run_plan(self._w(cap=4, timing={"review_rounds_cap": 3}))[0]), [("reviewer", "B4")])
 
+    def test_an_approved_head_without_ready_gets_a_ready_only_continuation_even_when_held(self):
+        """6 Dec 2026: a reviewer's fix voids the builder's Ready; BUG1770 and OS-L29 sat approved and unmergeable."""
+        from foreman.orders import READY_ONLY
+        from foreman.render import next_action
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("fixed", f"R-B4-{i}-1", sha(10 + i) if i < 2 else h, at=10 - i)
+                                    for i in range(3)] + [verdict("approve", "R-B4-y-1", h, at=2)])
+        w = world(tasks(task("B4")), {"B4": [p]}, timing={"review_rounds_cap": 3})
+        known = {"orders": {"R-B4-y-1": {"head": h}}}
+        views, esc = compute(w, dict(known))
+        v = views["B4"]
+        self.assertEqual((v.state, v.needs_ready, v.capped, v.approvals), ("fixing", True, False, 1))
+        self.assertFalse([e for e in esc if e[0].startswith("rounds:")])
+        self.assertEqual(next_action(v, [], w.settings), "Approved 1/1: Ready needed on the head · order due")
+        acts = run_plan(w, dict(known))[0]
+        self.assertEqual([(a.kind, a.task, a.reason) for a in acts if a.op == "file"], [("continue", "B4", READY_ONLY)])
+        p.readies.append(ready(h, at=1))
+        self.assertEqual(compute(w, dict(known))[0]["B4"].state, "merging")
+
+    def _approved_unready(self):
+        h = sha(7)
+        p = pr(7, head=h, pushed=200, verdicts=[verdict("fixed", "R-B4-x-1", h, at=150),
+                                                verdict("approve", "R-B4-y-1", h, at=100)])
+        return h, p
+
+    def test_an_older_continuation_is_replaced_by_a_ready_only_order(self):
+        from foreman.orders import READY_ONLY
+        h, p = self._approved_unready()
+        w = world(tasks(task("B4")), {"B4": [p]}, orders=[order("C-B4-4", "continue", "B4", created=30, launched=29)])
+        acts = run_plan(w, {"orders": {"R-B4-y-1": {"head": h}, "C-B4-4": {"head": h}}})[0]
+        self.assertEqual(closed(acts), [("C-B4-4", "approved without Ready: an order that only posts Ready replaces it")])
+        self.assertEqual([(a.kind, a.reason, a.ready_only) for a in acts if a.op == "file"], [("continue", READY_ONLY, True)])
+
+    def test_a_ready_only_order_stays_open_and_is_refiled_not_sent_to_a_chat(self):
+        from foreman.orders import READY_ONLY
+        h, p = self._approved_unready()
+        st = {"orders": {"R-B4-y-1": {"head": h}, "C-B4-5": {"head": h, "ready_only": True}}}
+        w = world(tasks(task("B4")), {"B4": [p]}, orders=[order("C-B4-5", "continue", "B4", created=30, launched=29)],
+                  missed_builds_to_chats=True)
+        self.assertEqual(run_plan(w, dict(st))[0], [])
+        w.orders[0] = order("C-B4-5", "continue", "B4", created=60, launched=59)
+        acts, esc, *_ = run_plan(w, dict(st))
+        self.assertEqual(closed(acts), [("C-B4-5", "launched but no push for 45 minutes")])
+        self.assertEqual([(a.kind, a.ready_only, a.refile_of) for a in acts if a.op == "file"], [("continue", True, "C-B4-5")])
+        self.assertTrue([a.reason for a in acts if a.op == "file"][0].startswith(READY_ONLY))
+        self.assertEqual(esc, [])
+
+    def test_a_locked_task_with_one_approval_after_a_fix_still_gets_a_reviewer(self):
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("fixed", "R-B4-x-1", h, at=4), verdict("approve", "R-B4-y-1", h, at=2)])
+        acts, _, _, views = run_plan(world(tasks(task("B4", lock=True)), {"B4": [p]}),
+                                     {"orders": {"R-B4-y-1": {"head": h}}})
+        self.assertEqual((views["B4"].state, views["B4"].needs_ready), ("fixing", False))
+        self.assertEqual(filed(acts), [("reviewer", "B4")])
+
 
 class StackedStarts(unittest.TestCase):
     """Mayank, 5 Dec 2026: a task whose unmet needs are open PRs in its repo starts on their branch."""

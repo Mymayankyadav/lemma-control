@@ -194,7 +194,8 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             v.rounds = len({x.head for x in v.pr.verdicts if x.kind in ("fixed", "rework")})
             cap = int(t.get("review_rounds_cap", timing.get("review_rounds_cap", 0)) or 0)
             v.cap = cap
-            v.capped = cap > 0 and v.rounds >= cap and v.state in PR_STATES and v.state != "merging"
+            v.capped = (cap > 0 and v.rounds >= cap and v.state in PR_STATES and v.state != "merging"
+                        and not v.needs_ready)
             # Last review cycle (Mayank, 6 Dec 2026): a task that was held at the global cap and that Control gave
             # more rounds is one round below its own cap, so the next fix decides it (SPEC "Last review cycle").
             stuck_at = int(timing.get("review_rounds_cap", 0) or 0) or int(timing["review_rounds_escalate"])
@@ -214,7 +215,8 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             v.since = now
             prev[tid] = {"state": v.state, "since": _iso(now)}
 
-        if v.state in PR_STATES and v.state != "merging" and v.rounds >= timing["review_rounds_escalate"]:
+        if (v.state in PR_STATES and v.state != "merging" and not v.needs_ready
+                and v.rounds >= timing["review_rounds_escalate"]):
             escalations.append((f"rounds:{tid}:{v.rounds}",
                                 f"{tid}: {v.rounds} review rounds without approval (PR #{pr.number})"
                                 + ("; orders stopped until Control triages it" if v.capped else "")))
@@ -271,8 +273,16 @@ def _pr_state(v: TaskView, pr: PR, world: World, known: set[str], timing: dict, 
         if v.approvals >= v.required:
             return "merging"
         return "review"
-    if latest and latest.head == pr.head and latest.kind == "fixed":
-        v.approvals = count_approvals(pr, known)
+    approvals = count_approvals(pr, known)
+    if approvals >= v.required:
+        # Approved, but no Ready names the head: a reviewer's fix was the last push (6 Dec 2026: BUG1770 and OS-L29 sat
+        # approved for hours). The merge bot needs a Ready on the head; a continuation posts it without pushing.
+        v.approvals = approvals
+        v.needs_ready = True
+        return "fixing"
+    if any(x.kind == "fixed" and x.head == pr.head for x in pr.verdicts):
+        # a reviewer's fix on this head, even when one approval followed it (a 🔒 task needs a second reviewer)
+        v.approvals = approvals
         return "fixing"
     if latest and latest.head == pr.head and latest.kind == "rework":
         return "rework"

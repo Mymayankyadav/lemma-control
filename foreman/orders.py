@@ -11,6 +11,9 @@ from .model import Order, TaskView, World
 
 IST = timezone(timedelta(hours=5, minutes=30))
 BUILD_KINDS = ("builder", "continue", "debugger")
+READY_ONLY = ("Approved, but no Ready names the head (a reviewer pushed the last fix). Do not push: a push voids the "
+              "approvals. Check out the head, run the spec's tests, add the `ready` label if it is missing, and post Ready "
+              "for this exact head under your own name. If a test fails, post nothing and write a hand-off note instead")
 PREFIX = {"builder": "B", "continue": "C", "debugger": "D", "reviewer": "R"}
 
 
@@ -25,6 +28,7 @@ class Action:
     reason: str = ""
     refile_of: str | None = None
     fields: dict = field(default_factory=dict)
+    ready_only: bool = False  # a continuation that only posts Ready on an approved head (no push)
 
 
 def _group(kind: str) -> str:
@@ -57,7 +61,10 @@ def purpose_met(o: Order, meta: dict, v: TaskView | None) -> str | None:
             return f"task is now {v.state}" + (f" (PR #{v.pr.number})" if v.pr else "")
         return None
     if o.kind in ("continue", "debugger"):
-        if v.state not in ("stalled", "rework", "red"):
+        if v.needs_ready:
+            if not meta.get("ready_only"):
+                return "approved without Ready: an order that only posts Ready replaces it"
+        elif v.state not in ("stalled", "rework", "red"):
             return f"task is now {v.state}"
         if meta.get("head") and v.head and v.head != meta["head"]:
             return f"PR head moved to {v.head[:7]}"
@@ -258,7 +265,8 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         miss = _missed(o, v, timing, now)
         if miss:
             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=miss))
-            to_chat = bool(s.get("missed_builds_to_chats")) and o.kind in BUILD_KINDS and o.launched_at is not None
+            to_chat = (bool(s.get("missed_builds_to_chats")) and o.kind in BUILD_KINDS and o.launched_at is not None
+                       and not (v and v.needs_ready))  # posting Ready is no chat prompt: re-file it once
             if meta.get("refile_of") or to_chat:
                 # Twice missed, or (missed_builds_to_chats) a launched build order that went silent: the task goes to
                 # the Prompts issue for a chat; Codex tries again after blocked_retry_minutes or when the task changes.
@@ -295,6 +303,7 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     def file(kind: str, v: TaskView, reason: str = "", refile_of: str | None = None) -> None:
         oid = next_order_id(state, kind, v.id, v.head, taken)
         actions.append(Action("file", kind, v.id, oid, head=v.head, reason=reason, refile_of=refile_of,
+                              ready_only=reason.startswith(READY_ONLY),
                               fields=dict(fields_for(kind, v, world, state, reason), order_id=oid)))
         daily["count"] += 1
 
@@ -308,7 +317,9 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
             break
         if o.kind == "builder" and not has_room(v):
             continue  # the task waits as ready; a new builder is filed once the repo has room
-        file(o.kind, v, reason=f"Re-filed: {o.order_id} {miss}", refile_of=o.order_id)
+        again = f"Re-filed: {o.order_id} {miss}"
+        file(o.kind, v, reason=f"{READY_ONLY} ({again})" if v.needs_ready and o.kind == "continue" else again,
+             refile_of=o.order_id)
         if o.kind in BUILD_KINDS:
             build_open += 1
             build_tasks.add(v.id)
@@ -336,10 +347,12 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     for v in live:
         if build_open >= caps["codex_builders"] or not can_file():
             break
-        if ((v.state not in ("stalled", "rework", "red") and not v.rebase_due) or v.id in build_tasks
-                or f"{v.id}|build" in blocked or v.capped):
+        if ((v.state not in ("stalled", "rework", "red") and not v.rebase_due and not v.needs_ready)
+                or v.id in build_tasks or f"{v.id}|build" in blocked or v.capped):
             continue
-        if v.rebase_due and v.state not in ("rework", "red"):
+        if v.needs_ready:
+            file("continue", v, reason=READY_ONLY)
+        elif v.rebase_due and v.state not in ("rework", "red"):
             file("continue", v, reason="The PRs it was built on have merged: merge main into the branch, finish and post Ready")
         elif v.state == "red":
             if v.failed_check == "merge-conflict":  # never a debugger: main moved, nothing is broken
