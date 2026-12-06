@@ -110,4 +110,4 @@ Not: Mail bodies.
   (4) **L9 collections:** approval and CSV keep every declared column's value and type, in column order.
   (5) **L7 mail index:** deleting an activity must not delete its mail index entries; they keep their own expiry or need an explicit mail deletion.
   Reviewers of later heads: block only for a finding in code changed since `5726a2c`, a B5 safety finding, a Done item still unmet, or a schema gap that could only be fixed later by a non-additive migration. Report other points under Notes as bugs.
-
+- Control, 6 Dec 2026, 06:25 UTC: S0 #2004 is fixed on core `main` (rules: PR #2008; the issue closed at 03:19 UTC). The hand-off's last step is due now: `git fetch origin main && git merge origin/main` (no rebase, no force-push), run the SQL gate (`node tests/mcp/sql/oauth-client-realtime.mjs` and the pinned PGlite harness) and the affected tests, push and post Ready.

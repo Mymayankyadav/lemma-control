@@ -29,6 +29,9 @@ Paths: this PR may change the union of the members' Scopes, plus `docs/current/<
 
 Order: B8 (history and bookmarks), B9 (downloads, prompts, media), B10 (password filling), B18a (Ask bar without a chat), then B21 (memories from browsing, on B8's history).
 
+Scope: browser-core/src/main/java/org/lemma/browser/core/BrowserPage.kt, browser-shell/build.gradle, browser-shell/src/main/AndroidManifest.xml, browser-shell/src/main/java/org/lemma/browser/shell/ManualTabView.kt, gradle/verification-metadata.xml, sample/src/main/AndroidManifest.xml, sample/src/main/java/org/lemma/browser/sample/MainActivity.kt.
+Dependencies: androidx.room:room-runtime:2.7.2, androidx.room:room-compiler:2.7.2, org.mozilla.geckoview:geckoview:145.0.20251124145406.
+
 ## How to build a bundle
 
 - One commit or more per member, each message starting with the member ID (for example `B8: …`), so reviewers can follow the parts. Every commit carries `Agent: <your name>`.
@@ -103,3 +106,4 @@ Not: The paid API mode (D16).
 
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Dependencies: only those named in a member spec or approved in `DECISIONS.md` (D5).
+- Control, 6 Dec 2026, 06:25 UTC: published the Scope and Dependencies lines that `C-BF1-9` asked for in its Notes for Control (the integration files; Room for B8's history database; GeckoView compile-only in browser-shell, the version browser-core already uses). Apply the saved integration patch and finish. The `say` field: keep the plan's field for now; Control publishes the canonical contract with OS-F3 and records the gap there.
