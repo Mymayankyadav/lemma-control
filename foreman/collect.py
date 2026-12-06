@@ -29,11 +29,13 @@ def is_ci_commit(c: dict) -> bool:
 
 
 def _slim_body(body: str) -> str:
-    """Keep only what the foreman reads from a PR body: line 1 and the hand-off line."""
+    """Keep only what the foreman reads from a PR body: line 1, the hand-off line and a `Waiting for base` line
+    (6 Dec 2026: dropping it showed five finished stacked PRs as stalled and sent Codex to redo OS-L35)."""
     keep = [parse.first_line(body)]
     h = parse.handoff(body)
     if h is not None:
         keep.append(f"Hand-off: {h}")
+    keep += [l.strip() for l in body.splitlines()[1:] if "waiting for base" in l.lower()][:1]
     return "\n".join(keep)
 
 

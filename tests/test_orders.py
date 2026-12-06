@@ -727,3 +727,13 @@ class ChatsOnly(unittest.TestCase):
         p = pr(7, head=h, verdicts=[verdict("rework", f"R-B4-{i}-1", sha(10 + i) if i < 2 else h, at=10 - i) for i in range(3)])
         w = world(tasks(task("B4")), {"B4": [p]}, chats_only=True, timing={"review_rounds_cap": 3})
         self.assertEqual(chat_prompt_list(compute(w, {})[0], w, []), [])
+
+
+class SlimBody(unittest.TestCase):
+    def test_the_waiting_for_base_line_survives_slimming(self):
+        from foreman.collect import _slim_body
+        body = "Task: OS-L32 · Agent: codex-C-OS-L32-4\n\nSummary\n\nHand-off: done\nWaiting for base: #2001, #2003\n"
+        slim = _slim_body(body)
+        self.assertEqual(slim.splitlines(), ["Task: OS-L32 · Agent: codex-C-OS-L32-4", "Hand-off: done",
+                                             "Waiting for base: #2001, #2003"])
+        self.assertIn("waiting for base", slim.lower())
