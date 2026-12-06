@@ -29,13 +29,14 @@ That PR is your claim. No sign-in, no waiting for anyone.
 - Stay inside the spec's Scope. Anything you think belongs outside it goes in one line under "Notes for Control" in the PR body, not in the PR.
 - New features stay behind a flag that defaults off; in core, add each new flag as `true` to `betaDefaults` in `src/flags.ts` too, so beta testing devices see it (DECISIONS.md BETA-FLAGS). Migrations are additive only. No new dependency unless the spec names it.
 - Codex sandboxes have no KVM: Android emulator (instrumentation) tests cannot pass there. Run everything else locally, say "device tests not runnable here (no KVM)" in the PR body, and let CI's emulator jobs (`full-e2e`, `emulator-smoke`) be the device pass. Never spend a session retrying a local emulator.
+- Your environment cannot run a suite (Mayank, 6 Dec 2026): npm or Gradle downloads time out, there is no browser or Android SDK, or the disk is nearly full. Do not wait, retry installs or hold Ready for it. Run every check that does work here (typecheck, lint, contract generation, the tests whose dependencies are present), then push, add `ready` and post Ready. Under "Tests run", list each suite you could not run and why. CI runs the rest on your head: in core, `fast-gate` runs typecheck, lint, affected unit and e2e tests (Chromium), the smoke e2e and SQL; in the Android and browser repos, `pr-gate`. If one fails, the PR comes back to a builder as a CI round. To free disk, delete caches you created (`~/.npm/_cacache`, build output). Never delete the checkout or unpushed work.
 - Push at least once an hour so nothing is lost. Pushes before Ready run only a one-minute scope check.
 
 ## Self-review (before Ready)
 
 1. Start a fresh subagent that wrote none of the code. Give it the spec, the full diff and `REVIEW.md`. Ask for blocking findings only.
 2. Fix every blocking finding. Repeat, up to three rounds.
-3. Run the spec's tests and the affected tests locally. Fix failures.
+3. Run the spec's tests and the affected tests locally. Fix failures. A suite your environment cannot run (see Build) does not hold Ready: list it under "Tests run" and CI runs it.
 
 ## Ready
 
