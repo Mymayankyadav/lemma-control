@@ -98,7 +98,8 @@
     "83f0ee37d9ab3674918fbfb26d6ea04921aaf684"
    ],
    "pr-gate": [
-    "8ec94254f0c5693e790df1fbb3503e5250f4a67c"
+    "8ec94254f0c5693e790df1fbb3503e5250f4a67c",
+    "b7edfb2b6bd5346715e6f366b9a7386914233b86"
    ]
   }
  },
@@ -368,7 +369,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "4c644a405ba5a044",
+  "board": "fea0c46017ff428e",
   "prompts": "907eba471d4bdec4"
  },
  "main_red_since": {},
@@ -5469,8 +5470,8 @@
    "state": "done"
   },
   "BF2": {
-   "since": "2026-12-06T15:48:21.313001+00:00",
-   "state": "review"
+   "since": "2026-12-06T15:53:11.908439+00:00",
+   "state": "red"
   },
   "BF3": {
    "since": "2026-12-06T10:51:27.224105+00:00",
