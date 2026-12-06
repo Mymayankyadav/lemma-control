@@ -229,6 +229,7 @@
   "R-OS-L29-3363047": 2,
   "R-OS-L29-54a675f": 2,
   "R-OS-L29-676bd91": 2,
+  "R-OS-L29-e97e5a6": 2,
   "R-OS-L30-4239868": 1,
   "R-OS-L30-4a97a8e": 1,
   "R-OS-L30-75870cd": 1,
@@ -244,7 +245,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 125,
+  "count": 127,
   "date": "2026-12-06"
  },
  "digest": {
@@ -270,7 +271,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "d396be1b6b0aa591",
+  "board": "517012644935c52a",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -1933,6 +1934,7 @@
    "task": "BF4"
   },
   "C-BF4-4": {
+   "closed": "2026-12-06T03:50:19.889932+00:00",
    "filed": "2026-12-06T03:20:01.020051+00:00",
    "head": "c37037eb05aa7be3c8777357b2d09a502aba6bd5",
    "issue": 372,
@@ -3218,6 +3220,7 @@
    "head": "799f7dfe0fe9110cf57f2a2b0dd32040cb266306",
    "issue": 379,
    "kind": "reviewer",
+   "launched": "2026-12-06T03:50:12+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -3996,6 +3999,7 @@
    "task": "OS-L29"
   },
   "R-OS-L29-676bd91-1": {
+   "closed": "2026-12-06T03:50:19.889932+00:00",
    "filed": "2026-12-06T03:31:12.713908+00:00",
    "head": "676bd9192eca53743a385ceeabfbce99ce436d46",
    "issue": 376,
@@ -4005,11 +4009,28 @@
    "task": "OS-L29"
   },
   "R-OS-L29-676bd91-2": {
+   "closed": "2026-12-06T03:50:19.889932+00:00",
    "filed": "2026-12-06T03:31:12.713908+00:00",
    "head": "676bd9192eca53743a385ceeabfbce99ce436d46",
    "issue": 377,
    "kind": "reviewer",
    "launched": "2026-12-06T03:40:54+00:00",
+   "refile_of": null,
+   "task": "OS-L29"
+  },
+  "R-OS-L29-e97e5a6-1": {
+   "filed": "2026-12-06T03:50:19.889932+00:00",
+   "head": "e97e5a69f85154fc161a6a0b0912014ab6db134d",
+   "issue": 382,
+   "kind": "reviewer",
+   "refile_of": null,
+   "task": "OS-L29"
+  },
+  "R-OS-L29-e97e5a6-2": {
+   "filed": "2026-12-06T03:50:19.889932+00:00",
+   "head": "e97e5a69f85154fc161a6a0b0912014ab6db134d",
+   "issue": 383,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "OS-L29"
   },
@@ -4417,12 +4438,12 @@
    "state": "review"
   },
   "BF3": {
-   "since": "2026-12-06T03:45:28.721573+00:00",
-   "state": "building"
+   "since": "2026-12-06T03:50:19.889932+00:00",
+   "state": "fixing"
   },
   "BF4": {
-   "since": "2026-12-06T03:20:01.020051+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T03:50:19.889932+00:00",
+   "state": "building"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
@@ -4629,8 +4650,8 @@
    "state": "waiting"
   },
   "OS-L29": {
-   "since": "2026-12-06T03:31:12.713908+00:00",
-   "state": "review"
+   "since": "2026-12-06T03:50:19.889932+00:00",
+   "state": "fixing"
   },
   "OS-L2w": {
    "since": "2026-12-05T04:40:25.587037+00:00",
