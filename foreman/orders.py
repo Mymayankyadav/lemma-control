@@ -240,7 +240,8 @@ def chat_brief(v: TaskView, f: dict) -> str:
         return ("This round: " + f["findings_block"] + " Also read the newest Control note in the spec."
                 + (" " + last_cycle_line(v) if v.last_cycle else ""))
     if v.state == "stalled":
-        return "This round: the last builder stopped without Ready. Finish the task from the branch, then post Ready." + handoff
+        return ("This round: the last builder stopped without Ready. Read the newest Control note in the spec first (it may "
+                "answer the hand-off), finish the task from the branch, then post Ready." + handoff)
     return ""
 
 
