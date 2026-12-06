@@ -781,7 +781,7 @@ tasks:
     wave: 2
     members: [OS-L7, OS-L8, OS-L17, OS-L9, OS-L20, OS-L23]
     lane: "roadmap"
-    review_rounds_cap: 6   # Control triage, 6 Dec 2026, 08:15 UTC: round 5 fixed in review by both reviewers; merge main, then one more review pair (specs/OS-F1.md)
+    review_rounds_cap: 7   # Control triage, 6 Dec 2026, 10:50 UTC: round 6's only finding was Scope, answered by a Scope line; registry fix then one more hard-stop pair (specs/OS-F1.md)
   - id: OS-F2
     repo: "lemma"
     title: "Life hub, navigation, Today's Life card, life-sync and the morning brief"

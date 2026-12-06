@@ -25,6 +25,8 @@ Done = every member's Done, Tests and Not lines, exactly as each member spec sta
 
 Paths: this PR may change the union of the members' Scopes, plus `docs/current/<member>.md` for each member and `docs/current/OS-F1.md`. `scope` and the gate enforce exactly that union (board/tasks.json).
 
+Scope: src/app/BootReady.tsx, src/app/RouteError.tsx, docs/v6/capability-registry/**, tests, docs/current/OS-F1.md.
+
 Order inside the bundle: OS-L7 and OS-L8 first, then OS-L17, OS-L9, OS-L20 and OS-L23 (OS-L20 and OS-L23 build on OS-L8's and OS-L17's tables). Each member's migration is its own new, additive file with its own timestamp (AGENTS.md Safety: no drop, rename, type change, row update, policy alter). This PR deploys to production when it merges: reviewers apply the `supabase/**` scrutiny to every migration.
 
 ## How to build a bundle
@@ -120,3 +122,4 @@ Not: Mail bodies.
       - `public.life_upsert_usage_day(p_day date, p_rows jsonb) returns jsonb` replaces the owner's rows for that day in one transaction, with at most 200 rows and no duplicate `(dimension, key)`.
       - Both refuse a day more than 30 days back or more than 1 day ahead, and refuse bad input with SQLSTATE 22023 and nothing written. Direct table writes stay revoked. Add SQL fixtures: owner, another user, anon, bounds, replacement and the 25-hour day.
   Then run the SQL gate and the affected tests, push and post Ready. Change nothing else. The next review pair reviews the whole PR under the 5 Dec bar above.
+- Control triage, 6 Dec 2026, 10:50 UTC (after 6 rounds, head `e5db348`; cap now 7): one reviewer approved under the hard stop. The other's only finding was Scope: the first-run fix in `src/app/BootReady.tsx` and `src/app/RouteError.tsx`, which repaired the race that failed `e2e/v7-n157-room.spec.ts` in this PR's fast-gate (it reproduces on the base). Control adds those two files, their test and `docs/v6/capability-registry/**` to OS-F1's Scope (the Scope line above), so that finding is answered. This round: fix the `capability-registry.test.ts` failure on `e5db348` (register the new and changed public columns), run the affected tests, push and post Ready. The next review pair reviews under the hard stop.
