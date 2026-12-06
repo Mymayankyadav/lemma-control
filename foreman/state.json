@@ -66,6 +66,9 @@
  },
  "ci_failures": {
   "BF1": {
+   "full-e2e": [
+    "1691ae04d7692c72b69a8f511f080fb83b129347"
+   ],
    "pr-gate": [
     "3ec4eab2b2eaab919cd74fbed770b5607379a166"
    ]
@@ -360,8 +363,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "65c8ca3d43adb662",
-  "prompts": "5d708b4253037fcc"
+  "board": "8f8879ac002dc380",
+  "prompts": "d7f02d7540d59da6"
  },
  "main_red_since": {},
  "merged": {
@@ -5237,8 +5240,8 @@
    "state": "bundled"
   },
   "BF1": {
-   "since": "2026-12-06T10:11:14.923610+00:00",
-   "state": "merging"
+   "since": "2026-12-06T10:21:21.600238+00:00",
+   "state": "red"
   },
   "BF2": {
    "since": "2026-12-06T09:46:16.013656+00:00",
@@ -5349,8 +5352,8 @@
    "state": "building"
   },
   "OS-F1": {
-   "since": "2026-12-06T10:06:12.043145+00:00",
-   "state": "red"
+   "since": "2026-12-06T10:21:21.600238+00:00",
+   "state": "building"
   },
   "OS-F2": {
    "since": "2026-12-06T07:28:05.424742+00:00",
