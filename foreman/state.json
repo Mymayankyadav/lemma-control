@@ -89,6 +89,11 @@
     "8ec94254f0c5693e790df1fbb3503e5250f4a67c",
     "b7edfb2b6bd5346715e6f366b9a7386914233b86"
    ]
+  },
+  "OS-L33": {
+   "fast-gate": [
+    "e8779bcb51d1ceaa86679f485e8f2466ab6cc424"
+   ]
   }
  },
  "counters": {
@@ -360,8 +365,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "a6152aea0813dbb6",
-  "prompts": "be98db34f643a86c"
+  "board": "b6179557ea794049",
+  "prompts": "b823766d114607a9"
  },
  "main_red_since": {},
  "merged": {
@@ -5193,6 +5198,7 @@
    "task": "OS-L31"
   },
   "R-OS-L33-e8779bc-1": {
+   "closed": "2026-12-06T18:49:05.935454+00:00",
    "filed": "2026-12-06T18:29:02.722160+00:00",
    "head": "e8779bcb51d1ceaa86679f485e8f2466ab6cc424",
    "issue": 475,
@@ -5774,8 +5780,8 @@
    "state": "building"
   },
   "OS-L33": {
-   "since": "2026-12-06T18:29:02.722160+00:00",
-   "state": "review"
+   "since": "2026-12-06T18:49:05.935454+00:00",
+   "state": "red"
   },
   "OS-L34": {
    "since": "2026-12-06T13:17:27.225563+00:00",
