@@ -384,7 +384,7 @@
   }
  },
  "hashes": {
-  "board": "6b1b1049463a0b7f",
+  "board": "579a0ffdd9660d10",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -4953,6 +4953,7 @@
    "head": "a9a2f1d0b143f27f2034f3dbf229c9a47a564eb0",
    "issue": 507,
    "kind": "reviewer",
+   "launched": "2026-12-06T22:30:19+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-F2"
@@ -5563,6 +5564,7 @@
    "task": "OS-L37"
   },
   "R-OS-L37-ca6e614-1": {
+   "closed": "2026-12-06T22:30:22.251093+00:00",
    "filed": "2026-12-06T22:15:20.083424+00:00",
    "head": "ca6e61457153dfbc8d93ce66d55486fae4383fbc",
    "issue": 505,
@@ -6149,8 +6151,8 @@
    "state": "waiting"
   },
   "OS-L37": {
-   "since": "2026-12-06T21:56:37.560919+00:00",
-   "state": "review"
+   "since": "2026-12-06T22:30:22.251093+00:00",
+   "state": "merging"
   },
   "OS-L38": {
    "since": "2026-12-06T05:55:42.550330+00:00",
