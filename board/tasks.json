@@ -334,7 +334,10 @@
    "title": "Gateway 🔒"
   },
   "A7": {
-   "dependencies": [],
+   "dependencies": [
+    "org.mozilla.geckoview:geckoview:145.0.20251124145406",
+    "org.jetbrains.kotlin.android:2.2.21"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
