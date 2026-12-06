@@ -48,8 +48,8 @@
    "at": "2026-12-06T08:41:36.096726+00:00"
   },
   "OS-L31": {
-   "agent": "chat-599868#qxbx",
-   "at": "2026-12-06T08:41:36.096726+00:00"
+   "agent": "chat-738204#n6kr",
+   "at": "2026-12-06T10:41:24.561298+00:00"
   },
   "OS-L32": {
    "agent": "chat-515522#nd9l",
@@ -365,8 +365,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "794431e7fe30650b",
-  "prompts": "60d10c2518c37891"
+  "board": "10c0097b0a1c56a1",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
  "merged": {
@@ -3873,6 +3873,7 @@
    "head": "c7b1059b24142fef955921cca1d24a7b74a50e30",
    "issue": 454,
    "kind": "reviewer",
+   "launched": "2026-12-06T10:40:27+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF3"
@@ -3882,6 +3883,7 @@
    "head": "c7b1059b24142fef955921cca1d24a7b74a50e30",
    "issue": 455,
    "kind": "reviewer",
+   "launched": "2026-12-06T10:40:36+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF3"
@@ -4524,6 +4526,7 @@
    "task": "OS-F1"
   },
   "R-OS-F1-e5db348-1": {
+   "closed": "2026-12-06T10:41:24.561298+00:00",
    "filed": "2026-12-06T10:26:31.861579+00:00",
    "head": "e5db348c769062345d25e16d002324cb4c82d788",
    "issue": 452,
@@ -4534,6 +4537,7 @@
    "task": "OS-F1"
   },
   "R-OS-F1-e5db348-2": {
+   "closed": "2026-12-06T10:41:24.561298+00:00",
    "filed": "2026-12-06T10:26:31.861579+00:00",
    "head": "e5db348c769062345d25e16d002324cb4c82d788",
    "issue": 453,
@@ -5392,8 +5396,8 @@
    "state": "building"
   },
   "OS-F1": {
-   "since": "2026-12-06T10:26:31.861579+00:00",
-   "state": "review"
+   "since": "2026-12-06T10:41:24.561298+00:00",
+   "state": "rework"
   },
   "OS-F2": {
    "since": "2026-12-06T07:28:05.424742+00:00",
