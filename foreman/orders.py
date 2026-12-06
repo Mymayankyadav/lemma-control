@@ -227,15 +227,16 @@ def chat_brief(v: TaskView, f: dict) -> str:
     handoff = f" Hand-off note from the last builder: {pr.handoff}" if pr.handoff else ""
     if v.needs_ready:
         return READY_ONLY + "."
+    note = " Read the newest Control note in the spec first: when it is newer than the head, it is part of this round."
     if v.state == "red":
         if v.failed_check == CONFLICT:
             return ("This round: the PR conflicts with main. Merge origin/main into the branch (no rebase, no force-push), "
-                    "keep both sides' changes, re-run the affected tests, push and post Ready.")
+                    "keep both sides' changes, re-run the affected tests, push and post Ready." + note)
         return (f"This round: CI check `{v.failed_check}` fails on head {(v.head or '')[:7]}. Read the gate's comment on the "
-                f"PR, find the root cause, fix it with a test, push and post Ready.")
+                f"PR, find the root cause, fix it with a test, push and post Ready." + note)
     if v.rebase_due:
         return ("This round: the PRs it was built on have merged. Merge origin/main into the branch (no rebase, no "
-                "force-push), finish and post Ready." + handoff)
+                "force-push), finish and post Ready." + note + handoff)
     if v.state == "rework":
         return ("This round: " + f["findings_block"] + " Also read the newest Control note in the spec."
                 + (" " + last_cycle_line(v) if v.last_cycle else ""))

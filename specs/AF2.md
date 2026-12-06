@@ -22,6 +22,8 @@ Done = every member's Done, Tests and Not lines, exactly as each member spec sta
 
 Paths: this PR may change the union of the members' Scopes, plus `docs/current/<member>.md` for each member and `docs/current/AF2.md`. `scope` and the gate enforce exactly that union (board/tasks.json).
 
+Scope: health/**, usage/**, mail/**, android/settings.gradle, android/app/build.gradle, android/variables.gradle, android/gradle/verification-metadata.xml, android/app/src/main/AndroidManifest.xml, android/app/src/canary/**, android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/**, android/app/src/main/java/io/github/mymayankyadav/lemma/lifedata/**, android/app/src/main/java/io/github/mymayankyadav/lemma/LemmaApplication.java, android/app/src/main/java/io/github/mymayankyadav/lemma/SessionStore.java, scripts/build-community-android.sh, scripts/verify-community-android.mjs, tests, docs/current/AF2.md.
+
 Order: A13 (Health Connect: sleep, steps, exercise), A14 (screen-time minutes by app category), then A12 (IMSc mail over IMAP, read-only, as D7 decided). Each stays off until the user turns it on. A12 may use Eclipse Angus Mail (approved for A12 by D7, 5 Dec 2026) and no other new dependency. A12 is tested against a local IMAP test server; the Owner checks the real IMSc account on the phone after merge.
 
 ## How to build a bundle
@@ -75,3 +77,9 @@ The member spec has Control notes: read them in specs/A12.md.
 
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Dependencies: only those named in a member spec or approved in `DECISIONS.md` (D5).
+- Control, 6 Dec 2026, 08:35 UTC (answers the hand-off at `61ba92d`): the Scope line above now covers the wiring. Finish it in this PR:
+  (1) **Packaging.** Add `health`, `usage` and `mail` to `android/settings.gradle` and depend on them from the **Canary flavor only** (`canaryImplementation`). Set Canary's `minSdk` to 26. A7 (lemma-android PR #18, open now) also sets `minSdk` 26 for Canary and edits `settings.gradle`, `app/build.gradle` and the Canary manifest; make the same change, so whichever merges second has a trivial conflict. The community build must stay as it is: no AF2 module, no `PACKAGE_USAGE_STATS`, and `verify-community-android.mjs` keeps rejecting it.
+  (2) **Hosts and session.** Implement `HealthHost`, `UsageHost` and `MailHost` in `lemma/lifedata/**`, using the signed-in session from `SessionStore`. Health and Usage call the Core writers that OS-F1 adds (`life_upsert_health_day`, `life_upsert_usage_day`; contract in specs/OS-F1.md, Control note of 6 Dec 08:15 UTC, part 2). Mail uses the mail index command from OS-L7 in OS-F1. Register the jobs in `LemmaApplication` so they survive process recreation.
+  (3) **Bridge.** `LifeBridgeFacade` dispatches the Health, Usage and IMSc methods to the modules on Canary, and still returns `unsupported` on community.
+  (4) **CI.** `scripts/build-community-android.sh --checks` also runs the three modules' unit tests and lint and `mail/check-i9.mjs`, so `pr-gate` covers them. Control adds the three folders to `pr-gate`'s path filter separately (a protected file).
+  Done for "one row per day uploaded" is met by host tests against the writer contract, plus a PGlite or SQL fixture call where Core is reachable. The Owner checks real uploads and the IMSc mailbox on the POCO after OS-F1 and AF2 merge. If OS-F1 has not merged when you are done, the writer names above are still the contract: build against them and post Ready.
