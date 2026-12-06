@@ -58,3 +58,9 @@ Mayank confirmed OP1–OP7 as written on 4 December 2026.
 ## Open product decisions (owner queue)
 
 None open (5 Dec 2026).
+
+## REDESIGN-1 · Owner direction for the UI audit and redesign (Mayank, 7 Dec 2026)
+- **Theme.** The beta programme's theme is the base. Keep the muted-background setting as an on/off choice. Remove the grid (graph-paper) background everywhere. Every existing colour theme stays as it is, in day and night.
+- **New elements.** Introduce new UI elements designed around the expanded workflow (Study, Reader, Life, Browser, Security, Connections), not only restyled study screens.
+- **Today.** Rework it into a calm overview of everything that tells Mayank what to do now. Remove useless and flashy elements. It gives a quick look across study (due reviews, plan, exam), reading, Life, browser and Claude activity (approvals waiting, What it saw), tasks and calendar, and leads with one clear next action.
+- Source: the UI audit and reorganisation proposal (plan/redesign/, design/ui-audit-7dec) follows this direction, and the redesign tasks R1… implement it.
