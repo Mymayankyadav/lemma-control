@@ -91,6 +91,9 @@
    ]
   },
   "N239": {
+   "fast-gate": [
+    "7eb83ff239eee22303c9c935f0fedd0450ae9ccd"
+   ],
    "merge-conflict": [
     "d3a9bfef548005cb1073b9f5899e8baf955d5b7d"
    ]
@@ -365,7 +368,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "21b203819ddce89f",
+  "board": "85c3334088483984",
   "prompts": "1261edb0ab30709b"
  },
  "main_red_since": {},
@@ -5517,8 +5520,8 @@
    "state": "ready"
   },
   "N239": {
-   "since": "2026-12-06T12:18:15.805248+00:00",
-   "state": "review"
+   "since": "2026-12-06T12:52:05.755861+00:00",
+   "state": "red"
   },
   "OS-F1": {
    "since": "2026-12-06T11:44:06.923726+00:00",
