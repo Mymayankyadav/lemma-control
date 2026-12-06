@@ -102,7 +102,7 @@
   "C-B4": 4,
   "C-B6": 12,
   "C-B7": 9,
-  "C-BF1": 7,
+  "C-BF1": 8,
   "C-BF2": 7,
   "C-BF3": 9,
   "C-BF4": 3,
@@ -236,7 +236,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 103,
+  "count": 104,
   "date": "2026-12-06"
  },
  "digest": {
@@ -259,7 +259,7 @@
   }
  },
  "hashes": {
-  "board": "d3ebe4838b27d7ac",
+  "board": "dc4dc2f65cbea4b1",
   "prompts": "f033e5eef7c00e84"
  },
  "main_red_since": {
@@ -1082,6 +1082,7 @@
    "head": "76f544bd8a198d94547427bf5e818515a251fc8a",
    "issue": 358,
    "kind": "continue",
+   "launched": "2026-12-06T02:30:35+00:00",
    "refile_of": null,
    "task": "AF2"
   },
@@ -1293,6 +1294,7 @@
    "task": "B25"
   },
   "C-B25-3": {
+   "closed": "2026-12-06T02:34:38.654426+00:00",
    "filed": "2026-12-06T02:14:34.852845+00:00",
    "head": "12d7433792aaadb59d7242cc11f54b2aa3932353",
    "issue": 357,
@@ -1659,6 +1661,14 @@
    "filed": "2026-12-06T00:43:52.729375+00:00",
    "head": "21eaf0080850e88cb026d7c6f6065b9b89d9da5b",
    "issue": 348,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "BF1"
+  },
+  "C-BF1-8": {
+   "filed": "2026-12-06T02:34:38.654426+00:00",
+   "head": "988cd5966c2f8e1d6ad52b00916c09b82da6466c",
+   "issue": 360,
    "kind": "continue",
    "refile_of": null,
    "task": "BF1"
@@ -2337,6 +2347,7 @@
    "head": "bdfabff88e2e4727478fbb75f2e6de17f51ebe6a",
    "issue": 359,
    "kind": "continue",
+   "launched": "2026-12-06T02:30:47+00:00",
    "refile_of": null,
    "task": "OS-L33"
   },
@@ -4150,8 +4161,8 @@
    "state": "building"
   },
   "B25": {
-   "since": "2026-12-06T02:14:34.852845+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T02:34:38.654426+00:00",
+   "state": "building"
   },
   "B26": {
    "since": "2026-12-05T22:18:56.405262+00:00",
@@ -4186,8 +4197,8 @@
    "state": "bundled"
   },
   "BF1": {
-   "since": "2026-12-05T23:48:38.904848+00:00",
-   "state": "building"
+   "since": "2026-12-06T02:34:38.654426+00:00",
+   "state": "stalled"
   },
   "BF2": {
    "since": "2026-12-05T22:58:20.903964+00:00",
