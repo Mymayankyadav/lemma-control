@@ -19,7 +19,7 @@ Settings › Browser safety in the Security centre shows:
 - payments: always in your UPI app (fixed and explained)
 The site rules editor offers `passkey` for the order, send, account and delete classes, and Block. What it saw lists "code filled", "password filled", "approved with passkey" and "paid in your UPI app (you)" with the site and time, never a value. Loosening still needs the phone (I3).
 Tests: Contract fixtures; MCP unit tests (`secure_fill` refused outside Drive; results carry no value); UI tests; SQL tests if a table changes.
-Scope: contracts/v2/**, contracts/manifest.json, src/contracts/index.ts, supabase/functions/mcp/browser-*.ts, src/features/security/**, tests, docs/current/OS-L28.md.
+Scope: contracts/v2/**, contracts/manifest.json, src/contracts/index.ts, supabase/functions/mcp/browser-*.ts, supabase/functions/mcp/life-device-edge.ts, supabase/migrations/*_os_l28_*.sql, src/features/security/**, tests, docs/current/OS-L28.md.
 Not: Phone code (B22–B26, A18, A19).
 
 ## Notes
@@ -27,3 +27,4 @@ Not: Phone code (B22–B26, A18, A19).
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Plan: `plan/18-browser-use-v2-and-reader.md`; decisions D21–D25 in `DECISIONS.md`.
 - No new dependencies.
+- Control, 6 Dec 2026, 15:31 UTC (answers the PR's Notes for Control): the Scope line now adds one migration named `*_os_l28_*.sql` and `supabase/functions/mcp/life-device-edge.ts` for the signed-result hook. The migration is additive only (AGENTS.md, Safety): new v2 tables or ledgers, new functions, grants and policies; it leaves the existing CHECK constraints and rows alone. A compatible replacement of an existing function needs the PR body line `Replaces function: <name> (reviewer verified signature and behaviour)`. A new table that browsers must not write revokes insert, update, delete and truncate from anon and authenticated. Commit the migration in the PR (not outside it), with SQL fixtures in `tests/mcp/sql/`.
