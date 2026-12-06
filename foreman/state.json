@@ -170,8 +170,8 @@
   "C-BUG1816": 1,
   "C-N239": 4,
   "C-OS-F1": 9,
-  "C-OS-F2": 5,
-  "C-OS-F3": 8,
+  "C-OS-F2": 6,
+  "C-OS-F3": 9,
   "C-OS-L15": 7,
   "C-OS-L15c": 1,
   "C-OS-L2": 1,
@@ -179,7 +179,8 @@
   "C-OS-L30": 3,
   "C-OS-L32": 4,
   "C-OS-L33": 5,
-  "C-OS-L35": 6,
+  "C-OS-L35": 7,
+  "C-OS-L37": 1,
   "C-OS-L6": 4,
   "D-B6": 1,
   "D-B7": 3,
@@ -356,7 +357,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 17,
+  "count": 21,
   "date": "2026-12-07"
  },
  "digest": {
@@ -374,10 +375,12 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "1f5afa8c391ce8e7",
-  "prompts": "19b26eb93a3c3398"
+  "board": "324ef2df1b692645",
+  "prompts": "ff79f22e7823e4de"
  },
- "main_red_since": {},
+ "main_red_since": {
+  "lemma-browser": "2026-12-06T20:54:52.887689+00:00"
+ },
  "merged": {
   "A15": {
    "at": "2026-12-05T05:08:41+00:00",
@@ -2555,6 +2558,15 @@
    "refile_of": null,
    "task": "OS-F2"
   },
+  "C-OS-F2-6": {
+   "filed": "2026-12-06T20:54:52.887689+00:00",
+   "head": "68da3392a53f90bd0d654111e0100a5c78747253",
+   "issue": 494,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F2"
+  },
   "C-OS-F3-1": {
    "closed": "2026-12-05T10:17:24.484237+00:00",
    "filed": "2026-12-05T09:52:10.474142+00:00",
@@ -2632,6 +2644,15 @@
    "issue": 365,
    "kind": "continue",
    "launched": "2026-12-06T03:00:10+00:00",
+   "refile_of": null,
+   "task": "OS-F3"
+  },
+  "C-OS-F3-9": {
+   "filed": "2026-12-06T20:54:52.887689+00:00",
+   "head": "8715c4298e999dc265b33b13e213013445038694",
+   "issue": 493,
+   "kind": "continue",
+   "ready_only": false,
    "refile_of": null,
    "task": "OS-F3"
   },
@@ -2961,6 +2982,24 @@
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L35"
+  },
+  "C-OS-L35-7": {
+   "filed": "2026-12-06T20:54:52.887689+00:00",
+   "head": "43ba13777e61819d88b94d7005475b3e9ee5c5be",
+   "issue": 495,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L35"
+  },
+  "C-OS-L37-1": {
+   "filed": "2026-12-06T20:54:52.887689+00:00",
+   "head": "5d0d00145ad727676d1a2323219fc14c67287fbe",
+   "issue": 496,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L37"
   },
   "C-OS-L6-1": {
    "filed": "2026-12-04T15:33:31.762873+00:00",
@@ -3307,6 +3346,7 @@
    "task": "AF2"
   },
   "R-AF2-d4317c3-2": {
+   "closed": "2026-12-06T20:54:52.887689+00:00",
    "filed": "2026-12-06T20:34:48.203620+00:00",
    "head": "d4317c3a5f9598489cbacac766b80efab3bfb2d3",
    "issue": 492,
@@ -5601,8 +5641,8 @@
    "state": "waiting"
   },
   "AF2": {
-   "since": "2026-12-06T18:29:02.722160+00:00",
-   "state": "review"
+   "since": "2026-12-06T20:54:52.887689+00:00",
+   "state": "merging"
   },
   "B1": {
    "since": "2026-12-05T05:30:40.251692+00:00",

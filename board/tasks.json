@@ -2767,6 +2767,9 @@
    "repo": "lemma",
    "scope": [
     "src/features/reader/plan/**",
+    "src/features/reader/read/Page.tsx",
+    "src/data/reader/types.ts",
+    "supabase/migrations/*_reader_02_plan_*.sql",
     "tests/**",
     "test/**",
     "testing/**",
