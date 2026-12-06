@@ -639,6 +639,7 @@ tasks:
     needs: [P4, B11]
     lock: false
     lane: "control"
+    done: true   # lemma-private #12 merged 6 Dec 2026 on Mayank's yes: site rules in the engine's format, IMSc IMAP settings; injection is P2's
   - id: P9
     repo: "lemma-private"
     title: "Runbooks"
