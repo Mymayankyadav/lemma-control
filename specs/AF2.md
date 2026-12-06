@@ -77,7 +77,7 @@ The member spec has Control notes: read them in specs/A12.md.
 
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Dependencies: only those named in a member spec or approved in `DECISIONS.md` (D5).
-- Control, 6 Dec 2026, 08:35 UTC (answers the hand-off at `61ba92d`): the Scope line above now covers the wiring. Finish it in this PR:
+- Control, 6 Dec 2026, 08:15 UTC (answers the hand-off at `61ba92d`): the Scope line above now covers the wiring. Finish it in this PR:
   (1) **Packaging.** Add `health`, `usage` and `mail` to `android/settings.gradle` and depend on them from the **Canary flavor only** (`canaryImplementation`). Set Canary's `minSdk` to 26. A7 (lemma-android PR #18, open now) also sets `minSdk` 26 for Canary and edits `settings.gradle`, `app/build.gradle` and the Canary manifest; make the same change, so whichever merges second has a trivial conflict. The community build must stay as it is: no AF2 module, no `PACKAGE_USAGE_STATS`, and `verify-community-android.mjs` keeps rejecting it.
   (2) **Hosts and session.** Implement `HealthHost`, `UsageHost` and `MailHost` in `lemma/lifedata/**`, using the signed-in session from `SessionStore`. Health and Usage call the Core writers that OS-F1 adds (`life_upsert_health_day`, `life_upsert_usage_day`; contract in specs/OS-F1.md, Control note of 6 Dec 08:15 UTC, part 2). Mail uses the mail index command from OS-L7 in OS-F1. Register the jobs in `LemmaApplication` so they survive process recreation.
   (3) **Bridge.** `LifeBridgeFacade` dispatches the Health, Usage and IMSc methods to the modules on Canary, and still returns `unsupported` on community.
