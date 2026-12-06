@@ -11,10 +11,6 @@
    "agent": "chat-704285#r9mx",
    "at": "2026-12-06T13:12:18.787345+00:00"
   },
-  "AF2": {
-   "agent": "chat-638291#v4k9",
-   "at": "2026-12-06T10:11:14.923610+00:00"
-  },
   "BF1": {
    "agent": "chat-604178#v9mq",
    "at": "2026-12-06T10:36:23.236622+00:00"
@@ -69,10 +65,6 @@
   },
   "OS-L34": {
    "agent": "chat-593871#q8mz",
-   "at": "2026-12-06T13:17:27.225563+00:00"
-  },
-  "OS-L35": {
-   "agent": "chat-731284#n8q4",
    "at": "2026-12-06T13:17:27.225563+00:00"
   },
   "OS-L37": {
@@ -365,8 +357,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "8d3d1888ddfe8e61",
-  "prompts": "ff79f22e7823e4de"
+  "board": "099dbd560a2015f6",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
  "merged": {
@@ -1337,6 +1329,7 @@
    "head": "dd8f744ed0e68104a2de297c9a2bd4ed0255e6af",
    "issue": 469,
    "kind": "continue",
+   "launched": "2026-12-06T18:11:44+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "AF2"
@@ -2875,6 +2868,7 @@
    "head": "27e56b9f926515111355c02ae31d9ead79042e27",
    "issue": 470,
    "kind": "continue",
+   "launched": "2026-12-06T18:11:58+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L33"
@@ -2933,6 +2927,7 @@
    "head": "903641ea2417f1d2269be36542bfaf56a92c3ebb",
    "issue": 471,
    "kind": "continue",
+   "launched": "2026-12-06T18:12:12+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L35"
