@@ -236,6 +236,7 @@
   "R-BF1-831f0b5": 1,
   "R-BF1-9a7235a": 1,
   "R-BF1-ffecc14": 1,
+  "R-BF2-32a88cc": 2,
   "R-BF2-335fcc9": 2,
   "R-BF2-3657b2d": 2,
   "R-BF2-38d4aa5": 2,
@@ -339,6 +340,7 @@
   "R-OS-L31-bb721dd": 1,
   "R-OS-L31-c018e85": 1,
   "R-OS-L31-ce6241f": 1,
+  "R-OS-L33-5f8c83d": 1,
   "R-OS-L33-e8779bc": 1,
   "R-OS-L39-7b8f646": 1,
   "R-OS-L40-a5e2d1b": 1,
@@ -347,7 +349,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 2,
+  "count": 5,
   "date": "2026-12-07"
  },
  "digest": {
@@ -365,8 +367,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b6179557ea794049",
-  "prompts": "b823766d114607a9"
+  "board": "b5c13448c08a53a1",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
  "merged": {
@@ -3759,7 +3761,26 @@
    "refile_of": null,
    "task": "BF1"
   },
+  "R-BF2-32a88cc-1": {
+   "filed": "2026-12-06T18:54:07.246332+00:00",
+   "head": "32a88cc634d6b50471df410c0680334fc5b69529",
+   "issue": 478,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "R-BF2-32a88cc-2": {
+   "filed": "2026-12-06T18:54:07.246332+00:00",
+   "head": "32a88cc634d6b50471df410c0680334fc5b69529",
+   "issue": 479,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF2"
+  },
   "R-BF2-335fcc9-1": {
+   "closed": "2026-12-06T18:54:07.246332+00:00",
    "filed": "2026-12-06T18:36:26.013678+00:00",
    "head": "335fcc9cae0af6192ca8d60a799a34b0f5b0a089",
    "issue": 476,
@@ -3770,6 +3791,7 @@
    "task": "BF2"
   },
   "R-BF2-335fcc9-2": {
+   "closed": "2026-12-06T18:54:07.246332+00:00",
    "filed": "2026-12-06T18:36:26.013678+00:00",
    "head": "335fcc9cae0af6192ca8d60a799a34b0f5b0a089",
    "issue": 477,
@@ -5197,6 +5219,15 @@
    "refile_of": null,
    "task": "OS-L31"
   },
+  "R-OS-L33-5f8c83d-1": {
+   "filed": "2026-12-06T18:54:07.246332+00:00",
+   "head": "5f8c83d14ef518a48ba3657cfb6e834b6dc80453",
+   "issue": 480,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L33"
+  },
   "R-OS-L33-e8779bc-1": {
    "closed": "2026-12-06T18:49:05.935454+00:00",
    "filed": "2026-12-06T18:29:02.722160+00:00",
@@ -5780,8 +5811,8 @@
    "state": "building"
   },
   "OS-L33": {
-   "since": "2026-12-06T18:49:05.935454+00:00",
-   "state": "red"
+   "since": "2026-12-06T18:54:07.246332+00:00",
+   "state": "review"
   },
   "OS-L34": {
    "since": "2026-12-06T13:17:27.225563+00:00",
