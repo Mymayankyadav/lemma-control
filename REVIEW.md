@@ -45,7 +45,7 @@ Since 6 December 2026 (Mayank, for the 8 Dec beta). From a task's third review o
 | H3 | Security or privacy (B5, B9), or a non-additive migration (B6) |
 | H4 | The feature fails a Done line on its ordinary case (the spec's own example or a listed fixture). Also: a Done line with no code at all, a listed test missing (B3), a Scope breach (B4), an unlisted dependency (B7), or a missing default-off flag (B8) |
 
-Anything else does not block, however real. That covers a wrong result on an edge case, rounding, numbering or formatting fidelity, a case a heuristic misses, and an earlier Control note's narrower bar. Post `Approve`, then file each such finding as an issue in the product repo, labelled `bug` and `harden`, with exact steps, expected and actual results. List the issue links under Notes. Do not fix a non-blocking finding in review: a push voids Ready and costs another round. `Fixed, re-review` and `Rework` are for H1 to H4 only. The Harden stage takes the filed bugs after the beta.
+Anything else does not block, however real. That covers a wrong result on an edge case, rounding, numbering or formatting fidelity, a case a heuristic misses, and an earlier Control note's narrower bar. Post `Approve` and list each such finding under "Notes for Harden" in the verdict: file and line, what goes wrong, and the PR's own test or fixture that shows it. Control files them as bugs. Do not fix a non-blocking finding in review: a push voids Ready and costs another round. `Fixed, re-review` and `Rework` are for H1 to H4 only. The Harden stage takes them after the beta.
 
 ## Verdicts
 

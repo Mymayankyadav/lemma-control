@@ -114,7 +114,7 @@ def run(args, root: Path = config.ROOT, gh: GitHub | None = None, now: datetime 
     now = now or datetime.now(timezone.utc)
     if args.command == "run" and not args.dry_run:
         sync_checkout(root)
-    settings = config.apply_clock(config.load_settings(root), now)
+    settings = config.apply_mode(config.load_settings(root))
     tasks = config.load_tasks(root)
     templates = config.load_templates(root)
     state = config.load_state(root)

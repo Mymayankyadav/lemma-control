@@ -164,9 +164,9 @@ def hard_stop_line(v: TaskView) -> str:
     if v.rounds < HARD_STOP_ROUNDS:
         return ""
     return (f"Hard stop (REVIEW.md, \"Hard stop from the third review\"): {v.id} has had {v.rounds} review rounds without "
-            f"approval. Block only on H1 to H4. Approve otherwise, file each other finding as a `bug` + `harden` issue in "
-            f"the product repo with exact steps, expected and actual, and link the issues under Notes. Do not fix "
-            f"non-blocking findings in review.")
+            f"approval. Block only on H1 to H4. Approve otherwise, and list each other finding under \"Notes for Harden\" "
+            f"in your verdict (file and line, what goes wrong, and the PR's own test or fixture that shows it); Control "
+            f"files them as bugs for after the beta. Do not fix non-blocking findings in review.")
 
 
 def last_cycle_line(v: TaskView) -> str:

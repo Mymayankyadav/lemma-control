@@ -188,11 +188,10 @@ def prompts(views: dict[str, TaskView], world: World, picks: list[TaskView], tem
     now_n = min(len(picks), int(world.settings.get("chats_at_once", 6)))
     later = "" if world.settings.get("chats_only") else "; Codex takes what waits past the chat window"
     more = (f" Blocks {now_n + 1}–{len(picks)} are next: open one when a chat finishes{later}.") if len(picks) > now_n else ""
-    if world.settings.get("night"):
-        more += (f" Night ({world.settings.get('chats_only_hours_ist', '').split('-')[-1]}–"
-                 f"{world.settings.get('chats_only_hours_ist', '').split('-')[0]} IST): Codex builds too; a chat is optional.")
     head = (f"**Open {now_n} chat{'s' if now_n != 1 else ''} now** (blocks 1–{now_n}).{more} "
             f"{ready} new task(s) and {stalled} open PR(s) need a builder.") if picks else "**No chats needed now.**"
+    if world.settings.get("auto"):
+        head += " Auto mode: Codex builds and follows up; a chat is optional."
     full = [f"{r} has {world.open_counts.get(r, 0)} open PRs (limit {lim})"
             for r, lim in (world.settings.get("max_open_prs") or {}).items() if world.open_counts.get(r, 0) >= int(lim)]
     if full:

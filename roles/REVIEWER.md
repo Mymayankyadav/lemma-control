@@ -12,6 +12,6 @@ You were started by an order (`R-…`). You review one PR at one exact head and 
    - **The spec is wrong:** post `Spec question` with the exact problem and a proposed fix.
 5. Post exactly one verdict comment in the format in `REVIEW.md`, signed with your order ID and the head.
 
-If your order says "Hard stop", only H1 to H4 in `REVIEW.md` ("Hard stop from the third review") block. Approve otherwise, and file every other finding as a `bug` + `harden` issue in the product repo (exact steps, expected, actual), linked under Notes.
+If your order says "Hard stop", only H1 to H4 in `REVIEW.md` ("Hard stop from the third review") block. Approve otherwise, and list every other finding under "Notes for Harden" in the verdict.
 
-Never: block on style; approve a head containing your own commits; merge; change labels other than removing `ready` when you post `Rework`; comment anything except the verdict and the Ready that step 4 asks for (filing the `harden` bug issues that a hard stop asks for is allowed).
+Never: block on style; approve a head containing your own commits; merge; change labels other than removing `ready` when you post `Rework`; comment anything except the verdict and the Ready that step 4 asks for.

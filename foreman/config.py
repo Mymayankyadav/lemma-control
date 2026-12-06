@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -20,7 +19,7 @@ DEFAULTS = {
     "chat_window_minutes": 30,
     "codex_first": False,
     "chats_only": False,
-    "chats_only_hours_ist": "",  # "08:00-23:00": chats_only holds only in these hours; outside them Codex builds
+    "build_mode": "",  # "manual" or "auto" (Mayank tells Control); "" = chats_only and codex_first as set
     "missed_builds_to_chats": False,  # true: a launched build order with no push goes to a chat, not back to Codex
     "stacked_starts": False,  # Mayank, 5 Dec 2026: settings.yaml turns it on for the 8 Dec beta
     "chats_at_once": 6,
@@ -65,23 +64,19 @@ def load_settings(root: Path = ROOT) -> dict:
     return _merge(DEFAULTS, data)
 
 
-_IST = timezone(timedelta(hours=5, minutes=30))
-
-
-def apply_clock(settings: dict, now: datetime) -> dict:
-    """Chats by day, Codex by night (Mayank, 6 Dec 2026). Outside `chats_only_hours_ist` the foreman runs as if
-    chats_only were off and codex_first on: builder and continue orders are filed at once, and a chat's live claim
-    still keeps its task. Inside the hours nothing changes."""
-    hours = str(settings.get("chats_only_hours_ist") or "").strip()
-    if not settings.get("chats_only") or not hours:
-        return settings
-    start, end = (h.strip() for h in hours.split("-", 1))
-    t = now.astimezone(_IST).strftime("%H:%M")
-    day = (start <= t < end) if start < end else (t >= start or t < end)
-    if day:
+def apply_mode(settings: dict) -> dict:
+    """Manual or auto (Mayank, 6 Dec 2026; he tells Control when to switch, and Control sets `build_mode`).
+    manual: builds and fixes go to his chats (chats_only). auto: the run behaves as if chats_only were off and
+    codex_first on, so Codex builds and follows up at once; a chat's live claim still keeps its task, and Codex takes
+    it over when the chat stops (stalled), CI fails or a review sends it back."""
+    mode = str(settings.get("build_mode") or "").strip().lower()
+    if mode not in ("manual", "auto"):
         return settings
     out = dict(settings)
-    out.update(chats_only=False, codex_first=True, night=True)
+    if mode == "manual":
+        out.update(chats_only=True, auto=False)
+    else:
+        out.update(chats_only=False, codex_first=True, auto=True)
     return out
 
 
