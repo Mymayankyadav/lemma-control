@@ -1,12 +1,6 @@
 {
- "blocked": {
-  "OS-F2|build": "stalled:45d5463d6d4fcb1c3ad0666befd89cff45948105",
-  "OS-F3|build": "stalled:c7e6f817a2b3894122441a5f6cf883591724b2d4"
- },
- "blocked_at": {
-  "OS-F2|build": "2026-12-06T06:00:45.092000+00:00",
-  "OS-F3|build": "2026-12-06T06:00:45.092000+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 43,
  "chat_claims": {
   "BF1": {
@@ -44,6 +38,9 @@
    ]
   },
   "BF3": {
+   "full-e2e": [
+    "635d158efc61410fec9602d04258f5749014d06f"
+   ],
    "pr-gate": [
     "7e6e66a74badf8e4108534b7b9ecd14de1c7bf7d",
     "81dfca98ca73a7e348e9114ae9173a45bbfce31d"
@@ -54,12 +51,8 @@
     "214125976ba81f1fb1b308cc58404040364ea99c"
    ],
    "merge-conflict": [
-    "214125976ba81f1fb1b308cc58404040364ea99c"
-   ]
-  },
-  "OS-L29": {
-   "fast-gate": [
-    "54a675fc44a71ae8e3961a94efae14ed8d0cbb37"
+    "214125976ba81f1fb1b308cc58404040364ea99c",
+    "465c53e7e867c27a9963fd632b190c9aeb83d60e"
    ]
   },
   "OS-L30": {
@@ -233,6 +226,7 @@
   "R-BUG1798-65fbfaf": 1,
   "R-BUG1798-753def2": 1,
   "R-BUG1798-7da142e": 1,
+  "R-BUG1798-a2c3ad8": 1,
   "R-BUG1798-e8a6ec9": 1,
   "R-BUG1799-5f25bf4": 1,
   "R-BUG1802-5af66ed": 1,
@@ -240,6 +234,7 @@
   "R-BUG1812-388d364": 1,
   "R-BUG1812-4a0ac0e": 2,
   "R-BUG1812-7b568d8": 1,
+  "R-BUG1812-f972576": 1,
   "R-BUG1813-b44f599": 1,
   "R-BUG1816-adfce1e": 1,
   "R-BUG1820-acfcb50": 1,
@@ -262,11 +257,13 @@
   "R-OS-L29-e97e5a6": 2,
   "R-OS-L30-4239868": 1,
   "R-OS-L30-4a97a8e": 1,
+  "R-OS-L30-6b06fd8": 1,
   "R-OS-L30-75870cd": 1,
   "R-OS-L30-7d5c49f": 1,
   "R-OS-L30-ac835f4": 1,
   "R-OS-L30-e9525f3": 1,
   "R-OS-L31-00d40af": 1,
+  "R-OS-L31-18debd1": 1,
   "R-OS-L31-1ff18aa": 1,
   "R-OS-L31-2cc4e8a": 1,
   "R-OS-L31-450527a": 1,
@@ -278,7 +275,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 158,
+  "count": 162,
   "date": "2026-12-06"
  },
  "digest": {
@@ -304,8 +301,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "41e7fb52cfd43c75",
-  "prompts": "cd97ea46fb518cd6"
+  "board": "32c2352c6c9f6bf4",
+  "prompts": "322e8adf6c79270b"
  },
  "main_red_since": {},
  "merged": {
@@ -487,6 +484,11 @@
   "OS-L27": {
    "at": "2026-12-05T19:36:41+00:00",
    "pr": 1998,
+   "repo": "lemma"
+  },
+  "OS-L29": {
+   "at": "2026-12-06T07:15:45+00:00",
+   "pr": 2001,
    "repo": "lemma"
   },
   "OS-L6": {
@@ -3966,6 +3968,15 @@
    "refile_of": null,
    "task": "BUG1798"
   },
+  "R-BUG1798-a2c3ad8-1": {
+   "filed": "2026-12-06T07:28:05.424742+00:00",
+   "head": "a2c3ad87e35dcf3e4ab675c757d1809a19e8129a",
+   "issue": 419,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG1798"
+  },
   "R-BUG1798-e8a6ec9-1": {
    "closed": "2026-12-05T05:10:35.392138+00:00",
    "filed": "2026-12-05T04:50:29.723329+00:00",
@@ -4043,6 +4054,15 @@
    "issue": 95,
    "kind": "reviewer",
    "launched": "2026-12-04T21:11:22+00:00",
+   "refile_of": null,
+   "task": "BUG1812"
+  },
+  "R-BUG1812-f972576-1": {
+   "filed": "2026-12-06T07:28:05.424742+00:00",
+   "head": "f972576adafa6579248d63521ccf283e20707a29",
+   "issue": 420,
+   "kind": "reviewer",
+   "ready_only": false,
    "refile_of": null,
    "task": "BUG1812"
   },
@@ -4385,6 +4405,15 @@
    "refile_of": null,
    "task": "OS-L30"
   },
+  "R-OS-L30-6b06fd8-1": {
+   "filed": "2026-12-06T07:28:05.424742+00:00",
+   "head": "6b06fd866d8322270e12fb29caf0d68a6d659322",
+   "issue": 421,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L30"
+  },
   "R-OS-L30-75870cd-1": {
    "closed": "2026-12-05T23:13:28.846027+00:00",
    "filed": "2026-12-05T22:58:20.903964+00:00",
@@ -4433,6 +4462,15 @@
    "issue": 291,
    "kind": "reviewer",
    "launched": "2026-12-05T21:20:07+00:00",
+   "refile_of": null,
+   "task": "OS-L31"
+  },
+  "R-OS-L31-18debd1-1": {
+   "filed": "2026-12-06T07:28:05.424742+00:00",
+   "head": "18debd1060c2cd548ccda1f7cb1ac5cdeda2fbb3",
+   "issue": 422,
+   "kind": "reviewer",
+   "ready_only": false,
    "refile_of": null,
    "task": "OS-L31"
   },
@@ -4582,20 +4620,17 @@
   },
   "OS-L32": {
    "bases": [
-    "OS-L29",
     "OS-L30"
    ]
   },
   "OS-L33": {
    "bases": [
-    "OS-L29",
     "OS-L30",
     "OS-L31"
    ]
   },
   "OS-L35": {
    "bases": [
-    "OS-L29",
     "OS-L31"
    ]
   }
@@ -4638,8 +4673,8 @@
    "state": "done"
   },
   "A18": {
-   "since": "2026-12-06T05:40:38.252382+00:00",
-   "state": "building"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "stalled"
   },
   "A19": {
    "since": "2026-12-05T19:47:23.105246+00:00",
@@ -4754,16 +4789,16 @@
    "state": "done"
   },
   "B23": {
-   "since": "2026-12-06T06:20:55.695677+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "B24": {
-   "since": "2026-12-06T06:51:58.678086+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "B25": {
-   "since": "2026-12-06T06:05:46.202368+00:00",
-   "state": "building"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "B26": {
    "since": "2026-12-06T06:31:32.098065+00:00",
@@ -4810,12 +4845,12 @@
    "state": "building"
   },
   "BF3": {
-   "since": "2026-12-06T06:31:32.098065+00:00",
-   "state": "merging"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "red"
   },
   "BF4": {
-   "since": "2026-12-06T05:45:41.286390+00:00",
-   "state": "building"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
@@ -4874,8 +4909,8 @@
    "state": "done"
   },
   "BUG1812": {
-   "since": "2026-12-06T06:36:27.643994+00:00",
-   "state": "building"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "review"
   },
   "BUG1813": {
    "since": "2026-12-04T21:38:09.841909+00:00",
@@ -4914,16 +4949,16 @@
    "state": "building"
   },
   "OS-F1": {
-   "since": "2026-12-06T06:31:32.098065+00:00",
-   "state": "building"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "red"
   },
   "OS-F2": {
-   "since": "2026-12-05T21:33:05.132832+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "OS-F3": {
-   "since": "2026-12-06T02:54:43.143801+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "OS-F4": {
    "since": "2026-12-05T05:24:18.495673+00:00",
@@ -5022,8 +5057,8 @@
    "state": "waiting"
   },
   "OS-L29": {
-   "since": "2026-12-06T06:10:50.623173+00:00",
-   "state": "fixing"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "done"
   },
   "OS-L2w": {
    "since": "2026-12-05T04:40:25.587037+00:00",
@@ -5042,20 +5077,20 @@
    "state": "review"
   },
   "OS-L32": {
-   "since": "2026-12-06T06:20:55.695677+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "OS-L33": {
-   "since": "2026-12-06T06:20:55.695677+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "OS-L34": {
    "since": "2026-12-05T19:47:23.105246+00:00",
    "state": "waiting"
   },
   "OS-L35": {
-   "since": "2026-12-06T06:05:46.202368+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "waiting"
   },
   "OS-L36": {
    "since": "2026-12-05T19:47:23.105246+00:00",
@@ -5068,6 +5103,10 @@
   "OS-L38": {
    "since": "2026-12-06T05:55:42.550330+00:00",
    "state": "waiting"
+  },
+  "OS-L39": {
+   "since": "2026-12-06T07:28:05.424742+00:00",
+   "state": "ready"
   },
   "OS-L4": {
    "since": "2026-12-04T11:37:24.793483+00:00",
