@@ -198,6 +198,7 @@
   "R-A9-e65c963": 1,
   "R-A9-f7e0f1e": 1,
   "R-AF2-7394f78": 1,
+  "R-AF2-d4317c3": 1,
   "R-B1-27cc4df": 3,
   "R-B1-2c8e761": 3,
   "R-B1-be2b9ee": 1,
@@ -332,6 +333,7 @@
   "R-OS-L31-bb721dd": 1,
   "R-OS-L31-c018e85": 1,
   "R-OS-L31-ce6241f": 1,
+  "R-OS-L33-e8779bc": 1,
   "R-OS-L39-7b8f646": 1,
   "R-OS-L40-a5e2d1b": 1,
   "R-OS-L40-b992bf7": 2,
@@ -339,7 +341,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 211,
+  "count": 213,
   "date": "2026-12-06"
  },
  "digest": {
@@ -357,7 +359,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "a81c9de88304d64a",
+  "board": "b250a87a990e19a2",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -3268,6 +3270,15 @@
    "refile_of": null,
    "task": "AF2"
   },
+  "R-AF2-d4317c3-1": {
+   "filed": "2026-12-06T18:29:02.722160+00:00",
+   "head": "d4317c3a5f9598489cbacac766b80efab3bfb2d3",
+   "issue": 474,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AF2"
+  },
   "R-B1-27cc4df-1": {
    "closed": "2026-12-04T17:09:05.679246+00:00",
    "filed": "2026-12-04T16:52:35.188380+00:00",
@@ -5159,6 +5170,15 @@
    "refile_of": null,
    "task": "OS-L31"
   },
+  "R-OS-L33-e8779bc-1": {
+   "filed": "2026-12-06T18:29:02.722160+00:00",
+   "head": "e8779bcb51d1ceaa86679f485e8f2466ab6cc424",
+   "issue": 475,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L33"
+  },
   "R-OS-L39-7b8f646-1": {
    "closed": "2026-12-06T08:51:28.695978+00:00",
    "filed": "2026-12-06T08:31:16.357392+00:00",
@@ -5371,8 +5391,8 @@
    "state": "waiting"
   },
   "AF2": {
-   "since": "2026-12-06T18:23:57.818988+00:00",
-   "state": "building"
+   "since": "2026-12-06T18:29:02.722160+00:00",
+   "state": "review"
   },
   "B1": {
    "since": "2026-12-05T05:30:40.251692+00:00",
@@ -5491,8 +5511,8 @@
    "state": "done"
   },
   "BF2": {
-   "since": "2026-12-06T15:53:11.908439+00:00",
-   "state": "red"
+   "since": "2026-12-06T18:29:02.722160+00:00",
+   "state": "building"
   },
   "BF3": {
    "since": "2026-12-06T10:51:27.224105+00:00",
@@ -5731,8 +5751,8 @@
    "state": "building"
   },
   "OS-L33": {
-   "since": "2026-12-06T18:23:57.818988+00:00",
-   "state": "building"
+   "since": "2026-12-06T18:29:02.722160+00:00",
+   "state": "review"
   },
   "OS-L34": {
    "since": "2026-12-06T13:17:27.225563+00:00",
