@@ -269,6 +269,7 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    review_rounds_cap: 4   # Control triage, 6 Dec 2026, 06:15 UTC: round 3 fixed in review; one more full review
   - id: BUG1799
     repo: "lemma"
     title: "Fix core bug #1799"
@@ -297,6 +298,7 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    review_rounds_cap: 4   # Control triage, 6 Dec 2026, 06:15 UTC: round 3 findings block; the next fix is the last cycle (specs/BUG1812.md)
   - id: BUG1813
     repo: "lemma"
     title: "Fix core bug #1813"
@@ -362,6 +364,7 @@ tasks:
     lock: false
     lane: "bugs"
     pr: 1862
+    review_rounds_cap: 4   # Control triage, 6 Dec 2026, 06:15 UTC: round 3 findings are data loss; the next fix is the last cycle (specs/N239.md)
   - id: OS-L15
     repo: "lemma"
     title: "OAuth consent page and Supabase's OAuth server 🔒"
@@ -810,14 +813,14 @@ tasks:
     wave: 2
     members: [B12, B14, B15]
     lane: "roadmap"
-    review_rounds_cap: 8   # Control 6 Dec 2026: round 6 findings leak or misfire (specs/BF2.md); cap 8 so that a fix after C-BF2-8 is the last cycle on Astra
+    review_rounds_cap: 9   # Control triage, 6 Dec 2026, 06:15 UTC: round 8 findings block (specs/BF2.md); the next fix is the last cycle on Astra
   - id: BF3
     repo: "lemma-browser"
     title: "Network guard and lookup recipes 🔒"
     wave: 2
     members: [B13, B20]
     lane: "roadmap"
-    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:08 UTC: round 3 findings are audit-durability and cross-process edges, Notes for Harden; see specs/BF3.md
+    review_rounds_cap: 7   # Control triage, 6 Dec 2026, 06:15 UTC: round 5 fixed in review; two fresh reviewers for the 🔒 approvals (specs/BF3.md)
   - id: BF4
     repo: "lemma-browser"
     title: "Classifier and trap suite, Watch, Collector 🔒"
@@ -853,7 +856,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
-    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:08 UTC: parser edge forms are Notes for Harden; two round-3 findings stay blocking; see specs/OS-L30.md
+    review_rounds_cap: 6   # Control triage, 6 Dec 2026, 06:15 UTC: round 5 fixed in review; one more full review (specs/OS-L30.md)
   - id: OS-L31
     repo: "lemma"
     title: "Interactive figure kit"
@@ -861,7 +864,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
-    review_rounds_cap: 7   # Control triage 6 Dec 2026 03:08 UTC: rounds 4-5 were decimal roundoff in keyboard steps; use tick arithmetic; see specs/OS-L31.md
+    review_rounds_cap: 8   # Control triage, 6 Dec 2026, 06:15 UTC: round 7 fixed in review; one more full review (specs/OS-L31.md)
   - id: OS-L32
     repo: "lemma"
     title: "Library and import"
