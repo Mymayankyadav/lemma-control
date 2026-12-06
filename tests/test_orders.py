@@ -498,3 +498,59 @@ class RoadmapBeforeBugs(unittest.TestCase):
         self.assertEqual(filed(run_plan(w, aged_ready("OS-L7", "BUG9"))[0]), [("builder", "OS-L7")])
         w.open_counts = {"lemma": 18}
         self.assertEqual(filed(run_plan(w, aged_ready("OS-L7", "BUG9"))[0]), [])
+
+
+class LastReviewCycle(unittest.TestCase):
+    """Mayank, 6 Dec 2026: a stuck task's last-cycle fix runs on GPT-6.2 Astra Max and is told to be thorough."""
+
+    MODELS = {"last_cycle": "GPT-6.2 Astra Max", "last_cycle_effort": "max"}
+
+    def _w(self, rounds, cap=None, kind="rework", models=None):
+        heads = [sha(10 + i) for i in range(rounds)]
+        p = pr(7, head=heads[-1], verdicts=[verdict(kind if i == rounds - 1 else "rework", f"R-B4-{i}-1", heads[i],
+                                                    at=9 - i) for i in range(rounds)])
+        t = task("B4", **({"review_rounds_cap": cap} if cap is not None else {}))
+        return world(tasks(t), {"B4": [p]}, timing={"review_rounds_cap": 3},
+                     models=self.MODELS if models is None else models)
+
+    def _order(self, w, kind="continue", st=None):
+        from foreman.config import load_templates
+        from foreman.render import order_body
+        acts, _, _, views = run_plan(w, st)
+        a = next(a for a in acts if a.op == "file" and a.kind == kind)
+        return views["B4"], order_body(load_templates(), kind, a.fields)
+
+    def test_the_last_cycle_fix_runs_on_astra_and_is_told_to_be_thorough(self):
+        v, body = self._order(self._w(3, cap=4))
+        self.assertTrue(v.last_cycle)
+        self.assertEqual(body.splitlines()[0], "Model: GPT-6.2 Astra Max · Effort: max")
+        self.assertIn("Last review cycle: B4 has had 3 review rounds without approval", body)
+        self.assertIn("Be thorough.", body)
+
+    def test_the_last_cycle_starts_a_new_work_task(self):
+        st = {"orders": {"B-B4-1": {"task": "B4", "kind": "builder", "issue": 20, "filed": ago(300).isoformat(),
+                                    "launched": ago(295).isoformat()}}}
+        self.assertNotIn("Reuse", self._order(self._w(3, cap=4), st=st)[1].splitlines()[0])
+
+    def test_an_earlier_granted_cycle_keeps_the_builder_model(self):
+        v, body = self._order(self._w(3, cap=5))
+        self.assertFalse(v.last_cycle)
+        self.assertEqual(body.splitlines()[0], "Model: GPT-6.2 Sol Max · Effort: max")
+        self.assertNotIn("Last review cycle", body)
+
+    def test_a_task_never_held_keeps_the_builder_model(self):
+        v, body = self._order(self._w(2))
+        self.assertFalse(v.last_cycle)
+        self.assertTrue(body.startswith("Model: GPT-6.2 Sol Max"))
+
+    def test_off_when_no_last_cycle_model_is_set(self):
+        v, body = self._order(self._w(3, cap=4, models={"last_cycle": ""}))
+        self.assertTrue(v.last_cycle)
+        self.assertTrue(body.startswith("Model: GPT-6.2 Sol Max"))
+        self.assertNotIn("Last review cycle", body)
+
+    def test_reviewers_keep_their_model_in_the_last_cycle(self):
+        v, body = self._order(self._w(3, cap=4, kind="fixed"), kind="reviewer")
+        self.assertTrue(v.last_cycle)
+        self.assertTrue(body.startswith("Model: GPT-6.2 Sol Max"))
+        self.assertNotIn("Last review cycle", body)

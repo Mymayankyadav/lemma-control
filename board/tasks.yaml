@@ -801,7 +801,7 @@ tasks:
     wave: 2
     members: [B12, B14, B15]
     lane: "roadmap"
-    review_rounds_cap: 7   # Control triage 6 Dec 2026 03:20 UTC: round 6 findings leak or misfire; the backdrop proof now fails closed; see specs/BF2.md
+    review_rounds_cap: 8   # Control 6 Dec 2026: round 6 findings leak or misfire (specs/BF2.md); cap 8 so that a fix after C-BF2-8 is the last cycle on Astra
   - id: BF3
     repo: "lemma-browser"
     title: "Network guard and lookup recipes 🔒"

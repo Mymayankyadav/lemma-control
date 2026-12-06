@@ -106,11 +106,16 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         "reviewer_model": m["reviewer"], "reviewer_effort": m["reviewer_effort"], "reviewer_subagents": m["reviewer_subagents"],
         "pr_title": pr_title(v),
         "continuation_line": continuation_line(v), "findings_block": "", "prior_rounds_line": "",
+        "last_cycle_line": "",
         "check": v.failed_check or "", "runs": "", "reuse": "",
         "bundle_line": bundle_line(kind, v),
         "stack_line": stack_line(kind, v, state),
     }
-    if kind == "continue" and pr:
+    if kind == "continue" and pr and v.last_cycle and m.get("last_cycle"):
+        # Last review cycle: a fresh work task on the stronger model (no Reuse: a reused task keeps its model).
+        f["builder_model"], f["builder_effort"] = m["last_cycle"], m.get("last_cycle_effort") or m["builder_effort"]
+        f["last_cycle_line"] = last_cycle_line(v)
+    elif kind == "continue" and pr:
         prev = reusable_order(state, v.id)
         if prev:
             f["reuse"] = f" · Reuse: #{prev['issue']}"
@@ -132,6 +137,14 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         f["prior_rounds_line"] = (f"This PR has {len(pr.verdicts)} earlier verdict(s); the latest is "
                                   f"'{pr.verdicts[-1].kind}' by {pr.verdicts[-1].agent}. Read them first.")
     return f
+
+
+def last_cycle_line(v: TaskView) -> str:
+    return (f"Last review cycle: {v.id} has had {v.rounds} review rounds without approval and is held for Control again "
+            f"if this fix does not pass review (cap {v.cap}). Be thorough. Fix every finding in the latest verdicts and "
+            f"in the newest Control note in specs/{v.id}.md. For each finding, search the whole PR for the same kind of "
+            f"defect and fix those too, each with a regression test. Then run every affected test and a full self-review "
+            f"before Ready.")
 
 
 def reusable_order(state: dict, tid: str) -> dict | None:

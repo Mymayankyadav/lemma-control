@@ -193,7 +193,13 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             # one round per reviewed head: a 🔒 task gets two verdicts per head (Control, 5 Dec 2026)
             v.rounds = len({x.head for x in v.pr.verdicts if x.kind in ("fixed", "rework")})
             cap = int(t.get("review_rounds_cap", timing.get("review_rounds_cap", 0)) or 0)
+            v.cap = cap
             v.capped = cap > 0 and v.rounds >= cap and v.state in PR_STATES and v.state != "merging"
+            # Last review cycle (Mayank, 6 Dec 2026): a task that was held at the global cap and that Control gave
+            # more rounds is one round below its own cap, so the next fix decides it (SPEC "Last review cycle").
+            stuck_at = int(timing.get("review_rounds_cap", 0) or 0) or int(timing["review_rounds_escalate"])
+            v.last_cycle = (cap > 0 and v.rounds == cap - 1 and v.rounds >= stuck_at
+                            and v.state in PR_STATES and v.state != "merging")
         if v.state == "red":
             heads = ci_fail.setdefault(tid, {}).setdefault(v.failed_check, [])
             if pr.head not in heads:

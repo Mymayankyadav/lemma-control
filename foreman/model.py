@@ -92,6 +92,8 @@ class TaskView:
     required: int = 1
     rounds: int = 0
     capped: bool = False  # review rounds reached the cap: no orders until Control triages
+    cap: int = 0  # the task's review-rounds cap (per task, else the global one); 0 = none
+    last_cycle: bool = False  # held once and one round below its cap: the next fix is the last cycle
     stack: list[tuple[str, int, str]] = field(default_factory=list)  # stacked start: (base task, PR, branch)
     rebase_due: bool = False  # its stack bases merged and nobody has pushed since: a continuation merges main
     failed_check: str | None = None

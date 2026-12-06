@@ -72,6 +72,7 @@ Rules:
 - Order with no `LAUNCHED`/`FAILED` comment after `launch_timeout_minutes`, or launched with no PR activity/verdict after `silent_minutes` (a reviewer order: no verdict `review_silent_minutes` after launch, whatever else happened on the PR): close it, file once more with the next `<n>`. A second miss: escalation to Control, and the task gets no order of that group until its state or head changes or `blocked_retry_minutes` pass.
 - Only comments by `crew_login` count as `LAUNCHED`/`FAILED`.
 - Respect `codex_orders_per_day`.
+- Last review cycle (Mayank, 6 Dec 2026): a task held at the global `review_rounds_cap` that Control gave more rounds (a per-task `review_rounds_cap`) is in its last cycle when its rounds are one below its own cap. Its `continue` order then runs on `models.last_cycle` at `last_cycle_effort` (GPT-6.2 Astra Max, max), starts a new work task (no `Reuse:`), and carries a line asking for a thorough fix: every finding, the same kind of defect across the PR, a regression test for each. When Control raises a held task's cap, the fix just below the new cap is that last cycle. Reviewer and debugger orders keep their models.
 
 ## Bugs lane
 

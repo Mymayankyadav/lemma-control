@@ -40,6 +40,7 @@ DEFAULTS = {
     "models": {
         "builder": "GPT-6.2 Sol Max", "builder_effort": "max", "builder_subagents": 3,
         "reviewer": "GPT-6.2 Sol Max", "reviewer_effort": "max", "reviewer_subagents": 3,
+        "last_cycle": "", "last_cycle_effort": "max",  # "" = off; see SPEC "Last review cycle"
     },
     "digest": {"times_ist": ["09:00", "21:00"],
                "mention_owner_only_for": ["owner_queue_new", "escalation", "main_red"]},
