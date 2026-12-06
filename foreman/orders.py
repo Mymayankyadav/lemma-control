@@ -12,8 +12,11 @@ from .model import Order, TaskView, World
 IST = timezone(timedelta(hours=5, minutes=30))
 BUILD_KINDS = ("builder", "continue", "debugger")
 READY_ONLY = ("Approved, but no Ready names the head (a reviewer pushed the last fix). Do not push: a push voids the "
-              "approvals. Check out the head, run the spec's tests, add the `ready` label if it is missing, and post Ready "
-              "for this exact head under your own name. If a test fails, post nothing and write a hand-off note instead")
+              "approvals. Check out the head, run the spec's tests the way CI does (TZ=UTC), add the `ready` label if it is "
+              "missing, and post Ready for this exact head under your own name. A failure that also happens on main, or "
+              "that comes from your machine (time zone, a timeout) while CI's fast-gate passed on this head, is no reason "
+              "to hold Ready: note it in the PR body. Only if the PR's own code fails a test, post nothing and write a "
+              "hand-off note instead")
 PREFIX = {"builder": "B", "continue": "C", "debugger": "D", "reviewer": "R"}
 
 
