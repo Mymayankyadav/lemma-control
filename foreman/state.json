@@ -272,7 +272,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "c5ab8290efec771f",
+  "board": "f13bbccb6d93494a",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -1123,6 +1123,7 @@
    "head": "5eebbff47e5dc6f5c0e34986d89377138946fc44",
    "issue": 387,
    "kind": "continue",
+   "launched": "2026-12-06T04:11:09+00:00",
    "refile_of": null,
    "task": "AF2"
   },
@@ -1368,6 +1369,7 @@
    "head": "3d68b73b9cd90069de614da01856b5bb6099fe1a",
    "issue": 386,
    "kind": "continue",
+   "launched": "2026-12-06T04:10:56+00:00",
    "refile_of": null,
    "task": "B25"
   },
@@ -1828,6 +1830,7 @@
    "head": "799f7dfe0fe9110cf57f2a2b0dd32040cb266306",
    "issue": 385,
    "kind": "continue",
+   "launched": "2026-12-06T04:10:47+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -4099,6 +4102,7 @@
    "task": "OS-L30"
   },
   "R-OS-L30-7d5c49f-1": {
+   "closed": "2026-12-06T04:12:15.284430+00:00",
    "filed": "2026-12-06T03:56:19.141758+00:00",
    "head": "7d5c49fe7f70b23b2f259a7a4ebc663146a776ac",
    "issue": 384,
@@ -4706,8 +4710,8 @@
    "state": "done"
   },
   "OS-L30": {
-   "since": "2026-12-06T03:56:19.141758+00:00",
-   "state": "fixing"
+   "since": "2026-12-06T04:12:15.284430+00:00",
+   "state": "building"
   },
   "OS-L31": {
    "since": "2026-12-05T21:44:59.925880+00:00",
