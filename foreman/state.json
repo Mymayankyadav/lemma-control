@@ -186,6 +186,7 @@
   "R-B7-df4493d": 1,
   "R-B7-e1eb77a": 1,
   "R-B7-f80d4ae": 1,
+  "R-BF1-3ec4eab": 1,
   "R-BF2-3657b2d": 2,
   "R-BF2-38d4aa5": 2,
   "R-BF2-62ef9fd": 2,
@@ -275,7 +276,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 162,
+  "count": 163,
   "date": "2026-12-06"
  },
  "digest": {
@@ -301,7 +302,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "eea9812adc0dba4e",
+  "board": "af7f8b4c1ff9a48d",
   "prompts": "8df13d1f6b5430d8"
  },
  "main_red_since": {},
@@ -3413,6 +3414,15 @@
    "refile_of": null,
    "task": "B7"
   },
+  "R-BF1-3ec4eab-1": {
+   "filed": "2026-12-06T07:59:39.696186+00:00",
+   "head": "3ec4eab2b2eaab919cd74fbed770b5607379a166",
+   "issue": 423,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF1"
+  },
   "R-BF2-3657b2d-1": {
    "closed": "2026-12-05T11:22:35.533807+00:00",
    "filed": "2026-12-05T11:02:32.605792+00:00",
@@ -4850,8 +4860,8 @@
    "state": "bundled"
   },
   "BF1": {
-   "since": "2026-12-06T06:36:27.643994+00:00",
-   "state": "building"
+   "since": "2026-12-06T07:59:39.696186+00:00",
+   "state": "review"
   },
   "BF2": {
    "since": "2026-12-06T06:31:32.098065+00:00",
