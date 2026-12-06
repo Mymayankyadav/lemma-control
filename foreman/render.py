@@ -178,15 +178,16 @@ def board(views: dict[str, TaskView], world: World, open_orders: list[Order], es
     return "\n".join(lines).rstrip() + "\n"
 
 
-def prompts(views: dict[str, TaskView], world: World, picks: list[TaskView], templates: dict[str, str]) -> str:
+def prompts(views: dict[str, TaskView], world: World, picks: list[TaskView], templates: dict[str, str],
+            state: dict | None = None) -> str:
     from .orders import fields_for
-    ready = sum(1 for v in picks if v.state == "ready")
+    ready = sum(1 for v in picks if v.state in ("ready", "early"))
     stalled = len(picks) - ready
     now_n = min(len(picks), int(world.settings.get("chats_at_once", 6)))
-    more = (f" Blocks {now_n + 1}–{len(picks)} are next: open one when a chat finishes; Codex takes what waits past "
-            f"the chat window.") if len(picks) > now_n else ""
+    later = "" if world.settings.get("chats_only") else "; Codex takes what waits past the chat window"
+    more = (f" Blocks {now_n + 1}–{len(picks)} are next: open one when a chat finishes{later}.") if len(picks) > now_n else ""
     head = (f"**Open {now_n} chat{'s' if now_n != 1 else ''} now** (blocks 1–{now_n}).{more} "
-            f"{ready} ready task(s) and {stalled} stalled PR(s) have no builder.") if picks else "**No chats needed now.**"
+            f"{ready} new task(s) and {stalled} open PR(s) need a builder.") if picks else "**No chats needed now.**"
     full = [f"{r} has {world.open_counts.get(r, 0)} open PRs (limit {lim})"
             for r, lim in (world.settings.get("max_open_prs") or {}).items() if world.open_counts.get(r, 0) >= int(lim)]
     if full:
@@ -197,8 +198,10 @@ def prompts(views: dict[str, TaskView], world: World, picks: list[TaskView], tem
     for i, v in enumerate(picks, 1):
         extra = f" · continues PR #{v.pr.number}" if v.pr and v.pr.state == "open" else ""
         lane = " · bug" if v.lane == "bugs" else ""
-        lines += [f"### {i} · {v.id} · {_md(v.task.get('title', ''))} ({v.repo}){extra}{lane}", "", "```text",
-                  chat_prompt(templates, fields_for("builder", v, world, {})).rstrip(), "```", ""]
+        what = (" · post Ready" if v.needs_ready else " · fix CI" if v.state == "red" else " · rework" if v.state == "rework"
+                else " · take main" if v.rebase_due else "")
+        lines += [f"### {i} · {v.id} · {_md(v.task.get('title', ''))} ({v.repo}){extra}{what}{lane}", "", "```text",
+                  chat_prompt(templates, fields_for("builder", v, world, state or {})).rstrip(), "```", ""]
     if not picks:
         lines.append("Nothing to staff right now.")
     return "\n".join(lines).rstrip() + "\n"

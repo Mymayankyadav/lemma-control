@@ -4,7 +4,11 @@ from datetime import timedelta
 
 from foreman.engine import compute
 from foreman.orders import chat_prompt_list, plan
+from pathlib import Path
+
 from tests.helpers import NOW, ago, order, pr, ready, sha, task, tasks, verdict, world
+
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def run_plan(w, st=None):
@@ -117,7 +121,7 @@ class PromptsHeader(unittest.TestCase):
         text = render.prompts(views, w, picks, {"chat-builder": "x"})
         self.assertIn("**Open 6 chats now** (blocks 1–6). Blocks 7–9 are next", text)
         few = render.prompts(views, w, picks[:2], {"chat-builder": "x"})
-        self.assertIn("**Open 2 chats now** (blocks 1–2). 2 ready", few)
+        self.assertIn("**Open 2 chats now** (blocks 1–2). 2 new task(s)", few)
 
 
 class ContinuationAndReview(unittest.TestCase):
@@ -640,3 +644,65 @@ class LastReviewCycle(unittest.TestCase):
         self.assertTrue(v.last_cycle)
         self.assertTrue(body.startswith("Model: GPT-6.2 Sol Max"))
         self.assertNotIn("Last review cycle", body)
+
+
+class ChatsOnly(unittest.TestCase):
+    """Mayank, 6 Dec 2026: builds and fixes go to his chats; Codex reviews only."""
+
+    def _w(self, orders=None, **prs):
+        ts = tasks(task("B4"), task("B5"), task("B6"), task("B7"))
+        return world(ts, prs, orders=orders or [], chats_only=True)
+
+    def test_unlaunched_build_orders_close_launched_and_reviewer_orders_stay(self):
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("rework", "R-B4-x-1", h)])
+        r = pr(8, head=sha(8), readies=[ready(sha(8))])
+        w = self._w([order("C-B4-2", "continue", "B4", issue=60), order("B-B6-1", "builder", "B6", issue=61, launched=2),
+                     order(f"R-B5-{sha(8)[:7]}-1", "reviewer", "B5", issue=62)], B4=[p], B5=[r])
+        acts = run_plan(w, {"orders": {f"R-B5-{sha(8)[:7]}-1": {"head": sha(8)}}})[0]
+        self.assertEqual(closed(acts), [("C-B4-2", "chats only (Mayank, 6 Dec 2026): the task goes to a chat")])
+        self.assertEqual(filed(acts), [])
+
+    def test_a_missed_build_order_is_not_refiled(self):
+        p = pr(7, pushed=200)
+        w = self._w([order("C-B4-2", "continue", "B4", created=60, launched=59)], B4=[p])
+        acts, esc, *_ = run_plan(w)
+        self.assertEqual(closed(acts), [("C-B4-2", "launched but no push for 45 minutes")])
+        self.assertEqual((filed(acts), esc), ([], []))
+
+    def test_prompts_list_every_round_a_builder_owes_closest_to_merging_first(self):
+        from foreman import render
+        from foreman.orders import READY_ONLY
+        a, b, c = sha(1), sha(2), sha(3)
+        w = self._w(B4=[pr(4, head=a, pushed=200)],                                              # stalled
+                    B5=[pr(5, head=b, verdicts=[verdict("rework", "R-B5-x-1", b)])],             # rework
+                    B6=[pr(6, head=c, verdicts=[verdict("fixed", "R-B6-x-1", c, at=4),
+                                                verdict("approve", "R-B6-y-1", c, at=2)])])     # needs Ready
+        st = {"orders": {"R-B6-y-1": {"head": c}}}
+        views = compute(w, st)[0]
+        picks = chat_prompt_list(views, w, [])
+        self.assertEqual([v.id for v in picks], ["B6", "B5", "B4", "B7"])
+        templates = {"chat-builder": (ROOT / "templates" / "chat-builder.md").read_text()}
+        text = render.prompts(views, w, picks, templates, st)
+        self.assertIn("### 1 · B6 · Title B6 (lemma-browser) · continues PR #6 · post Ready", text)
+        self.assertIn(READY_ONLY, text)
+        ready_block = text.split("### 2 ·")[0]
+        self.assertNotIn("Build all of it", ready_block)
+        self.assertIn("Build all of it", text.split("### 2 ·")[1])
+        self.assertIn("This round: Your brief is the Rework verdict by codex-R-B5-x-1", text)
+        self.assertIn("This round: the last builder stopped without Ready", text)
+        self.assertIn("3 open PR(s) need a builder", text)
+        self.assertNotIn("Codex takes", text)
+
+    def test_open_bug_prs_are_offered_when_new_bug_builders_are_off(self):
+        h = sha(7)
+        ts = tasks(task("B4"), task("BUG1", lane="bugs"), task("BUG2", lane="bugs"))
+        w = world(ts, {"BUG1": [pr(7, head=h, verdicts=[verdict("rework", "R-BUG1-x-1", h)])]},
+                  chats_only=True, bug_share=0)
+        self.assertEqual([v.id for v in chat_prompt_list(compute(w, {})[0], w, [])], ["BUG1", "B4"])
+
+    def test_held_tasks_are_not_offered(self):
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("rework", f"R-B4-{i}-1", sha(10 + i) if i < 2 else h, at=10 - i) for i in range(3)])
+        w = world(tasks(task("B4")), {"B4": [p]}, chats_only=True, timing={"review_rounds_cap": 3})
+        self.assertEqual(chat_prompt_list(compute(w, {})[0], w, []), [])

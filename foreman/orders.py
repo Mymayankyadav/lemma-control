@@ -139,6 +139,10 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         else:
             f["findings_block"] = (f"Your brief is the Rework verdict by {last.agent} (order {last.order_id}) "
                                    f"on head {last.head[:7]}: fix every finding it lists.")
+    if kind == "builder":
+        f["chat_brief"] = chat_brief(v, f)
+        f["build_line"] = "" if v.needs_ready else (
+            "Build all of it with your three GPT-6.2 Sol Max subagents. Do not split it or leave parts for later.")
     if kind == "debugger" and v.failed_check:
         heads = state.get("ci_failures", {}).get(v.id, {}).get(v.failed_check, [])
         f["runs"] = ", ".join(h[:7] for h in heads)
@@ -212,6 +216,31 @@ def pr_title(v: TaskView) -> str:
     return f"{v.id} {v.task.get('title', '')}"
 
 
+def chat_brief(v: TaskView, f: dict) -> str:
+    """Chats only (Mayank, 6 Dec 2026): a chat continuing a PR is told what this round is for."""
+    pr = v.pr if (v.pr and v.pr.state == "open") else None
+    if not pr:
+        return ""
+    handoff = f" Hand-off note from the last builder: {pr.handoff}" if pr.handoff else ""
+    if v.needs_ready:
+        return READY_ONLY + "."
+    if v.state == "red":
+        if v.failed_check == CONFLICT:
+            return ("This round: the PR conflicts with main. Merge origin/main into the branch (no rebase, no force-push), "
+                    "keep both sides' changes, re-run the affected tests, push and post Ready.")
+        return (f"This round: CI check `{v.failed_check}` fails on head {(v.head or '')[:7]}. Read the gate's comment on the "
+                f"PR, find the root cause, fix it with a test, push and post Ready.")
+    if v.rebase_due:
+        return ("This round: the PRs it was built on have merged. Merge origin/main into the branch (no rebase, no "
+                "force-push), finish and post Ready." + handoff)
+    if v.state == "rework":
+        return ("This round: " + f["findings_block"] + " Also read the newest Control note in the spec."
+                + (" " + last_cycle_line(v) if v.last_cycle else ""))
+    if v.state == "stalled":
+        return "This round: the last builder stopped without Ready. Finish the task from the branch, then post Ready." + handoff
+    return ""
+
+
 def continuation_line(v: TaskView) -> str:
     pr = v.pr if (v.pr and v.pr.state == "open") else None
     if pr:
@@ -259,12 +288,16 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
             meta["launched"] = o.launched_at.isoformat()  # its work task can take a later continuation
         v = views.get(o.task)
         reason = purpose_met(o, meta, v)
+        if not reason and s.get("chats_only") and o.kind in BUILD_KINDS and o.launched_at is None:
+            reason = "chats only (Mayank, 6 Dec 2026): the task goes to a chat"
         if reason:
             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=reason))
             continue
         miss = _missed(o, v, timing, now)
         if miss:
             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=miss))
+            if s.get("chats_only") and o.kind in BUILD_KINDS:
+                continue  # the task is on the Prompts issue for a chat
             to_chat = (bool(s.get("missed_builds_to_chats")) and o.kind in BUILD_KINDS and o.launched_at is not None
                        and not (v and v.needs_ready))  # posting Ready is no chat prompt: re-file it once
             if meta.get("refile_of") or to_chat:
@@ -403,11 +436,25 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
     limits = world.settings.get("max_open_prs") or {}
     full = {r for r, lim in limits.items() if world.open_counts.get(r, 0) >= int(lim)}
     # a ready task opens a new PR, so none is offered for a full repo; a stalled one continues its PR
-    picks = [views[t] for t in order if t not in covered and not views[t].stack and
-             (views[t].state == "stalled" or (views[t].state == "ready" and views[t].repo not in full))]
-    roadmap = [v for v in picks if v.lane != "bugs"]
-    bugs = [v for v in picks if v.lane == "bugs"]
+    chats_only = bool(world.settings.get("chats_only"))
+
+    def wants_chat(v: TaskView) -> bool:
+        if v.id in covered or v.capped:
+            return False
+        if v.state == "ready":
+            return v.repo not in full
+        if v.stack:  # a stacked PR waits for its base; a stacked start goes to a chat only when Codex builds nothing
+            return chats_only and v.state == "early"
+        return v.state == "stalled" or (chats_only and (v.needs_ready or v.rebase_due or v.state in ("rework", "red")))
+
+    # Closest to merging first: Ready on an approved head, then fixes, then stalled PRs, then new tasks.
+    rank = lambda v: 0 if v.needs_ready else 1 if v.state in ("rework", "red") or v.rebase_due else 2 if v.state == "stalled" else 3
+    picks = sorted((views[t] for t in order if wants_chat(views[t])), key=rank)
     share = int(world.settings.get("bug_share") or 0)
+    has_pr = lambda v: bool(v.pr and v.pr.state == "open")
+    # bug_share 0 stops new bug builders only: a bug PR already open still gets its rounds (settings.yaml)
+    roadmap = [v for v in picks if v.lane != "bugs" or (share == 0 and has_pr(v))]
+    bugs = [v for v in picks if v.lane == "bugs" and not (share == 0 and has_pr(v))]
     out: list[TaskView] = []
     i = 0
     while roadmap or bugs:
@@ -418,4 +465,4 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
         else:
             break
         i += 1
-    return out
+    return sorted(out, key=rank)  # stable: the bug interleave holds within each rank

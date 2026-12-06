@@ -161,7 +161,7 @@ def run(args, root: Path = config.ROOT, gh: GitHub | None = None, now: datetime 
     if not args.dry_run and (not json_path.exists() or json_path.read_text() != board_json):
         json_path.write_text(board_json)
 
-    prompts = render.prompts(views, world, picks, templates)
+    prompts = render.prompts(views, world, picks, templates, plan_state)
     if hashes.get("prompts") != _hash(prompts) or args.dry_run:
         hashes["prompts"] = _hash(prompts)
         gh.write("PATCH", f"repos/{control}/issues/{issues['prompts']}",

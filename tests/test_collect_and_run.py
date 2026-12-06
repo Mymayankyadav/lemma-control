@@ -229,6 +229,7 @@ class EndToEnd(unittest.TestCase):
     def _run(self, mode, now=NOW):
         s = (self.dir / "board" / "settings.yaml").read_text()
         s = s.replace("mode: shadow", f"mode: {mode}").replace("mode: live", f"mode: {mode}")
+        s = s.replace("chats_only: true ", "chats_only: false")  # these runs check Codex builder filing
         (self.dir / "board" / "settings.yaml").write_text(s)
         gh = FakeGitHub(self.routes)
         cli.run(Namespace(command="run", dry_run=False), root=self.dir, gh=gh, now=now)
