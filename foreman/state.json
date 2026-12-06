@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 43,
+ "builder_slots": 44,
  "chat_claims": {
   "A18": {
    "agent": "chat-114120#xozm",
@@ -159,6 +159,7 @@
   "B-OS-L32": 1,
   "B-OS-L33": 1,
   "B-OS-L35": 1,
+  "B-OS-L36": 1,
   "C-A15": 2,
   "C-A17": 1,
   "C-A18": 5,
@@ -361,7 +362,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 206,
+  "count": 207,
   "date": "2026-12-06"
  },
  "digest": {
@@ -387,8 +388,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "96663632f033e158",
-  "prompts": "9b3f52b2b1af6f51"
+  "board": "65baf5d4113eff75",
+  "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
  "merged": {
@@ -1054,6 +1055,15 @@
    "launched": "2026-12-05T20:31:04+00:00",
    "refile_of": null,
    "task": "OS-L35"
+  },
+  "B-OS-L36-1": {
+   "filed": "2026-12-06T13:47:29.871963+00:00",
+   "head": null,
+   "issue": 467,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L36"
   },
   "C-A15-1": {
    "closed": "2026-12-04T16:06:05.452981+00:00",
@@ -4525,6 +4535,7 @@
    "task": "N239"
   },
   "R-N239-30c3194-1": {
+   "closed": "2026-12-06T13:47:29.871963+00:00",
    "filed": "2026-12-06T13:27:25.782474+00:00",
    "head": "30c3194a0bc761f7b28c0b68f3a18c29f674d777",
    "issue": 465,
