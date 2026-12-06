@@ -348,7 +348,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "5e0a49583ba984f3",
+  "board": "08a2b1edfe6374f2",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -541,6 +541,11 @@
   "OS-L29": {
    "at": "2026-12-06T07:15:45+00:00",
    "pr": 2001,
+   "repo": "lemma"
+  },
+  "OS-L39": {
+   "at": "2026-12-06T08:51:23+00:00",
+   "pr": 2010,
    "repo": "lemma"
   },
   "OS-L6": {
@@ -3008,6 +3013,7 @@
    "head": "aa22405c29a85ad00ebd89750490eaf088628e76",
    "issue": 438,
    "kind": "reviewer",
+   "launched": "2026-12-06T08:50:33+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A18"
@@ -3017,6 +3023,7 @@
    "head": "aa22405c29a85ad00ebd89750490eaf088628e76",
    "issue": 439,
    "kind": "reviewer",
+   "launched": "2026-12-06T08:50:41+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A18"
@@ -3835,6 +3842,7 @@
    "task": "BF3"
   },
   "R-BF3-d12eb8f-4": {
+   "closed": "2026-12-06T08:51:28.695978+00:00",
    "filed": "2026-12-06T08:31:16.357392+00:00",
    "head": "d12eb8f399df18487c9930c46953f84af7719a43",
    "issue": 432,
@@ -4750,6 +4758,7 @@
    "task": "OS-L31"
   },
   "R-OS-L39-7b8f646-1": {
+   "closed": "2026-12-06T08:51:28.695978+00:00",
    "filed": "2026-12-06T08:31:16.357392+00:00",
    "head": "7b8f646c641ce0c812f8ab2fc3370781c95b7016",
    "issue": 433,
@@ -4764,6 +4773,7 @@
    "head": "b992bf75e34cca6276c7d5e93f01d7945e63f2a0",
    "issue": 436,
    "kind": "reviewer",
+   "launched": "2026-12-06T08:50:09+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L40"
@@ -4773,6 +4783,7 @@
    "head": "b992bf75e34cca6276c7d5e93f01d7945e63f2a0",
    "issue": 437,
    "kind": "reviewer",
+   "launched": "2026-12-06T08:50:21+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L40"
@@ -5077,8 +5088,8 @@
    "state": "building"
   },
   "BF3": {
-   "since": "2026-12-06T08:20:40.226162+00:00",
-   "state": "review"
+   "since": "2026-12-06T08:51:28.695978+00:00",
+   "state": "merging"
   },
   "BF4": {
    "since": "2026-12-06T07:28:05.424742+00:00",
@@ -5305,8 +5316,8 @@
    "state": "building"
   },
   "OS-L31": {
-   "since": "2026-12-06T08:31:16.357392+00:00",
-   "state": "rework"
+   "since": "2026-12-06T08:51:28.695978+00:00",
+   "state": "building"
   },
   "OS-L32": {
    "since": "2026-12-06T07:28:05.424742+00:00",
@@ -5337,8 +5348,8 @@
    "state": "waiting"
   },
   "OS-L39": {
-   "since": "2026-12-06T08:31:16.357392+00:00",
-   "state": "review"
+   "since": "2026-12-06T08:51:28.695978+00:00",
+   "state": "done"
   },
   "OS-L4": {
    "since": "2026-12-04T11:37:24.793483+00:00",
