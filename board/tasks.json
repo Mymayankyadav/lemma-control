@@ -2457,6 +2457,8 @@
     "contracts/manifest.json",
     "src/contracts/index.ts",
     "supabase/functions/mcp/browser-*.ts",
+    "supabase/functions/mcp/life-device-edge.ts",
+    "supabase/migrations/*_os_l28_*.sql",
     "src/features/security/**",
     "tests/**",
     "test/**",

@@ -355,23 +355,15 @@
  },
  "digest": {
   "escalations": [
-   "rounds:BUG1770:4",
-   "rounds:BUG1798:3",
-   "rounds:BUG1812:3",
-   "rounds:N239:3",
-   "rounds:OS-F1:3",
-   "rounds:BF2:6",
-   "rounds:BF3:3",
-   "rounds:OS-L29:3",
-   "rounds:OS-L30:3",
-   "rounds:OS-L31:6"
+   "rounds:BF2:8"
   ],
-  "last_at": "2026-12-06T03:31:12.713908+00:00",
-  "last_slot": "2026-12-06T09:00:00+05:30",
+  "last_at": "2026-12-06T15:33:04.706262+00:00",
+  "last_slot": "2026-12-06T21:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
-   "owner:P2"
+   "owner:P2",
+   "owner:B26"
   ],
   "urgent": {}
  },
