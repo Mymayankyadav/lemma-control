@@ -101,7 +101,7 @@
   "C-B4": 4,
   "C-B6": 12,
   "C-B7": 9,
-  "C-BF1": 5,
+  "C-BF1": 6,
   "C-BF2": 7,
   "C-BF3": 9,
   "C-BF4": 2,
@@ -235,7 +235,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 90,
+  "count": 91,
   "date": "2026-12-06"
  },
  "digest": {
@@ -258,7 +258,7 @@
   }
  },
  "hashes": {
-  "board": "12ba6e8fa69e54a7",
+  "board": "8ab45a5304e0526e",
   "prompts": "9f9802faefc01388"
  },
  "main_red_since": {
@@ -1577,9 +1577,18 @@
    "task": "BF1"
   },
   "C-BF1-5": {
+   "closed": "2026-12-06T00:38:53.268597+00:00",
    "filed": "2026-12-06T00:33:51.713496+00:00",
    "head": "21eaf0080850e88cb026d7c6f6065b9b89d9da5b",
    "issue": 345,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "BF1"
+  },
+  "C-BF1-6": {
+   "filed": "2026-12-06T00:38:53.268597+00:00",
+   "head": "21eaf0080850e88cb026d7c6f6065b9b89d9da5b",
+   "issue": 347,
    "kind": "continue",
    "refile_of": null,
    "task": "BF1"
