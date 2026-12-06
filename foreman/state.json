@@ -16,8 +16,8 @@
    "at": "2026-12-06T10:36:23.236622+00:00"
   },
   "BF2": {
-   "agent": "chat-731482#q9mv",
-   "at": "2026-12-06T09:41:08.054070+00:00"
+   "agent": "chat-683147#v8qk",
+   "at": "2026-12-06T20:09:37.725285+00:00"
   },
   "BF3": {
    "agent": "chat-731486#q9mv",
@@ -234,6 +234,7 @@
   "R-BF1-831f0b5": 1,
   "R-BF1-9a7235a": 1,
   "R-BF1-ffecc14": 1,
+  "R-BF2-00a3b19": 2,
   "R-BF2-32a88cc": 2,
   "R-BF2-335fcc9": 2,
   "R-BF2-3657b2d": 2,
@@ -354,7 +355,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 14,
+  "count": 16,
   "date": "2026-12-07"
  },
  "digest": {
@@ -372,8 +373,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "dcb8af57ca1c10e7",
-  "prompts": "b97409b302a5513e"
+  "board": "d1ae04693abc0b9b",
+  "prompts": "19b26eb93a3c3398"
  },
  "main_red_since": {},
  "merged": {
@@ -3771,6 +3772,24 @@
    "refile_of": null,
    "task": "BF1"
   },
+  "R-BF2-00a3b19-1": {
+   "filed": "2026-12-06T20:09:37.725285+00:00",
+   "head": "00a3b1919b0da8ecf1cbd42b1eac8df3cf0a39b2",
+   "issue": 490,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "R-BF2-00a3b19-2": {
+   "filed": "2026-12-06T20:09:37.725285+00:00",
+   "head": "00a3b1919b0da8ecf1cbd42b1eac8df3cf0a39b2",
+   "issue": 491,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF2"
+  },
   "R-BF2-32a88cc-1": {
    "closed": "2026-12-06T19:12:02.327433+00:00",
    "filed": "2026-12-06T18:54:07.246332+00:00",
@@ -5461,12 +5480,6 @@
     "OS-F3"
    ]
   },
-  "OS-L34": {
-   "bases": [
-    "OS-L33"
-   ],
-   "unstacked_at": "2026-12-06T20:03:07.907059+00:00"
-  },
   "OS-L36": {
    "bases": [
     "OS-L35"
@@ -5685,8 +5698,8 @@
    "state": "done"
   },
   "BF2": {
-   "since": "2026-12-06T19:23:54.885585+00:00",
-   "state": "red"
+   "since": "2026-12-06T20:09:37.725285+00:00",
+   "state": "review"
   },
   "BF3": {
    "since": "2026-12-06T10:51:27.224105+00:00",
