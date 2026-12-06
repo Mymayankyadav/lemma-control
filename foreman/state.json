@@ -273,7 +273,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "8edaac50343d9cb9",
+  "board": "eabca266d7c5914b",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -955,6 +955,7 @@
    "head": "7a0e183e8847083b0f5743e8f39be19c13403ab0",
    "issue": 400,
    "kind": "continue",
+   "launched": "2026-12-06T05:30:58+00:00",
    "refile_of": null,
    "task": "A18"
   },
@@ -2038,6 +2039,7 @@
    "head": "a33048a4c6125df6d1388aaccafb0ca101977a4a",
    "issue": 399,
    "kind": "continue",
+   "launched": "2026-12-06T05:30:48+00:00",
    "refile_of": null,
    "task": "BF4"
   },
@@ -3353,6 +3355,7 @@
    "task": "BF2"
   },
   "R-BF2-78d13e5-1": {
+   "closed": "2026-12-06T05:35:40.028844+00:00",
    "filed": "2026-12-06T05:15:31.972208+00:00",
    "head": "78d13e58e6400aa35fc889573c69e64c2d8ba8ae",
    "issue": 396,
@@ -3362,6 +3365,7 @@
    "task": "BF2"
   },
   "R-BF2-78d13e5-2": {
+   "closed": "2026-12-06T05:35:40.028844+00:00",
    "filed": "2026-12-06T05:15:31.972208+00:00",
    "head": "78d13e58e6400aa35fc889573c69e64c2d8ba8ae",
    "issue": 397,
@@ -4607,8 +4611,8 @@
    "state": "stalled"
   },
   "BF2": {
-   "since": "2026-12-06T05:15:31.972208+00:00",
-   "state": "review"
+   "since": "2026-12-06T05:35:40.028844+00:00",
+   "state": "rework"
   },
   "BF3": {
    "since": "2026-12-06T03:50:19.889932+00:00",
