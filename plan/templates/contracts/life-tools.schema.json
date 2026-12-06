@@ -882,11 +882,7 @@
        "maxLength": 200
       },
       "minutes": {
-       "enum": [
-        15,
-        30,
-        60
-       ]
+       "const": 15
       }
      }
     }

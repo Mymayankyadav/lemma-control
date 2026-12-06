@@ -93,7 +93,7 @@ propose       { kind: "memory"|"task"|"calendar_block"|"deadline"|"source_import
 
 access        { op: "status" }                                      → { grants, pending, phone, sessions }
               { op: "request", kind: "lookup", sources: string[], minutes: 15|30|60, purpose: string≤200 }
-              { op: "request", kind: "watch"|"drive", task: string≤200, minutes?: 15|30|60 }
+              { op: "request", kind: "watch"|"drive", task: string≤200, minutes?: 15 }   (Control, 6 Dec 2026: Watch and Drive stay at 15 minutes for the beta; longer sessions after the beta)
                                                                     → { requestId, status: "pending" }
               { op: "stop" }                                        → { stopped: true }
 ```
