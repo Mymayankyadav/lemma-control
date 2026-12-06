@@ -499,7 +499,7 @@
   "B10": {
    "bundle": "BF1",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -721,7 +721,7 @@
   "B18a": {
    "bundle": "BF1",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -748,7 +748,7 @@
   "B18b": {
    "bundle": "BF1",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -845,7 +845,7 @@
   "B21": {
    "bundle": "BF1",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -1111,7 +1111,7 @@
   "B8": {
    "bundle": "BF1",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -1138,7 +1138,7 @@
   "B9": {
    "bundle": "BF1",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -1168,7 +1168,7 @@
     "androidx.room:room-compiler:2.7.2",
     "org.mozilla.geckoview:geckoview:145.0.20251124145406"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "members": [
