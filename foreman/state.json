@@ -376,7 +376,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "f21fc1b63e071260",
+  "board": "aaa2dae0f4eda24b",
   "prompts": "03a8b67d0ac632a3"
  },
  "main_red_since": {},
@@ -5277,6 +5277,7 @@
    "task": "OS-L32"
   },
   "R-OS-L32-cb529cb-1": {
+   "closed": "2026-12-06T19:50:27.484231+00:00",
    "filed": "2026-12-06T19:34:51.975271+00:00",
    "head": "cb529cb2db5bb7c73c716dc428efb8ad2d39308f",
    "issue": 488,
@@ -5909,8 +5910,8 @@
    "state": "done"
   },
   "OS-L32": {
-   "since": "2026-12-06T19:04:31.001353+00:00",
-   "state": "review"
+   "since": "2026-12-06T19:50:27.484231+00:00",
+   "state": "building"
   },
   "OS-L33": {
    "since": "2026-12-06T19:41:01.935158+00:00",
