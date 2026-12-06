@@ -231,14 +231,43 @@ class Refiling(unittest.TestCase):
         self.assertEqual(filed(acts), [("builder", "A9")])
         self.assertIn("FAILED", closed(acts)[0][1])
 
-    def test_launched_but_silent_is_refiled_unless_the_pr_moved(self):
+    def test_launched_but_silent_is_refiled_unless_something_was_pushed(self):
         p = pr(3, pushed=120, updated=120)
         w = world(tasks(task("B6")), {"B6": [p]}, orders=[order("C-B6-1", "continue", "B6", created=60, launched=50)])
         st = {"orders": {"C-B6-1": {"head": p.head}}}
-        self.assertEqual(filed(run_plan(w, st)[0]), [("continue", "B6")])
+        acts = run_plan(w, st)[0]
+        self.assertEqual(filed(acts), [("continue", "B6")])
+        self.assertIn("launched but no push for 45 minutes", closed(acts)[0][1])
+        # 6 Dec 2026: bot comments, CI and labels move updated_at; they no longer keep a dead run alive.
         p2 = pr(3, pushed=120, updated=20)
         w = world(tasks(task("B6")), {"B6": [p2]}, orders=[order("C-B6-1", "continue", "B6", created=60, launched=50)])
-        self.assertEqual(run_plan(w, {"orders": {"C-B6-1": {"head": p2.head}}})[0], [])
+        self.assertEqual(filed(run_plan(w, {"orders": {"C-B6-1": {"head": p2.head}}})[0]), [("continue", "B6")])
+        # A push after launch keeps it alive (a fresh push also leaves the task building, so the order closes as met).
+        p3 = pr(3, pushed=120, updated=20)
+        p3.last_push = NOW - timedelta(minutes=20)
+        w = world(tasks(task("B6")), {"B6": [p3]}, orders=[order("C-B6-1", "continue", "B6", created=60, launched=50)])
+        self.assertEqual(filed(run_plan(w, {"orders": {"C-B6-1": {"head": p3.head}}})[0]), [])
+
+    def test_missed_builds_go_to_a_chat_when_set(self):
+        p = pr(3, pushed=120, updated=20)
+        mk = lambda: world(tasks(task("B6")), {"B6": [p]}, orders=[order("C-B6-1", "continue", "B6", created=60, launched=50)],
+                           missed_builds_to_chats=True)
+        acts, esc, st, views = run_plan(mk(), {"orders": {"C-B6-1": {"head": p.head}}})
+        self.assertEqual(filed(acts), [])
+        self.assertEqual([o for o, _ in closed(acts)], ["C-B6-1"])
+        self.assertEqual([k for k, _ in esc], ["missed:C-B6-1"])
+        self.assertIn("missed once", esc[0][1])
+        self.assertIn("B6|build", st["blocked"])
+        self.assertEqual([v.id for v in chat_prompt_list(views, mk(), [])], ["B6"])
+        # Not launched at all is still re-filed to Codex (Dot never picked it up; no work task to replace).
+        w = world(tasks(task("A9")), orders=[order("B-A9-1", "builder", "A9", created=31)], missed_builds_to_chats=True)
+        self.assertEqual(filed(run_plan(w, aged_ready("A9"))[0]), [("builder", "A9")])
+        # Reviewer orders keep their re-file.
+        h = sha(1)
+        rp = pr(1, head=h, readies=[ready(h)])
+        w = world(tasks(task("B4")), {"B4": [rp]}, orders=[order(f"R-B4-{h[:7]}-1", "reviewer", "B4", created=122, launched=121)],
+                  missed_builds_to_chats=True)
+        self.assertEqual(filed(run_plan(w, {"orders": {f"R-B4-{h[:7]}-1": {"head": h}}})[0]), [("reviewer", "B4")])
 
     def test_second_miss_escalates_and_blocks_until_the_task_changes(self):
         w = world(tasks(task("A9")), orders=[order("B-A9-2", "builder", "A9", created=31)])

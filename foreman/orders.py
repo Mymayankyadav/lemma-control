@@ -88,9 +88,11 @@ def _missed(o: Order, v: TaskView | None, timing: dict, now: datetime) -> str | 
             return f"launched but no verdict for {limit} minutes"
         return None
     if now - o.launched_at > timedelta(minutes=timing["silent_minutes"]):
-        if v and v.pr and v.pr.state == "open" and v.pr.updated_at > o.launched_at:
+        # Only a push (or the PR itself appearing) shows the work task is alive. Bot comments, CI runs and label
+        # changes also move `updated_at`, which kept dead Codex runs "alive" for 10 hours on 6 Dec 2026 (OS-F1, OS-F2).
+        if v and v.pr and v.pr.state == "open" and (v.pr.last_push or v.pr.created_at) > o.launched_at:
             return None
-        return f"launched but silent for {timing['silent_minutes']} minutes"
+        return f"launched but no push for {timing['silent_minutes']} minutes"
     return None
 
 
@@ -256,9 +258,13 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         miss = _missed(o, v, timing, now)
         if miss:
             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=miss))
-            if meta.get("refile_of"):
+            to_chat = bool(s.get("missed_builds_to_chats")) and o.kind in BUILD_KINDS and o.launched_at is not None
+            if meta.get("refile_of") or to_chat:
+                # Twice missed, or (missed_builds_to_chats) a launched build order that went silent: the task goes to
+                # the Prompts issue for a chat; Codex tries again after blocked_retry_minutes or when the task changes.
+                times = "twice" if meta.get("refile_of") else "once"
                 escalations.append((f"missed:{o.order_id}",
-                                    f"{o.task}: order {o.order_id} missed twice ({miss}); give the prompt to a chat"))
+                                    f"{o.task}: order {o.order_id} missed {times} ({miss}); give the prompt to a chat"))
                 blocked[f"{o.task}|{_group(o.kind)}"] = f"{v.state}:{v.head}"
                 blocked_at[f"{o.task}|{_group(o.kind)}"] = now.isoformat()
             else:
