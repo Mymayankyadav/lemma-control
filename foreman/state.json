@@ -122,8 +122,8 @@
   "C-OS-L2": 1,
   "C-OS-L29": 3,
   "C-OS-L30": 3,
-  "C-OS-L32": 3,
-  "C-OS-L33": 3,
+  "C-OS-L32": 4,
+  "C-OS-L33": 4,
   "C-OS-L35": 3,
   "C-OS-L6": 4,
   "D-B6": 1,
@@ -246,7 +246,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 131,
+  "count": 133,
   "date": "2026-12-06"
  },
  "digest": {
@@ -272,7 +272,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b2a7bd6e836a6ef6",
+  "board": "4e1b13682c639a62",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -1119,6 +1119,7 @@
    "task": "AF2"
   },
   "C-AF2-12": {
+   "closed": "2026-12-06T04:20:13.704759+00:00",
    "filed": "2026-12-06T04:07:26.070261+00:00",
    "head": "5eebbff47e5dc6f5c0e34986d89377138946fc44",
    "issue": 387,
@@ -2473,6 +2474,14 @@
    "refile_of": null,
    "task": "OS-L32"
   },
+  "C-OS-L32-4": {
+   "filed": "2026-12-06T04:20:13.704759+00:00",
+   "head": "c37e9b00bc8ef4e905c187ace2cd02b7f249de76",
+   "issue": 389,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "OS-L32"
+  },
   "C-OS-L33-1": {
    "closed": "2026-12-05T23:03:22.228631+00:00",
    "filed": "2026-12-05T22:48:14.177872+00:00",
@@ -2500,6 +2509,14 @@
    "issue": 359,
    "kind": "continue",
    "launched": "2026-12-06T02:30:47+00:00",
+   "refile_of": null,
+   "task": "OS-L33"
+  },
+  "C-OS-L33-4": {
+   "filed": "2026-12-06T04:20:13.704759+00:00",
+   "head": "44b47588b55486b5c71aaf8f85e4a7a6106fd9cb",
+   "issue": 388,
+   "kind": "continue",
    "refile_of": null,
    "task": "OS-L33"
   },
@@ -4367,8 +4384,8 @@
    "state": "waiting"
   },
   "AF2": {
-   "since": "2026-12-06T04:07:26.070261+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T04:20:13.704759+00:00",
+   "state": "building"
   },
   "B1": {
    "since": "2026-12-05T05:30:40.251692+00:00",
@@ -4719,12 +4736,12 @@
    "state": "fixing"
   },
   "OS-L32": {
-   "since": "2026-12-06T02:49:45.871213+00:00",
-   "state": "building"
+   "since": "2026-12-06T04:20:13.704759+00:00",
+   "state": "stalled"
   },
   "OS-L33": {
-   "since": "2026-12-06T02:54:43.143801+00:00",
-   "state": "building"
+   "since": "2026-12-06T04:20:13.704759+00:00",
+   "state": "stalled"
   },
   "OS-L34": {
    "since": "2026-12-05T19:47:23.105246+00:00",
