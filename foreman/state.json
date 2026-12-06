@@ -341,8 +341,8 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 213,
-  "date": "2026-12-06"
+  "count": 0,
+  "date": "2026-12-07"
  },
  "digest": {
   "escalations": [
@@ -359,7 +359,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b250a87a990e19a2",
+  "board": "9cc39c5ea05459ed",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -3275,6 +3275,7 @@
    "head": "d4317c3a5f9598489cbacac766b80efab3bfb2d3",
    "issue": 474,
    "kind": "reviewer",
+   "launched": "2026-12-06T18:30:20+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "AF2"
@@ -5175,6 +5176,7 @@
    "head": "e8779bcb51d1ceaa86679f485e8f2466ab6cc424",
    "issue": 475,
    "kind": "reviewer",
+   "launched": "2026-12-06T18:30:33+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L33"
