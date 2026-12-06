@@ -120,7 +120,7 @@
   "C-OS-L2": 1,
   "C-OS-L29": 2,
   "C-OS-L30": 2,
-  "C-OS-L32": 2,
+  "C-OS-L32": 3,
   "C-OS-L33": 3,
   "C-OS-L35": 2,
   "C-OS-L6": 4,
@@ -236,7 +236,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 104,
+  "count": 105,
   "date": "2026-12-06"
  },
  "digest": {
@@ -259,7 +259,7 @@
   }
  },
  "hashes": {
-  "board": "dc4dc2f65cbea4b1",
+  "board": "88cecf365dd06d25",
   "prompts": "f033e5eef7c00e84"
  },
  "main_red_since": {
@@ -1078,6 +1078,7 @@
    "task": "AF2"
   },
   "C-AF2-11": {
+   "closed": "2026-12-06T02:39:42.351708+00:00",
    "filed": "2026-12-06T02:29:34.934392+00:00",
    "head": "76f544bd8a198d94547427bf5e818515a251fc8a",
    "issue": 358,
@@ -2319,6 +2320,14 @@
    "issue": 351,
    "kind": "continue",
    "launched": "2026-12-06T01:00:12+00:00",
+   "refile_of": null,
+   "task": "OS-L32"
+  },
+  "C-OS-L32-3": {
+   "filed": "2026-12-06T02:39:42.351708+00:00",
+   "head": "e20f560525696daa0a8ab044961df8dec107631a",
+   "issue": 361,
+   "kind": "continue",
    "refile_of": null,
    "task": "OS-L32"
   },
@@ -4085,8 +4094,8 @@
    "state": "waiting"
   },
   "AF2": {
-   "since": "2026-12-06T02:29:34.934392+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T02:39:42.351708+00:00",
+   "state": "building"
   },
   "B1": {
    "since": "2026-12-05T05:30:40.251692+00:00",
@@ -4437,8 +4446,8 @@
    "state": "fixing"
   },
   "OS-L32": {
-   "since": "2026-12-06T01:09:03.571777+00:00",
-   "state": "building"
+   "since": "2026-12-06T02:39:42.351708+00:00",
+   "state": "stalled"
   },
   "OS-L33": {
    "since": "2026-12-06T02:29:34.934392+00:00",
