@@ -7,7 +7,8 @@ from datetime import datetime, timedelta
 from . import parse
 from .engine import dependents
 from .model import Order, TaskView, World
-from .orders import IST, Action, BUILD_KINDS
+from .engine import claude_crew
+from .orders import IST, Action, BUILD_KINDS, claude_need
 
 WAVE_TITLES = {0: "Done before go-live", 1: "Wave 1 · now", 9: "Gated by time or decision"}
 STATE_ORDER = ["building", "stalled", "review", "fixing", "rework", "red", "merging", "spec-question",
@@ -69,6 +70,9 @@ def next_action(v: TaskView, orders: list[Order], settings: dict) -> str:
         return "Needs " + ", ".join(v.missing_needs)
     if st == "bundled":
         return f"Built in bundle {t['bundle']}"
+    if claude_crew(t) and st not in ("merging",):
+        need = claude_need(v)
+        return "Claude crew: " + (need if need else "Claude builder at work" if st == "building" else st)
     if st == "spec-question":
         return "Control answers the spec question"
     if st == "merging":

@@ -106,3 +106,7 @@ Within ready tasks: lower `wave` first; then tasks that unblock the most downstr
 ## Tests
 
 Unit tests with recorded API fixtures for every state in the table, every order rule, caps, the bug share, re-filing, and the digest mention rule. A `--dry-run` against live GitHub must print a board Control can check by hand during the shadow hour.
+
+## Claude crew (Mayank, 6 Dec 2026)
+
+A task with `crew: claude` in `board/tasks.yaml` has GPT out of its flow (OpenAI's cyber filter blocked its chats). The foreman files no order for it, closes any open order, and offers no chat prompt. Control starts Claude sessions instead: a builder session on the PR branch, and for each reviewer it files the order issue itself with only the `order-reviewer` label (so Dot never launches it), comments `LAUNCHED <session link>` and starts a fresh Claude session with the reviewer order. CI accepts the verdict because the order exists in lemma-control and the verdict is signed `codex-<order>` (the only reviewer name CI's gate reads); the order issue and the verdict name the Claude session. The board shows "Claude crew: …" with what Control does next, and the Escalations list carries the same line.

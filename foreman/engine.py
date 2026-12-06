@@ -52,11 +52,25 @@ def priority_key(tasks: dict[str, dict], deps: dict[str, int]):
     return key
 
 
+def claude_crew(t: dict) -> bool:
+    """Mayank, 6 Dec 2026: GPT is out of this task's flow. Claude sessions that Control starts build and review it;
+    the foreman files no order and offers no chat prompt for it (SPEC "Claude crew")."""
+    return str(t.get("crew") or "").lower() == "claude"
+
+
 def count_approvals(pr: PR, known_orders: set[str]) -> int:
     ids = {v.order_id for v in pr.verdicts
            if v.kind == "approve" and v.head == pr.head and v.order_id in known_orders
            and v.order_id.startswith("R-") and v.agent not in pr.trailers}
     return len(ids)
+
+
+def _known(known_orders: set[str], tid: str, t: dict, pr: PR) -> set[str]:
+    """A Claude-crew task's reviewer orders are filed by Control (label order-reviewer only, so Dot never launches
+    them): its approvals count when they name an `R-<task>-` order."""
+    if not claude_crew(t):
+        return known_orders
+    return known_orders | {x.order_id for x in pr.verdicts if x.order_id.startswith(f"R-{tid}-")}
 
 
 def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[str, str]]]:
@@ -167,7 +181,7 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             if pr is None:
                 v.state = "early"
             else:
-                st = _pr_state(v, pr, world, known_orders, timing, now)
+                st = _pr_state(v, pr, world, _known(known_orders, tid, t, pr), timing, now)
                 waiting_for_base = "waiting for base" in (pr.body or "").lower()
                 v.state = st if st in ("building", "stalled", "rework") and not waiting_for_base else "waiting"
         elif v.missing_needs:
@@ -175,7 +189,7 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
         elif pr is None:
             v.state = "ready"
         else:
-            v.state = _pr_state(v, pr, world, known_orders, timing, now)
+            v.state = _pr_state(v, pr, world, _known(known_orders, tid, t, pr), timing, now)
 
         # Stacked starts: remember them; when the bases merge, the PR must take main before Ready.
         if v.stack:

@@ -6,7 +6,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
-from .engine import CONFLICT, failed_repairs, priority_key, dependents
+from .engine import CONFLICT, claude_crew, failed_repairs, priority_key, dependents
 from .model import Order, TaskView, World
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -335,6 +335,8 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         reason = purpose_met(o, meta, v)
         if not reason and s.get("chats_only") and o.kind in BUILD_KINDS and o.launched_at is None:
             reason = "chats only (Mayank, 6 Dec 2026): the task goes to a chat"
+        if not reason and v is not None and claude_crew(v.task):
+            reason = "Claude crew (Mayank, 6 Dec 2026): Claude sessions that Control starts build and review this task"
         if reason:
             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=reason))
             continue
@@ -386,7 +388,11 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         daily["count"] += 1
 
     order = sorted(views, key=priority_key(world.tasks, dependents(world.tasks)))
-    live = [views[t] for t in order]
+    live = [views[t] for t in order if not claude_crew(views[t].task)]
+    for t in order:
+        v = views[t]
+        if claude_crew(v.task) and (need := claude_need(v)):
+            escalations.append((f"claude:{v.id}:{v.state}:{(v.head or '')[:7]}", f"{v.id} (Claude crew): {need}"))
 
     # Re-files keep their slot (the missed order was already counted against the caps).
     for o, miss in refiles:
@@ -474,6 +480,25 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     return actions, escalations
 
 
+def claude_need(v: TaskView) -> str:
+    """What Control does next for a Claude-crew task, or "" when its Claude builder is at work or it waits."""
+    head = (v.head or "")[:7]
+    if v.state == "merging":
+        return ""
+    if v.needs_ready:
+        return f"approved {v.approvals}/{v.required} without Ready on {head}: the Claude builder posts Ready"
+    if v.state in ("review", "fixing"):
+        return f"review {v.approvals}/{v.required} on {head}: Control files the reviewer order(s) and starts Claude reviewers"
+    if v.capped:
+        return f"{v.rounds} review rounds (cap {v.cap}): Control triages"
+    if v.state in ("rework", "red", "stalled") or v.rebase_due:
+        what = f"`{v.failed_check}` red" if v.state == "red" else "base merged" if v.rebase_due else v.state
+        return f"{what} on {head}: Control continues the Claude builder"
+    if v.state in ("ready", "early"):
+        return "no PR yet: Control starts a Claude builder"
+    return ""
+
+
 def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list[Order]) -> list[TaskView]:
     """Ready tasks and stalled PRs no open order covers, roadmap and bugs interleaved by bug_share."""
     covered = {o.task for o in open_orders if o.kind in BUILD_KINDS}
@@ -484,7 +509,7 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
     chats_only = bool(world.settings.get("chats_only"))
 
     def wants_chat(v: TaskView) -> bool:
-        if v.id in covered or v.capped or v.chat_claim:
+        if v.id in covered or v.capped or v.chat_claim or claude_crew(v.task):
             return False
         if v.state == "ready":
             return v.repo not in full
