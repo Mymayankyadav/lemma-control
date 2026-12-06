@@ -353,6 +353,8 @@ class ReviewRoundCap(unittest.TestCase):
         v = views["B4"]
         self.assertEqual((v.state, v.needs_ready, v.capped, v.approvals), ("fixing", True, False, 1))
         self.assertFalse([e for e in esc if e[0].startswith("rounds:")])
+        w4 = world(tasks(task("B4", review_rounds_cap=4)), {"B4": [p]}, timing={"review_rounds_cap": 3})
+        self.assertFalse(compute(w4, dict(known))[0]["B4"].last_cycle)  # posting Ready is no fix cycle
         self.assertEqual(next_action(v, [], w.settings), "Approved 1/1: Ready needed on the head · order due")
         acts = run_plan(w, dict(known))[0]
         self.assertEqual([(a.kind, a.task, a.reason) for a in acts if a.op == "file"], [("continue", "B4", READY_ONLY)])

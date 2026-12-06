@@ -200,7 +200,7 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             # more rounds is one round below its own cap, so the next fix decides it (SPEC "Last review cycle").
             stuck_at = int(timing.get("review_rounds_cap", 0) or 0) or int(timing["review_rounds_escalate"])
             v.last_cycle = (cap > 0 and v.rounds == cap - 1 and v.rounds >= stuck_at
-                            and v.state in PR_STATES and v.state != "merging")
+                            and v.state in PR_STATES and v.state != "merging" and not v.needs_ready)
         if v.state == "red":
             heads = ci_fail.setdefault(tid, {}).setdefault(v.failed_check, [])
             if pr.head not in heads:
