@@ -272,7 +272,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "a17bbbb0fdb83ea4",
+  "board": "8f690c52faab011e",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -1836,6 +1836,7 @@
    "task": "BF2"
   },
   "C-BF2-9": {
+   "closed": "2026-12-06T04:30:19.830219+00:00",
    "filed": "2026-12-06T04:02:07.067902+00:00",
    "head": "799f7dfe0fe9110cf57f2a2b0dd32040cb266306",
    "issue": 385,
@@ -4516,8 +4517,8 @@
    "state": "stalled"
   },
   "BF2": {
-   "since": "2026-12-06T04:02:07.067902+00:00",
-   "state": "rework"
+   "since": "2026-12-06T04:30:19.830219+00:00",
+   "state": "building"
   },
   "BF3": {
    "since": "2026-12-06T03:50:19.889932+00:00",
