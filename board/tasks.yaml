@@ -811,11 +811,11 @@ tasks:
   - id: BF2
     repo: "lemma-browser"
     title: "Page maps, step runner and driving 🔒"
-    crew: claude   # Mayank, 6 Dec 2026: GPT out of the flow (OpenAI cyber block); Control's Claude sessions build and review
+    # crew: claude removed by Control, 6 Dec 2026 18:29 UTC: Mayank hands BF2 back to a GPT Astra chat (PR #11 continues); Codex reviews again
     wave: 2
     members: [B12, B14, B15]
     lane: "roadmap"
-    review_rounds_cap: 9   # Control triage, 6 Dec 2026, 06:15 UTC: round 8 findings block (specs/BF2.md); the next fix is the last cycle on Astra
+    review_rounds_cap: 10   # Control, 6 Dec 2026 18:29 UTC: one more cycle for the Astra takeover at 335fcc9 (prior Claude approvals voided by the test fix)
   - id: BF3
     repo: "lemma-browser"
     title: "Network guard and lookup recipes 🔒"
