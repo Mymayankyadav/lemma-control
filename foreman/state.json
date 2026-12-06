@@ -233,6 +233,7 @@
   "R-OS-L30-4239868": 1,
   "R-OS-L30-4a97a8e": 1,
   "R-OS-L30-75870cd": 1,
+  "R-OS-L30-7d5c49f": 1,
   "R-OS-L30-ac835f4": 1,
   "R-OS-L31-00d40af": 1,
   "R-OS-L31-1ff18aa": 1,
@@ -245,7 +246,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 127,
+  "count": 128,
   "date": "2026-12-06"
  },
  "digest": {
@@ -271,7 +272,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "517012644935c52a",
+  "board": "990b4ff2e8b819eb",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -939,10 +940,12 @@
    "task": "A18"
   },
   "C-A18-4": {
+   "closed": "2026-12-06T03:56:19.141758+00:00",
    "filed": "2026-12-06T03:41:43.144885+00:00",
    "head": "df5a1a23bf3d03a8dd335142fbf8028b62ddb528",
    "issue": 381,
    "kind": "continue",
+   "launched": "2026-12-06T03:50:41+00:00",
    "refile_of": null,
    "task": "A18"
   },
@@ -3229,6 +3232,7 @@
    "head": "799f7dfe0fe9110cf57f2a2b0dd32040cb266306",
    "issue": 380,
    "kind": "reviewer",
+   "launched": "2026-12-06T03:50:30+00:00",
    "refile_of": null,
    "task": "BF2"
   },
@@ -4045,6 +4049,7 @@
    "task": "OS-L30"
   },
   "R-OS-L30-4a97a8e-1": {
+   "closed": "2026-12-06T03:56:19.141758+00:00",
    "filed": "2026-12-06T03:31:12.713908+00:00",
    "head": "4a97a8ef4fe9456a5da52a74f4f465bb6142b94d",
    "issue": 378,
@@ -4060,6 +4065,14 @@
    "issue": 332,
    "kind": "reviewer",
    "launched": "2026-12-05T23:01:10+00:00",
+   "refile_of": null,
+   "task": "OS-L30"
+  },
+  "R-OS-L30-7d5c49f-1": {
+   "filed": "2026-12-06T03:56:19.141758+00:00",
+   "head": "7d5c49fe7f70b23b2f259a7a4ebc663146a776ac",
+   "issue": 384,
+   "kind": "reviewer",
    "refile_of": null,
    "task": "OS-L30"
   },
@@ -4274,8 +4287,8 @@
    "state": "done"
   },
   "A18": {
-   "since": "2026-12-06T03:41:43.144885+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T03:56:19.141758+00:00",
+   "state": "building"
   },
   "A19": {
    "since": "2026-12-05T19:47:23.105246+00:00",
@@ -4662,8 +4675,8 @@
    "state": "done"
   },
   "OS-L30": {
-   "since": "2026-12-06T03:31:12.713908+00:00",
-   "state": "review"
+   "since": "2026-12-06T03:56:19.141758+00:00",
+   "state": "fixing"
   },
   "OS-L31": {
    "since": "2026-12-05T21:44:59.925880+00:00",
