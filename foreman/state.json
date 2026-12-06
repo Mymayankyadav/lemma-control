@@ -122,7 +122,7 @@
   "C-OS-L30": 2,
   "C-OS-L32": 2,
   "C-OS-L33": 2,
-  "C-OS-L35": 1,
+  "C-OS-L35": 2,
   "C-OS-L6": 4,
   "D-B6": 1,
   "D-B7": 3,
@@ -236,7 +236,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 96,
+  "count": 97,
   "date": "2026-12-06"
  },
  "digest": {
@@ -259,7 +259,7 @@
   }
  },
  "hashes": {
-  "board": "5ce35c77b0eec41a",
+  "board": "80c7ad2feae461e6",
   "prompts": "f033e5eef7c00e84"
  },
  "main_red_since": {
@@ -478,10 +478,12 @@
    "task": "A3"
   },
   "B-A7-1": {
+   "closed": "2026-12-06T01:03:59.387379+00:00",
    "filed": "2026-12-06T00:58:57.785614+00:00",
    "head": null,
    "issue": 352,
    "kind": "builder",
+   "launched": "2026-12-06T01:00:24+00:00",
    "refile_of": null,
    "task": "A7"
   },
@@ -1247,6 +1249,7 @@
    "head": "e28cd10be52d78c516e1fa9b8772716f1e5649df",
    "issue": 350,
    "kind": "continue",
+   "launched": "2026-12-06T00:59:59+00:00",
    "refile_of": null,
    "task": "B24"
   },
@@ -2256,6 +2259,7 @@
    "head": "4ffb61dbadbe6f4428a4c7a26a65768848e37f4c",
    "issue": 351,
    "kind": "continue",
+   "launched": "2026-12-06T01:00:12+00:00",
    "refile_of": null,
    "task": "OS-L32"
   },
@@ -2286,6 +2290,14 @@
    "issue": 330,
    "kind": "continue",
    "launched": "2026-12-05T23:00:52+00:00",
+   "refile_of": null,
+   "task": "OS-L35"
+  },
+  "C-OS-L35-2": {
+   "filed": "2026-12-06T01:03:59.387379+00:00",
+   "head": "6eb64a9bccbe9f55690c5e8ef5fc817b86b8dbfa",
+   "issue": 353,
+   "kind": "continue",
    "refile_of": null,
    "task": "OS-L35"
   },
@@ -3987,8 +3999,8 @@
    "state": "bundled"
   },
   "A7": {
-   "since": "2026-12-06T00:28:53.011019+00:00",
-   "state": "ready"
+   "since": "2026-12-06T01:03:59.387379+00:00",
+   "state": "building"
   },
   "A8": {
    "since": "2026-12-04T20:37:56.522138+00:00",
@@ -4367,8 +4379,8 @@
    "state": "waiting"
   },
   "OS-L35": {
-   "since": "2026-12-05T23:18:25.607065+00:00",
-   "state": "building"
+   "since": "2026-12-06T01:03:59.387379+00:00",
+   "state": "stalled"
   },
   "OS-L36": {
    "since": "2026-12-05T19:47:23.105246+00:00",
