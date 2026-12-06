@@ -156,6 +156,23 @@ class Collection(unittest.TestCase):
         w = collect(FakeGitHub(r), settings(main_workflows={"lemma": ["CI"]}), self.board_tasks(), {}, NOW)
         self.assertTrue(w.main_red["lemma"])
 
+    def test_main_red_counts_dispatched_runs_and_asks_for_every_event(self):
+        r = self.routes()
+        r["repos/Mymayankyadav/lemma/actions/runs"] = {"workflow_runs": [
+            {"name": "review-merge", "event": "workflow_run", "status": "completed", "conclusion": "success"},
+            {"name": "CI", "event": "workflow_dispatch", "status": "completed", "conclusion": "failure"}]}
+        seen = []
+        gh = FakeGitHub(r)
+        real = gh._request_once
+        def spy(method, path, params, body, etag):
+            if path.endswith("/actions/runs"):
+                seen.append(dict(params or {}))
+            return real(method, path, params, body, etag)
+        gh._request_once = spy
+        w = collect(gh, settings(main_workflows={"lemma": ["CI"]}), self.board_tasks(), {}, NOW)
+        self.assertTrue(w.main_red["lemma"])
+        self.assertTrue(seen and all("event" not in p for p in seen))
+
     def test_untrusted_crew_login_is_reported(self):
         s = settings(crew_login="CHANGE-ME")
         w = collect(FakeGitHub(self.routes()), s, self.board_tasks(), {}, NOW)

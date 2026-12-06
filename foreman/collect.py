@@ -139,7 +139,9 @@ def fetch_mergeable(gh: GitHub, full: str, pr: PR) -> bool | None:
 
 
 def main_is_red(gh: GitHub, full: str, workflows: list[str] | None) -> bool:
-    data = gh.get(f"repos/{full}/actions/runs", {"branch": "main", "event": "push", "per_page": 30}) or {}
+    # Any event on main: core's full suite (CI) runs on main by workflow_dispatch after each merge, not on push
+    # (incident #2012, 6 Dec 2026, went unseen while this asked for push runs only).
+    data = gh.get(f"repos/{full}/actions/runs", {"branch": "main", "per_page": 100}) or {}
     latest: dict[str, dict] = {}
     for run in data.get("workflow_runs", []):  # newest first
         if run.get("status") != "completed":
