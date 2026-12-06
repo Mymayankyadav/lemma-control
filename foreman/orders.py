@@ -142,6 +142,10 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         else:
             f["findings_block"] = (f"Your brief is the Rework verdict by {last.agent} (order {last.order_id}) "
                                    f"on head {last.head[:7]}: fix every finding it lists.")
+            if hard_stop_fix_line(v):  # Mayank, 6 Dec 2026: only H1 to H4 are fixed from the third review on
+                f["findings_block"] = (f"Your brief is the Rework verdict by {last.agent} (order {last.order_id}) "
+                                       f"on head {last.head[:7]}. " + hard_stop_fix_line(v))
+                f["last_cycle_line"] = ""
     if kind == "builder":
         f["chat_brief"] = chat_brief(v, f)
         f["build_line"] = "" if v.needs_ready else (
@@ -158,6 +162,17 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
 
 
 HARD_STOP_ROUNDS = 2  # Mayank, 6 Dec 2026: from the third review on (two rounds already without approval)
+
+
+def hard_stop_fix_line(v: TaskView) -> str:
+    """The builder's side of the hard stop: fix only what still blocks, record the rest (Mayank, 6 Dec 2026)."""
+    if v.rounds < HARD_STOP_ROUNDS or v.state != "rework":
+        return ""
+    return (f"Hard stop (REVIEW.md, \"Hard stop from the third review\"): {v.id} has had {v.rounds} review rounds. Fix only "
+            f"the findings that are H1 to H4 there (crash or hang, lost or corrupted data, security or privacy, a Done line "
+            f"failing on its ordinary case), each with a regression test. Do not fix any other finding: record each one in "
+            f"docs/current/{v.id}.md under \"Known gaps (Harden)\" with its reproduction. Then run the affected tests, push "
+            f"and post Ready.")
 
 
 def hard_stop_line(v: TaskView) -> str:
@@ -253,7 +268,7 @@ def chat_brief(v: TaskView, f: dict) -> str:
                 "force-push), finish and post Ready." + note + handoff)
     if v.state == "rework":
         return ("This round: " + f["findings_block"] + " Also read the newest Control note in the spec."
-                + (" " + last_cycle_line(v) if v.last_cycle else ""))
+                + (" " + last_cycle_line(v) if v.last_cycle and not hard_stop_fix_line(v) else ""))
     if v.state == "stalled":
         return ("This round: the last builder stopped without Ready. Read the newest Control note in the spec first (it may "
                 "answer the hand-off), finish the task from the branch, then post Ready." + handoff)

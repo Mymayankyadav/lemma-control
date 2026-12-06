@@ -610,12 +610,14 @@ class LastReviewCycle(unittest.TestCase):
         a = next(a for a in acts if a.op == "file" and a.kind == kind)
         return views["B4"], order_body(load_templates(), kind, a.fields)
 
-    def test_the_last_cycle_fix_runs_on_astra_and_is_told_to_be_thorough(self):
+    def test_the_last_cycle_fix_runs_on_astra_under_the_hard_stop(self):
+        # Mayank, 6 Dec 2026: from the third review on, the hard stop replaces "fix every finding, be thorough".
         v, body = self._order(self._w(3, cap=4))
         self.assertTrue(v.last_cycle)
         self.assertEqual(body.splitlines()[0], "Model: GPT-6.2 Astra Max · Effort: max")
-        self.assertIn("Last review cycle: B4 has had 3 review rounds without approval", body)
-        self.assertIn("Be thorough.", body)
+        self.assertIn("Hard stop", body)
+        self.assertIn("Fix only the findings that are H1 to H4", body)
+        self.assertNotIn("Be thorough.", body)
 
     def test_the_last_cycle_starts_a_new_work_task(self):
         st = {"orders": {"B-B4-1": {"task": "B4", "kind": "builder", "issue": 20, "filed": ago(300).isoformat(),

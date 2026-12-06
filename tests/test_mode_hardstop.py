@@ -60,5 +60,34 @@ class HardStop(unittest.TestCase):
             self.assertIn(h, text)
 
 
+class HardStopFix(unittest.TestCase):
+    """A rework round under the hard stop fixes only H1 to H4 and records the rest."""
+
+    def test_rework_brief_from_the_third_review(self):
+        from foreman.orders import chat_brief, fields_for, hard_stop_fix_line
+        from tests.helpers import pr, sha, verdict, world
+        p = pr(7, repo="lemma", head=sha(5), verdicts=[verdict("rework", "R-X1-1-1", sha(5))])
+        v = TaskView(id="X1", task={"id": "X1", "repo": "lemma", "title": "T"}, state="rework", pr=p, rounds=3,
+                     last_cycle=True, cap=4)
+        line = hard_stop_fix_line(v)
+        self.assertIn("Known gaps (Harden)", line)
+        self.assertIn("docs/current/X1.md", line)
+        f = fields_for("builder", v, world({}), {})
+        self.assertIn("Fix only the findings that are H1 to H4", f["chat_brief"])
+        self.assertNotIn("fix every finding it lists", f["chat_brief"])
+        self.assertNotIn("Be thorough", f["chat_brief"])
+        c = fields_for("continue", v, world({}), {})
+        self.assertIn("H1 to H4", c["findings_block"])
+        self.assertEqual(c["last_cycle_line"], "")
+
+    def test_early_rework_keeps_fix_everything(self):
+        from foreman.orders import fields_for
+        from tests.helpers import pr, sha, verdict, world
+        p = pr(7, repo="lemma", head=sha(5), verdicts=[verdict("rework", "R-X1-1-1", sha(5))])
+        v = TaskView(id="X1", task={"id": "X1", "repo": "lemma", "title": "T"}, state="rework", pr=p, rounds=1)
+        f = fields_for("builder", v, world({}), {})
+        self.assertIn("fix every finding it lists", f["chat_brief"])
+
+
 if __name__ == "__main__":
     unittest.main()
