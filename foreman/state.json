@@ -1,6 +1,18 @@
 {
- "blocked": {},
- "blocked_at": {},
+ "blocked": {
+  "B26|build": "stalled:9498f8365b17d5c599b904e9f327c77a94a42f65",
+  "BF1|build": "stalled:5444ea8f378bf9fafb97dc79906df2412d0000b4",
+  "OS-F1|build": "stalled:5c69ee9479390cccad3fe172eb64c58fd5e1ed50",
+  "OS-F2|build": "stalled:45d5463d6d4fcb1c3ad0666befd89cff45948105",
+  "OS-F3|build": "stalled:c7e6f817a2b3894122441a5f6cf883591724b2d4"
+ },
+ "blocked_at": {
+  "B26|build": "2026-12-06T06:00:45.092000+00:00",
+  "BF1|build": "2026-12-06T06:00:45.092000+00:00",
+  "OS-F1|build": "2026-12-06T06:00:45.092000+00:00",
+  "OS-F2|build": "2026-12-06T06:00:45.092000+00:00",
+  "OS-F3|build": "2026-12-06T06:00:45.092000+00:00"
+ },
  "builder_slots": 43,
  "ci_failures": {
   "BF2": {
@@ -273,8 +285,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b07e52afa7a57313",
-  "prompts": "be98db34f643a86c"
+  "board": "90a793ced334fe86",
+  "prompts": "04358ba796fd5950"
  },
  "main_red_since": {},
  "merged": {
@@ -1154,6 +1166,7 @@
    "head": "72487ba224790b2e7c5560155d0029ae6ec436d6",
    "issue": 401,
    "kind": "continue",
+   "launched": "2026-12-06T06:00:31+00:00",
    "refile_of": null,
    "task": "AF2"
   },
@@ -1438,10 +1451,12 @@
    "head": "fc7086b6cf50cb50f09cf4bf476f91c0f31a2468",
    "issue": 402,
    "kind": "continue",
+   "launched": "2026-12-06T06:00:39+00:00",
    "refile_of": null,
    "task": "B25"
   },
   "C-B26-1": {
+   "closed": "2026-12-06T06:00:45.092000+00:00",
    "filed": "2026-12-05T22:18:56.405262+00:00",
    "head": "9498f8365b17d5c599b904e9f327c77a94a42f65",
    "issue": 320,
@@ -1814,6 +1829,7 @@
    "task": "BF1"
   },
   "C-BF1-9": {
+   "closed": "2026-12-06T06:00:45.092000+00:00",
    "filed": "2026-12-06T04:25:17.388682+00:00",
    "head": "5444ea8f378bf9fafb97dc79906df2412d0000b4",
    "issue": 390,
@@ -2247,6 +2263,7 @@
    "task": "OS-F1"
   },
   "C-OS-F1-9": {
+   "closed": "2026-12-06T06:00:45.092000+00:00",
    "filed": "2026-12-05T21:33:05.132832+00:00",
    "head": "5c69ee9479390cccad3fe172eb64c58fd5e1ed50",
    "issue": 302,
@@ -2296,6 +2313,7 @@
    "task": "OS-F2"
   },
   "C-OS-F2-5": {
+   "closed": "2026-12-06T06:00:45.092000+00:00",
    "filed": "2026-12-05T21:33:05.132832+00:00",
    "head": "45d5463d6d4fcb1c3ad0666befd89cff45948105",
    "issue": 303,
@@ -2375,6 +2393,7 @@
    "task": "OS-F3"
   },
   "C-OS-F3-8": {
+   "closed": "2026-12-06T06:00:45.092000+00:00",
    "filed": "2026-12-06T02:54:43.143801+00:00",
    "head": "c7e6f817a2b3894122441a5f6cf883591724b2d4",
    "issue": 365,
