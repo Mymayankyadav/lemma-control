@@ -376,7 +376,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "29d7cdc3f5018d9b",
+  "board": "69404cde2ea42f94",
   "prompts": "249334e287bebd1f"
  },
  "main_red_since": {},
@@ -5152,12 +5152,6 @@
     "BF2"
    ]
   },
-  "OS-F3": {
-   "bases": [
-    "OS-F1"
-   ],
-   "unstacked_at": "2026-12-06T11:44:06.923726+00:00"
-  },
   "OS-L28": {
    "bases": [
     "OS-F3"
@@ -5496,8 +5490,8 @@
    "state": "building"
   },
   "OS-F3": {
-   "since": "2026-12-06T11:44:06.923726+00:00",
-   "state": "stalled"
+   "since": "2026-12-06T12:01:50.532014+00:00",
+   "state": "building"
   },
   "OS-F4": {
    "since": "2026-12-05T05:24:18.495673+00:00",
