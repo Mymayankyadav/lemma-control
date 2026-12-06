@@ -132,7 +132,7 @@
   "C-OS-L15": 7,
   "C-OS-L15c": 1,
   "C-OS-L2": 1,
-  "C-OS-L29": 5,
+  "C-OS-L29": 6,
   "C-OS-L30": 3,
   "C-OS-L32": 4,
   "C-OS-L33": 4,
@@ -263,7 +263,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 157,
+  "count": 158,
   "date": "2026-12-06"
  },
  "digest": {
@@ -289,7 +289,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "8198a13da57ede87",
+  "board": "3e132ec63acefbc9",
   "prompts": "04358ba796fd5950"
  },
  "main_red_since": {},
@@ -2575,6 +2575,15 @@
    "filed": "2026-12-06T06:10:50.623173+00:00",
    "head": "e97e5a69f85154fc161a6a0b0912014ab6db134d",
    "issue": 413,
+   "kind": "continue",
+   "ready_only": true,
+   "refile_of": null,
+   "task": "OS-L29"
+  },
+  "C-OS-L29-6": {
+   "filed": "2026-12-06T06:15:52.604105+00:00",
+   "head": "e97e5a69f85154fc161a6a0b0912014ab6db134d",
+   "issue": 414,
    "kind": "continue",
    "ready_only": true,
    "refile_of": null,
