@@ -234,6 +234,34 @@
    "scope_unreadable": [],
    "title": "Shell invariant tests and CI"
   },
+  "A20": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/session/**",
+    "app/browser/siteaccess/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/A20.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Site access on the phone: request, passkey grant, revoke 🔒"
+  },
   "A3": {
    "dependencies": [],
    "done": true,
@@ -910,6 +938,21 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Spike: site passkeys in Lemma's browser"
+  },
+  "B27": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "rules/**",
+    "docs/current/B27.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Site grants and the never-ask list in the rule engine 🔒"
   },
   "B3": {
    "dependencies": [],
@@ -2680,6 +2723,36 @@
    "scope_unreadable": [],
    "title": "Crash plans and quick checks"
   },
+  "OS-L38": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/v2/site-access-*",
+    "supabase/migrations/**",
+    "supabase/functions/mcp/browser-*.ts",
+    "src/features/security/rules/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L38.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Site access: request tool, list and Revoke on every device 🔒"
+  },
   "OS-L4": {
    "dependencies": [],
    "done": true,
@@ -2819,6 +2892,23 @@
     "CODEOWNERS"
    ],
    "title": "Repository bootstrap"
+  },
+  "P10": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-private",
+   "scope": [
+    "personal/**",
+    "tests/test_site_rules.py",
+    ".github/workflows/personal-rules.yml",
+    "docs/current/P10.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Never-ask list in the personal rules"
   },
   "P2": {
    "dependencies": [],
