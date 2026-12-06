@@ -717,6 +717,16 @@ class ChatsOnly(unittest.TestCase):
         self.assertEqual(views["B4"].chat_claim, "")
         self.assertEqual(chat_prompt_list(views, w, [])[0].id, "B4")
 
+    def test_a_claim_ends_when_the_chat_posts_ready_and_ci_fails(self):
+        h = sha(7)
+        p = pr(7, head=h, updated=2, pushed=200, body="Task: B4 · Agent: chat-123456#ab12\n",
+               readies=[ready(h, at=1)], checks={"gate": "failure"})
+        w = world(tasks(task("B4")), {"B4": [p]}, chats_only=True, required_checks={"lemma-browser": ["gate"]})
+        st = {"chat_claims": {"B4": {"agent": "chat-123456#ab12", "at": (NOW - timedelta(minutes=20)).isoformat()}}}
+        views = compute(w, st)[0]
+        self.assertEqual((views["B4"].state, views["B4"].chat_claim), ("red", ""))
+        self.assertEqual([v.id for v in chat_prompt_list(views, w, [])], ["B4"])
+
     def test_an_old_chat_name_on_a_quiet_pr_is_no_claim(self):
         p = pr(7, updated=300, pushed=300, body="Task: B4 · Agent: chat-123456#ab12\n")
         views = compute(self._w(B4=[p]), {})[0]

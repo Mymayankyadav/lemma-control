@@ -211,7 +211,12 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
                 if not mem or mem.get("agent") != agent:
                     fresh = now - v.pr.updated_at < timedelta(minutes=30)  # an old name on a quiet PR is no new claim
                     mem = claims[tid] = {"agent": agent, "at": _iso(now if fresh else v.pr.updated_at)}
-                if now - parse.ts(mem["at"]) < timedelta(minutes=int(timing.get("chat_claim_minutes", 120))):
+                since = parse.ts(mem["at"])
+                # The claim ends when the chat has pushed or posted Ready since claiming: the round is over, and a red
+                # check or a new verdict is a new round for the Prompts issue.
+                moved = ((v.pr.last_push and v.pr.last_push > since)
+                         or any(r.at > since for r in v.pr.readies if r.head == v.pr.head))
+                if not moved and now - since < timedelta(minutes=int(timing.get("chat_claim_minutes", 120))):
                     v.chat_claim = agent
             elif mem:
                 del claims[tid]
