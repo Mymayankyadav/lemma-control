@@ -296,7 +296,9 @@
   "R-N239-2c0d2db": 1,
   "R-N239-5bbca21": 2,
   "R-N239-b2da196": 1,
+  "R-N239-d3a9bfe": 1,
   "R-OS-F1-2ac2d27": 2,
+  "R-OS-F1-40cac04": 2,
   "R-OS-F1-5726a2c": 2,
   "R-OS-F1-686176f": 2,
   "R-OS-F1-e5db348": 2,
@@ -339,7 +341,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 196,
+  "count": 199,
   "date": "2026-12-06"
  },
  "digest": {
@@ -365,12 +367,10 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "34ef97166177fb8a",
+  "board": "394b6ac6c111467f",
   "prompts": "e6d54e7a063a5f0f"
  },
- "main_red_since": {
-  "lemma": "2026-12-06T10:56:31.477902+00:00"
- },
+ "main_red_since": {},
  "merged": {
   "A15": {
    "at": "2026-12-05T05:08:41+00:00",
@@ -4472,6 +4472,15 @@
    "refile_of": null,
    "task": "N239"
   },
+  "R-N239-d3a9bfe-1": {
+   "filed": "2026-12-06T11:18:38.270950+00:00",
+   "head": "d3a9bfef548005cb1073b9f5899e8baf955d5b7d",
+   "issue": 457,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "N239"
+  },
   "R-OS-F1-2ac2d27-1": {
    "closed": "2026-12-06T09:59:08.219531+00:00",
    "filed": "2026-12-06T09:46:16.013656+00:00",
@@ -4490,6 +4499,24 @@
    "issue": 450,
    "kind": "reviewer",
    "launched": "2026-12-06T09:50:49+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F1"
+  },
+  "R-OS-F1-40cac04-1": {
+   "filed": "2026-12-06T11:18:38.270950+00:00",
+   "head": "40cac048d9905e47fec6270fff51e8fb89716238",
+   "issue": 458,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F1"
+  },
+  "R-OS-F1-40cac04-2": {
+   "filed": "2026-12-06T11:18:38.270950+00:00",
+   "head": "40cac048d9905e47fec6270fff51e8fb89716238",
+   "issue": 459,
+   "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-F1"
@@ -5410,12 +5437,12 @@
    "state": "ready"
   },
   "N239": {
-   "since": "2026-12-06T06:36:27.643994+00:00",
-   "state": "building"
+   "since": "2026-12-06T11:18:38.270950+00:00",
+   "state": "review"
   },
   "OS-F1": {
-   "since": "2026-12-06T10:41:24.561298+00:00",
-   "state": "rework"
+   "since": "2026-12-06T11:18:38.270950+00:00",
+   "state": "review"
   },
   "OS-F2": {
    "since": "2026-12-06T07:28:05.424742+00:00",
