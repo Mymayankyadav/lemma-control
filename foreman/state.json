@@ -98,14 +98,14 @@
   "C-B22": 2,
   "C-B23": 1,
   "C-B24": 3,
-  "C-B25": 3,
+  "C-B25": 4,
   "C-B26": 1,
   "C-B3": 4,
   "C-B4": 4,
   "C-B6": 12,
   "C-B7": 9,
   "C-BF1": 8,
-  "C-BF2": 8,
+  "C-BF2": 9,
   "C-BF3": 10,
   "C-BF4": 4,
   "C-BUG1770": 1,
@@ -246,7 +246,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 128,
+  "count": 130,
   "date": "2026-12-06"
  },
  "digest": {
@@ -272,7 +272,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "990b4ff2e8b819eb",
+  "board": "3062c52c874a54ec",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -1355,6 +1355,14 @@
    "refile_of": null,
    "task": "B25"
   },
+  "C-B25-4": {
+   "filed": "2026-12-06T04:02:07.067902+00:00",
+   "head": "3d68b73b9cd90069de614da01856b5bb6099fe1a",
+   "issue": 386,
+   "kind": "continue",
+   "refile_of": null,
+   "task": "B25"
+  },
   "C-B26-1": {
    "filed": "2026-12-05T22:18:56.405262+00:00",
    "head": "9498f8365b17d5c599b904e9f327c77a94a42f65",
@@ -1804,6 +1812,14 @@
    "issue": 368,
    "kind": "continue",
    "launched": "2026-12-06T03:11:31+00:00",
+   "refile_of": null,
+   "task": "BF2"
+  },
+  "C-BF2-9": {
+   "filed": "2026-12-06T04:02:07.067902+00:00",
+   "head": "799f7dfe0fe9110cf57f2a2b0dd32040cb266306",
+   "issue": 385,
+   "kind": "continue",
    "refile_of": null,
    "task": "BF2"
   },
@@ -3219,6 +3235,7 @@
    "task": "BF2"
   },
   "R-BF2-799f7df-1": {
+   "closed": "2026-12-06T04:02:07.067902+00:00",
    "filed": "2026-12-06T03:41:43.144885+00:00",
    "head": "799f7dfe0fe9110cf57f2a2b0dd32040cb266306",
    "issue": 379,
@@ -3228,6 +3245,7 @@
    "task": "BF2"
   },
   "R-BF2-799f7df-2": {
+   "closed": "2026-12-06T04:02:07.067902+00:00",
    "filed": "2026-12-06T03:41:43.144885+00:00",
    "head": "799f7dfe0fe9110cf57f2a2b0dd32040cb266306",
    "issue": 380,
@@ -4027,6 +4045,7 @@
    "head": "e97e5a69f85154fc161a6a0b0912014ab6db134d",
    "issue": 382,
    "kind": "reviewer",
+   "launched": "2026-12-06T04:00:30+00:00",
    "refile_of": null,
    "task": "OS-L29"
   },
@@ -4035,6 +4054,7 @@
    "head": "e97e5a69f85154fc161a6a0b0912014ab6db134d",
    "issue": 383,
    "kind": "reviewer",
+   "launched": "2026-12-06T04:00:43+00:00",
    "refile_of": null,
    "task": "OS-L29"
   },
@@ -4073,6 +4093,7 @@
    "head": "7d5c49fe7f70b23b2f259a7a4ebc663146a776ac",
    "issue": 384,
    "kind": "reviewer",
+   "launched": "2026-12-06T04:00:54+00:00",
    "refile_of": null,
    "task": "OS-L30"
   },
@@ -4407,8 +4428,8 @@
    "state": "building"
   },
   "B25": {
-   "since": "2026-12-06T02:34:38.654426+00:00",
-   "state": "building"
+   "since": "2026-12-06T04:02:07.067902+00:00",
+   "state": "stalled"
   },
   "B26": {
    "since": "2026-12-05T22:18:56.405262+00:00",
@@ -4447,8 +4468,8 @@
    "state": "building"
   },
   "BF2": {
-   "since": "2026-12-06T03:41:43.144885+00:00",
-   "state": "review"
+   "since": "2026-12-06T04:02:07.067902+00:00",
+   "state": "rework"
   },
   "BF3": {
    "since": "2026-12-06T03:50:19.889932+00:00",
