@@ -24,3 +24,4 @@ Not: UI, structure building (OS-L30), the connector RPCs and MCP tools (OS-L35).
 - Plan: `plan/18-browser-use-v2-and-reader.md`; decisions D21–D25 in `DECISIONS.md`.
 - Additive migration rules apply (AGENTS.md Safety, `scope` MIGRATION-ADDITIVE): only create things; this migration deploys to production on merge.
 - No new dependencies.
+- Control triage, 6 Dec 2026, 03:20 UTC (after 3 rounds; cap now 5): round 3 ended with `Approve` from `R-OS-L29-54a675f-2` on `3412885`. The other reviewer pushed fixes there, so it cannot approve. OS-L29 is 🔒 and needs two approvals on one head. Its `fast-gate` fails only on S0 incident #2004, fixed on core `main` by rules: PR #2008. As the incident rules say, the continuation updates from `main` once `main` is green, changes nothing else, and posts Ready. Fresh reviewers then review that head; the round-3 fixes and their regressions already have one independent pass.
