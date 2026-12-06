@@ -24,8 +24,8 @@
    "at": "2026-12-06T06:31:32.098065+00:00"
   },
   "BF3": {
-   "agent": "chat-731846#n4q8",
-   "at": "2026-12-06T08:05:34.503145+00:00"
+   "agent": "chat-731946#q8mz",
+   "at": "2026-12-06T09:31:30.354513+00:00"
   },
   "BUG1812": {
    "agent": "chat-583906#n4q8",
@@ -303,6 +303,7 @@
   "R-OS-L29-54a675f": 2,
   "R-OS-L29-676bd91": 2,
   "R-OS-L29-e97e5a6": 2,
+  "R-OS-L30-0687706": 1,
   "R-OS-L30-4239868": 1,
   "R-OS-L30-4a97a8e": 1,
   "R-OS-L30-6b06fd8": 1,
@@ -329,7 +330,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 185,
+  "count": 186,
   "date": "2026-12-06"
  },
  "digest": {
@@ -355,8 +356,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "4eecbcb440c0709b",
-  "prompts": "95e4b6559e5d0555"
+  "board": "cd793857a3713e62",
+  "prompts": "3ae5569ab7bb4a6c"
  },
  "main_red_since": {},
  "merged": {
@@ -3154,6 +3155,7 @@
    "head": "7394f7835f04f199100467b6aaae80dd98eac1af",
    "issue": 444,
    "kind": "reviewer",
+   "launched": "2026-12-06T09:30:16+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "AF2"
@@ -3571,6 +3573,7 @@
    "head": "5f832b6354336c9000d719748dffcbd1cf2c2fe2",
    "issue": 445,
    "kind": "reviewer",
+   "launched": "2026-12-06T09:30:27+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF1"
@@ -4630,6 +4633,15 @@
    "refile_of": null,
    "task": "OS-L29"
   },
+  "R-OS-L30-0687706-1": {
+   "filed": "2026-12-06T09:31:30.354513+00:00",
+   "head": "06877069e8132cd13efc6477c8b646c7727c48ca",
+   "issue": 446,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L30"
+  },
   "R-OS-L30-4239868-1": {
    "closed": "2026-12-05T22:18:56.405262+00:00",
    "filed": "2026-12-05T22:03:26.333744+00:00",
@@ -5163,12 +5175,12 @@
    "state": "bundled"
   },
   "BF1": {
-   "since": "2026-12-06T09:26:23.767299+00:00",
-   "state": "fixing"
+   "since": "2026-12-06T09:31:30.354513+00:00",
+   "state": "review"
   },
   "BF2": {
-   "since": "2026-12-06T06:31:32.098065+00:00",
-   "state": "building"
+   "since": "2026-12-06T09:31:30.354513+00:00",
+   "state": "stalled"
   },
   "BF3": {
    "since": "2026-12-06T08:57:11.210016+00:00",
