@@ -353,7 +353,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "fa462492261e7a7f",
+  "board": "9dd9d28a81292e65",
   "prompts": "95e4b6559e5d0555"
  },
  "main_red_since": {},
@@ -3560,6 +3560,7 @@
    "head": "ffecc14b3930c9263446606032ac78e3e183475e",
    "issue": 443,
    "kind": "reviewer",
+   "launched": "2026-12-06T09:10:55+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF1"
@@ -4262,6 +4263,7 @@
    "head": "d49001654e434e84505c22a1ccb69482a1c38500",
    "issue": 442,
    "kind": "reviewer",
+   "launched": "2026-12-06T09:10:47+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG1812"
@@ -4669,6 +4671,7 @@
    "task": "OS-L30"
   },
   "R-OS-L30-db214e2-1": {
+   "closed": "2026-12-06T09:12:36.885784+00:00",
    "filed": "2026-12-06T08:57:11.210016+00:00",
    "head": "db214e281813abb8a9c2cbe196d76cc97ccaa523",
    "issue": 440,
@@ -4808,6 +4811,7 @@
    "head": "a5e2d1bbaac69e2b281486f308f94528759028c2",
    "issue": 441,
    "kind": "reviewer",
+   "launched": "2026-12-06T09:10:35+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L40"
