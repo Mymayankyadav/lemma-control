@@ -93,11 +93,6 @@
   }
  },
  "ci_failures": {
-  "A7": {
-   "gate": [
-    "a9f3aa93de2b8c3531ee3034c1cffb78b92dee1c"
-   ]
-  },
   "BF2": {
    "merge-conflict": [
     "83f0ee37d9ab3674918fbfb26d6ea04921aaf684"
@@ -389,7 +384,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "5b6a1b108cc717ae",
+  "board": "813ef212fad19df8",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -422,6 +417,11 @@
   "A5": {
    "at": "2026-12-05T04:35:33+00:00",
    "pr": 7,
+   "repo": "lemma-android"
+  },
+  "A7": {
+   "at": "2026-12-06T14:11:39+00:00",
+   "pr": 18,
    "repo": "lemma-android"
   },
   "A9": {
@@ -5343,8 +5343,8 @@
    "state": "bundled"
   },
   "A7": {
-   "since": "2026-12-06T14:07:36.049827+00:00",
-   "state": "merging"
+   "since": "2026-12-06T14:12:37.671087+00:00",
+   "state": "done"
   },
   "A8": {
    "since": "2026-12-04T20:37:56.522138+00:00",
