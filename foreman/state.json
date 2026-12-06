@@ -229,6 +229,7 @@
   "R-B7-f80d4ae": 1,
   "R-BF1-3ec4eab": 1,
   "R-BF1-9a7235a": 1,
+  "R-BF1-ffecc14": 1,
   "R-BF2-3657b2d": 2,
   "R-BF2-38d4aa5": 2,
   "R-BF2-62ef9fd": 2,
@@ -278,6 +279,7 @@
   "R-BUG1812-388d364": 1,
   "R-BUG1812-4a0ac0e": 2,
   "R-BUG1812-7b568d8": 1,
+  "R-BUG1812-d490016": 1,
   "R-BUG1812-f972576": 1,
   "R-BUG1813-b44f599": 1,
   "R-BUG1816-adfce1e": 1,
@@ -325,7 +327,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 181,
+  "count": 183,
   "date": "2026-12-06"
  },
  "digest": {
@@ -351,8 +353,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "7d2374c385330506",
-  "prompts": "ab1798e35960a024"
+  "board": "fa462492261e7a7f",
+  "prompts": "95e4b6559e5d0555"
  },
  "main_red_since": {},
  "merged": {
@@ -3023,6 +3025,7 @@
    "task": "A18"
   },
   "R-A18-aa22405-2": {
+   "closed": "2026-12-06T09:06:39.447124+00:00",
    "filed": "2026-12-06T08:46:20.060143+00:00",
    "head": "aa22405c29a85ad00ebd89750490eaf088628e76",
    "issue": 439,
@@ -3547,6 +3550,15 @@
    "filed": "2026-12-06T08:20:40.226162+00:00",
    "head": "9a7235a5dc98fa3390a30facc9947eb442d9a724",
    "issue": 428,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF1"
+  },
+  "R-BF1-ffecc14-1": {
+   "filed": "2026-12-06T09:06:39.447124+00:00",
+   "head": "ffecc14b3930c9263446606032ac78e3e183475e",
+   "issue": 443,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
@@ -4242,6 +4254,15 @@
    "issue": 95,
    "kind": "reviewer",
    "launched": "2026-12-04T21:11:22+00:00",
+   "refile_of": null,
+   "task": "BUG1812"
+  },
+  "R-BUG1812-d490016-1": {
+   "filed": "2026-12-06T09:06:39.447124+00:00",
+   "head": "d49001654e434e84505c22a1ccb69482a1c38500",
+   "issue": 442,
+   "kind": "reviewer",
+   "ready_only": false,
    "refile_of": null,
    "task": "BUG1812"
   },
@@ -4941,8 +4962,8 @@
    "state": "done"
   },
   "A18": {
-   "since": "2026-12-06T08:25:42.667179+00:00",
-   "state": "review"
+   "since": "2026-12-06T09:06:39.447124+00:00",
+   "state": "merging"
   },
   "A19": {
    "since": "2026-12-05T19:47:23.105246+00:00",
@@ -5105,8 +5126,8 @@
    "state": "bundled"
   },
   "BF1": {
-   "since": "2026-12-06T08:25:42.667179+00:00",
-   "state": "building"
+   "since": "2026-12-06T09:06:39.447124+00:00",
+   "state": "review"
   },
   "BF2": {
    "since": "2026-12-06T06:31:32.098065+00:00",
@@ -5177,8 +5198,8 @@
    "state": "done"
   },
   "BUG1812": {
-   "since": "2026-12-06T08:41:36.096726+00:00",
-   "state": "building"
+   "since": "2026-12-06T09:06:39.447124+00:00",
+   "state": "review"
   },
   "BUG1813": {
    "since": "2026-12-04T21:38:09.841909+00:00",
