@@ -808,7 +808,7 @@ tasks:
     wave: 2
     members: [B13, B20]
     lane: "roadmap"
-    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:20 UTC: round 3 findings are audit-durability and cross-process edges, Notes for Harden; see specs/BF3.md
+    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:08 UTC: round 3 findings are audit-durability and cross-process edges, Notes for Harden; see specs/BF3.md
   - id: BF4
     repo: "lemma-browser"
     title: "Classifier and trap suite, Watch, Collector 🔒"
@@ -836,7 +836,7 @@ tasks:
     needs: []
     lock: true
     lane: "roadmap"
-    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:20 UTC: one approval on 3412885; needs Ready, a second approval and main's S0 fix; see specs/OS-L29.md
+    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:08 UTC: one approval on 3412885; needs Ready, a second approval and main's S0 fix; see specs/OS-L29.md
   - id: OS-L30
     repo: "lemma"
     title: "Reader documents: structure from PDF, LaTeX, EPUB and Markdown"
@@ -844,7 +844,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
-    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:20 UTC: parser edge forms are Notes for Harden; two round-3 findings stay blocking; see specs/OS-L30.md
+    review_rounds_cap: 5   # Control triage 6 Dec 2026 03:08 UTC: parser edge forms are Notes for Harden; two round-3 findings stay blocking; see specs/OS-L30.md
   - id: OS-L31
     repo: "lemma"
     title: "Interactive figure kit"
@@ -852,7 +852,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
-    review_rounds_cap: 7   # Control triage 6 Dec 2026 03:20 UTC: rounds 4-5 were decimal roundoff in keyboard steps; use tick arithmetic; see specs/OS-L31.md
+    review_rounds_cap: 7   # Control triage 6 Dec 2026 03:08 UTC: rounds 4-5 were decimal roundoff in keyboard steps; use tick arithmetic; see specs/OS-L31.md
   - id: OS-L32
     repo: "lemma"
     title: "Library and import"
