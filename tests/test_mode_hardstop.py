@@ -89,5 +89,28 @@ class HardStopFix(unittest.TestCase):
         self.assertIn("fix every finding it lists", f["chat_brief"])
 
 
+class ChatFinish(unittest.TestCase):
+    """Mayank, 6 Dec 2026: chats self-review until a round finds nothing and fix their own findings."""
+
+    def _prompt(self, needs_ready=False):
+        from foreman.orders import fields_for
+        from tests.helpers import pr, sha, world
+        p = pr(7, repo="lemma", head=sha(5))
+        v = TaskView(id="X1", task={"id": "X1", "repo": "lemma", "title": "T"}, state="stalled", pr=p,
+                     needs_ready=needs_ready)
+        return render.fill(config.load_templates()["chat-builder"], fields_for("builder", v, world({}), {}))
+
+    def test_build_rounds_self_review_until_clean(self):
+        body = self._prompt()
+        self.assertIn("Keep going until a round finds no blocking finding", body)
+        self.assertIn("you fix every blocking finding it reports", body)
+        self.assertIn("cannot install or run a suite", body)
+
+    def test_ready_only_round_has_no_push_loop(self):
+        body = self._prompt(needs_ready=True)
+        self.assertNotIn("Keep going until", body)
+        self.assertIn("cannot install or run a suite", body)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -34,16 +34,17 @@ That PR is your claim. No sign-in, no waiting for anyone.
 
 ## Self-review (before Ready)
 
-1. Start a fresh subagent that wrote none of the code. Give it the spec, the full diff and `REVIEW.md`. Ask for blocking findings only.
-2. Fix every blocking finding. Repeat, up to three rounds.
-3. Run the spec's tests and the affected tests locally. Fix failures. A suite your environment cannot run (see Build) does not hold Ready: list it under "Tests run" and CI runs it.
+1. Start a fresh subagent that wrote none of the code. Give it the spec, the full diff against `main` and `REVIEW.md`. If your brief says "Hard stop", give it that line too. Ask it for blocking findings only, by the same bar the next reviewer will use.
+2. Fix every blocking finding it reports yourself, each with a regression test, and push. Do not list a self-review finding for the reviewer instead of fixing it.
+3. Start another fresh subagent on the new diff and repeat until a round reports no blocking finding (Mayank, 6 Dec 2026: no round limit). A non-blocking point goes under "Notes for Control", or, under a hard stop, in `docs/current/<ID>.md` under "Known gaps (Harden)".
+4. Run the spec's tests and the affected tests locally. Fix failures. A suite your environment cannot run (see Build) does not hold Ready: list it under "Tests run" and CI runs it.
 
 ## Ready
 
 1. Write `docs/current/<ID>.md`: what changed, how each Done line was verified (test name or evidence), and "Nothing left" (or the exact gap if you could not finish).
 2. In the PR body add:
    ```
-   Self-review: <rounds>, by <subagent>, findings fixed: <list or none>
+   Self-review: <rounds>; findings fixed per round: <list>; last round: no blocking finding
    Tests run: <commands and results>
    Notes for Control: <optional>
    ```

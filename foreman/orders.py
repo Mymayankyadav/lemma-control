@@ -150,6 +150,7 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         f["chat_brief"] = chat_brief(v, f)
         f["build_line"] = "" if v.needs_ready else (
             "Build all of it with your three GPT-6.2 Sol Max subagents. Do not split it or leave parts for later.")
+        f["finish_line"] = ENV_LINE if v.needs_ready else SELF_REVIEW_LINE + " " + ENV_LINE
     if kind == "debugger" and v.failed_check:
         heads = state.get("ci_failures", {}).get(v.id, {}).get(v.failed_check, [])
         f["runs"] = ", ".join(h[:7] for h in heads)
@@ -161,6 +162,15 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
     return f
 
 
+SELF_REVIEW_LINE = (  # Mayank, 6 Dec 2026: self-review until a round finds nothing; the chat fixes its own findings
+    "Self-review (BUILDER.md): a fresh subagent that wrote none of the code reviews the whole diff by REVIEW.md's "
+    "blocking list; you fix every blocking finding it reports, with a regression test, and push; then a new fresh "
+    "subagent reviews again. Keep going until a round finds no blocking finding. Do not hand your own findings to the "
+    "reviewer. Then run the tests and post Ready exactly as BUILDER.md says.")
+ENV_LINE = (  # Mayank, 6 Dec 2026: chat sandboxes often cannot install or run the suites
+    "If this environment cannot install or run a suite (downloads time out, no browser, low disk), do not stop for it: "
+    "run what works, post Ready and list the suites you could not run under \"Tests run\"; CI's fast-gate or pr-gate "
+    "runs them on your head.")
 HARD_STOP_ROUNDS = 2  # Mayank, 6 Dec 2026: from the third review on (two rounds already without approval)
 
 
