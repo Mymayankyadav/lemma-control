@@ -34,6 +34,19 @@ Since 5 December 2026 (Mayank), a B1 finding blocks only if it is one of:
 
 Anything else is a Note, not a Finding, however real: a problem that also happens on the base, or an edge case outside what the task asks. Give its steps under Notes so Control can file it as a bug. Each B1 finding says which of 1, 2 or 3 it is. B2 to B9 block as before.
 
+### Hard stop from the third review
+
+Since 6 December 2026 (Mayank, for the 8 Dec beta). From a task's third review on, the order says "Hard stop": two rounds already ended without approval, counted as in Limits below. Only these block then:
+
+| # | Blocks |
+| --- | --- |
+| H1 | A crash, hang or unhandled error on a path the PR adds or changes, with ordinary input |
+| H2 | Lost or corrupted user data, or a schema gap that only a non-additive migration could fix after merge |
+| H3 | Security or privacy (B5, B9), or a non-additive migration (B6) |
+| H4 | The feature fails a Done line on its ordinary case (the spec's own example or a listed fixture). Also: a Done line with no code at all, a listed test missing (B3), a Scope breach (B4), an unlisted dependency (B7), or a missing default-off flag (B8) |
+
+Anything else does not block, however real. That covers a wrong result on an edge case, rounding, numbering or formatting fidelity, a case a heuristic misses, and an earlier Control note's narrower bar. Post `Approve`, then file each such finding as an issue in the product repo, labelled `bug` and `harden`, with exact steps, expected and actual results. List the issue links under Notes. Do not fix a non-blocking finding in review: a push voids Ready and costs another round. `Fixed, re-review` and `Rework` are for H1 to H4 only. The Harden stage takes the filed bugs after the beta.
+
 ## Verdicts
 
 First line exactly one of:

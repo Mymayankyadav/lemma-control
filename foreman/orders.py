@@ -152,7 +152,21 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
     if kind == "reviewer" and pr and pr.verdicts:
         f["prior_rounds_line"] = (f"This PR has {len(pr.verdicts)} earlier verdict(s); the latest is "
                                   f"'{pr.verdicts[-1].kind}' by {pr.verdicts[-1].agent}. Read them first.")
+    if kind == "reviewer":
+        f["hard_stop_line"] = hard_stop_line(v)
     return f
+
+
+HARD_STOP_ROUNDS = 2  # Mayank, 6 Dec 2026: from the third review on (two rounds already without approval)
+
+
+def hard_stop_line(v: TaskView) -> str:
+    if v.rounds < HARD_STOP_ROUNDS:
+        return ""
+    return (f"Hard stop (REVIEW.md, \"Hard stop from the third review\"): {v.id} has had {v.rounds} review rounds without "
+            f"approval. Block only on H1 to H4. Approve otherwise, file each other finding as a `bug` + `harden` issue in "
+            f"the product repo with exact steps, expected and actual, and link the issues under Notes. Do not fix "
+            f"non-blocking findings in review.")
 
 
 def last_cycle_line(v: TaskView) -> str:
