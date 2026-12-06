@@ -273,7 +273,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "f0472630363097fe",
+  "board": "8edaac50343d9cb9",
   "prompts": "be98db34f643a86c"
  },
  "main_red_since": {},
@@ -2485,6 +2485,7 @@
    "head": "e97e5a69f85154fc161a6a0b0912014ab6db134d",
    "issue": 398,
    "kind": "continue",
+   "launched": "2026-12-06T05:30:36+00:00",
    "refile_of": null,
    "task": "OS-L29"
   },
@@ -4902,8 +4903,8 @@
    "state": "control"
   },
   "P4": {
-   "since": "2026-12-04T11:37:24.793483+00:00",
-   "state": "control"
+   "since": "2026-12-06T05:30:38.140729+00:00",
+   "state": "done"
   },
   "P5": {
    "since": "2026-12-04T11:37:24.793483+00:00",
