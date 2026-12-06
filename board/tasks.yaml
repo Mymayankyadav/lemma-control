@@ -647,6 +647,13 @@ tasks:
     needs: [P3]
     lock: false
     lane: "control"
+  - id: P10
+    repo: "lemma-private"
+    title: "Never-ask list in the personal rules"
+    wave: 6
+    needs: [B27]   # D26 (Mayank, 6 Dec 2026), plan 19
+    lock: false
+    lane: "control"
   - id: OS-L11
     repo: "lemma"
     title: "Today's Life card and `home_summary.life` (L6)"
@@ -900,6 +907,13 @@ tasks:
     lock: false
     lane: "roadmap"
   # Browser use v2 (D21–D23)
+  - id: OS-L38
+    repo: "lemma"
+    title: "Site access: request tool, list and Revoke on every device 🔒"
+    wave: 6
+    needs: [OS-F3, B27]   # D26 (Mayank, 6 Dec 2026), plan 19
+    lock: true
+    lane: "roadmap"
   - id: OS-L28
     repo: "lemma"
     title: "Browser use v2 in core: secure fill, passkey results and safety settings 🔒"
@@ -922,6 +936,13 @@ tasks:
     lock: false
     lane: "roadmap"
     owner_after_merge: "Phone run on the POCO: try a site passkey sign-in in the spike build"
+  - id: B27
+    repo: "lemma-browser"
+    title: "Site grants and the never-ask list in the rule engine 🔒"
+    wave: 5
+    needs: [B25]   # D26 (Mayank, 6 Dec 2026), plan 19; after B25 so lemma-browser's builders stay on the beta path first
+    lock: true
+    lane: "roadmap"
   - id: B25
     repo: "lemma-browser"
     title: "Passkey approval sheet 🔒"
@@ -958,3 +979,11 @@ tasks:
     lock: true
     lane: "roadmap"
     owner_after_merge: "Phone run in the beta app: a real one-time code sign-in and a ₹1 UPI hand-over"
+  - id: A20
+    repo: "lemma-android"
+    title: "Site access on the phone: request, passkey grant, revoke 🔒"
+    wave: 6
+    needs: [B27, OS-L38, A19]   # D26 (Mayank, 6 Dec 2026), plan 19
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Phone run in the beta app: let Claude ask for a new site, grant Read only for this session, then revoke it from the website"
