@@ -35,14 +35,6 @@
    "agent": "chat-731946#q8m2",
    "at": "2026-12-06T11:01:32.541072+00:00"
   },
-  "OS-F2": {
-   "agent": "chat-731604#n8vx",
-   "at": "2026-12-06T11:47:08.918375+00:00"
-  },
-  "OS-F3": {
-   "agent": "chat-583104#r8kv",
-   "at": "2026-12-06T11:55:49.499335+00:00"
-  },
   "OS-L28": {
    "agent": "chat-472579#s66p",
    "at": "2026-12-06T11:58:48.522129+00:00"
@@ -2568,6 +2560,7 @@
    "head": "68da3392a53f90bd0d654111e0100a5c78747253",
    "issue": 494,
    "kind": "continue",
+   "launched": "2026-12-06T21:02:12+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-F2"
@@ -2657,6 +2650,7 @@
    "head": "8715c4298e999dc265b33b13e213013445038694",
    "issue": 493,
    "kind": "continue",
+   "launched": "2026-12-06T21:00:54+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-F3"
@@ -2993,6 +2987,7 @@
    "head": "43ba13777e61819d88b94d7005475b3e9ee5c5be",
    "issue": 495,
    "kind": "continue",
+   "launched": "2026-12-06T21:02:35+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L35"
@@ -3002,6 +2997,7 @@
    "head": "5d0d00145ad727676d1a2323219fc14c67287fbe",
    "issue": 496,
    "kind": "continue",
+   "launched": "2026-12-06T21:02:50+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L37"
