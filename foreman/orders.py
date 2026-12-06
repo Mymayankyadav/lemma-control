@@ -134,7 +134,8 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
     if pr and pr.handoff:
         f["findings_block"] = f"Hand-off note from the last builder: {pr.handoff}"
     if v.state == "rework" and pr and pr.verdicts:
-        last = pr.verdicts[-1]
+        # A 🔒 head can carry an Approve after the Rework: the brief is the newest Rework (or Spec question).
+        last = next((x for x in reversed(pr.verdicts) if x.kind in ("rework", "spec")), pr.verdicts[-1])
         if last.kind == "spec":
             f["findings_block"] = (f"Control answered the spec question by {last.agent} (order {last.order_id}) on head "
                                    f"{last.head[:7]}: read the newest Control note in specs/{v.id}.md, apply the answer and "

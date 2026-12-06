@@ -89,6 +89,18 @@ class HardStopFix(unittest.TestCase):
         self.assertIn("fix every finding it lists", f["chat_brief"])
 
 
+class ReworkBrief(unittest.TestCase):
+    def test_brief_names_the_rework_even_when_an_approve_came_later(self):
+        from foreman.orders import fields_for
+        from tests.helpers import pr, sha, verdict, world
+        p = pr(7, repo="lemma", head=sha(5), verdicts=[verdict("rework", "R-X1-5-1", sha(5), at=3),
+                                                        verdict("approve", "R-X1-5-2", sha(5), at=2)])
+        v = TaskView(id="X1", task={"id": "X1", "repo": "lemma", "title": "T"}, state="rework", pr=p, rounds=1)
+        f = fields_for("builder", v, world({}), {})
+        self.assertIn("codex-R-X1-5-1", f["chat_brief"])
+        self.assertNotIn("codex-R-X1-5-2", f["chat_brief"])
+
+
 class ChatFinish(unittest.TestCase):
     """Mayank, 6 Dec 2026: chats self-review until a round finds nothing and fix their own findings."""
 
