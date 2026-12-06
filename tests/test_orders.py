@@ -701,6 +701,27 @@ class ChatsOnly(unittest.TestCase):
                   chats_only=True, bug_share=0)
         self.assertEqual([v.id for v in chat_prompt_list(compute(w, {})[0], w, [])], ["BUG1", "B4"])
 
+    def test_a_round_a_chat_claimed_is_not_offered_until_the_claim_lapses(self):
+        from foreman.render import next_action
+        h = sha(7)
+        p = pr(7, head=h, updated=2, body="Task: B4 · Agent: chat-123456#ab12\n",
+               verdicts=[verdict("rework", "R-B4-x-1", h)])
+        w = self._w(B4=[p])
+        st = {}
+        views = compute(w, st)[0]
+        self.assertEqual(views["B4"].chat_claim, "chat-123456#ab12")
+        self.assertEqual([v.id for v in chat_prompt_list(views, w, [])], ["B5", "B6", "B7"])
+        self.assertEqual(next_action(views["B4"], [], w.settings), "Chat at work · chat-123456#ab12")
+        st["chat_claims"]["B4"]["at"] = (NOW - timedelta(minutes=121)).isoformat()
+        views = compute(w, st)[0]
+        self.assertEqual(views["B4"].chat_claim, "")
+        self.assertEqual(chat_prompt_list(views, w, [])[0].id, "B4")
+
+    def test_an_old_chat_name_on_a_quiet_pr_is_no_claim(self):
+        p = pr(7, updated=300, pushed=300, body="Task: B4 · Agent: chat-123456#ab12\n")
+        views = compute(self._w(B4=[p]), {})[0]
+        self.assertEqual((views["B4"].state, views["B4"].chat_claim), ("stalled", ""))
+
     def test_held_tasks_are_not_offered(self):
         h = sha(7)
         p = pr(7, head=h, verdicts=[verdict("rework", f"R-B4-{i}-1", sha(10 + i) if i < 2 else h, at=10 - i) for i in range(3)])

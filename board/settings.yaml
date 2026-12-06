@@ -26,6 +26,7 @@ bug_share: 0            # one of every N builder slots goes to the bugs lane (0 
 
 timing:
   stall_minutes: 90     # open PR, no push, no Ready -> stalled -> continuation order
+  chat_claim_minutes: 120  # a chat named on PR line 1 owns the round this long (Prompts stop offering it)
   launch_timeout_minutes: 30   # order without LAUNCHED -> re-file once
   silent_minutes: 45    # LAUNCHED but no PR activity or verdict -> re-file once
   review_silent_minutes: 120  # a reviewer order LAUNCHED with no verdict this long -> re-file once (PR activity does not count)

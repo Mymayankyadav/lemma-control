@@ -381,7 +381,7 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         if build_open >= caps["codex_builders"] or not can_file():
             break
         if ((v.state not in ("stalled", "rework", "red") and not v.rebase_due and not v.needs_ready)
-                or v.id in build_tasks or f"{v.id}|build" in blocked or v.capped):
+                or v.id in build_tasks or f"{v.id}|build" in blocked or v.capped or v.chat_claim):
             continue
         if v.needs_ready:
             file("continue", v, reason=READY_ONLY)
@@ -439,7 +439,7 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
     chats_only = bool(world.settings.get("chats_only"))
 
     def wants_chat(v: TaskView) -> bool:
-        if v.id in covered or v.capped:
+        if v.id in covered or v.capped or v.chat_claim:
             return False
         if v.state == "ready":
             return v.repo not in full

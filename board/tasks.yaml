@@ -939,6 +939,7 @@ tasks:
     lock: false
     lane: "roadmap"
     owner_after_merge: "Phone run on the POCO: try a site passkey sign-in in the spike build"
+    owner: "Run the passkey spike on the Android 16 POCO (lemma-browser PR #17, spikes/passkeys/README.md, Owner run) and send Control the redacted log"   # Control, 6 Dec 2026: the hand-off's only open step; no chat can do it
   - id: B27
     repo: "lemma-browser"
     title: "Site grants and the never-ask list in the rule engine 🔒"

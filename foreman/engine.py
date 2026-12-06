@@ -201,6 +201,20 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             stuck_at = int(timing.get("review_rounds_cap", 0) or 0) or int(timing["review_rounds_escalate"])
             v.last_cycle = (cap > 0 and v.rounds == cap - 1 and v.rounds >= stuck_at
                             and v.state in PR_STATES and v.state != "merging" and not v.needs_ready)
+        if v.pr and v.pr.state == "open":
+            # A chat claims a round by naming itself on line 1 of the PR body (BUILDER.md "Claim"). Remember when the
+            # name first appeared; the round is the chat's for chat_claim_minutes (Mayank, 6 Dec 2026: chats only).
+            claims = state.setdefault("chat_claims", {})
+            agent = parse.line1_agent(v.pr.body) or ""
+            mem = claims.get(tid)
+            if agent.startswith("chat-"):
+                if not mem or mem.get("agent") != agent:
+                    fresh = now - v.pr.updated_at < timedelta(minutes=30)  # an old name on a quiet PR is no new claim
+                    mem = claims[tid] = {"agent": agent, "at": _iso(now if fresh else v.pr.updated_at)}
+                if now - parse.ts(mem["at"]) < timedelta(minutes=int(timing.get("chat_claim_minutes", 120))):
+                    v.chat_claim = agent
+            elif mem:
+                del claims[tid]
         if v.state == "red":
             heads = ci_fail.setdefault(tid, {}).setdefault(v.failed_check, [])
             if pr.head not in heads:

@@ -95,6 +95,7 @@ class TaskView:
     cap: int = 0  # the task's review-rounds cap (per task, else the global one); 0 = none
     last_cycle: bool = False  # held once and one round below its cap: the next fix is the last cycle
     stack: list[tuple[str, int, str]] = field(default_factory=list)  # stacked start: (base task, PR, branch)
+    chat_claim: str = ""  # a chat named itself on PR line 1 within chat_claim_minutes: it is working on the round
     needs_ready: bool = False  # approved on its head, but no Ready names the head (a reviewer pushed the last fix)
     rebase_due: bool = False  # its stack bases merged and nobody has pushed since: a continuation merges main
     failed_check: str | None = None
