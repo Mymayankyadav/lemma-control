@@ -6,7 +6,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
-from .engine import failed_repairs, priority_key, dependents
+from .engine import CONFLICT, failed_repairs, priority_key, dependents
 from .model import Order, TaskView, World
 
 IST = timezone(timedelta(hours=5, minutes=30))

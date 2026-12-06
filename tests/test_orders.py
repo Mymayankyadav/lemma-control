@@ -722,6 +722,18 @@ class ChatsOnly(unittest.TestCase):
         views = compute(self._w(B4=[p]), {})[0]
         self.assertEqual((views["B4"].state, views["B4"].chat_claim), ("stalled", ""))
 
+    def test_a_red_pr_gets_a_fix_ci_prompt(self):
+        from foreman import render
+        h = sha(7)
+        p = pr(7, head=h, readies=[ready(h)], checks={"gate": "failure"})
+        w = world(tasks(task("B4")), {"B4": [p]}, chats_only=True, required_checks={"lemma-browser": ["gate"]})
+        views = compute(w, {})[0]
+        self.assertEqual(views["B4"].state, "red")
+        templates = {"chat-builder": (ROOT / "templates" / "chat-builder.md").read_text()}
+        text = render.prompts(views, w, chat_prompt_list(views, w, []), templates, {})
+        self.assertIn("· fix CI", text)
+        self.assertIn("This round: CI check `gate` fails on head", text)
+
     def test_held_tasks_are_not_offered(self):
         h = sha(7)
         p = pr(7, head=h, verdicts=[verdict("rework", f"R-B4-{i}-1", sha(10 + i) if i < 2 else h, at=10 - i) for i in range(3)])
