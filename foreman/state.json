@@ -319,12 +319,13 @@
   "R-OS-L31-bb721dd": 1,
   "R-OS-L31-c018e85": 1,
   "R-OS-L39-7b8f646": 1,
+  "R-OS-L40-a5e2d1b": 1,
   "R-OS-L40-b992bf7": 2,
   "R-OS-L6-4b8250a": 2,
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 180,
+  "count": 181,
   "date": "2026-12-06"
  },
  "digest": {
@@ -350,7 +351,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b6296a8cfd0dc3d1",
+  "board": "7d2374c385330506",
   "prompts": "ab1798e35960a024"
  },
  "main_red_since": {},
@@ -4651,6 +4652,7 @@
    "head": "db214e281813abb8a9c2cbe196d76cc97ccaa523",
    "issue": 440,
    "kind": "reviewer",
+   "launched": "2026-12-06T09:00:09+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L30"
@@ -4780,7 +4782,17 @@
    "refile_of": null,
    "task": "OS-L39"
   },
+  "R-OS-L40-a5e2d1b-1": {
+   "filed": "2026-12-06T09:01:11.797649+00:00",
+   "head": "a5e2d1bbaac69e2b281486f308f94528759028c2",
+   "issue": 441,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L40"
+  },
   "R-OS-L40-b992bf7-1": {
+   "closed": "2026-12-06T09:01:11.797649+00:00",
    "filed": "2026-12-06T08:41:36.096726+00:00",
    "head": "b992bf75e34cca6276c7d5e93f01d7945e63f2a0",
    "issue": 436,
@@ -4791,6 +4803,7 @@
    "task": "OS-L40"
   },
   "R-OS-L40-b992bf7-2": {
+   "closed": "2026-12-06T09:01:11.797649+00:00",
    "filed": "2026-12-06T08:41:36.096726+00:00",
    "head": "b992bf75e34cca6276c7d5e93f01d7945e63f2a0",
    "issue": 437,
