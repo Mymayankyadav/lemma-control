@@ -1117,7 +1117,11 @@
    "title": "Downloads, prompts and media"
   },
   "BF1": {
-   "dependencies": [],
+   "dependencies": [
+    "androidx.room:room-runtime:2.7.2",
+    "androidx.room:room-compiler:2.7.2",
+    "org.mozilla.geckoview:geckoview:145.0.20251124145406"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -1132,6 +1136,13 @@
    "pr": null,
    "repo": "lemma-browser",
    "scope": [
+    "browser-core/src/main/java/org/lemma/browser/core/BrowserPage.kt",
+    "browser-shell/build.gradle",
+    "browser-shell/src/main/AndroidManifest.xml",
+    "browser-shell/src/main/java/org/lemma/browser/shell/ManualTabView.kt",
+    "gradle/verification-metadata.xml",
+    "sample/src/main/AndroidManifest.xml",
+    "sample/src/main/java/org/lemma/browser/sample/MainActivity.kt",
     "browser-shell/history/**",
     "tests/**",
     "test/**",
