@@ -807,6 +807,7 @@ tasks:
     wave: 2
     members: [B8, B9, B10, B18a, B21, B18b]   # Control, 5 Dec 2026: B18b folded in for the 8 Dec beta
     lane: "roadmap"
+    review_rounds_cap: 5   # Control triage, 6 Dec 2026, 09:55 UTC: rounds 2 and 3 were fixed in review (IDN hosts, private dialogs); one more hard-stop review (specs/BF1.md)
   - id: BF2
     repo: "lemma-browser"
     title: "Page maps, step runner and driving 🔒"
