@@ -1,6 +1,10 @@
 {
- "blocked": {},
- "blocked_at": {},
+ "blocked": {
+  "OS-L35|build": "stalled:fde92694be95ae8823641fabe3ccda7c014ec6cb"
+ },
+ "blocked_at": {
+  "OS-L35|build": "2026-12-06T23:35:42.207573+00:00"
+ },
  "builder_slots": 44,
  "chat_claims": {
   "A18": {
@@ -370,8 +374,8 @@
   }
  },
  "hashes": {
-  "board": "3f72525893e29769",
-  "prompts": "ff79f22e7823e4de"
+  "board": "4c7a3421884547a5",
+  "prompts": "a7cfb70b55ce41f8"
  },
  "main_red_since": {
   "lemma-browser": "2026-12-06T20:54:52.887689+00:00"
@@ -3036,6 +3040,7 @@
    "task": "OS-L35"
   },
   "C-OS-L35-8": {
+   "closed": "2026-12-06T23:35:42.207573+00:00",
    "filed": "2026-12-06T22:41:53.019743+00:00",
    "head": "fde92694be95ae8823641fabe3ccda7c014ec6cb",
    "issue": 508,
