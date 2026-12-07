@@ -358,11 +358,12 @@
    "owner:B26"
   ],
   "urgent": {
-   "lemma": "main:lemma:2026-12-06T23:50:47.121032+00:00"
+   "lemma": "main:lemma:2026-12-06T23:50:47.121032+00:00",
+   "lemma-browser": "main:lemma-browser:2026-12-07T02:51:55.865526+00:00"
   }
  },
  "hashes": {
-  "board": "d970ab1cdb8e5e95",
+  "board": "f72eac886d3b3c55",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -1344,6 +1345,7 @@
    "head": "2edb5f05e4a7d55b7263075c1831493a60adfe83",
    "issue": 527,
    "kind": "continue",
+   "launched": "2026-12-07T03:20:17+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "AF1"
