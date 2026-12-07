@@ -449,11 +449,11 @@
  },
  "digest": {
   "escalations": [
-   "spec:OS-F3:2026-12-06T21:53:09+00:00",
-   "main:lemma:2026-12-06T23:50:47.121032+00:00"
+   "rounds:AF1:3",
+   "rounds:OS-L38:3"
   ],
-  "last_at": "2026-12-07T03:32:04.438466+00:00",
-  "last_slot": "2026-12-07T09:00:00+05:30",
+  "last_at": "2026-12-07T15:31:30.218405+00:00",
+  "last_slot": "2026-12-07T21:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -461,13 +461,14 @@
    "after:OS-L12",
    "after:A12",
    "after:OS-L33",
+   "after:OS-L36",
    "owner:B26"
   ],
   "urgent": {}
  },
  "hashes": {
-  "board": "eeccf2d405c4858c",
-  "prompts": "6d77849840330e2c"
+  "board": "3c15dbd9fc8010ba",
+  "prompts": "b0613b59ac4bdf83"
  },
  "main_red_since": {},
  "merged": {
