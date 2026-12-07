@@ -1471,6 +1471,21 @@
    ],
    "title": "Fix core bug #1749"
   },
+  "BUG1751": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1751"
+  },
   "BUG1752": {
    "dependencies": [],
    "done": true,
@@ -1485,6 +1500,21 @@
     "outside protected paths"
    ],
    "title": "Fix core bug #1752"
+  },
+  "BUG1759": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1759"
   },
   "BUG1760": {
    "dependencies": [],
@@ -1516,6 +1546,21 @@
    ],
    "title": "Fix core bug #1761"
   },
+  "BUG1762": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1762"
+  },
   "BUG1770": {
    "dependencies": [],
    "done": true,
@@ -1530,6 +1575,21 @@
     "outside protected paths"
    ],
    "title": "Fix core bug #1770"
+  },
+  "BUG1778": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1778"
   },
   "BUG1788": {
    "dependencies": [],
@@ -1650,6 +1710,36 @@
     "outside protected paths"
    ],
    "title": "Fix core bug #1804"
+  },
+  "BUG1805": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1805"
+  },
+  "BUG1810": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "Fix core bug #1810"
   },
   "BUG1812": {
    "dependencies": [],
