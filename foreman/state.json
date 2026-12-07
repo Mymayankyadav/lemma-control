@@ -491,8 +491,8 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 133,
-  "date": "2026-12-07"
+  "count": 0,
+  "date": "2026-12-08"
  },
  "digest": {
   "escalations": [
@@ -514,7 +514,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "483da0cea5b18c19",
+  "board": "a10ba5793351d685",
   "prompts": "18adf19983ac4211"
  },
  "main_red_since": {},
@@ -7194,8 +7194,8 @@
    "state": "done"
   },
   "BUG1751": {
-   "since": "2026-12-07T18:27:51.001986+00:00",
-   "state": "spec-question"
+   "since": "2026-12-07T18:32:57.157936+00:00",
+   "state": "rework"
   },
   "BUG1752": {
    "since": "2026-12-04T18:13:36.572693+00:00",
@@ -7258,12 +7258,12 @@
    "state": "done"
   },
   "BUG1805": {
-   "since": "2026-12-07T18:18:07.559552+00:00",
-   "state": "spec-question"
+   "since": "2026-12-07T18:32:57.157936+00:00",
+   "state": "parked"
   },
   "BUG1810": {
-   "since": "2026-12-07T18:27:51.001986+00:00",
-   "state": "spec-question"
+   "since": "2026-12-07T18:32:57.157936+00:00",
+   "state": "parked"
   },
   "BUG1812": {
    "since": "2026-12-06T11:26:54.737264+00:00",
