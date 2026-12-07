@@ -128,3 +128,9 @@ Not: Recipes (`lemma-private`).
     - replaying either statement is refused;
     - a phone-only tightening between them does not block the next loosening.
   - Everything else at 4f4ed8c stands: the other reviewer approved it. This fix round changes only this point and its tests. Post Ready after it, with at most one self-review round, under the hard stop.
+- Control, 7 Dec 2026, 05:07 UTC: answer to the `Spec question` by codex-R-OS-F3-cf5746b-1 at cf5746b (phone-only tightening revisions). Accept the reviewer's proposed fix.
+  - A9's reply to a tightening carries no phone identity or revision, and the A9 contract stays unchanged for the beta. A phone-only tightening's revision therefore stays local to the phone: Core does not record it, and does not need to, because a tightening only restricts.
+  - Core keeps single-use receipts for signed revisions only: a signed loosening is accepted once per (rules key, revision), whatever the order, and a replay is refused.
+  - When a bridge reply does carry `phoneId` and `policyRevision`, record it as before.
+  - One regression covers it: A9's fixed-shape tightening reply (`ok`, `applied`, `changes` only), then a new signed loosening, which succeeds, then a replay of that statement, which is refused.
+  - This replaces the "record the revision of a phone-only tightening" sentence of the 04:14 note. Everything else stands. This fix round changes only this point and its test; then post Ready under the hard stop.
