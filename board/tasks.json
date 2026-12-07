@@ -201,7 +201,8 @@
   },
   "A19": {
    "dependencies": [
-    "com.google.android.gms:play-services-auth-api-phone"
+    "com.google.android.gms:play-services-auth-api-phone 18.2.0 and the transitive artifacts Gradle resolves for it (Control",
+    "7 Dec 2026: allowed; list each group:artifact:version with its sha256 from Google Maven in the PR body)"
    ],
    "done": false,
    "lane": "roadmap",
@@ -213,6 +214,7 @@
     "app/browser/securefill/**",
     "app/browser/kit.sha",
     "app/browser/build.gradle",
+    "android/gradle/verification-metadata.xml",
     "docs/current/A19.md"
    ],
    "scope_open": false,
