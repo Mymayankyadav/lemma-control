@@ -113,7 +113,8 @@
    "pr-gate": [
     "7654466aa448dcc53af9a8c7f25f5cf40849be81",
     "69efaeb5593b543b0f8b09babdb3693a8091ade5",
-    "12d742e06444418c4557d6d4d8881bcadee66d24"
+    "12d742e06444418c4557d6d4d8881bcadee66d24",
+    "789d263870818383735389a85299d15a546441c3"
    ]
   },
   "B25": {
@@ -432,6 +433,7 @@
   "R-OS-L37-49d5b89": 1,
   "R-OS-L37-8f7dc31": 1,
   "R-OS-L37-ca6e614": 1,
+  "R-OS-L38-dd69c7d": 2,
   "R-OS-L38-e9770bc": 2,
   "R-OS-L38-fecb028": 2,
   "R-OS-L39-7b8f646": 1,
@@ -441,7 +443,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 107,
+  "count": 109,
   "date": "2026-12-07"
  },
  "digest": {
@@ -465,8 +467,8 @@
   }
  },
  "hashes": {
-  "board": "c1929659e3a5d4fb",
-  "prompts": "da594bc5066420b5"
+  "board": "2d3a1e19d4e7e027",
+  "prompts": "ab33c76c4ce58eec"
  },
  "main_red_since": {
   "lemma-browser": "2026-12-07T12:45:38.635630+00:00"
@@ -6484,6 +6486,24 @@
    "refile_of": null,
    "task": "OS-L37"
   },
+  "R-OS-L38-dd69c7d-1": {
+   "filed": "2026-12-07T14:51:14.685594+00:00",
+   "head": "dd69c7dd470f77339fc3d38118cfbad3a3c76a63",
+   "issue": 586,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L38"
+  },
+  "R-OS-L38-dd69c7d-2": {
+   "filed": "2026-12-07T14:51:14.685594+00:00",
+   "head": "dd69c7dd470f77339fc3d38118cfbad3a3c76a63",
+   "issue": 587,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L38"
+  },
   "R-OS-L38-e9770bc-1": {
    "closed": "2026-12-07T14:00:55.238360+00:00",
    "filed": "2026-12-07T13:47:03.297807+00:00",
@@ -6710,8 +6730,8 @@
    "state": "done"
   },
   "AF1": {
-   "since": "2026-12-07T14:46:11.207809+00:00",
-   "state": "building"
+   "since": "2026-12-07T14:51:14.685594+00:00",
+   "state": "red"
   },
   "AF2": {
    "since": "2026-12-06T20:59:59.477624+00:00",
@@ -6790,8 +6810,8 @@
    "state": "done"
   },
   "B25": {
-   "since": "2026-12-07T10:04:21.361282+00:00",
-   "state": "red"
+   "since": "2026-12-07T14:51:14.685594+00:00",
+   "state": "building"
   },
   "B26": {
    "since": "2026-12-06T06:31:32.098065+00:00",
