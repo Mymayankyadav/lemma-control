@@ -952,6 +952,11 @@
    "scope": [
     "approvals-ui/**",
     "agent/approval/**",
+    "agent/DriveRulePolicy.kt",
+    "agent/DriveStep.kt",
+    "agent/StepRunner.kt",
+    "agent/DriveGeckoView.kt",
+    "agent/RequestApprovalLease.kt",
     "tests/**",
     "test/**",
     "testing/**",
