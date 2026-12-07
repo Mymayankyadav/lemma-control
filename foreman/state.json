@@ -413,6 +413,7 @@
   "R-OS-L35-c7c9911": 2,
   "R-OS-L35-cb7c401": 2,
   "R-OS-L35-ea89b44": 1,
+  "R-OS-L36-0c9afe3": 1,
   "R-OS-L36-82becec": 1,
   "R-OS-L36-dc4f8d7": 1,
   "R-OS-L37-49d5b89": 1,
@@ -425,7 +426,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 89,
+  "count": 90,
   "date": "2026-12-07"
  },
  "digest": {
@@ -450,7 +451,7 @@
   }
  },
  "hashes": {
-  "board": "0d3855949962377f",
+  "board": "763ff53f7e4d6732",
   "prompts": "abbceda5be480160"
  },
  "main_red_since": {
@@ -6250,7 +6251,17 @@
    "refile_of": null,
    "task": "OS-L35"
   },
+  "R-OS-L36-0c9afe3-1": {
+   "filed": "2026-12-07T11:35:55.576566+00:00",
+   "head": "0c9afe3adbf0beab33ace3bde1d4b4927e1d30da",
+   "issue": 567,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L36"
+  },
   "R-OS-L36-82becec-1": {
+   "closed": "2026-12-07T11:35:55.576566+00:00",
    "filed": "2026-12-07T11:14:54.414669+00:00",
    "head": "82bececc659f343d2cfc8262b43f90d5f41d0208",
    "issue": 565,
