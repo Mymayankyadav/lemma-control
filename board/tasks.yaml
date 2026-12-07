@@ -356,6 +356,13 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+  - id: BUG2028   # Control, 7 Dec 2026 08:46 UTC: crash-plan e2e fails on every PR's fast-gate, passes on main (S1)
+    repo: "lemma"
+    title: "Fix core bug #2028"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"
   - id: N239
     repo: "lemma"
     title: "N239 critical data and privacy repairs"
