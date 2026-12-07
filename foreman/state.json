@@ -124,11 +124,6 @@
    "pr-gate": [
     "79ce7ad9884c38ecc5557d1dbbe2090bc4a6181b"
    ]
-  },
-  "OS-L38": {
-   "merge-conflict": [
-    "dd69c7dd470f77339fc3d38118cfbad3a3c76a63"
-   ]
   }
  },
  "counters": {
@@ -465,7 +460,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6aec3ea7aeca78bc",
+  "board": "bff5a6d8b96e3254",
   "prompts": "d99fec1d87e23a08"
  },
  "main_red_since": {},
@@ -783,6 +778,11 @@
   "OS-L37": {
    "at": "2026-12-06T22:31:21+00:00",
    "pr": 2017,
+   "repo": "lemma"
+  },
+  "OS-L38": {
+   "at": "2026-12-07T16:35:26+00:00",
+   "pr": 2033,
    "repo": "lemma"
   },
   "OS-L39": {
@@ -7218,8 +7218,8 @@
    "state": "done"
   },
   "OS-L38": {
-   "since": "2026-12-07T16:11:43.783643+00:00",
-   "state": "merging"
+   "since": "2026-12-07T16:38:19.095098+00:00",
+   "state": "done"
   },
   "OS-L39": {
    "since": "2026-12-06T08:51:28.695978+00:00",
