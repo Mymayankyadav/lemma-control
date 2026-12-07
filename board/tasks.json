@@ -1698,7 +1698,7 @@
   },
   "BUG2028": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -2732,7 +2732,7 @@
   },
   "OS-L35": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
