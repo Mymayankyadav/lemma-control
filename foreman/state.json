@@ -125,7 +125,7 @@
   "C-B22": 2,
   "C-B23": 4,
   "C-B24": 7,
-  "C-B25": 6,
+  "C-B25": 7,
   "C-B26": 1,
   "C-B3": 4,
   "C-B4": 4,
@@ -134,7 +134,7 @@
   "C-BF1": 9,
   "C-BF2": 10,
   "C-BF3": 10,
-  "C-BF4": 6,
+  "C-BF4": 7,
   "C-BUG1770": 2,
   "C-BUG1791": 2,
   "C-BUG1798": 2,
@@ -341,7 +341,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 49,
+  "count": 51,
   "date": "2026-12-07"
  },
  "digest": {
@@ -361,7 +361,7 @@
   }
  },
  "hashes": {
-  "board": "32011ee656d6be80",
+  "board": "8a61c6cf1337878d",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -1738,6 +1738,15 @@
    "refile_of": null,
    "task": "B25"
   },
+  "C-B25-7": {
+   "filed": "2026-12-07T02:41:51.667245+00:00",
+   "head": "04fcffc54cde25c52ec291fd46cd51a40d88b6ed",
+   "issue": 526,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B25"
+  },
   "C-B26-1": {
    "closed": "2026-12-06T06:00:45.092000+00:00",
    "filed": "2026-12-05T22:18:56.405262+00:00",
@@ -2377,6 +2386,15 @@
    "issue": 512,
    "kind": "continue",
    "launched": "2026-12-07T00:50:30+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF4"
+  },
+  "C-BF4-7": {
+   "filed": "2026-12-07T02:41:51.667245+00:00",
+   "head": "0fd208b605f0792defd48a3aad21aa583279e745",
+   "issue": 525,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "BF4"
@@ -3134,6 +3152,7 @@
    "head": "fde92694be95ae8823641fabe3ccda7c014ec6cb",
    "issue": 524,
    "kind": "continue",
+   "launched": "2026-12-07T02:40:49+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L35"
@@ -6019,8 +6038,8 @@
    "state": "rework"
   },
   "B25": {
-   "since": "2026-12-07T01:01:17.178412+00:00",
-   "state": "building"
+   "since": "2026-12-07T02:41:51.667245+00:00",
+   "state": "stalled"
   },
   "B26": {
    "since": "2026-12-06T06:31:32.098065+00:00",
@@ -6071,8 +6090,8 @@
    "state": "done"
   },
   "BF4": {
-   "since": "2026-12-07T01:11:18.359714+00:00",
-   "state": "building"
+   "since": "2026-12-07T02:41:51.667245+00:00",
+   "state": "stalled"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
