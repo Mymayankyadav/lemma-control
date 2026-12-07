@@ -210,7 +210,7 @@
   "C-A15": 2,
   "C-A17": 1,
   "C-A18": 5,
-  "C-A19": 1,
+  "C-A19": 2,
   "C-A20": 1,
   "C-A3": 6,
   "C-A5": 1,
@@ -494,7 +494,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 16,
+  "count": 17,
   "date": "2026-12-08"
  },
  "digest": {
@@ -519,7 +519,7 @@
   }
  },
  "hashes": {
-  "board": "443984807c4fd74d",
+  "board": "fdc9b187ab44d30c",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -1434,6 +1434,15 @@
    "issue": 621,
    "kind": "continue",
    "launched": "2026-12-07T20:11:41+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "A19"
+  },
+  "C-A19-2": {
+   "filed": "2026-12-07T21:28:55.128163+00:00",
+   "head": "c32db371d9f13dc1527912aa13c32b0ee34df154",
+   "issue": 628,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "A19"
@@ -7219,8 +7228,8 @@
    "state": "done"
   },
   "A19": {
-   "since": "2026-12-07T20:28:39.363289+00:00",
-   "state": "building"
+   "since": "2026-12-07T21:28:55.128163+00:00",
+   "state": "stalled"
   },
   "A2": {
    "since": "2026-12-04T11:37:24.793483+00:00",
