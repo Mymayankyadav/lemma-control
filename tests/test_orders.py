@@ -761,3 +761,12 @@ class SlimBody(unittest.TestCase):
         self.assertEqual(slim.splitlines(), ["Task: OS-L32 · Agent: codex-C-OS-L32-4", "Hand-off: done",
                                              "Waiting for base: #2001, #2003"])
         self.assertIn("waiting for base", slim.lower())
+
+
+class IncidentOrders(unittest.TestCase):
+    def test_control_incident_reviewer_order_is_left_open(self):
+        # Control, 7 Dec 2026: order #566 (R-INC2031-...) was closed as "task no longer on the board" before launch.
+        w = world(tasks(task("OS-L7")), orders=[order("R-INC2031-d46e95e-1", "reviewer", "incident")])
+        acts = run_plan(w)[0]
+        self.assertEqual([c for c in closed(acts) if c[0].startswith("R-INC")], [])
+

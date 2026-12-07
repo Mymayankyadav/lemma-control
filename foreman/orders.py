@@ -329,6 +329,8 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     # 1. Existing open orders: close when done, re-file once when missed, then escalate.
     refiles: list[tuple[Order, str]] = []
     for o in [o for o in world.orders if o.open]:
+        if o.task == "incident":  # Control, 7 Dec 2026: Control files S0-fix reviewer orders by hand; Control closes them
+            continue
         meta = meta_all.get(o.order_id, {})
         if o.launched_at and o.order_id in meta_all and not meta.get("launched"):
             meta["launched"] = o.launched_at.isoformat()  # its work task can take a later continuation
