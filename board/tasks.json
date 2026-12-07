@@ -211,6 +211,8 @@
    "scope": [
     "app/browser/session/**",
     "app/browser/securefill/**",
+    "app/browser/kit.sha",
+    "app/browser/build.gradle",
     "docs/current/A19.md"
    ],
    "scope_open": false,
