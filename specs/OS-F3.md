@@ -119,7 +119,7 @@ Not: Recipes (`lemma-private`).
        - the mounted site-rules tests wait for the rendered inputs and their updated state.
      - Fix every `fast-gate` failure from c898f3f: unit `site-rules` and `what-it-saw`, and SQL `life-mcp.mjs`.
      - Run those suites, push and post Ready. Do at most one self-review round. Anything that does not block goes under "Notes for Harden". Reviewers apply the hard stop: block only on H1–H4.
-- Control, 7 Dec 2026, 04:20 UTC: answer to the `Spec question` by codex-R-OS-F3-4f4ed8c-2 on PR #1991 at 4f4ed8c (the policy revision, OS-L19). This replaces point 3 of the 6 Dec 19:40 note.
+- Control, 7 Dec 2026, 04:14 UTC: answer to the `Spec question` by codex-R-OS-F3-4f4ed8c-2 on PR #1991 at 4f4ed8c (the policy revision, OS-L19). This replaces point 3 of the 6 Dec 19:40 note.
   - A9's revisions are fresh and never reused, but not ordered. Core does not compare revisions by order.
   - Core accepts a signed loosening when its statement verifies against the enrolled `rules` key and its revision has never been accepted before for that key. Store every accepted revision per key under a unique constraint on (key, revision), in a new additive table or column. Record the revision of a phone-only tightening the same way.
   - A replay of any earlier statement is refused, whatever its value. No A9 or AF1 contract change for the beta. Monotonic revisions are a follow-up for contracts 1.1: record it in `docs/current/OS-L19.md`.
