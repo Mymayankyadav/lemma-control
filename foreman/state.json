@@ -248,6 +248,7 @@
   "R-A9-e65c963": 1,
   "R-A9-f7e0f1e": 1,
   "R-AF1-7654466": 2,
+  "R-AF1-789d263": 2,
   "R-AF1-d26f7ef": 2,
   "R-AF2-7394f78": 1,
   "R-AF2-d4317c3": 2,
@@ -443,7 +444,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 109,
+  "count": 111,
   "date": "2026-12-07"
  },
  "digest": {
@@ -467,8 +468,8 @@
   }
  },
  "hashes": {
-  "board": "2d3a1e19d4e7e027",
-  "prompts": "ab33c76c4ce58eec"
+  "board": "5a1f2dffb61758d5",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
   "lemma-browser": "2026-12-07T12:45:38.635630+00:00"
@@ -3695,6 +3696,24 @@
    "refile_of": null,
    "task": "AF1"
   },
+  "R-AF1-789d263-1": {
+   "filed": "2026-12-07T14:56:31.468109+00:00",
+   "head": "789d263870818383735389a85299d15a546441c3",
+   "issue": 588,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AF1"
+  },
+  "R-AF1-789d263-2": {
+   "filed": "2026-12-07T14:56:31.468109+00:00",
+   "head": "789d263870818383735389a85299d15a546441c3",
+   "issue": 589,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AF1"
+  },
   "R-AF1-d26f7ef-1": {
    "closed": "2026-12-07T09:39:14.307319+00:00",
    "filed": "2026-12-07T09:29:12.758812+00:00",
@@ -6730,8 +6749,8 @@
    "state": "done"
   },
   "AF1": {
-   "since": "2026-12-07T14:51:14.685594+00:00",
-   "state": "red"
+   "since": "2026-12-07T14:56:31.468109+00:00",
+   "state": "review"
   },
   "AF2": {
    "since": "2026-12-06T20:59:59.477624+00:00",
