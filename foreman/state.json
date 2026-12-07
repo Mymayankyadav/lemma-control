@@ -121,6 +121,11 @@
   }
  },
  "ci_failures": {
+  "A20": {
+   "pr-gate": [
+    "31eba47a79cf5e6dc1fb38e2960d8ab871a345a0"
+   ]
+  },
   "BF4": {
    "gate": [
     "1aa35bb01b1ad5937b15400bb10a16b6eabaf4d3"
@@ -474,8 +479,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "820ef39d03198d6c",
-  "prompts": "be98db34f643a86c"
+  "board": "9b15ee20bad71872",
+  "prompts": "6df9267edb280b07"
  },
  "main_red_since": {},
  "merged": {
@@ -3608,6 +3613,7 @@
    "head": "d5724502c73e801489a8392604fe8a3938d242ef",
    "issue": 602,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:01:20+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A19"
@@ -3617,6 +3623,7 @@
    "head": "d5724502c73e801489a8392604fe8a3938d242ef",
    "issue": 603,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:01:33+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A19"
@@ -3644,19 +3651,23 @@
    "task": "A20"
   },
   "R-A20-31eba47-1": {
+   "closed": "2026-12-07T18:02:34.720920+00:00",
    "filed": "2026-12-07T17:57:28.302173+00:00",
    "head": "31eba47a79cf5e6dc1fb38e2960d8ab871a345a0",
    "issue": 604,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:01:45+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A20"
   },
   "R-A20-31eba47-2": {
+   "closed": "2026-12-07T18:02:34.720920+00:00",
    "filed": "2026-12-07T17:57:28.302173+00:00",
    "head": "31eba47a79cf5e6dc1fb38e2960d8ab871a345a0",
    "issue": 605,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:01:55+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A20"
@@ -5091,6 +5102,7 @@
    "head": "9726740f37a4b9ccade1244802d74c8f54baf25d",
    "issue": 600,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:00:52+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF4"
@@ -5100,6 +5112,7 @@
    "head": "9726740f37a4b9ccade1244802d74c8f54baf25d",
    "issue": 601,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:01:07+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF4"
@@ -6901,8 +6914,8 @@
    "state": "done"
   },
   "A20": {
-   "since": "2026-12-07T17:57:28.302173+00:00",
-   "state": "review"
+   "since": "2026-12-07T18:02:34.720920+00:00",
+   "state": "red"
   },
   "A3": {
    "since": "2026-12-05T15:23:50.681621+00:00",
