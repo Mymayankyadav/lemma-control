@@ -121,7 +121,8 @@
     "c606fc32e1e06179b0af931c25c276c5b260335c"
    ],
    "pr-gate": [
-    "fa47e166ac32c32a91816c0fbd57f13c4209ceff"
+    "fa47e166ac32c32a91816c0fbd57f13c4209ceff",
+    "5182fac2b93d21031af6c2ff0d3f769f42f6435f"
    ]
   },
   "B25": {
@@ -462,10 +463,12 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "1d039fe6a50882a9",
-  "prompts": "43ce108c4c8ba229"
+  "board": "38d2c860f8bf9d02",
+  "prompts": "06bf6478d73fa6eb"
  },
- "main_red_since": {},
+ "main_red_since": {
+  "lemma-browser": "2026-12-07T12:45:38.635630+00:00"
+ },
  "merged": {
   "A15": {
    "at": "2026-12-05T05:08:41+00:00",
@@ -6642,8 +6645,8 @@
    "state": "done"
   },
   "B23": {
-   "since": "2026-12-07T12:13:24.364091+00:00",
-   "state": "building"
+   "since": "2026-12-07T12:45:38.635630+00:00",
+   "state": "red"
   },
   "B24": {
    "since": "2026-12-07T09:04:00.630791+00:00",
