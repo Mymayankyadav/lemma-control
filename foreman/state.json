@@ -520,7 +520,7 @@
   }
  },
  "hashes": {
-  "board": "8665e5784e22ed66",
+  "board": "cddde6dd7fb10857",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -3806,6 +3806,7 @@
    "head": "4ecc3a71787c82ca9f6aaf0fcb3e04cd3962eae2",
    "issue": 625,
    "kind": "reviewer",
+   "launched": "2026-12-07T20:20:29+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A20"
@@ -3815,6 +3816,7 @@
    "head": "4ecc3a71787c82ca9f6aaf0fcb3e04cd3962eae2",
    "issue": 626,
    "kind": "reviewer",
+   "launched": "2026-12-07T20:20:42+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "A20"
@@ -5535,6 +5537,7 @@
    "head": "a80bf73abe2d4c160b9a98c3e9a589dc33bbbd52",
    "issue": 624,
    "kind": "reviewer",
+   "launched": "2026-12-07T20:20:15+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG1778"
