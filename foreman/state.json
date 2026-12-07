@@ -115,7 +115,8 @@
   "OS-L35": {
    "fast-gate": [
     "c7c9911d24cbada70bdf5fd863bea5530bb47d19",
-    "3ecf1c9f7dd3b76b907b57c84c53fc920e068b5a"
+    "3ecf1c9f7dd3b76b907b57c84c53fc920e068b5a",
+    "ea89b441c9a7cb24707021c6c38407e7d9b6a2fd"
    ]
   }
  },
@@ -428,10 +429,12 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "4d729e00341ca1e5",
+  "board": "9f93b94ce370ade3",
   "prompts": "6601093018670c5e"
  },
- "main_red_since": {},
+ "main_red_since": {
+  "lemma-browser": "2026-12-07T09:19:05.247589+00:00"
+ },
  "merged": {
   "A15": {
    "at": "2026-12-05T05:08:41+00:00",
@@ -6663,8 +6666,8 @@
    "state": "done"
   },
   "OS-L35": {
-   "since": "2026-12-07T09:14:03.958276+00:00",
-   "state": "merging"
+   "since": "2026-12-07T09:19:05.247589+00:00",
+   "state": "red"
   },
   "OS-L36": {
    "since": "2026-12-06T13:52:32.963572+00:00",
