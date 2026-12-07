@@ -464,7 +464,7 @@
   }
  },
  "hashes": {
-  "board": "684c7599d7d82169",
+  "board": "a40dcd688f7d6155",
   "prompts": "f7089b71a73ba86b"
  },
  "main_red_since": {
@@ -5850,6 +5850,7 @@
    "head": "03b8a1850820f392b7f5f1e2c6eb147e7987976c",
    "issue": 581,
    "kind": "reviewer",
+   "launched": "2026-12-07T14:00:31+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L28"
@@ -5859,6 +5860,7 @@
    "head": "03b8a1850820f392b7f5f1e2c6eb147e7987976c",
    "issue": 582,
    "kind": "reviewer",
+   "launched": "2026-12-07T14:00:45+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L28"
@@ -6480,6 +6482,7 @@
    "task": "OS-L37"
   },
   "R-OS-L38-e9770bc-1": {
+   "closed": "2026-12-07T14:00:55.238360+00:00",
    "filed": "2026-12-07T13:47:03.297807+00:00",
    "head": "e9770bcb5ca5f36bbd5c652887a7dc88ba76a1ad",
    "issue": 577,
@@ -6490,6 +6493,7 @@
    "task": "OS-L38"
   },
   "R-OS-L38-e9770bc-2": {
+   "closed": "2026-12-07T14:00:55.238360+00:00",
    "filed": "2026-12-07T13:47:03.297807+00:00",
    "head": "e9770bcb5ca5f36bbd5c652887a7dc88ba76a1ad",
    "issue": 578,
@@ -7069,8 +7073,8 @@
    "state": "done"
   },
   "OS-L38": {
-   "since": "2026-12-07T13:47:03.297807+00:00",
-   "state": "review"
+   "since": "2026-12-07T14:00:55.238360+00:00",
+   "state": "spec-question"
   },
   "OS-L39": {
    "since": "2026-12-06T08:51:28.695978+00:00",
