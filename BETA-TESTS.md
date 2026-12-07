@@ -1,0 +1,23 @@
+# Beta test bundle (Owner)
+
+Mayank, 7 Dec 2026: every check that needs Mayank goes here, and he runs them together once the beta is feature-complete. Control adds each new Owner check here (from `owner_after_merge` in board/tasks.yaml and from specs) instead of asking for it as each task merges. Tick a line and add the date when done; anything that fails becomes a bug.
+
+## Setup first (once)
+- [ ] OS-L12: live keys for life-sync: a Google OAuth client (Gmail read-only, Testing mode with you as a test user), a YouTube Data API key and a GitHub token, saved as Supabase secrets as docs/current/OS-L12.md says; then connect them in Settings › Integrations.
+- [ ] Settings › Beta testing on, on the POCO and on the iPad.
+
+## POCO, beta app
+- [ ] A12: sign in to IMSc mail; confirm it syncs on campus and off campus.
+- [ ] OS-L33: open the reader with Beta testing on.
+- [ ] OS-L36: start Read with Claude on a real book and ask about a passage.
+- [ ] A19: a real one-time-code sign-in, and a ₹1 UPI hand-over. (after A19 merges)
+- [ ] A20: let Claude ask for a new site, grant Read only for this session, then revoke it from the website. (after A20 merges)
+- [ ] B1: screen-off lookups.
+- [ ] B3: trusted input.
+- [ ] B26: site passkey sign-in in the spike build (lemma-browser PR #17, spikes/passkeys/README.md); send Control the redacted log.
+
+## iPad, website
+- [ ] OS-L33: open the reader on the iPad website.
+
+## Release (needs a computer)
+- [ ] P1/P2: private release repo and signing key; install the private release over the current app and confirm your data stays.
