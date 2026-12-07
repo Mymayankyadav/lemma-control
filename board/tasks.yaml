@@ -841,6 +841,7 @@ tasks:
     title: "Gateway, Watch and Drive host, lookup service 🔒"
     wave: 4
     members: [A6, A8, A11]
+    review_rounds_cap: 5   # Control triage, 7 Dec 2026, 15:27 UTC: round 3 left three real B1 phone-session findings (Stop epoch fence, same-phone attach, cold about:blank); the builder fixes them, then two more rounds (feature-complete today)
     lane: "roadmap"
   - id: AF2
     repo: "lemma-android"
