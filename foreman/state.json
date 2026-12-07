@@ -389,6 +389,7 @@
   "R-OS-L15c-ee3338d": 2,
   "R-OS-L2-9354abb": 1,
   "R-OS-L27-f407a72": 1,
+  "R-OS-L28-9a2bd62": 2,
   "R-OS-L29-3363047": 2,
   "R-OS-L29-54a675f": 2,
   "R-OS-L29-676bd91": 2,
@@ -442,7 +443,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 97,
+  "count": 99,
   "date": "2026-12-07"
  },
  "digest": {
@@ -461,14 +462,15 @@
    "after:OS-L33",
    "owner:B26"
   ],
-  "urgent": {}
+  "urgent": {
+   "lemma-browser": "main:lemma-browser:2026-12-07T12:45:38.635630+00:00"
+  }
  },
  "hashes": {
-  "board": "3c5fb7be07688fad",
+  "board": "6124c329f85a2747",
   "prompts": "43ce108c4c8ba229"
  },
  "main_red_since": {
-  "lemma-android": "2026-12-07T12:55:28.746079+00:00",
   "lemma-browser": "2026-12-07T12:45:38.635630+00:00"
  },
  "merged": {
@@ -5841,6 +5843,24 @@
    "refile_of": null,
    "task": "OS-L27"
   },
+  "R-OS-L28-9a2bd62-1": {
+   "filed": "2026-12-07T13:21:24.023208+00:00",
+   "head": "9a2bd62f077f75713db480e4a2ab61d4876b6676",
+   "issue": 575,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L28"
+  },
+  "R-OS-L28-9a2bd62-2": {
+   "filed": "2026-12-07T13:21:24.023208+00:00",
+   "head": "9a2bd62f077f75713db480e4a2ab61d4876b6676",
+   "issue": 576,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L28"
+  },
   "R-OS-L29-3363047-1": {
    "closed": "2026-12-05T21:33:05.132832+00:00",
    "filed": "2026-12-05T21:17:46.136497+00:00",
@@ -6937,8 +6957,8 @@
    "state": "done"
   },
   "OS-L28": {
-   "since": "2026-12-07T12:30:22.613887+00:00",
-   "state": "building"
+   "since": "2026-12-07T13:21:24.023208+00:00",
+   "state": "review"
   },
   "OS-L29": {
    "since": "2026-12-06T07:28:05.424742+00:00",
