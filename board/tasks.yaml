@@ -926,6 +926,7 @@ tasks:
     wave: 6
     needs: [OS-F3]   # D26 (Mayank, 6 Dec 2026), plan 19. Control, 7 Dec 2026 11:45 UTC (Mayank: feature-complete today): B27 dropped from needs so the build starts now, stacked on OS-F3; build against specs/B27.md and B27's PR #24
     lock: true
+    review_rounds_cap: 5   # Control triage, 7 Dec 2026, 14:46 UTC: round 3 findings (protocol-1 list/revoke, stale refresh claim, enrollment/defaults on active grants) were fixed in review at dd69c7d; next rounds verify them (feature-complete today)
     lane: "roadmap"
   - id: OS-L40
     repo: "lemma"
