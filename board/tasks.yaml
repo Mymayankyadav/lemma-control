@@ -358,6 +358,48 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+  - id: BUG1759
+    repo: "lemma"
+    title: "Fix core bug #1759"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"   # Control, 7 Dec 2026: added for spare chats (Mayank)
+  - id: BUG1762
+    repo: "lemma"
+    title: "Fix core bug #1762"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"   # Control, 7 Dec 2026: added for spare chats (Mayank)
+  - id: BUG1751
+    repo: "lemma"
+    title: "Fix core bug #1751"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"   # Control, 7 Dec 2026: added for spare chats (Mayank)
+  - id: BUG1805
+    repo: "lemma"
+    title: "Fix core bug #1805"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"   # Control, 7 Dec 2026: added for spare chats (Mayank)
+  - id: BUG1810
+    repo: "lemma"
+    title: "Fix core bug #1810"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"   # Control, 7 Dec 2026: added for spare chats (Mayank)
+  - id: BUG1778
+    repo: "lemma"
+    title: "Fix core bug #1778"
+    wave: 1
+    needs: []
+    lock: false
+    lane: "bugs"   # Control, 7 Dec 2026: added for spare chats (Mayank)
   - id: BUG2028   # Control, 7 Dec 2026 08:46 UTC: crash-plan e2e fails on every PR's fast-gate, passes on main (S1)
     repo: "lemma"
     title: "Fix core bug #2028"
