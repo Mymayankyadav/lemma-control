@@ -437,17 +437,14 @@
    "after:OS-L33",
    "owner:B26"
   ],
-  "urgent": {
-   "lemma-browser": "main:lemma-browser:2026-12-07T09:19:05.247589+00:00"
-  }
+  "urgent": {}
  },
  "hashes": {
-  "board": "a79b73b4f381997a",
+  "board": "e8f4abf6d188c92f",
   "prompts": "abbceda5be480160"
  },
  "main_red_since": {
-  "lemma": "2026-12-07T09:54:17.587058+00:00",
-  "lemma-browser": "2026-12-07T09:19:05.247589+00:00"
+  "lemma": "2026-12-07T09:54:17.587058+00:00"
  },
  "merged": {
   "A15": {
@@ -3923,6 +3920,7 @@
    "task": "B23"
   },
   "R-B23-fce1541-1": {
+   "closed": "2026-12-07T10:14:25.999617+00:00",
    "filed": "2026-12-07T09:59:21.693244+00:00",
    "head": "fce1541962b3b7699608c6ea8a1f307d299ba92c",
    "issue": 560,
@@ -3933,6 +3931,7 @@
    "task": "B23"
   },
   "R-B23-fce1541-2": {
+   "closed": "2026-12-07T10:14:25.999617+00:00",
    "filed": "2026-12-07T09:59:21.693244+00:00",
    "head": "fce1541962b3b7699608c6ea8a1f307d299ba92c",
    "issue": 561,
@@ -5563,6 +5562,7 @@
    "head": "8c44f865c90e0826bc501422f8bcc01ac03e9e27",
    "issue": 562,
    "kind": "reviewer",
+   "launched": "2026-12-07T10:10:24+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-F3"
@@ -5572,6 +5572,7 @@
    "head": "8c44f865c90e0826bc501422f8bcc01ac03e9e27",
    "issue": 563,
    "kind": "reviewer",
+   "launched": "2026-12-07T10:10:34+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-F3"
@@ -6518,8 +6519,8 @@
    "state": "done"
   },
   "B23": {
-   "since": "2026-12-07T09:59:21.693244+00:00",
-   "state": "review"
+   "since": "2026-12-07T10:14:25.999617+00:00",
+   "state": "rework"
   },
   "B24": {
    "since": "2026-12-07T09:04:00.630791+00:00",
