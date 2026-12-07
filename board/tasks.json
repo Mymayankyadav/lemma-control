@@ -2868,8 +2868,12 @@
    "repo": "lemma",
    "scope": [
     "contracts/v2/site-access-*",
+    "contracts/manifest.json",
+    "src/contracts/index.ts",
     "supabase/migrations/**",
     "supabase/functions/mcp/browser-*.ts",
+    "supabase/functions/mcp/life-edge.ts",
+    "supabase/functions/mcp/life-device-result.ts",
     "src/features/security/rules/**",
     "tests/**",
     "test/**",
