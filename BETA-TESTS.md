@@ -11,7 +11,7 @@ Mayank, 7 Dec 2026: every check that needs Mayank goes here, and he runs them to
 - [ ] OS-L33: open the reader with Beta testing on.
 - [ ] OS-L36: start Read with Claude on a real book and ask about a passage.
 - [ ] A19: a real one-time-code sign-in, and a ₹1 UPI hand-over. (after A19 merges)
-- [ ] A20: let Claude ask for a new site, grant Read only for this session, then revoke it from the website. (after A20 merges)
+- [ ] A20: let Claude ask for a new site, grant Read only for this session, then revoke it from the website. (A20 merged 7 Dec; needs the canary build with web-2026.12.07.2)
 - [ ] B1: screen-off lookups.
 - [ ] B3: trusted input.
 - [ ] B26: site passkey sign-in in the spike build (lemma-browser PR #17, spikes/passkeys/README.md); send Control the redacted log.
