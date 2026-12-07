@@ -241,7 +241,7 @@
   },
   "A20": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -1581,7 +1581,7 @@
   },
   "BUG1778": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
