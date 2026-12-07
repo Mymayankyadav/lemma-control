@@ -468,11 +468,13 @@
    "after:OS-L36",
    "owner:B26"
   ],
-  "urgent": {}
+  "urgent": {
+   "lemma-browser": "main:lemma-browser:2026-12-07T17:12:56.703077+00:00"
+  }
  },
  "hashes": {
-  "board": "9c85bec07951f830",
-  "prompts": "997744405f03ffc7"
+  "board": "12854d800733ed1d",
+  "prompts": "be98db34f643a86c"
  },
  "main_red_since": {
   "lemma-browser": "2026-12-07T17:12:56.703077+00:00"
@@ -6846,8 +6848,8 @@
    "state": "done"
   },
   "A20": {
-   "since": "2026-12-07T17:12:56.703077+00:00",
-   "state": "rework"
+   "since": "2026-12-07T17:47:21.363078+00:00",
+   "state": "building"
   },
   "A3": {
    "since": "2026-12-05T15:23:50.681621+00:00",
