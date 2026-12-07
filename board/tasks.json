@@ -42,6 +42,7 @@
    "repo": "lemma-android",
    "scope": [
     "app/lookup/**",
+    "android/settings.gradle",
     "docs/current/A11.md"
    ],
    "scope_open": false,
@@ -325,12 +326,16 @@
    "repo": "lemma-android",
    "scope": [
     "gateway/**",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/LemmaMessagingService.java",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/LemmaApplication.java",
+    "android/app/src/main/AndroidManifest.xml",
+    "android/app/src/canary/**",
+    "android/app/build.gradle",
+    "scripts/build-community-android.sh",
     "docs/current/A6.md"
    ],
    "scope_open": false,
-   "scope_unreadable": [
-    "the messaging service"
-   ],
+   "scope_unreadable": [],
    "title": "Gateway 🔒"
   },
   "A7": {
@@ -381,6 +386,9 @@
    "repo": "lemma-android",
    "scope": [
     "app/browser/session/**",
+    "app/browser/build.gradle",
+    "app/browser/src/**",
+    "app/browser/kit.sha",
     "docs/current/A8.md"
    ],
    "scope_open": false,
@@ -416,16 +424,24 @@
    "repo": "lemma-android",
    "scope": [
     "gateway/**",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/LemmaMessagingService.java",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/LemmaApplication.java",
+    "android/app/src/main/AndroidManifest.xml",
+    "android/app/src/canary/**",
+    "android/app/build.gradle",
+    "scripts/build-community-android.sh",
     "docs/current/A6.md",
     "app/browser/session/**",
+    "app/browser/build.gradle",
+    "app/browser/src/**",
+    "app/browser/kit.sha",
     "docs/current/A8.md",
     "app/lookup/**",
+    "android/settings.gradle",
     "docs/current/A11.md"
    ],
    "scope_open": false,
-   "scope_unreadable": [
-    "the messaging service"
-   ],
+   "scope_unreadable": [],
    "title": "Gateway, Watch and Drive host, lookup service 🔒"
   },
   "AF2": {
