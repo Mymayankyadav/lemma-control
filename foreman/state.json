@@ -112,7 +112,8 @@
   "AF1": {
    "pr-gate": [
     "7654466aa448dcc53af9a8c7f25f5cf40849be81",
-    "69efaeb5593b543b0f8b09babdb3693a8091ade5"
+    "69efaeb5593b543b0f8b09babdb3693a8091ade5",
+    "12d742e06444418c4557d6d4d8881bcadee66d24"
    ]
   },
   "B23": {
@@ -461,8 +462,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "cc13857b84291b8c",
-  "prompts": "abbceda5be480160"
+  "board": "1d039fe6a50882a9",
+  "prompts": "43ce108c4c8ba229"
  },
  "main_red_since": {},
  "merged": {
@@ -6569,8 +6570,8 @@
    "state": "done"
   },
   "AF1": {
-   "since": "2026-12-07T12:30:22.613887+00:00",
-   "state": "building"
+   "since": "2026-12-07T12:35:44.502163+00:00",
+   "state": "red"
   },
   "AF2": {
    "since": "2026-12-06T20:59:59.477624+00:00",
