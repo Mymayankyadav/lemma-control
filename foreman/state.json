@@ -440,11 +440,12 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "e8f4abf6d188c92f",
-  "prompts": "abbceda5be480160"
+  "board": "8f64fdb3be2f440d",
+  "prompts": "33d39aaed0ffe4c3"
  },
  "main_red_since": {
-  "lemma": "2026-12-07T09:54:17.587058+00:00"
+  "lemma": "2026-12-07T09:54:17.587058+00:00",
+  "lemma-android": "2026-12-07T10:19:27.708410+00:00"
  },
  "merged": {
   "A15": {
@@ -5558,6 +5559,7 @@
    "task": "OS-F3"
   },
   "R-OS-F3-8c44f86-1": {
+   "closed": "2026-12-07T10:19:27.708410+00:00",
    "filed": "2026-12-07T10:09:35.345801+00:00",
    "head": "8c44f865c90e0826bc501422f8bcc01ac03e9e27",
    "issue": 562,
