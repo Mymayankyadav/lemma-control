@@ -430,6 +430,7 @@
   "R-OS-L37-49d5b89": 1,
   "R-OS-L37-8f7dc31": 1,
   "R-OS-L37-ca6e614": 1,
+  "R-OS-L38-e9770bc": 2,
   "R-OS-L39-7b8f646": 1,
   "R-OS-L40-a5e2d1b": 1,
   "R-OS-L40-b992bf7": 2,
@@ -437,7 +438,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 99,
+  "count": 101,
   "date": "2026-12-07"
  },
  "digest": {
@@ -461,7 +462,7 @@
   }
  },
  "hashes": {
-  "board": "fd7598e91816352e",
+  "board": "710afda04de8bd03",
   "prompts": "f7089b71a73ba86b"
  },
  "main_red_since": {
@@ -5843,6 +5844,7 @@
    "task": "OS-L27"
   },
   "R-OS-L28-9a2bd62-1": {
+   "closed": "2026-12-07T13:47:03.297807+00:00",
    "filed": "2026-12-07T13:21:24.023208+00:00",
    "head": "9a2bd62f077f75713db480e4a2ab61d4876b6676",
    "issue": 575,
@@ -5853,6 +5855,7 @@
    "task": "OS-L28"
   },
   "R-OS-L28-9a2bd62-2": {
+   "closed": "2026-12-07T13:47:03.297807+00:00",
    "filed": "2026-12-07T13:21:24.023208+00:00",
    "head": "9a2bd62f077f75713db480e4a2ab61d4876b6676",
    "issue": 576,
@@ -6436,6 +6439,24 @@
    "refile_of": null,
    "task": "OS-L37"
   },
+  "R-OS-L38-e9770bc-1": {
+   "filed": "2026-12-07T13:47:03.297807+00:00",
+   "head": "e9770bcb5ca5f36bbd5c652887a7dc88ba76a1ad",
+   "issue": 577,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L38"
+  },
+  "R-OS-L38-e9770bc-2": {
+   "filed": "2026-12-07T13:47:03.297807+00:00",
+   "head": "e9770bcb5ca5f36bbd5c652887a7dc88ba76a1ad",
+   "issue": 578,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L38"
+  },
   "R-OS-L39-7b8f646-1": {
    "closed": "2026-12-06T08:51:28.695978+00:00",
    "filed": "2026-12-06T08:31:16.357392+00:00",
@@ -6958,8 +6979,8 @@
    "state": "done"
   },
   "OS-L28": {
-   "since": "2026-12-07T13:21:24.023208+00:00",
-   "state": "review"
+   "since": "2026-12-07T13:47:03.297807+00:00",
+   "state": "building"
   },
   "OS-L29": {
    "since": "2026-12-06T07:28:05.424742+00:00",
@@ -7006,8 +7027,8 @@
    "state": "done"
   },
   "OS-L38": {
-   "since": "2026-12-07T12:13:24.364091+00:00",
-   "state": "building"
+   "since": "2026-12-07T13:47:03.297807+00:00",
+   "state": "review"
   },
   "OS-L39": {
    "since": "2026-12-06T08:51:28.695978+00:00",
