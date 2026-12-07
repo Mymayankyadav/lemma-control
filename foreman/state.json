@@ -393,11 +393,12 @@
   }
  },
  "hashes": {
-  "board": "39746d239c375ab7",
+  "board": "a47ea88df342c366",
   "prompts": "71852c013fd800db"
  },
  "main_red_since": {
-  "lemma": "2026-12-06T23:50:47.121032+00:00"
+  "lemma": "2026-12-06T23:50:47.121032+00:00",
+  "lemma-browser": "2026-12-07T06:02:52.618419+00:00"
  },
  "merged": {
   "A15": {
@@ -5906,6 +5907,7 @@
    "head": "c7c9911d24cbada70bdf5fd863bea5530bb47d19",
    "issue": 539,
    "kind": "reviewer",
+   "launched": "2026-12-07T06:00:21+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L35"
@@ -5915,6 +5917,7 @@
    "head": "c7c9911d24cbada70bdf5fd863bea5530bb47d19",
    "issue": 540,
    "kind": "reviewer",
+   "launched": "2026-12-07T06:00:31+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L35"
