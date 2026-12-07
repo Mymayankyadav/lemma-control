@@ -1678,6 +1678,18 @@
    ],
    "title": "Fix core bug #1915"
   },
+  "BUG2028": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Fix core bug #2028"
+  },
   "N239": {
    "dependencies": [],
    "done": true,
