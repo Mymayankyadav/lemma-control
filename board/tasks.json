@@ -326,7 +326,13 @@
     "androidx.sqlite:sqlite 2.5.1",
     "androidx.sqlite:sqlite-android 2.5.1",
     "androidx.sqlite:sqlite-framework 2.5.1",
-    "androidx.sqlite:sqlite-framework-android 2.5.1 (pulled into the app's runtime classpath by wiring the AF1 modules in; their verification-metadata.xml entries only",
+    "androidx.sqlite:sqlite-framework-android 2.5.1",
+    "androidx.room:room-compiler 2.7.2 with its annotation-processor classpath (build-time only",
+    "not in the APK: Kotlin metadata/KSP",
+    "JavaPoet",
+    "Guava",
+    "AutoValue",
+    "sqlite-jdbc and the rest of that classpath) (pulled into the app's runtime classpath by wiring the AF1 modules in; their verification-metadata.xml entries only",
     "no other version changes) (Control",
     "7 Dec 2026 11:46 UTC)"
    ],
@@ -431,7 +437,13 @@
     "androidx.sqlite:sqlite 2.5.1",
     "androidx.sqlite:sqlite-android 2.5.1",
     "androidx.sqlite:sqlite-framework 2.5.1",
-    "androidx.sqlite:sqlite-framework-android 2.5.1 (pulled into the app's runtime classpath by wiring the AF1 modules in; their verification-metadata.xml entries only",
+    "androidx.sqlite:sqlite-framework-android 2.5.1",
+    "androidx.room:room-compiler 2.7.2 with its annotation-processor classpath (build-time only",
+    "not in the APK: Kotlin metadata/KSP",
+    "JavaPoet",
+    "Guava",
+    "AutoValue",
+    "sqlite-jdbc and the rest of that classpath) (pulled into the app's runtime classpath by wiring the AF1 modules in; their verification-metadata.xml entries only",
     "no other version changes) (Control",
     "7 Dec 2026 11:46 UTC)"
    ],
@@ -1854,7 +1866,7 @@
   },
   "OS-F3": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "members": [
@@ -2065,7 +2077,7 @@
   "OS-L14": {
    "bundle": "OS-F3",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -2186,7 +2198,7 @@
   "OS-L16": {
    "bundle": "OS-F3",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -2224,7 +2236,7 @@
   "OS-L18": {
    "bundle": "OS-F3",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -2254,7 +2266,7 @@
   "OS-L19": {
    "bundle": "OS-F3",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -2331,7 +2343,7 @@
   "OS-L21": {
    "bundle": "OS-F3",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
