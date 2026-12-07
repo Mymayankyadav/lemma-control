@@ -470,10 +470,12 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "d620a06e3f9e9ee2",
-  "prompts": "be98db34f643a86c"
+  "board": "051bc3b2496bf120",
+  "prompts": "2f98b8b48e110763"
  },
- "main_red_since": {},
+ "main_red_since": {
+  "lemma-browser": "2026-12-07T17:12:56.703077+00:00"
+ },
  "merged": {
   "A15": {
    "at": "2026-12-05T05:08:41+00:00",
@@ -3595,6 +3597,7 @@
    "task": "A18"
   },
   "R-A20-1ab1b04-1": {
+   "closed": "2026-12-07T17:12:56.703077+00:00",
    "filed": "2026-12-07T16:51:56.293588+00:00",
    "head": "1ab1b04a36a4c84e732936b760b8f2cd9fc6ec98",
    "issue": 596,
@@ -3605,6 +3608,7 @@
    "task": "A20"
   },
   "R-A20-1ab1b04-2": {
+   "closed": "2026-12-07T17:12:56.703077+00:00",
    "filed": "2026-12-07T16:51:56.293588+00:00",
    "head": "1ab1b04a36a4c84e732936b760b8f2cd9fc6ec98",
    "issue": 597,
@@ -5475,6 +5479,7 @@
    "head": "39d86c6add8ef1cade3b209ebf4bb323200f4cb2",
    "issue": 598,
    "kind": "reviewer",
+   "launched": "2026-12-07T17:10:42+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG1878"
@@ -6824,8 +6829,8 @@
    "state": "done"
   },
   "A20": {
-   "since": "2026-12-07T16:51:56.293588+00:00",
-   "state": "review"
+   "since": "2026-12-07T17:12:56.703077+00:00",
+   "state": "rework"
   },
   "A3": {
    "since": "2026-12-05T15:23:50.681621+00:00",
