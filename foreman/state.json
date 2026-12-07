@@ -514,7 +514,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "828c7c5c83af0d17",
+  "board": "669b4905ea2032cf",
   "prompts": "18adf19983ac4211"
  },
  "main_red_since": {},
@@ -5179,6 +5179,7 @@
    "head": "bfa0737fa9e1ab19bff02bb08268aa69d364404a",
    "issue": 609,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:20:06+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG1751"
@@ -5193,6 +5194,7 @@
    "task": "BUG1752"
   },
   "R-BUG1759-38f7fd8-1": {
+   "closed": "2026-12-07T18:23:45.981684+00:00",
    "filed": "2026-12-07T18:07:55.557076+00:00",
    "head": "38f7fd8211cf8ef74aab68499acd91a6adced16e",
    "issue": 606,
@@ -5307,6 +5309,7 @@
    "head": "c27ffcff35d0119f64c8978e93a741eec2390e9f",
    "issue": 610,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:20:19+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG1762"
@@ -5540,6 +5543,7 @@
    "head": "1137778f6e2bfc8a64d998adc70e1fc68c7d2b0a",
    "issue": 611,
    "kind": "reviewer",
+   "launched": "2026-12-07T18:20:32+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG1810"
@@ -7196,8 +7200,8 @@
    "state": "done"
   },
   "BUG1759": {
-   "since": "2026-12-07T18:07:55.557076+00:00",
-   "state": "review"
+   "since": "2026-12-07T18:23:45.981684+00:00",
+   "state": "rework"
   },
   "BUG1760": {
    "since": "2026-12-05T05:10:35.392138+00:00",
@@ -7216,8 +7220,8 @@
    "state": "done"
   },
   "BUG1778": {
-   "since": "2026-12-07T18:18:07.559552+00:00",
-   "state": "spec-question"
+   "since": "2026-12-07T18:23:45.981684+00:00",
+   "state": "rework"
   },
   "BUG1788": {
    "since": "2026-12-04T20:17:34.514953+00:00",
