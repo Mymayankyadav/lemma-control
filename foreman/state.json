@@ -105,7 +105,8 @@
   "B25": {
    "pr-gate": [
     "1b6cac8784abf34564617f824a143807cbabf93e",
-    "43ac8ab228cffb72a3828dece3226d1b5fa25f2e"
+    "43ac8ab228cffb72a3828dece3226d1b5fa25f2e",
+    "adf5a919db86241cbd196a25ffbb16146b12fa01"
    ]
   },
   "BF4": {
@@ -440,8 +441,8 @@
   }
  },
  "hashes": {
-  "board": "775862c9000117cf",
-  "prompts": "237c31373cb6b057"
+  "board": "abe3cfc6d469253d",
+  "prompts": "3a6a22bb8da8ee86"
  },
  "main_red_since": {
   "lemma": "2026-12-07T09:54:17.587058+00:00",
@@ -3925,6 +3926,7 @@
    "head": "fce1541962b3b7699608c6ea8a1f307d299ba92c",
    "issue": 560,
    "kind": "reviewer",
+   "launched": "2026-12-07T10:00:33+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B23"
@@ -3934,6 +3936,7 @@
    "head": "fce1541962b3b7699608c6ea8a1f307d299ba92c",
    "issue": 561,
    "kind": "reviewer",
+   "launched": "2026-12-07T10:00:46+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B23"
@@ -6430,8 +6433,8 @@
    "state": "done"
   },
   "AF1": {
-   "since": "2026-12-07T09:39:14.307319+00:00",
-   "state": "rework"
+   "since": "2026-12-07T10:04:21.361282+00:00",
+   "state": "building"
   },
   "AF2": {
    "since": "2026-12-06T20:59:59.477624+00:00",
@@ -6510,8 +6513,8 @@
    "state": "done"
   },
   "B25": {
-   "since": "2026-12-07T09:59:21.693244+00:00",
-   "state": "building"
+   "since": "2026-12-07T10:04:21.361282+00:00",
+   "state": "red"
   },
   "B26": {
    "since": "2026-12-06T06:31:32.098065+00:00",
