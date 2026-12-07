@@ -34,7 +34,7 @@ Tests:
 - MCP: a request relays and its answer is returned; a never-ask refusal comes back as `refused`.
 - The Android bridge mock shows the same screen calling `siteAccessRevoke`.
 
-Scope: contracts/v2/site-access-*, supabase/migrations/**, supabase/functions/mcp/browser-*.ts, src/features/security/rules/**, tests, docs/current/OS-L38.md.
+Scope: contracts/v2/site-access-*, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/**, supabase/functions/mcp/browser-*.ts, supabase/functions/mcp/life-edge.ts, supabase/functions/mcp/life-device-result.ts, src/features/security/rules/**, tests, docs/current/OS-L38.md.
 
 Not: The engine (B27), the phone's store and sheet (A20), granting on the web (never).
 
@@ -45,4 +45,6 @@ Not: The engine (B27), the phone's store and sheet (A20), granting on the web (n
 - No new dependencies.
 
 > **Control, 7 Dec 2026 11:45 UTC (Mayank: feature-complete today):** this task now starts before B27 merges. Build against specs/B27.md and B27's PR #24 (lemma-browser): use their interfaces exactly as specified, keep the calls in one small adapter file, and list in the PR body (`Built against:`) the PR heads you used. When they merge, the continuation only updates the adapter. Reviewers: an unmerged dependency is not a finding.
+
+> **Control, 7 Dec 2026 12:18 UTC (answers the scope request in PR #2033):** Scope now also has `contracts/manifest.json`, `src/contracts/index.ts` (generated), `supabase/functions/mcp/life-edge.ts` and `supabase/functions/mcp/life-device-result.ts`, for the minimal registration of the site-access contracts and tools only. OS-F3 has merged: merge `origin/main` into the branch first. The previous chat stopped after pushing only docs/current/OS-L38.md; build the task from that branch.
 
