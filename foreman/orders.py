@@ -163,11 +163,12 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
     return f
 
 
-SELF_REVIEW_LINE = (  # Mayank, 6 Dec 2026: self-review until a round finds nothing; the chat fixes its own findings
+SELF_REVIEW_LINE = (  # Mayank, 7 Dec 2026: at most 3 self-review rounds, then Ready (was: no round limit, 6 Dec)
     "Self-review (BUILDER.md): a fresh subagent that wrote none of the code reviews the whole diff by REVIEW.md's "
     "blocking list; you fix every blocking finding it reports, with a regression test, and push; then a new fresh "
-    "subagent reviews again. Keep going until a round finds no blocking finding. Do not hand your own findings to the "
-    "reviewer. Then run the tests and post Ready exactly as BUILDER.md says.")
+    "subagent reviews again. At most 3 self-review rounds in total: after the third round, or earlier when a round "
+    "finds no blocking finding, stop reviewing and post Ready; list any finding still open under \"Notes for Control\". "
+    "Do not hand your own findings to the reviewer. Then run the tests and post Ready exactly as BUILDER.md says.")
 ENV_LINE = (  # Mayank, 6 Dec 2026: chat sandboxes often cannot install or run the suites
     "If this environment cannot install or run a suite (downloads time out, no browser, low disk), do not stop for it: "
     "run what works, post Ready and list the suites you could not run under \"Tests run\"; CI's fast-gate or pr-gate "

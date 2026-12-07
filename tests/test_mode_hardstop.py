@@ -114,7 +114,7 @@ class ChatFinish(unittest.TestCase):
 
     def test_build_rounds_self_review_until_clean(self):
         body = self._prompt()
-        self.assertIn("Keep going until a round finds no blocking finding", body)
+        self.assertIn("At most 3 self-review rounds in total", body)
         self.assertIn("you fix every blocking finding it reports", body)
         self.assertIn("cannot install or run a suite", body)
 
