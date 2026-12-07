@@ -242,6 +242,7 @@
   "C-B24": 7,
   "C-B25": 7,
   "C-B26": 1,
+  "C-B27": 1,
   "C-B3": 4,
   "C-B4": 4,
   "C-B6": 12,
@@ -508,7 +509,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 11,
+  "count": 12,
   "date": "2026-12-08"
  },
  "digest": {
@@ -528,10 +529,12 @@
    "after:OS-L36",
    "owner:B26"
   ],
-  "urgent": {}
+  "urgent": {
+   "lemma-browser": "main:lemma-browser:2026-12-07T19:34:06.776147+00:00"
+  }
  },
  "hashes": {
-  "board": "2d0d57be5a62e54e",
+  "board": "820b2cd25b1e5c4a",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -2029,6 +2032,15 @@
    "launched": "2026-12-05T22:21:23+00:00",
    "refile_of": null,
    "task": "B26"
+  },
+  "C-B27-1": {
+   "filed": "2026-12-07T20:08:29.708877+00:00",
+   "head": "d3417a9042f16ad45fad49e7e3407c228c48e55e",
+   "issue": 623,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B27"
   },
   "C-B3-1": {
    "closed": "2026-12-04T20:02:30.080596+00:00",
@@ -7275,8 +7287,8 @@
    "state": "owner"
   },
   "B27": {
-   "since": "2026-12-07T19:08:07.022212+00:00",
-   "state": "building"
+   "since": "2026-12-07T20:08:29.708877+00:00",
+   "state": "stalled"
   },
   "B3": {
    "since": "2026-12-05T07:26:19.428225+00:00",
