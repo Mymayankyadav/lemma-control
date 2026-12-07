@@ -129,7 +129,7 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         f["last_cycle_line"] = last_cycle_line(v)
     elif kind == "continue" and pr:
         prev = reusable_order(state, v.id)
-        if prev:
+        if prev and not silent_on_head(state, v):
             f["reuse"] = f" · Reuse: #{prev['issue']}"
     if pr and pr.handoff:
         f["findings_block"] = f"Hand-off note from the last builder: {pr.handoff}"
@@ -202,6 +202,15 @@ def last_cycle_line(v: TaskView) -> str:
             f"in the newest Control note in specs/{v.id}.md. For each finding, search the whole PR for the same kind of "
             f"defect and fix those too, each with a regression test. Then run every affected test and a full self-review "
             f"before Ready.")
+
+
+def silent_on_head(state: dict, v: "TaskView") -> bool:
+    """Control, 7 Dec 2026 (Mayank: a stalled chat or work task may have crashed and cannot be resumed, so a new
+    Codex task picks it up): once a continuation was launched on a stalled task's current head and closed without a
+    push, the work task it went into is presumed dead, so the next one starts a fresh work task (no Reuse)."""
+    return v.state == "stalled" and bool(v.head) and any(
+        m.get("task") == v.id and m.get("kind") == "continue" and m.get("launched") and m.get("closed")
+        and m.get("head") == v.head for m in state.get("orders", {}).values())
 
 
 def reusable_order(state: dict, tid: str) -> dict | None:

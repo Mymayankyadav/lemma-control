@@ -548,6 +548,26 @@ class WorkTaskReuse(unittest.TestCase):
         line = self.first_line(w, {}, "continue")[1]
         self.assertNotIn("Reuse", line)
 
+    def test_stalled_after_a_silent_continuation_on_the_same_head_starts_fresh(self):
+        h = sha(3)
+        ts = tasks(task("BUG1", repo="lemma"))
+        w = world(ts, {"BUG1": [pr(1, repo="lemma", head=h, pushed=200)]})
+        st = {"orders": {
+            "B-BUG1-1": {"task": "BUG1", "kind": "builder", "issue": 20, "filed": ago(400).isoformat(),
+                         "launched": ago(395).isoformat(), "closed": ago(390).isoformat()},
+            "C-BUG1-1": {"task": "BUG1", "kind": "continue", "issue": 31, "filed": ago(120).isoformat(),
+                         "launched": ago(119).isoformat(), "closed": ago(70).isoformat(), "head": h}}}
+        self.assertNotIn("Reuse", self.first_line(w, st, "continue")[1])
+
+    def test_a_continuation_on_an_older_head_still_reuses(self):
+        h = sha(3)
+        ts = tasks(task("BUG1", repo="lemma"))
+        w = world(ts, {"BUG1": [pr(1, repo="lemma", head=h, pushed=200)]})
+        st = {"orders": {
+            "C-BUG1-1": {"task": "BUG1", "kind": "continue", "issue": 31, "filed": ago(300).isoformat(),
+                         "launched": ago(299).isoformat(), "closed": ago(250).isoformat(), "head": sha(2)}}}
+        self.assertTrue(self.first_line(w, st, "continue")[1].endswith(" · Reuse: #31"))
+
     def test_reviewers_never_reuse(self):
         h = sha(1)
         ts = tasks(task("BUG1", repo="lemma"))
