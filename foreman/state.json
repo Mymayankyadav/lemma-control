@@ -117,6 +117,9 @@
    ]
   },
   "B25": {
+   "merge-conflict": [
+    "adf5a919db86241cbd196a25ffbb16146b12fa01"
+   ],
    "pr-gate": [
     "1b6cac8784abf34564617f824a143807cbabf93e",
     "43ac8ab228cffb72a3828dece3226d1b5fa25f2e",
@@ -458,8 +461,8 @@
   }
  },
  "hashes": {
-  "board": "ea0c797349eef7f4",
-  "prompts": "43ce108c4c8ba229"
+  "board": "fd7598e91816352e",
+  "prompts": "f7089b71a73ba86b"
  },
  "main_red_since": {
   "lemma-browser": "2026-12-07T12:45:38.635630+00:00"
@@ -5844,6 +5847,7 @@
    "head": "9a2bd62f077f75713db480e4a2ab61d4876b6676",
    "issue": 575,
    "kind": "reviewer",
+   "launched": "2026-12-07T13:30:31+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L28"
@@ -5853,6 +5857,7 @@
    "head": "9a2bd62f077f75713db480e4a2ab61d4876b6676",
    "issue": 576,
    "kind": "reviewer",
+   "launched": "2026-12-07T13:30:42+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L28"
