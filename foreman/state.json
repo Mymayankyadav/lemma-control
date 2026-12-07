@@ -221,7 +221,7 @@
   "C-B24": 7,
   "C-B25": 7,
   "C-B26": 1,
-  "C-B27": 1,
+  "C-B27": 2,
   "C-B3": 4,
   "C-B4": 4,
   "C-B6": 12,
@@ -490,7 +490,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 15,
+  "count": 16,
   "date": "2026-12-08"
  },
  "digest": {
@@ -515,7 +515,7 @@
   }
  },
  "hashes": {
-  "board": "7e7a9a619215c0cc",
+  "board": "ed056085b3d87ff3",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -2035,6 +2035,7 @@
    "task": "B26"
   },
   "C-B27-1": {
+   "closed": "2026-12-07T20:58:48.121258+00:00",
    "filed": "2026-12-07T20:08:29.708877+00:00",
    "head": "d3417a9042f16ad45fad49e7e3407c228c48e55e",
    "issue": 623,
@@ -2042,6 +2043,15 @@
    "launched": "2026-12-07T20:12:09+00:00",
    "ready_only": false,
    "refile_of": null,
+   "task": "B27"
+  },
+  "C-B27-2": {
+   "filed": "2026-12-07T20:58:48.121258+00:00",
+   "head": "d3417a9042f16ad45fad49e7e3407c228c48e55e",
+   "issue": 627,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-B27-1",
    "task": "B27"
   },
   "C-B3-1": {
