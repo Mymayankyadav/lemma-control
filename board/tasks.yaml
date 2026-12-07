@@ -986,7 +986,7 @@ tasks:
     needs: [B22, BF1, BF2]
     lock: true
     lane: "roadmap"
-    review_rounds_cap: 4   # Control, 7 Dec 2026 10:16 UTC: round 3 findings are real H3 secret leaks both reviewers agree on; one last round
+    review_rounds_cap: 5   # Control, 7 Dec 2026 12:09 UTC: round 4 approved once; reviewer -2 fixed the BF2 emulator regression in 4bb6cd8, so one focused review for the second approval (was 4 at 10:16: H3 fixes)
   - id: B24
     repo: "lemma-browser"
     title: "Payment hand-over to your UPI app 🔒"
