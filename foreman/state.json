@@ -368,6 +368,7 @@
   "R-BUG1760-d8a7c3c": 1,
   "R-BUG1760-e8fd464": 1,
   "R-BUG1761-1f359c5": 1,
+  "R-BUG1762-bb9c031": 1,
   "R-BUG1762-c27ffcf": 1,
   "R-BUG1770-59b689f": 1,
   "R-BUG1770-6d69789": 1,
@@ -491,7 +492,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 0,
+  "count": 1,
   "date": "2026-12-08"
  },
  "digest": {
@@ -514,7 +515,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "a10ba5793351d685",
+  "board": "47c822e4beeb83cf",
   "prompts": "18adf19983ac4211"
  },
  "main_red_since": {},
@@ -5305,7 +5306,17 @@
    "refile_of": null,
    "task": "BUG1761"
   },
+  "R-BUG1762-bb9c031-1": {
+   "filed": "2026-12-07T18:37:58.203791+00:00",
+   "head": "bb9c0314e66e8b477b76ff1bd227e957f2b7e32d",
+   "issue": 612,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG1762"
+  },
   "R-BUG1762-c27ffcf-1": {
+   "closed": "2026-12-07T18:37:58.203791+00:00",
    "filed": "2026-12-07T18:12:58.666273+00:00",
    "head": "c27ffcff35d0119f64c8978e93a741eec2390e9f",
    "issue": 610,
