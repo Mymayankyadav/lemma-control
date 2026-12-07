@@ -1,8 +1,10 @@
 {
  "blocked": {
+  "B27|build": "stalled:d3417a9042f16ad45fad49e7e3407c228c48e55e",
   "BUG1915|review": "review:4ab69a3086c9d2e62d6423f59838d0af26caef74"
  },
  "blocked_at": {
+  "B27|build": "2026-12-07T21:49:03.889847+00:00",
   "BUG1915|review": "2026-12-07T19:43:20.130494+00:00"
  },
  "builder_slots": 46,
@@ -42,6 +44,10 @@
   "BF3": {
    "agent": "chat-731486#q9mv",
    "at": "2026-12-06T10:11:14.923610+00:00"
+  },
+  "BF4": {
+   "agent": "chat-188810#70g4",
+   "at": "2026-12-07T21:49:03.889847+00:00"
   },
   "BUG1751": {
    "agent": "chat-61751#k7m2",
@@ -511,16 +517,14 @@
    "owner:B26"
   ],
   "urgent": {
-   "lemma-android": "main:lemma-android:2026-12-07T20:33:52.482233+00:00",
    "lemma-browser": "main:lemma-browser:2026-12-07T21:08:49.258472+00:00"
   }
  },
  "hashes": {
-  "board": "3d67ee6c854eb53f",
-  "prompts": "ff79f22e7823e4de"
+  "board": "e412192946ab961c",
+  "prompts": "772f2476e46f9bc4"
  },
  "main_red_since": {
-  "lemma-android": "2026-12-07T20:33:52.482233+00:00",
   "lemma-browser": "2026-12-07T21:08:49.258472+00:00"
  },
  "merged": {
@@ -2063,6 +2067,7 @@
    "task": "B27"
   },
   "C-B27-2": {
+   "closed": "2026-12-07T21:49:03.889847+00:00",
    "filed": "2026-12-07T20:58:48.121258+00:00",
    "head": "d3417a9042f16ad45fad49e7e3407c228c48e55e",
    "issue": 627,
