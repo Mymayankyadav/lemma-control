@@ -518,7 +518,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "e766cc4868ec23f1",
+  "board": "c81ed0ed74a4c29b",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -2073,6 +2073,7 @@
    "task": "B27"
   },
   "C-B27-3": {
+   "closed": "2026-12-07T22:34:26.218969+00:00",
    "filed": "2026-12-07T22:14:14.152732+00:00",
    "head": "d3417a9042f16ad45fad49e7e3407c228c48e55e",
    "issue": 629,
@@ -5277,6 +5278,7 @@
    "head": "13b29ddf1b82b8159bd939f7bebc25f9eb4e61fb",
    "issue": 630,
    "kind": "reviewer",
+   "launched": "2026-12-07T22:30:19+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF4"
@@ -5286,6 +5288,7 @@
    "head": "13b29ddf1b82b8159bd939f7bebc25f9eb4e61fb",
    "issue": 631,
    "kind": "reviewer",
+   "launched": "2026-12-07T22:30:33+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF4"
@@ -7383,8 +7386,8 @@
    "state": "owner"
   },
   "B27": {
-   "since": "2026-12-07T20:08:29.708877+00:00",
-   "state": "stalled"
+   "since": "2026-12-07T22:34:26.218969+00:00",
+   "state": "building"
   },
   "B3": {
    "since": "2026-12-05T07:26:19.428225+00:00",
