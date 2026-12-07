@@ -93,11 +93,6 @@
   }
  },
  "ci_failures": {
-  "B24": {
-   "pr-gate": [
-    "e48eb94d645e9c24e46345993defcf7af4de48d4"
-   ]
-  },
   "B25": {
    "pr-gate": [
     "1b6cac8784abf34564617f824a143807cbabf93e"
@@ -430,7 +425,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "14bfa40df4716f14",
+  "board": "76c536a92a5fbed2",
   "prompts": "a34fdddee671df16"
  },
  "main_red_since": {},
@@ -498,6 +493,11 @@
   "B22": {
    "at": "2026-12-05T22:33:29+00:00",
    "pr": 16,
+   "repo": "lemma-browser"
+  },
+  "B24": {
+   "at": "2026-12-07T09:02:48+00:00",
+   "pr": 18,
    "repo": "lemma-browser"
   },
   "B3": {
@@ -6063,6 +6063,7 @@
    "head": "ea89b441c9a7cb24707021c6c38407e7d9b6a2fd",
    "issue": 550,
    "kind": "reviewer",
+   "launched": "2026-12-07T09:00:30+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L35"
@@ -6358,8 +6359,8 @@
    "state": "building"
   },
   "B24": {
-   "since": "2026-12-07T08:08:41.428957+00:00",
-   "state": "merging"
+   "since": "2026-12-07T09:04:00.630791+00:00",
+   "state": "done"
   },
   "B25": {
    "since": "2026-12-07T08:56:28.452855+00:00",
