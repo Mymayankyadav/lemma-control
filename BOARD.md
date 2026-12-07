@@ -1,4 +1,4 @@
-_Last change: 07 Dec 22:08 IST. Rewritten by the foreman; do not edit._
+_Last change: 07 Dec 22:11 IST. Rewritten by the foreman; do not edit._
 
 # Lemma board
 
@@ -219,4 +219,4 @@ The gate cannot read these phrases, so it reports out-of-scope paths to the revi
 
 - lemma: green
 - lemma-android: green
-- lemma-browser: green
+- lemma-browser: **red**
