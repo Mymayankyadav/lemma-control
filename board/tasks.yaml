@@ -982,6 +982,14 @@ tasks:
     needs: []   # Control, 6 Dec 2026, 07:55 UTC: the Core half of A18's registration (specs/A18.md, specs/OS-L40.md)
     lock: true
     lane: "roadmap"
+  - id: OS-L41
+    repo: "lemma"
+    title: "Local site-access requests and refusals from the phone in What it saw 🔒"
+    wave: 7
+    needs: [OS-L38]
+    lock: true
+    lane: "roadmap"
+    parked: "Post-beta (Control, 7 Dec 2026, from A20's spec question on lemma-android #25): a signed phone event envelope, a Core verifier and an idempotent site_access_audit projection for Drive-step-triggered site-access requests and refusals; spec to be written after the beta"
   - id: OS-L39
     repo: "lemma"
     title: "Workspace links and Search \"Go to…\" open Lemma's browser"
