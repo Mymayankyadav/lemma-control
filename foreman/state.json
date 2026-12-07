@@ -99,6 +99,9 @@
    ]
   },
   "BF4": {
+   "merge-conflict": [
+    "b591140d13e53f5dd34af7bad269ff867b16efdb"
+   ],
    "pr-gate": [
     "79ce7ad9884c38ecc5557d1dbbe2090bc4a6181b"
    ]
@@ -425,8 +428,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "76c536a92a5fbed2",
-  "prompts": "a34fdddee671df16"
+  "board": "d4cb2caef25aaea3",
+  "prompts": "a1545ed7b41c1c0f"
  },
  "main_red_since": {},
  "merged": {
@@ -6415,8 +6418,8 @@
    "state": "done"
   },
   "BF4": {
-   "since": "2026-12-07T08:15:04.817760+00:00",
-   "state": "building"
+   "since": "2026-12-07T09:09:03.835117+00:00",
+   "state": "red"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
