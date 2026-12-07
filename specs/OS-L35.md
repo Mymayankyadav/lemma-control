@@ -20,3 +20,8 @@ Not: Lemma's asking UI (OS-L36); any paid AI call from Lemma.
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Plan: `plan/18-browser-use-v2-and-reader.md`; decisions D21–D25 in `DECISIONS.md`.
 - No new dependencies.
+- Control, 7 Dec 2026, 04:56 UTC: answer to PR #2006's hand-off (the figure size limit). There is no Owner migration for the beta. `reader_01_books` keeps its check `octet_length(spec::text) <= 65536`.
+  - OS-L35 defines its size limits by the same measure the database uses: the byte length of the stored jsonb's text form, not of the compact JSON the client sends. Apply it to the figure spec and to the read-along attachment.
+  - Validate before the write, and refuse with a clear error naming the limit. Test the boundary at that measure: the largest accepted input succeeds, and one byte over is refused cleanly, never as a raw database error.
+  - Record in `docs/current/OS-L35.md` that a compact-size limit would need an Owner migration after the beta.
+  - Do not wait for any migration: merge `origin/main`, finish and post Ready.
