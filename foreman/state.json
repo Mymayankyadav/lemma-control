@@ -97,6 +97,11 @@
   }
  },
  "ci_failures": {
+  "AF1": {
+   "pr-gate": [
+    "7654466aa448dcc53af9a8c7f25f5cf40849be81"
+   ]
+  },
   "B23": {
    "pr-gate": [
     "fa47e166ac32c32a91816c0fbd57f13c4209ceff"
@@ -452,8 +457,8 @@
   }
  },
  "hashes": {
-  "board": "0e3d6feff835e764",
-  "prompts": "abbceda5be480160"
+  "board": "5af335a5cea7b80d",
+  "prompts": "cab3be9058b36cad"
  },
  "main_red_since": {
   "lemma": "2026-12-07T09:54:17.587058+00:00"
@@ -3646,6 +3651,7 @@
    "task": "A9"
   },
   "R-AF1-7654466-1": {
+   "closed": "2026-12-07T11:44:53.912854+00:00",
    "filed": "2026-12-07T11:39:53.390424+00:00",
    "head": "7654466aa448dcc53af9a8c7f25f5cf40849be81",
    "issue": 568,
@@ -3655,6 +3661,7 @@
    "task": "AF1"
   },
   "R-AF1-7654466-2": {
+   "closed": "2026-12-07T11:44:53.912854+00:00",
    "filed": "2026-12-07T11:39:53.390424+00:00",
    "head": "7654466aa448dcc53af9a8c7f25f5cf40849be81",
    "issue": 569,
@@ -6292,6 +6299,7 @@
    "head": "0c9afe3adbf0beab33ace3bde1d4b4927e1d30da",
    "issue": 567,
    "kind": "reviewer",
+   "launched": "2026-12-07T11:40:19+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L36"
@@ -6528,8 +6536,8 @@
    "state": "done"
   },
   "AF1": {
-   "since": "2026-12-07T11:39:53.390424+00:00",
-   "state": "review"
+   "since": "2026-12-07T11:44:53.912854+00:00",
+   "state": "red"
   },
   "AF2": {
    "since": "2026-12-06T20:59:59.477624+00:00",
