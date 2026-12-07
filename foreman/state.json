@@ -430,8 +430,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "d04c342dab415ab9",
-  "prompts": "a1545ed7b41c1c0f"
+  "board": "60f668239849deec",
+  "prompts": "a34fdddee671df16"
  },
  "main_red_since": {
   "lemma-browser": "2026-12-07T09:19:05.247589+00:00"
@@ -3618,6 +3618,7 @@
    "head": "d26f7ef94bdb5cbf23a1cfe1ac162189a22d8ad3",
    "issue": 551,
    "kind": "reviewer",
+   "launched": "2026-12-07T09:30:11+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "AF1"
@@ -3627,6 +3628,7 @@
    "head": "d26f7ef94bdb5cbf23a1cfe1ac162189a22d8ad3",
    "issue": 552,
    "kind": "reviewer",
+   "launched": "2026-12-07T09:30:20+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "AF1"
@@ -6441,8 +6443,8 @@
    "state": "done"
   },
   "BF4": {
-   "since": "2026-12-07T09:09:03.835117+00:00",
-   "state": "red"
+   "since": "2026-12-07T09:34:11.374439+00:00",
+   "state": "building"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
@@ -6685,8 +6687,8 @@
    "state": "done"
   },
   "OS-L35": {
-   "since": "2026-12-07T09:24:06.052307+00:00",
-   "state": "merging"
+   "since": "2026-12-07T09:34:11.374439+00:00",
+   "state": "red"
   },
   "OS-L36": {
    "since": "2026-12-06T13:52:32.963572+00:00",
