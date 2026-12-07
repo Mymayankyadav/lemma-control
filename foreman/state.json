@@ -510,17 +510,14 @@
    "after:OS-L36",
    "owner:B26"
   ],
-  "urgent": {
-   "lemma-browser": "main:lemma-browser:2026-12-07T19:34:06.776147+00:00"
-  }
+  "urgent": {}
  },
  "hashes": {
-  "board": "ed056085b3d87ff3",
+  "board": "192e601d75b0f03d",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
-  "lemma-android": "2026-12-07T20:33:52.482233+00:00",
-  "lemma-browser": "2026-12-07T19:34:06.776147+00:00"
+  "lemma-android": "2026-12-07T20:33:52.482233+00:00"
  },
  "merged": {
   "A15": {
@@ -2050,6 +2047,7 @@
    "head": "d3417a9042f16ad45fad49e7e3407c228c48e55e",
    "issue": 627,
    "kind": "continue",
+   "launched": "2026-12-07T21:01:05+00:00",
    "ready_only": false,
    "refile_of": "C-B27-1",
    "task": "B27"
