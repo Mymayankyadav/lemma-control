@@ -128,6 +128,9 @@
    ]
   },
   "BF4": {
+   "gate": [
+    "1aa35bb01b1ad5937b15400bb10a16b6eabaf4d3"
+   ],
    "merge-conflict": [
     "b591140d13e53f5dd34af7bad269ff867b16efdb"
    ],
@@ -472,8 +475,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "a289375c480a6632",
-  "prompts": "5c63b682e3fd61e0"
+  "board": "7ebf78a5a3172b65",
+  "prompts": "7e04e3d449058ce5"
  },
  "main_red_since": {},
  "merged": {
@@ -4157,6 +4160,7 @@
    "head": "150366c71687a241d05b8f09c4e07c8b99aa6c8a",
    "issue": 590,
    "kind": "reviewer",
+   "launched": "2026-12-07T15:10:36+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B25"
@@ -4166,6 +4170,7 @@
    "head": "150366c71687a241d05b8f09c4e07c8b99aa6c8a",
    "issue": 591,
    "kind": "reviewer",
+   "launched": "2026-12-07T15:10:50+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B25"
@@ -6912,8 +6917,8 @@
    "state": "done"
   },
   "BF4": {
-   "since": "2026-12-07T10:09:35.345801+00:00",
-   "state": "building"
+   "since": "2026-12-07T15:11:22.383391+00:00",
+   "state": "red"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
