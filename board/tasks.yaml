@@ -944,7 +944,7 @@ tasks:
   - id: OS-L28
     repo: "lemma"
     title: "Browser use v2 in core: secure fill, passkey results and safety settings 🔒"
-    crew: claude   # Mayank, 6 Dec 2026: GPT out of the flow (OpenAI cyber block); Control's Claude sessions build and review
+    # crew: claude removed by Control, 7 Dec 2026 12:15 UTC (Mayank): a GPT Astra chat continues it, as for BF2; Codex reviews
     wave: 5
     needs: [OS-F3]
     lock: true
