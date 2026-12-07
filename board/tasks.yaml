@@ -911,6 +911,7 @@ tasks:
     lock: false
     lane: "roadmap"
     owner_after_merge: "Start Read with Claude on a real book and ask about a passage"
+    review_rounds_cap: 4   # Control, 7 Dec 2026 12:01 UTC: round 3 found one H3 (read-along grant across tabs), fixed in 917aebf; one focused re-review
   - id: OS-L37
     repo: "lemma"
     title: "Crash plans and quick checks"

@@ -22,3 +22,6 @@ Not: The MCP side (OS-L35).
 - In `src/features/reader/read/**` and `library/**` change only what hosts the actions and the preparing state.
 - Owner check after merge: start Read with Claude on a real book and ask about a passage.
 - No new dependencies.
+
+> **Control, 7 Dec 2026 12:01 UTC (review cap 3 reached; cap now 4):** round 3 found one H3 (closing Reader left the read-along grant active, so a new tab could start a replacement before the owner could revoke the original); reviewer R-OS-L36-0c9afe3-1 fixed it in 917aebf with a regression. The last round reviews only the diff since 0c9afe3 and that regression. Block only on H1–H4 in that diff; everything else goes under "Notes for Harden". Reviewers do not push fixes.
+
