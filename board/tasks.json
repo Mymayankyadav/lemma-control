@@ -957,6 +957,8 @@
     "agent/StepRunner.kt",
     "agent/DriveGeckoView.kt",
     "agent/RequestApprovalLease.kt",
+    "agent/GeckoRequestGate.kt",
+    "guard-extension/pagemap/lemma-page-map/owned-request.js",
     "tests/**",
     "test/**",
     "testing/**",
