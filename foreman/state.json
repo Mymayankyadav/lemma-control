@@ -86,6 +86,11 @@
     "1b6cac8784abf34564617f824a143807cbabf93e"
    ]
   },
+  "BF4": {
+   "pr-gate": [
+    "79ce7ad9884c38ecc5557d1dbbe2090bc4a6181b"
+   ]
+  },
   "OS-F3": {
    "fast-gate": [
     "643d936e37434a974fd1432a83b93788495bd386"
@@ -403,8 +408,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "4779ccefc2beb23c",
-  "prompts": "ae5ae3b4db3cf8bc"
+  "board": "75930a68b49804de",
+  "prompts": "e5b218d7e656e30b"
  },
  "main_red_since": {},
  "merged": {
@@ -6312,8 +6317,8 @@
    "state": "done"
   },
   "BF4": {
-   "since": "2026-12-07T05:07:40.357692+00:00",
-   "state": "building"
+   "since": "2026-12-07T07:13:26.841551+00:00",
+   "state": "red"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
