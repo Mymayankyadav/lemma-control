@@ -43,3 +43,6 @@ Not: The engine (B27), the phone's store and sheet (A20), granting on the web (n
 - Rules: `RULES.md`. Builder protocol: `roles/BUILDER.md`. Review rubric: `REVIEW.md`.
 - Plan: `plan/19-site-access.md`; decision D26 in `DECISIONS.md`. Migrations are additive only (AGENTS.md).
 - No new dependencies.
+
+> **Control, 7 Dec 2026 11:45 UTC (Mayank: feature-complete today):** this task now starts before B27 merges. Build against specs/B27.md and B27's PR #24 (lemma-browser): use their interfaces exactly as specified, keep the calls in one small adapter file, and list in the PR body (`Built against:`) the PR heads you used. When they merge, the continuation only updates the adapter. Reviewers: an unmerged dependency is not a finding.
+
