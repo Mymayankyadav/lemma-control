@@ -81,6 +81,11 @@
   }
  },
  "ci_failures": {
+  "B25": {
+   "pr-gate": [
+    "1b6cac8784abf34564617f824a143807cbabf93e"
+   ]
+  },
   "OS-F3": {
    "fast-gate": [
     "643d936e37434a974fd1432a83b93788495bd386"
@@ -398,8 +403,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "5902d932eecc2a5f",
-  "prompts": "0dd86b29648189f1"
+  "board": "818419392dc830d9",
+  "prompts": "ae5ae3b4db3cf8bc"
  },
  "main_red_since": {
   "lemma-browser": "2026-12-07T06:33:21.592409+00:00"
@@ -6257,8 +6262,8 @@
    "state": "merging"
   },
   "B25": {
-   "since": "2026-12-07T05:07:40.357692+00:00",
-   "state": "building"
+   "since": "2026-12-07T06:58:21.364599+00:00",
+   "state": "red"
   },
   "B26": {
    "since": "2026-12-06T06:31:32.098065+00:00",
