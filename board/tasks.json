@@ -247,6 +247,10 @@
    "scope": [
     "app/browser/session/**",
     "app/browser/siteaccess/**",
+    "gateway/src/main/java/**",
+    "bridge/native/src/main/java/**",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/**",
+    "app/browser/src/canary/**",
     "tests/**",
     "test/**",
     "testing/**",
