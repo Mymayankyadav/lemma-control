@@ -7,6 +7,7 @@
   "B33|build": "stalled:c0bff003041931336515f58dae869904de565a05",
   "B40|build": "stalled:73e0e385887a53b87a03919446f8d4d68526a291",
   "OS-L46|build": "stalled:c477831ac7ba6defb6690b7302e7fcf56ec51f01",
+  "OS-L47|build": "stalled:f4e70dbd6dd5e84737bb3fb52e094cfe4387fd8f",
   "OS-L48|build": "stalled:f5bae8e3bb9b1722b1653a4bd2f1411f62d8176a",
   "OS-L49|build": "stalled:d62de0fa1412674d4a1679e71d4b237001d2b617"
  },
@@ -18,6 +19,7 @@
   "B33|build": "2026-12-08T16:26:18.011378+00:00",
   "B40|build": "2026-12-08T16:26:18.011378+00:00",
   "OS-L46|build": "2026-12-08T16:26:18.011378+00:00",
+  "OS-L47|build": "2026-12-08T17:01:31.586309+00:00",
   "OS-L48|build": "2026-12-08T16:26:18.011378+00:00",
   "OS-L49|build": "2026-12-08T16:26:18.011378+00:00"
  },
@@ -317,7 +319,7 @@
   "C-OS-L47": 2,
   "C-OS-L48": 2,
   "C-OS-L49": 2,
-  "C-OS-L50": 1,
+  "C-OS-L50": 2,
   "C-OS-L6": 4,
   "D-B6": 1,
   "D-B7": 3,
@@ -564,7 +566,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 81,
+  "count": 82,
   "date": "2026-12-08"
  },
  "digest": {
@@ -585,8 +587,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "ef33d8633a4901fc",
-  "prompts": "c2d9958bc8926269"
+  "board": "5f8aeee3bfa1eb92",
+  "prompts": "22f53e7fc3326073"
  },
  "main_red_since": {},
  "merged": {
@@ -3993,6 +3995,7 @@
    "task": "OS-L47"
   },
   "C-OS-L47-2": {
+   "closed": "2026-12-08T17:01:31.586309+00:00",
    "filed": "2026-12-08T16:26:18.011378+00:00",
    "head": "f4e70dbd6dd5e84737bb3fb52e094cfe4387fd8f",
    "issue": 689,
@@ -4048,6 +4051,15 @@
    "issue": 691,
    "kind": "continue",
    "launched": "2026-12-08T16:40:35+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L50"
+  },
+  "C-OS-L50-2": {
+   "filed": "2026-12-08T17:01:31.586309+00:00",
+   "head": "c783ca49aaacf0549c33bc98d3c1e443e7be3ef5",
+   "issue": 693,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L50"
@@ -7888,6 +7900,7 @@
    "task": "OS-L50"
   },
   "R-OS-L50-c783ca4-1": {
+   "closed": "2026-12-08T17:01:31.586309+00:00",
    "filed": "2026-12-08T16:48:23.762251+00:00",
    "head": "c783ca49aaacf0549c33bc98d3c1e443e7be3ef5",
    "issue": 692,
@@ -8614,8 +8627,8 @@
    "state": "control"
   },
   "OS-L50": {
-   "since": "2026-12-08T16:48:23.762251+00:00",
-   "state": "review"
+   "since": "2026-12-08T17:01:31.586309+00:00",
+   "state": "rework"
   },
   "OS-L51": {
    "since": "2026-12-08T15:15:47.645197+00:00",
