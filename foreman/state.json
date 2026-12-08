@@ -1,6 +1,10 @@
 {
- "blocked": {},
- "blocked_at": {},
+ "blocked": {
+  "BUG1915|review": "review:4ab69a3086c9d2e62d6423f59838d0af26caef74"
+ },
+ "blocked_at": {
+  "BUG1915|review": "2026-12-08T05:41:54.539313+00:00"
+ },
  "builder_slots": 46,
  "chat_claims": {
   "A18": {
@@ -492,7 +496,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "db32ac4a60d2d8b6",
+  "board": "b966fae639177296",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -6061,6 +6065,7 @@
    "task": "BUG1915"
   },
   "R-BUG1915-4ab69a3-8": {
+   "closed": "2026-12-08T05:41:54.539313+00:00",
    "filed": "2026-12-08T05:31:45.230713+00:00",
    "head": "4ab69a3086c9d2e62d6423f59838d0af26caef74",
    "issue": 646,
