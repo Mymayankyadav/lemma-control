@@ -990,6 +990,22 @@ tasks:
     lock: true
     lane: "roadmap"
     parked: "Post-beta (Control, 7 Dec 2026, from A20's spec question on lemma-android #25): a signed phone event envelope, a Core verifier and an idempotent site_access_audit projection for Drive-step-triggered site-access requests and refusals; spec to be written after the beta"
+  - id: OS-L42
+    repo: "lemma"
+    title: "Trusted review details and exact request plan in ACT commands for passkey approvals 🔒"
+    wave: 7
+    needs: []
+    lock: true
+    lane: "roadmap"
+    parked: "Post-beta (Mayank, 8 Dec 2026, from A19's round-2 Rework): Core's ACT click commands carry only a kind and a target reference, so the phone cannot get A18-signed approvals for an ordinary Send, account creation or deletion (B25). Until this lands they are refused. Spec to be written after the beta, with A21"
+  - id: A21
+    repo: "lemma-android"
+    title: "Host side of OS-L42: signed approvals for ordinary Send, account creation and deletion 🔒"
+    wave: 7
+    needs: [OS-L42]
+    lock: true
+    lane: "roadmap"
+    parked: "Post-beta (Mayank, 8 Dec 2026): follows OS-L42; A19 refuses these approvals in the beta"
   - id: OS-L39
     repo: "lemma"
     title: "Workspace links and Search \"Go to…\" open Lemma's browser"
