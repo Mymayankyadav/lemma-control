@@ -535,11 +535,12 @@
   "R-OS-L39-7b8f646": 1,
   "R-OS-L40-a5e2d1b": 1,
   "R-OS-L40-b992bf7": 2,
+  "R-OS-L50-3fd7d63": 1,
   "R-OS-L6-4b8250a": 2,
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 76,
+  "count": 77,
   "date": "2026-12-08"
  },
  "digest": {
@@ -560,7 +561,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "643cf876ce90ef2f",
+  "board": "7aa613add4c7fa1d",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -7811,6 +7812,15 @@
    "refile_of": null,
    "task": "OS-L40"
   },
+  "R-OS-L50-3fd7d63-1": {
+   "filed": "2026-12-08T16:11:11.403950+00:00",
+   "head": "3fd7d632612b14ecf000281ff289d41010042af4",
+   "issue": 688,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L50"
+  },
   "R-OS-L6-4b8250a-1": {
    "closed": "2026-12-04T16:36:18.018443+00:00",
    "filed": "2026-12-04T16:21:09.447552+00:00",
@@ -8528,8 +8538,8 @@
    "state": "control"
   },
   "OS-L50": {
-   "since": "2026-12-08T14:55:40.451812+00:00",
-   "state": "building"
+   "since": "2026-12-08T16:11:11.403950+00:00",
+   "state": "review"
   },
   "OS-L51": {
    "since": "2026-12-08T15:15:47.645197+00:00",
