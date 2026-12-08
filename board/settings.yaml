@@ -28,7 +28,7 @@ bug_share: 0            # one of every N builder slots goes to the bugs lane (0 
 
 timing:
   stall_minutes: 60     # Control, 8 Dec 2026 15:21 UTC: auto (Mayank), 60 as on 7 Dec overnight. Control, 8 Dec 2026 15:10 UTC: back to 90 (was 15 for one run to hand the 11 stopped Codex builds to chats). Control, 8 Dec 2026: manual again (Mayank), back to 90. open PR, no push, no Ready -> stalled -> continuation order (Control, 7 Dec 2026 auto overnight: was 90; crashed chats can't resume)
-  chat_claim_minutes: 60  # Control, 8 Dec 2026 15:21 UTC: auto (Mayank), 60 as on 7 Dec overnight. Control, 8 Dec 2026: manual again (Mayank), back to 120. a chat named on PR line 1 owns the round this long (Control, 7 Dec 2026 auto overnight: was 120) (Prompts stop offering it)
+  chat_claim_minutes: 120  # Control, 8 Dec 2026 22:20 UTC: 120 while the 9 chats Mayank started at 22:08 UTC build (auto stays on; protects a chat's first build from a Codex continuation). Control, 8 Dec 2026 15:21 UTC: auto (Mayank), 60 as on 7 Dec overnight. Control, 8 Dec 2026: manual again (Mayank), back to 120. a chat named on PR line 1 owns the round this long (Control, 7 Dec 2026 auto overnight: was 120) (Prompts stop offering it)
   launch_timeout_minutes: 30   # order without LAUNCHED -> re-file once
   silent_minutes: 45    # LAUNCHED but no PR activity or verdict -> re-file once
   review_silent_minutes: 120  # a reviewer order LAUNCHED with no verdict this long -> re-file once (PR activity does not count)
