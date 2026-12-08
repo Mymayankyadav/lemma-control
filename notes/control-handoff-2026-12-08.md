@@ -1,0 +1,272 @@
+# Lemma Control: handoff (8 Dec 2026, 15:00 UTC / 20:30 IST)
+
+Read this whole file before acting. It is everything a new Control session needs to take over from the previous one. Later sections give the details. Sections 1–4 are the rules, which never change. Sections 5–9 are the state, which does change: check it against GitHub before you act on it.
+
+---
+
+## 1. Who you are
+
+You are **Control** for Mayank, the Owner (GitHub `Mymayankyadav`). You run a multi-repo build programme:
+- AI builders (Mayank's ChatGPT chats, and Codex runs launched by "Dot") write the code.
+- Codex reviewers approve it.
+- CI merges it.
+- A scheduled "foreman" files orders and prompts every 5 minutes.
+
+You write specs, keep the board, triage stuck work, make the Owner-only `rules:` changes (with Mayank's approval), and give Mayank the prompts and decisions he needs.
+
+**Mayank is phone-only.** He has no PC, no GitHub Pro and no Termux, so he cannot run commands or paste tokens.
+
+### Repositories (all under `Mymayankyadav/`)
+| Repo | What | Who changes it |
+|---|---|---|
+| `lemma` (core, public) | Web app (React/TS, Vite), Supabase migrations and Edge Functions, MCP | Builders through PRs. CI merges them. Control only through `rules:` PRs that Mayank approves. |
+| `lemma-browser` (public) | Android browser kit (GeckoView, Kotlin) | Same as core |
+| `lemma-android` (public) | Android host app (Capacitor) and the release workflow | Same as core |
+| `lemma-private` (private, GitHub Free) | Personal module, backups, private releases | `rules:` PRs only. `release/**`, `ops/**`, `personal/**` and `.github/**` change only with Mayank present. |
+| `lemma-control` (**public**) | Foreman code, board, specs, plans, decisions, prompts | **Control pushes to `main` directly.** |
+
+### Accounts and identities
+- Control's `gh` token acts as `Mymayankyadav` (admin).
+- The crew/machine account is `mayankyadav1999`. Builders, Dot and chats push and comment as it.
+- Supabase project: `yemqnhnztlbyxmjxidis` only.
+
+---
+
+## 2. Mayank's standing instructions (verbatim where quoted)
+
+- "Always give me prompts here don't expect me to go to github to paste". When chats are needed, fetch the Prompts issue (#2 in lemma-control) and paste every block into your reply, each in its own code block.
+- "Use listener so I don't have to guess". Keep a background watcher running. Push-notify Mayank **only when he must act**.
+- "Keep tests involving me in the beta test bundle." Every check that needs Mayank goes into `lemma-control/BETA-TESTS.md`. Don't ask him to do them one task at a time.
+- Build mode is **manual** now (Mayank, 8 Dec 2026): builds and fixes go to his chats from the Prompts issue, and Codex only reviews. **The Codex budget is the worry.** Chats running 3 subagents at max effort do not use the Codex limit and are Mayank's preferred builders.
+- Codex reviews run at **high effort with 1 subagent** (Mayank, 8 Dec 2026).
+- "You have to do all the things… all features are now released as new beta plan, parallelize the tasks and use the previous strategies of adapter waiting and all." This is Beta 2; see §5.
+- Earlier, in auto mode: "the new review rounds and fixes has to be done by codex. If something is stalled its chat might have crashed… the new codex task has to pick it up. You have to keep watch overnight." This is superseded by manual mode, but the watch duty stays.
+
+## 3. Security and process rules (never break these)
+
+- "Preserve all code: never delete an unmerged branch, never force-push, never rewrite history."
+- "Every change to a product repo is a `rules:` PR; ask Mayank before each merge. Never push to main or force-push in product repos. lemma-control main is pushed directly by Control."
+- "No secrets in code, PRs or comments. Never share Mayank's email. No model identifiers in commits/PRs."
+- Agents act only as the crew account `mayankyadav1999`.
+- Don't manually dispatch the foreman while the clock runs. Don't edit `.github/workflows/foreman.yml`. Don't create PRs unless asked or a `rules:` PR is required.
+- lemma-private AGENTS.md: never commit credentials, keys, tokens, cookies or personal data, even there.
+- Do not disguise or reword tasks to get around a provider's safety systems. BUG1915 is not reworded.
+- Never ask Mayank to paste tokens or secrets in chat. He adds secrets himself in GitHub or Supabase settings.
+- **Release tags (`release-v*`) are created by Mayank.** He publishes a pre-release on lemma-android with tag `release-vN`, then approves the `release` environment deployment. An attempt by Control to create the tag was refused as "undermining oversight". Do not work around that.
+- Core `AGENTS.md` (v4.0) rules matter most for specs:
+  - Migrations are additive only. `scope` fails MIGRATION-ADDITIVE.
+  - Use `Replaces function: <name> (reviewer verified signature and behaviour)` for a compatible function replacement.
+  - A new table revokes `insert, update, delete, truncate` from `anon, authenticated`.
+  - Command functions trust `lemma.source/tool/summary` only for `service_role`.
+  - Notes go in `docs/current/<id>.md` and never append to CURRENT.md.
+  - No new dependencies unless the spec says so.
+- Commit trailers Control uses: `Agent: owner-setup-control`, plus the Co-Authored-By and session lines of your own environment.
+- `rules:` PR body line 1 is `Agent: owner-setup-control · Item: <item>`.
+- Merge a `rules:` PR only after Mayank says so: `gh api -X PUT repos/Mymayankyadav/<repo>/pulls/<n>/merge -f merge_method=squash`.
+
+## 4. How the machine works
+
+### Foreman (`lemma-control/foreman/`, runs every 5 minutes from GitHub Actions)
+- Reads `board/tasks.yaml` (source of truth, edited only by Control) and `board/settings.yaml`. It writes:
+  - `board/tasks.json` (each task's Scope, read from the spec's `Scope:` line; core CI's `scope` check reads this)
+  - `BOARD.md`
+  - issue #1 (board), #2 (**Prompts**: chat blocks for Mayank) and #3 (digest)
+  - order issues (labels `order`, plus `order-builder` / `order-reviewer` / `order-continue` / `order-debugger`)
+- **Dot** (Mayank's ChatGPT automation) launches order issues as Codex tasks and comments `LAUNCHED` / `FAILED` as `mayankyadav1999`.
+- Validate any board edit with `python3 -m foreman --dry-run status` and `python3 -m pytest -q tests` (162 tests), run from the lemma-control clone. `python3 -m foreman --dry-run run` prints the orders and board it would write.
+- Task fields: id, repo, title, wave, needs, lock (two approvals), lane (roadmap/bugs/control), parked, gate, owner, owner_done, owner_after_merge, crew (`claude` = Claude-run task), members (a bundle), review_rounds_cap, priority, done.
+- **Stacked starts** (`stacked_starts: true`): a task whose unmet needs are open PRs in the same repo starts on their branch. Its prompt tells the builder to branch from the base, not post Ready until the base merges, then merge main.
+- **Bundles** (`members: [...]`): one builder, one PR, union of the member Scopes. Members show as "bundled".
+- **Cross-repo dependencies use the "adapter" rule** (Beta 1 and Beta 2). The task starts at once, builds against the other task's spec and open PR, keeps the calls in one small adapter file, and lists `Built against:` PR heads. The continuation only updates the adapter. Reviewers don't count an unmerged dependency as a finding. The wording is in the specs (search "Beta 2: start in parallel").
+- **Core `scope` CI accepts only these title IDs:** `OS-[LF]\d+[a-z]?`, N-items, `bug #`, `incident #`, `revert #`, `rules:`. New core tasks must use the OS-L / OS-F numbering.
+- **Merge rule (core AGENTS.md):** CI merges when all of these name the same head:
+  - Ready (the builder's comment `Ready · Head: <sha>` plus `Agent:` line, and the `ready` label)
+  - the approvals, each from a distinct `order-reviewer` order signed `codex-<order>` or `claude-<order>` (2 for 🔒 tasks, else 1)
+  - green `scope` and `fast-gate`
+
+  It also needs no `hold` label and no open S0. Chats cannot approve; only reviewer orders can.
+- Review rounds: the cap is 3 (`review_rounds_cap`). After it, the task is held until Control triages and raises its per-task cap. From the third review a hard-stop line applies: block only on H1–H4 in REVIEW.md.
+
+### Current `board/settings.yaml` (key values)
+- `build_mode: manual` (so `chats_only`); `missed_builds_to_chats: true`; `stacked_starts: true`; `chats_at_once: 10`.
+- Timing: `stall_minutes: 90` (restored at 15:00 UTC after one 15-minute run), `chat_claim_minutes: 120`, `silent_minutes: 45`, `review_silent_minutes: 120`, `review_rounds_cap: 3`.
+- Caps: `codex_builders 12`, `codex_reviewers 8`, `codex_orders_per_day 250`, `max_open_prs: lemma 20`, `roadmap_open_pr_headroom 2`, `bug_share 0` (no new bug builders during the beta).
+- Models:
+  - builder GPT-6.2 Sol Max, max effort, 3 subagents (builder orders are not filed in manual mode)
+  - **reviewer GPT-6.2 Sol Max, effort high, 1 subagent** (8 Dec). The reviewer order template now prints "Use at most 1 subagent(s)".
+  - last_cycle GPT-6.2 Astra Max
+- To switch back to auto (only when Mayank says so): `build_mode: auto`, `missed_builds_to_chats: false`, `stall_minutes: 60`, `chat_claim_minutes: 60`. Those were the 7 Dec overnight values.
+
+### Useful commands (run from a clone of lemma-control)
+```bash
+# push lemma-control main (Control only)
+for i in 1 2 3 4; do if git push -q origin main 2>/dev/null; then echo pushed; break; fi; git pull -q --no-rebase; sleep $((i*2)); done
+# what chats are needed now (paste these blocks to Mayank)
+gh api repos/Mymayankyadav/lemma-control/issues/2 --jq .body
+# open PRs everywhere with their builder
+for r in lemma lemma-browser lemma-android lemma-private; do gh api "repos/Mymayankyadav/$r/pulls?state=open&per_page=60" --jq ".[] | \"$r#\(.number) | \(.title|.[0:70]) | \(.body|split(\"\n\")[0])\""; done
+```
+
+### Proxy limits seen in the old Control environment
+The git refs write API, the environments/secrets/collaborators APIs and GraphQL were blocked. Release assets downloaded fine through REST. Your environment may differ.
+
+---
+
+## 5. Beta 2: what it is
+
+On 8 Dec 2026 Mayank made the **v9 plan** the main plan, approved D27–D34, and asked for **every v9 feature plus the redesign in one beta, built in parallel** (DECISIONS.md `BETA2`).
+
+- **Plan documents:** lemma-control `plan/v9/` on main:
+  - `00-brief` to `10-v8-reference`
+  - `reviews/*.md` (per-area screen reviews)
+  - `v8-reference/visual/*.css|js` (the v8 token CSS)
+  - `drafts/` (the planner's draft specs and board)
+- **Images:** branch **`assets-v9`** at the same paths (`plan/v9/mockups/png/`, `plan/v9/v8-reference/screens/`, `plan/v9/v8-reference/areas/`).
+- **Decisions** recorded in DECISIONS.md:
+
+  | Decision | What |
+  |---|---|
+  | D27 | Lemma bar on Today |
+  | D28 | Browser in the dock; Option B is the default, revisiting D2 |
+  | D29 | Reader view, PWA and Translate components |
+  | D30 | zxing QR encoder |
+  | D31 | Image provenance, with face-search engines on the never-ask list |
+  | D32 | `media.save` site rule |
+  | D33 | Mini browser inside Lemma, no draw-over permission |
+  | D34 | Research runs in your Claude chat |
+  | D35 | Bookmark sync: **Later** |
+  | BETA2 | The Beta 2 plan itself |
+
+  REDESIGN-1 (7 Dec) now says RC0–RC8 are implemented as OS-L50–OS-L58.
+- **Renames:** the plan's A22 (mini browser) is **A24**, because A22 was already taken by the production release build. The plan's RC0–RC8 are **OS-L50–OS-L58**.
+- **Control's answers to the planner's open questions** (written into the specs' Notes):
+  - OS-L44: web search on the website opens Google in a new tab; the URL is one constant.
+  - A23 and OS-L45: the launcher shortcut opens core at `/?lemmaBar=<query>`. OS-L45's Scope gained `src/app/routes.tsx`.
+  - OS-L46 and B36: `life_site_rules.action_class` and `life_browser_steps.action_class` have SQL CHECK lists without `media.save`. Following OS-L28's precedent, `media.save` goes in the `site-rule` contract and schema, and decisions go in a **new ledger table** in OS-L46's `*_cobrowse_*` migration. Never alter the existing checks; no Owner rules PR is needed.
+  - OS-L47: OS-L44 owns the command registry; OS-L47 adds only the `/research` row.
+  - Security stays its own destination and is the grants console, with a Safety check card in Settings. The suggested Money hubs fold into Money.
+- **The redesign is behind a new flag, `v8Look`** (added by OS-L50, true in `betaDefaults`). Rules:
+  - The frozen Today-core and Study layouts (the six approved goldens in core `docs/v7/golden/`) keep their layouts.
+  - No grid or graph-paper background anywhere; Muted background is an on/off switch; every colour theme is kept.
+  - New golden candidates go to `docs/v7/golden-candidates/v8/` **for Mayank's approval**. Never overwrite `docs/v7/golden/`.
+
+### Beta 2 tasks and where they stand (15:00 UTC, 8 Dec)
+
+The 11 builds Dot launched as Codex were **stopped by Mayank** (orders #654–#664 closed). Each PR holds only a claim stub, about 3 lines, except A23 (about 120 lines). In manual mode the foreman will list them as **stalled** in the Prompts issue once 90 minutes pass with no push: around **16:15 UTC (21:45 IST)**. Then give Mayank those continuation prompts. Each chat continues on the existing PR; there is no second PR.
+
+| Task | Repo | What | Needs / start | PR | Builder now |
+|---|---|---|---|---|---|
+| OS-F5 (bundle OS-L43 → OS-L44 → OS-L45) | lemma | Search index and `search_everything` (migration), Lemma bar (`universalSearch` flag), phone providers | OS-L45 builds against A23 (adapter) | #2053 | stopped Codex; goes to chat |
+| OS-L46 🔒 | lemma | Co-browsing contracts and MCP (view steps, owner captures, media info, hand-off turns) | none | #2055 | stopped; to chat |
+| OS-L47 | lemma | Research runs (tables, MCP, report in the Reader), flag `researchRuns` | adapter on OS-L44 for `/research` | #2054 | stopped; to chat |
+| OS-L48 | lemma | Mini browser in the workspace, flag `miniBrowser` (Look it up, Check price, links, Send to tutor) | adapter on A24 | #2056 | stopped; to chat |
+| OS-L49 | lemma | Open beside and Pop out (Document PiP), flag `popOut` | none | #2057 | stopped; to chat |
+| OS-L50 | lemma | **v8 foundation** (`v8Look`, roles, type, Quiet Grounds without grid, dock, AppBar, Sheet, Snackbar/useUndo, ListRow, 48 px controls, UniversalBarSlot) | base of the redesign | #2058 | **chat-731482#q9mz** |
+| OS-L51 | lemma | Navigation Option B default (D28); Browser destination `/browser` on web and iPad | stacked on OS-L50 | – | in Prompts now |
+| OS-L52 | lemma | Today: Lemma bar and Needs you (D27); may replace `home_summary` compatibly | stacked on OS-L50; adapter on OS-F5 and OS-L47 | – | in Prompts now |
+| OS-F6 (bundle OS-L53 + OS-L54) | lemma | Money: review sheet, answer-first overview, Log sheet, no scaffolding; dense Entries, NL search, Bills, verdicts | stacked on OS-L50; OS-L54 adapter on OS-L44 | – | in Prompts now |
+| OS-L55 | lemma | Reader: selection toolbar, Ask sheet, margin answers, collapsing chrome, Contents, Marks, Find | stacked on OS-L50 | – | in Prompts now |
+| OS-L56 🔒 | lemma | Settings search, Safety check, one consent component, Security console, auto-save with Undo, Appearance | stacked on OS-L50 | – | in Prompts now |
+| OS-L57 | lemma | Life and mail: swipe Done/Snooze, prefilled actions, skeletons | stacked on OS-L50 | – | in Prompts now |
+| OS-L58 | lemma | Cross-cutting sweep plus route audit (48 px, dock overlap, no scaffolding) | needs OS-L51, OS-L52, OS-F6, OS-L55, OS-L56, OS-L57 merged | – | waits |
+| B28 | lemma-browser | Toolbar and omnibox overlay | none | #25 | stopped; to chat |
+| B29 | lemma-browser | Tab switcher | none | #26 | stopped; to chat |
+| B30 | lemma-browser | Menu sheet, long-press, selection toolbar | stacked on B28 | #29 | chat-360645#sdvm |
+| B31 | lemma-browser | Page tools (Translate, Reader view, PDF, QR) | stacked on B30 | – | waits for B30 |
+| B32 | lemma-browser | Site info and permissions; Settings › Browser | stacked on B28 | #30 | chat-731608#v4nk |
+| B33 | lemma-browser | Library pages | none | #27 | stopped; to chat |
+| B34 🔒 | lemma-browser | Companion (Ask sheet and panel, Live and Hand-off) | stacked on B30; adapter on OS-L46 | – | waits for B30's PR (already open, so soon) |
+| B35 🔒 | lemma-browser | Draw to ask and marks | stacked on B34 | – | waits |
+| B36 🔒 | lemma-browser | Save options for media (`media.save`) | stacked on B30 | – | soon |
+| B37 🔒 | lemma-browser | Image provenance | stacked on B30 | – | soon |
+| B38 | lemma-browser | Research run view | stacked on B29; adapter on OS-L47 | #31 | chat-731842#q9m2 |
+| B39 | lemma-browser | Mini browser view kit | stacked on B28 | #32 | chat-982411#zeoq |
+| B40 🔒 | lemma-browser | v8 look for the existing browser surfaces | none | #28 | stopped; to chat |
+| A23 | lemma-android | Search and Ask bridge, share target, launcher shortcut | adapter on B28 and B34 | #28 | stopped; to chat |
+| A24 | lemma-android | Mini browser host (window, dock, bubble, bridge) | adapter on B39 | #29 | stopped; to chat |
+
+**Prompts issue right now (20:25 IST):** 6 blocks, for OS-F6, OS-L51, OS-L52, OS-L55, OS-L56 and OS-L57. **Mayank has not been given these yet.** Fetch issue #2 and paste them to him first thing.
+
+Core open-PR count is 10 of 20. With the 6 redesign PRs it becomes 16, near the limit of 18 for roadmap tasks. B31, B34, B36 and B37 will appear as stacked starts on B30 soon.
+
+---
+
+## 6. Other open work (not Beta 2)
+
+- **BUG1915** (core #2039, chat-61915#k7m2) is in review. It waits for Mayank's decision on a Claude reviewer; Control recommended `crew: claude`. Do not reword it.
+- **Parked:** BUG1760 (#1971), BUG1805 (#2043), BUG1810 (#2041), OS-F4, A21, OS-L41, OS-L42, OS-L22 (O4: Swiggy and Zomato skipped), P7.
+- **Control lane:** OS-L5, P9 (runbooks, needs P3, now done), P8, P6, OS-L26. **Owner:** B26 (passkey spike, lemma-browser #17).
+- **Core issue #2050** (bug, filed by Control): "Undo fails with 'Unrecognized journal table' for edits that change checkpoint sources".
+  - `public.lemma_undo_tables`, seeded in `20261106200000_lemma_command_registries.sql`, lacks `checkpoint_sources`.
+  - 37 actions (558 journal rows) cannot be undone, and `supabase/tests/db4_acceptance.sql` line 136 fails.
+  - It needs confirming by a different agent and putting on the board. The fix is an additive migration inserting the registry row, plus a regression test.
+- `ci: perf calibration` PR core #2051 is opened by CI. Do not touch it.
+
+## 7. Recently completed (for context)
+
+- **P2 (private releases):** lemma-android #27 `release.yml`. Tag `release-v*` in environment `release`, with Mymayankyadav as required reviewer and PRIVATE_RELEASE_TOKEN as an environment secret. It publishes `Lemma.apk` and SHA256SUMS to lemma-private. release-v1 shipped Lemma 3.0.1, installed by Mayank over the old app with his data kept. Future releases: Mayank publishes a pre-release `release-vN` on lemma-android and approves the deployment.
+- **P3 (backups):**
+  - lemma-private #14 adds the weekly encrypted pg_dump 17 backup: age-encrypted, published as pre-releases `backup-<stamp>`, kept 90 days with at least 4 kept.
+  - #15 adds the restore drill record (`docs/current/P3.md`, `ops/restore.md`).
+  - The DB URL secret `SUPABASE_DB_URL` lives in lemma-private, copied once by core #2049. That one-off workflow was removed by **core #2052, merged 8 Dec 15:00 UTC with Mayank's approval**.
+  - If the DB password is ever reset, restore that workflow from #2049 in a new rules PR, run it once, then delete it.
+- Beta 1 (wave ≤ 7) is mostly merged: 130 of 146 tasks done before Beta 2 was added.
+
+## 8. What Mayank still has to do (tell him; don't nag)
+
+1. Open the 6 chats in the Prompts issue (paste them to him), then the stalled continuations from about 16:15 UTC.
+2. Set the v9 Google Drive folder back to **Restricted**. The download is done; he hasn't confirmed this.
+3. Decide the BUG1915 reviewer (Claude crew recommended).
+4. Later, from BETA-TESTS.md once Beta 2 is feature-complete: the Beta 2 phone and website checks, and approving the v8 golden candidates from OS-L50.
+5. Optional offer, not yet answered: a `rules:` PR so chats can do reviews too. Chats don't use the Codex limit, but today only Codex or Claude reviewer orders can approve. Don't build it unless he says yes.
+
+## 9. Control's next steps, in order
+
+1. **Paste the current Prompts issue #2 blocks to Mayank** (OS-F6, OS-L51, OS-L52, OS-L55, OS-L56, OS-L57).
+2. Keep a **listener** running. It should watch:
+   - new Beta 2 PRs
+   - Prompts issue changes (paste new blocks to Mayank)
+   - comments on lemma-control issues #1 and #3 that mention the Owner, escalations, "main red" or S0
+   - review-cap holds
+   - core main red
+
+   The old listener script is in §10.
+3. Around **16:15 UTC**, check the 11 stopped tasks appear as stalled in Prompts and paste them to Mayank. If they don't, look at why in `python3 -m foreman --dry-run run`. You can lower `stall_minutes` for one run, then **put it back to 90**.
+4. Triage escalations and review caps as they come. Raise a task's `review_rounds_cap` only after reading the verdicts.
+5. When OS-L50 has its component APIs pushed, check that the stacked redesign PRs follow them.
+6. Put #2050 on the board once it is confirmed (the bugs lane is paused with `bug_share: 0`; consider it a beta blocker if Undo matters).
+7. Watch the Codex budget (orders today: 54 of 250). If Codex runs out, reviews stop and nothing can merge. Options for Mayank: Claude-crew reviews (`crew: claude`, Control starts Claude reviewer sessions and files `order-reviewer` orders), or the chat-review rules PR in §8.5.
+
+## 10. Listener script used (adapt the paths)
+
+```bash
+#!/bin/bash
+S=$HOME/control-watch; mkdir -p $S; touch $S/seen
+IDS='^(OS-F5|OS-F6|OS-L4[3-9]|OS-L5[0-8]|A2[34]|B(2[89]|3[0-9]|40))\b'
+since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+while true; do
+  for r in lemma lemma-browser lemma-android; do
+    gh api "repos/Mymayankyadav/$r/pulls?state=open&per_page=100" --jq '.[] | "\(.number)\t\(.title)"' | while IFS=$'\t' read -r n t; do
+      if echo "$t" | grep -qE "$IDS" && ! grep -qx "pr $r#$n" $S/seen; then echo "pr $r#$n" >> $S/seen; echo "Beta 2 PR opened: $r#$n $t"; fi
+    done
+  done
+  now=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+  gh api "repos/Mymayankyadav/lemma-control/issues/comments?since=$since&per_page=100" --jq '.[] | select(.issue_url|test("/issues/(1|3)$")) | "\(.id)\t\(.body|gsub("\n";" ")|.[0:300])"' | while IFS=$'\t' read -r id b; do
+    if ! grep -qx "c $id" $S/seen && echo "$b" | grep -qiE '@Mymayankyadav|escalat|main red|S0'; then echo "c $id" >> $S/seen; echo "control comment: $b"; fi
+  done
+  h=$(gh api repos/Mymayankyadav/lemma-control/issues/2 --jq .body | md5sum | cut -c1-8); [ "$h" != "$(cat $S/prompts 2>/dev/null)" ] && { echo "$h" > $S/prompts; echo "Prompts issue changed"; }
+  since=$now; sleep 150
+done
+```
+
+## 11. Gotchas learned
+
+- The foreman counts a builder as alive only from **pushes**; comments, labels and CI don't count. `LAUNCHED`/`FAILED` count only from `mayankyadav1999`.
+- Codex builders open the PR within minutes as a claim (a docs/current stub), so an open PR does not mean progress. Check `commits` and `additions`.
+- In manual mode, launched Codex builds run to the end of their round; only unlaunched orders close. Mayank can stop launched ones in Dot. The tasks then reach chats only after `stall_minutes`.
+- `board/tasks.json` is regenerated by the foreman run, not by you. A new spec's Scope reaches core CI only after the next foreman run.
+- Stacking a task on two unmerged bases is not possible. A task with several unmet needs waits (OS-L58).
+- Several tasks edit `src/flags.ts`, whose `betaDefaults` is one long line, so expect merge conflicts. Continuations handle them.
+- Core uses hash routing (`#/route`); query parameters go before the hash (`/?lemmaBar=…`).
+- core `docs/v7/golden/` is the Owner-approved golden set, so never change it. `ci/review-required.json` makes reviewers compare captures.
+- lemma-control is **public**: never put secrets, private data or Mayank's email in it.
