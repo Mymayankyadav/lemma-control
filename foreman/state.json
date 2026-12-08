@@ -259,7 +259,7 @@
   "C-OS-F1": 9,
   "C-OS-F2": 7,
   "C-OS-F3": 10,
-  "C-OS-F5": 2,
+  "C-OS-F5": 3,
   "C-OS-F6": 5,
   "C-OS-L15": 7,
   "C-OS-L15c": 1,
@@ -536,7 +536,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 34,
+  "count": 35,
   "date": "2026-12-09"
  },
  "digest": {
@@ -557,8 +557,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "f9417080052a963a",
-  "prompts": "7b94959d6358528f"
+  "board": "f66857f4e99e0fe3",
+  "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
  "merged": {
@@ -3673,6 +3673,15 @@
    "refile_of": "C-OS-F5-1",
    "task": "OS-F5"
   },
+  "C-OS-F5-3": {
+   "filed": "2026-12-08T20:14:30.468867+00:00",
+   "head": "9faa732889405e94c6f681b1eea217e16192b463",
+   "issue": 748,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F5"
+  },
   "C-OS-F6-1": {
    "closed": "2026-12-08T18:01:59.543151+00:00",
    "filed": "2026-12-08T17:57:48.001478+00:00",
@@ -4335,6 +4344,7 @@
    "head": "3450e3a960b0a6fa574ef796217a01d34c45241c",
    "issue": 746,
    "kind": "continue",
+   "launched": "2026-12-08T20:10:31+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L52"
@@ -4394,6 +4404,7 @@
    "task": "OS-L56"
   },
   "C-OS-L56-4": {
+   "closed": "2026-12-08T20:14:30.468867+00:00",
    "filed": "2026-12-08T19:47:52.775560+00:00",
    "head": "51b0eb649d14b096eb7ff8d99aeeba14892b27c3",
    "issue": 736,
@@ -9162,8 +9173,8 @@
    "state": "spec-question"
   },
   "OS-L56": {
-   "since": "2026-12-08T19:47:52.775560+00:00",
-   "state": "rework"
+   "since": "2026-12-08T20:14:30.468867+00:00",
+   "state": "building"
   },
   "OS-L57": {
    "since": "2026-12-08T20:02:51.132793+00:00",
