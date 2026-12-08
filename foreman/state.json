@@ -579,7 +579,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "07b8db4041fa1e65",
+  "board": "28a7abf80d5d97ef",
   "prompts": "29c98318e7e12cb9"
  },
  "main_red_since": {},
@@ -3624,6 +3624,7 @@
    "task": "OS-F6"
   },
   "C-OS-F6-5": {
+   "closed": "2026-12-08T19:17:52.488913+00:00",
    "filed": "2026-12-08T19:03:33.116691+00:00",
    "head": "b32c1bb34e552ce94989eab952fedaea212e8cf7",
    "issue": 720,
@@ -8708,8 +8709,8 @@
    "state": "stalled"
   },
   "OS-F6": {
-   "since": "2026-12-08T19:03:33.116691+00:00",
-   "state": "rework"
+   "since": "2026-12-08T19:17:52.488913+00:00",
+   "state": "building"
   },
   "OS-L1": {
    "since": "2026-12-04T11:37:24.793483+00:00",
