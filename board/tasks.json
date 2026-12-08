@@ -4007,6 +4007,7 @@
    "repo": "lemma",
    "scope": [
     "src/features/popout/**",
+    "src/features/browser-hub/openBeside.ts",
     "src/app/v7/V7Shell.tsx",
     "src/features/tutor/**",
     "src/features/reader/ask/**",
