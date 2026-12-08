@@ -6,6 +6,8 @@ Repo: `lemma` · Lane: roadmap · 🔒 needs two approvals: no
 
 Not started. **Beta 2** (Control, 8 Dec 2026): published from the v9 plan. The plan's documents are in lemma-control `plan/v9/` on main (`00-brief.md` to `10-v8-reference.md`, `reviews/`, `mockups/` sources); the mockup renders and the v8 reference images are on the `assets-v9` branch under the same paths (https://github.com/Mymayankyadav/lemma-control/tree/assets-v9/plan/v9). Section references such as `03 §3.1` or `08 §5` and mockup IDs such as `B15` point there. Mayank approved D27 to D34 on 8 Dec 2026 and asked for every v9 feature in one beta, built in parallel.
 
+> **Control, 8 Dec 2026 22:30 UTC:** OS-L51 sends the Browser destination's saved and recent links through one adapter, `src/features/browser-hub/openBeside.ts`, now in this Scope. If OS-L51 has merged before this task, wire that adapter to your shared Open beside handler (Open beside with `popOut` on, a new tab with it off) and test both. Change nothing else in `browser-hub`. If OS-L51 has not merged, leave the file alone: OS-L51's continuation wires it.
+
 ## Specification (v9 plan, 8 Dec 2026)
 
 The website and the iPad cannot embed arbitrary sites, because most refuse to be framed. Instead of a broken iframe, v9 does two honest things (05 §6): links open beside Lemma, and the Owner can pop out the Tutor, a note, the timer or the Reader's Ask into a small always-on-top window that floats over any site browsed in Chrome or Edge. This task is web only and needs no Android work.
@@ -19,7 +21,7 @@ Done =
 - No new permission prompt beyond what the browser itself shows for Window Management; the app does not request it at load.
 
 Tests: unit tests with fake `documentPictureInPicture` and `window.open` for: API present, absent (popup fallback), blocked popup, Window Management present and absent; flag off; iPad hint shows once; closing returns the view. Playwright at 1180x820 for the popup fallback (Document PiP is not available in the test browser, so it is covered by the fake).
-Scope: src/features/popout/**, src/app/v7/V7Shell.tsx, src/features/tutor/**, src/features/reader/ask/**, src/features/focus/**, src/features/settings/**, src/flags.ts, tests, docs/current/OS-L49.md
+Scope: src/features/popout/**, src/features/browser-hub/openBeside.ts, src/app/v7/V7Shell.tsx, src/features/tutor/**, src/features/reader/ask/**, src/features/focus/**, src/features/settings/**, src/flags.ts, tests, docs/current/OS-L49.md
 Dependencies: none (no new npm package).
 Not: the Android mini browser (A24, OS-L48); a Lemma for Chrome extension (not planned, 09 §6); any new core route for the pop-out content beyond what the existing views already render.
 
