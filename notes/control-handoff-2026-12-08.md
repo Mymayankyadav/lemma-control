@@ -4,6 +4,15 @@ Read this whole file before acting. It is everything a new Control session needs
 
 ---
 
+## 0. Update, 8 Dec 2026 22:30 UTC (new Control session): read this first
+
+- **Mode is auto, not manual** (Mayank, 15:21 UTC): `build_mode: auto`, `missed_builds_to_chats: false`, `stall_minutes: 60`, `chat_claim_minutes: 60`. Sections 2, 4 and 9 below describe manual mode and are out of date on this point.
+- **Dot refuses the 11 builds Mayank stopped** (B28, B29, B33, B40, A23, A24, OS-F5, OS-L46, OS-L47, OS-L48, OS-L49). Its comment is "FAILED automatic continuation of the unintended builder batch Mayank asked to stop" (#668–#676). Their later orders go unlaunched, then to the Prompts issue, and are refiled after `blocked_retry_minutes`. They get built only by Mayank's chats, or if Mayank tells Dot it may continue them.
+- **BUG1915 is parked** until Mayank chooses a reviewer (Dot FAILED every reviewer order: a cybersecurity stop).
+- **OS-L50 merged** (#2058). OS-L51, OS-L52, OS-F6, OS-L55, OS-L56, OS-L57 and OS-L58 have PRs (#2059–#2065).
+- **Spec answers, 22:10–22:20 UTC:** OS-L55 (`source-manager`/`source-reader` moved to OS-L58; the Ask sheet's wide layout and a bounds test). OS-L52 (approvals: queued-only Deny with Undo, claimed → phone; Open/Watch wake the selected item). Exact native routing and Deny/Undo for a claimed request are proposed to Mayank as later Android-plus-core work, not yet on the board.
+- The new session's GitHub scope has lemma, lemma-control and lemma-android. Attaching lemma-browser and lemma-private was refused, so run `--dry-run` there and lemma-browser rows will be wrong. Use issue #1 (the foreman's own run) for browser state.
+
 ## 1. Who you are
 
 You are **Control** for Mayank, the Owner (GitHub `Mymayankyadav`). You run a multi-repo build programme:
