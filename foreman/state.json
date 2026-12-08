@@ -10,7 +10,8 @@
   "OS-L46|build": "stalled:c477831ac7ba6defb6690b7302e7fcf56ec51f01",
   "OS-L47|build": "stalled:f4e70dbd6dd5e84737bb3fb52e094cfe4387fd8f",
   "OS-L48|build": "stalled:f5bae8e3bb9b1722b1653a4bd2f1411f62d8176a",
-  "OS-L49|build": "stalled:d62de0fa1412674d4a1679e71d4b237001d2b617"
+  "OS-L49|build": "stalled:d62de0fa1412674d4a1679e71d4b237001d2b617",
+  "OS-L52|build": "stalled:3450e3a960b0a6fa574ef796217a01d34c45241c"
  },
  "blocked_at": {
   "A23|build": "2026-12-08T20:38:04.919725+00:00",
@@ -23,7 +24,8 @@
   "OS-L46|build": "2026-12-08T20:38:04.919725+00:00",
   "OS-L47|build": "2026-12-08T21:13:15.884947+00:00",
   "OS-L48|build": "2026-12-08T20:38:04.919725+00:00",
-  "OS-L49|build": "2026-12-08T20:38:04.919725+00:00"
+  "OS-L49|build": "2026-12-08T20:38:04.919725+00:00",
+  "OS-L52|build": "2026-12-08T21:48:31.241041+00:00"
  },
  "builder_slots": 60,
  "chat_claims": {
@@ -582,8 +584,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "7d476db340678953",
-  "prompts": "29c98318e7e12cb9"
+  "board": "80e2224a6d245f54",
+  "prompts": "11abc3fcdd1f01e2"
  },
  "main_red_since": {},
  "merged": {
@@ -4439,6 +4441,7 @@
    "task": "OS-L52"
   },
   "C-OS-L52-4": {
+   "closed": "2026-12-08T21:48:31.241041+00:00",
    "filed": "2026-12-08T20:58:11.061653+00:00",
    "head": "3450e3a960b0a6fa574ef796217a01d34c45241c",
    "issue": 753,
@@ -4514,6 +4517,7 @@
    "task": "OS-L56"
   },
   "C-OS-L56-5": {
+   "closed": "2026-12-08T21:48:31.241041+00:00",
    "filed": "2026-12-08T21:13:15.884947+00:00",
    "head": "2fe07e83c16bf3628b4efcb960c322551877ab69",
    "issue": 755,
@@ -9303,8 +9307,8 @@
    "state": "spec-question"
   },
   "OS-L56": {
-   "since": "2026-12-08T21:13:15.884947+00:00",
-   "state": "stalled"
+   "since": "2026-12-08T21:48:31.241041+00:00",
+   "state": "building"
   },
   "OS-L57": {
    "since": "2026-12-08T21:33:23.463693+00:00",
