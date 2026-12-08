@@ -710,6 +710,7 @@ tasks:
     needs: [B27]   # D26 (Mayank, 6 Dec 2026), plan 19
     lock: false
     lane: "control"
+    done: true   # lemma-private #13 merged 8 Dec 2026 (6bbeb7c): 55 never-ask names, approved by Mayank
   - id: OS-L11
     repo: "lemma"
     title: "Today's Life card and `home_summary.life` (L6)"
