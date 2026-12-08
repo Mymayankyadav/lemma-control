@@ -1,0 +1,310 @@
+[
+ {
+  "name": "B01-toolbar",
+  "title": "B1 · Browser at rest: omnibox pill and action row",
+  "caption": "The page uses the full height. Omnibox pill with site chip, host and path, Reload. Action row: Back · Forward · Tabs · Ask · Menu (five 64 px targets). Hides on scroll down.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B02-omnibox",
+  "title": "B2 · Omnibox focused",
+  "caption": "Omnibox focused (03 §3.2). The page is dimmed; the field sits above the keyboard with inline completion, edit-action chips, and suggestions stacking upward with the best match nearest the thumb. Scope chips at the top.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B03-tab-switcher",
+  "title": "B3 · Tab switcher with groups",
+  "caption": "Tab switcher with groups (03 §4.1). Personal | Private, search, new tab and menu in a 56 px header; an inactive tabs card; Claude and Research groups and four tab cards with 48 px close targets; snackbar with Undo.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B04-tab-list-search",
+  "title": "B4 · Tab search and list view",
+  "caption": "Tab search and list view (03 §4.1). Search is open with the text orch; a pinned tab and two matches in one-line rows, one row mid-swipe with a red Close area, and a Recently closed group with Restore.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B05-menu",
+  "title": "B5 · Menu sheet",
+  "caption": "Menu sheet (03 §5). Open to about 80 percent over a dimmed news page: icon row, Tabs, Your browsing and This page sections; the With Claude section starts at the bottom edge to show the sheet scrolls.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B06-link-menu",
+  "title": "B6 · Long-press on a link",
+  "caption": "Long-press on a link (03 §6). The page is dimmed with the pressed link lifted and outlined; the bottom sheet shows the link text and URL, then ten link actions.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B07-image-menu",
+  "title": "B7 · Long-press on an image",
+  "caption": "Long-press on an image (03 §6). A shop page is dimmed with the pressed product image lifted; the sheet header shows a thumbnail, file name and host, then image actions, other search engines as chips, and Claude and Lemma actions.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B08-selection",
+  "title": "B08 · Text selection toolbar",
+  "caption": "A sentence selected in an article on linear algebra, with rose handles and the floating selection toolbar (Copy, Search, Ask, Explain, Translate, Highlight, Make a card, more) on two rows. A snackbar confirms the saved highlight. 03 §6.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B09-translate",
+  "title": "B09 · Translate on the phone",
+  "caption": "A Hindi news page with the slim translate bar under the status bar and its overflow popover (always translate, never for this site, choose languages, on-device model note). 03 §7.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B10-reader-listen",
+  "title": "B10 · Reader view and Listen",
+  "caption": "Reader view with the Aa panel open (size, spacing, Day, Sepia, Night), a Send to Reader action, and the Listen mini player highlighting the sentence being read. 03 §7.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B11-site-info",
+  "title": "B11 · Site information and permissions",
+  "caption": "The site sheet at about 85 percent height: connection, text state for each permission, cookies and site data, tracking protection and Claude's access with Revoke. 03 §8.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B12-delete-data",
+  "title": "B12 · Delete browsing data",
+  "caption": "History page behind a sheet for deleting browsing data: time range Last hour, type checkboxes with All time only notes for cookies and cache, and a primary Delete button. 03 §9.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B13-downloads",
+  "title": "B13 · Downloads",
+  "caption": "The Downloads page with filter chips and rows for a running, paused, failed, finished PDF (with Add to Reader) and an image download; a snackbar offers Undo after removing one. 03 §9.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B14-settings-browser",
+  "title": "B14 · Settings › Browser",
+  "caption": "Settings, Browser section: a 56 px app bar, a search field and grouped rows (Basics, Tabs, Privacy and security, AI in the browser) with each current value in secondary text. 03 §10.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "B15-new-tab",
+  "title": "B15 · New tab page: search, shortcuts and Continue",
+  "caption": "Chrome's new tab page with Lemma's look (03 §3.4, B28). Search field opens the omnibox overlay. Eight shortcut tiles: most visited, worked out on the phone, or your own (long-press to edit, remove or pin). Continue lists unread Reading list items and finished research. No feed and no ads.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C01-companion-live",
+  "title": "C01 · The Companion, Live mode",
+  "caption": "The Companion open at half height on a plans page, attached to a Claude chat. Your question carries a table chip; Claude's answer cites the page and draws a box on the Yearly row. 04 §2.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C02-companion-handoff",
+  "title": "C02 · The Companion, Hand-off mode",
+  "caption": "The Companion when no Claude chat is attached. Suggested prompts, a code to attach a chat, and a question typed for Send to Claude. 04 §2.2.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C03-pick-element",
+  "title": "C03 · Share a piece of this page",
+  "caption": "Element picker: you tap a table on a documentation page, it gets a rose dashed outline, and the bar at the bottom offers Cancel or Share with Claude. 04 §2.4.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C04-draw",
+  "title": "C04 · Draw to ask",
+  "caption": "Draw to ask: the page is frozen under a canvas and your rose strokes circle the Student plan button, with an arrow and a note. The tool strip is at the top, Ask at the bottom. 04 §3.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C05-draw-sent",
+  "title": "C05 · What the drawing sends, with secrets hidden",
+  "caption": "The Companion at about 60% height after Ask. Your message carries a thumbnail of the captured area with strokes; the one-time code field is covered by a solid grey box. 04 §3.2–3.3.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C06-claude-marks",
+  "title": "C06 · Claude's marks on the page",
+  "caption": "Claude answered by drawing on the page: a box on the Student card, two numbered pins, a label and an underline on the fine print. A chip at the top clears them; the Companion rests at peek height. 04 §4.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C07-drive-band",
+  "title": "C07 · Claude driving, calmer band",
+  "caption": "Claude is driving a shopping search. One 56 px band with Take over and Stop above the toolbar, a one-line activity card above it, an AI box on one product, and a C badge on the site chip. 04 §5.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C08-save-options",
+  "title": "C08 · Save options for a lecture video",
+  "caption": "Save options for a lecture video on an archive site: the site's own download, the direct file with its licence, captions as text, this moment, and a request to Claude for a legitimate copy. Doc section 04 §6.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C09-save-streamed",
+  "title": "C09 · Save options for a streamed video",
+  "caption": "A streaming video page where the video is protected: the sheet explains plainly why Lemma can't save it and offers only the app, this moment and a request to Claude. Doc section 04 §6.2.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C10-image-provenance",
+  "title": "C10 · Where this image is from",
+  "caption": "The result card for an image of a place: original source, what sources say it shows, other places it appears, signs of editing and how Claude checked. Doc section 04 §7.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C11-image-person",
+  "title": "C11 · Image of a person: the boundary",
+  "caption": "The same result card for a photo of a person: Lemma reports where it is from and what sources say, and states that it does not identify people from their face. Doc section 04 §7.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C12-research-setup",
+  "title": "C12 · Start a research run",
+  "caption": "The setup sheet for a research run: question, Claude's suggested sub-questions, depth, preferred and avoided sites, and how to show the run. Doc section 04 §8.1.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C13-research-running",
+  "title": "C13 · Research run in progress",
+  "caption": "The browser while a visible research run reads sources: tab group strip, progress, each source with what it was used for, one quarantined source, and controls. Doc section 04 §8.2.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C14-research-report",
+  "title": "C14 · Research report in the Reader",
+  "caption": "The finished research report as a Reader document: summary, findings with numbered citations, what could not be verified, and sources with access dates. Doc section 04 §8.3.",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "C15-tablet-companion",
+  "title": "C15 · Tablet: Companion as a side panel",
+  "caption": "On a tablet the Companion sits in a 380 px panel beside the page, so the table Claude is answering about stays visible with Claude's mark on its row. Doc section 04 §2.1.",
+  "width": 1180,
+  "height": 820
+ },
+ {
+  "name": "M01-tutor-docked",
+  "title": "M1 · Tutor with the mini browser docked",
+  "caption": "The tutor chat takes the top half; the mini browser is docked below a draggable divider with a Wikipedia page open. A chip in the composer sends the page to the tutor (05 §2.3).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "M02-reader-floating",
+  "title": "M2 · Reader with a floating mini window",
+  "caption": "A Reader page with the phrase ",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "M03-bubble",
+  "title": "M3 · Minimised to a bubble",
+  "caption": "The mini window minimised to a 56 px bubble at the right edge with a progress ring and the Claude badge; a second bubble is being dragged toward the close target (05 §2.2).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "M04-docked-keyboard",
+  "title": "M4 · Typing to the tutor while docked",
+  "caption": "With the keyboard open the docked mini browser collapses to a 48 px strip above the composer, showing the page title; it returns when the keyboard closes (05 §2.3).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "M05-mini-menu",
+  "title": "M5 · Mini window options",
+  "caption": "The floating mini window with its menu open as a popover: open in full browser, dock, minimise, size, move, separate window, desktop site, find, share, close. Each row is 48 px (05 §2.1, §4.7).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "M06-tablet-side",
+  "title": "M6 · Tablet: browser beside the Reader",
+  "caption": "On a tablet the cited paper opens beside the Reader (Lemma 60 percent, browser 40 percent) with an adjustable vertical divider (05 §2.3).",
+  "width": 1180,
+  "height": 820
+ },
+ {
+  "name": "M07-desktop-popout",
+  "title": "M7 · Website: pop out the tutor",
+  "caption": "On the website the tutor pops out into a small always-on-top window that floats over any site in a desktop browser; here it sits above a lecture-slides page (05 §6).",
+  "width": 1280,
+  "height": 800
+ },
+ {
+  "name": "S01-lemmabar-empty",
+  "title": "S1 · Lemma bar before you type",
+  "caption": "The Lemma bar overlay before any text: scope chips, one suggestion, recents, pinned and a hint line (06 §2).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "S02-money-answer",
+  "title": "S2 · A money question",
+  "caption": "Typing a money question puts a Money answer first: the total, the period, the change from last month and the matching entries, then Lemma and the web (06 §1, §4).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "S03-saved-links",
+  "title": "S3 · Saved links and everything else",
+  "caption": "Typing “orchid” finds saved links with where each was saved, then notes and memories, web suggestions and Ask (06 §5).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "S04-command",
+  "title": "S4 · Commands",
+  "caption": "A slash command shows a preview card and runs on Enter, with Undo in a snackbar. Other commands are listed under it (06 §1).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "S05-answer",
+  "title": "S5 · Answers",
+  "caption": "Dates and sums are answered in the bar: days until a date with an option to add a deadline, and a calculator row with Copy (06 §1).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "S06-today-bar",
+  "title": "S6 · Today with the Lemma bar and Needs you",
+  "caption": "Today's full-width Lemma bar, a Needs you card with four things waiting, a calm Next card and the dock (06 §3; needs D27 and D28).",
+  "width": 390,
+  "height": 844
+ },
+ {
+  "name": "S07-desktop-bar",
+  "title": "S7 · Wide screens: centred Lemma bar",
+  "caption": "On wide screens the Lemma bar is a centred 640 px panel over the dimmed workspace, with keyboard hints in the footer (06 §2).",
+  "width": 1180,
+  "height": 820
+ }
+]
