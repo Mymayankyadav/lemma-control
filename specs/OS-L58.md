@@ -8,6 +8,8 @@ Not started. **Beta 2** (Control, 8 Dec 2026): written by Control from the v9 pl
 
 **Targets.** The v8 images are on branch `assets-v9`: `plan/v9/v8-reference/screens/<family>-phone-day.png` and `-night.png` (https://github.com/Mymayankyadav/lemma-control/tree/assets-v9/plan/v9/v8-reference/screens), and the area contact sheets in `areas/`. Families for this task: every non-frozen family in `10-v8-reference.md` §3 that OS-L51 to OS-L57 did not already change. Precedence (`10` §1): where a v9 document specifies a screen, it wins; otherwise build the v8 image with that family's fixes from `reviews/*.md (all areas)` (its Improve lines and the area's Top 10). The frozen Today-core and Study layouts (the approved goldens in core's `docs/v7/golden/`) keep their layouts.
 
+> **Control, 8 Dec 2026 22:10 UTC (from OS-L55's spec question, PR #2062):** the Sources screens are OS-L58's. Build `source-manager` and `source-reader` (`/p/:slug`; `src/features/project/v7/SourcesV7.tsx`, `src/features/project/SourcesPanel.tsx`, `src/features/project/SourceTranscriptionView.tsx`) to their v8 images, with the Improve lines in `plan/v9/reviews/reader.md` ("source-manager" and "source-reader") and item 10 of its Top 10, and give them captures like every screen here. Also check OS-L50's `Sheet` at 900 px and wider on every route: where the legacy v6 rule `dialog:modal { margin: auto }` (`src/ui/v6/mockup-bindings.css`) centres it, fix that once in `src/ui/**` so the Sheet keeps its v8 position, and record it in `docs/current/OS-L58.md`.
+
 ## Specification (Control, 8 Dec 2026)
 
 The cross-cutting findings of `01` §2 recur on screens that no single task owns. This task sweeps them after the screen tasks merge, so it does not fight their changes.
