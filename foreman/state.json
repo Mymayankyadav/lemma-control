@@ -196,7 +196,13 @@
    "at": "2026-12-08T15:20:50.210143+00:00"
   }
  },
- "ci_failures": {},
+ "ci_failures": {
+  "OS-L50": {
+   "fast-gate": [
+    "3fd7d632612b14ecf000281ff289d41010042af4"
+   ]
+  }
+ },
  "counters": {
   "B-A16": 1,
   "B-A18": 1,
@@ -300,7 +306,7 @@
   "C-OS-F1": 9,
   "C-OS-F2": 7,
   "C-OS-F3": 10,
-  "C-OS-F5": 1,
+  "C-OS-F5": 2,
   "C-OS-L15": 7,
   "C-OS-L15c": 1,
   "C-OS-L2": 1,
@@ -315,6 +321,7 @@
   "C-OS-L47": 2,
   "C-OS-L48": 2,
   "C-OS-L49": 2,
+  "C-OS-L50": 1,
   "C-OS-L6": 4,
   "D-B6": 1,
   "D-B7": 3,
@@ -560,7 +567,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 78,
+  "count": 80,
   "date": "2026-12-08"
  },
  "digest": {
@@ -581,7 +588,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "293abb30b014af6a",
+  "board": "17a33d4e0c0ebe68",
   "prompts": "c2d9958bc8926269"
  },
  "main_red_since": {},
@@ -3548,12 +3555,22 @@
    "task": "OS-F3"
   },
   "C-OS-F5-1": {
+   "closed": "2026-12-08T16:31:18.779367+00:00",
    "filed": "2026-12-08T15:56:03.866391+00:00",
    "head": "9faa732889405e94c6f681b1eea217e16192b463",
    "issue": 687,
    "kind": "continue",
    "ready_only": false,
    "refile_of": null,
+   "task": "OS-F5"
+  },
+  "C-OS-F5-2": {
+   "filed": "2026-12-08T16:31:18.779367+00:00",
+   "head": "9faa732889405e94c6f681b1eea217e16192b463",
+   "issue": 690,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-OS-F5-1",
    "task": "OS-F5"
   },
   "C-OS-L15-1": {
@@ -4026,6 +4043,15 @@
    "ready_only": false,
    "refile_of": "C-OS-L49-1",
    "task": "OS-L49"
+  },
+  "C-OS-L50-1": {
+   "filed": "2026-12-08T16:31:18.779367+00:00",
+   "head": "3fd7d632612b14ecf000281ff289d41010042af4",
+   "issue": 691,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L50"
   },
   "C-OS-L6-1": {
    "filed": "2026-12-04T15:33:31.762873+00:00",
@@ -7852,6 +7878,7 @@
    "task": "OS-L40"
   },
   "R-OS-L50-3fd7d63-1": {
+   "closed": "2026-12-08T16:31:18.779367+00:00",
    "filed": "2026-12-08T16:11:11.403950+00:00",
    "head": "3fd7d632612b14ecf000281ff289d41010042af4",
    "issue": 688,
@@ -8578,8 +8605,8 @@
    "state": "control"
   },
   "OS-L50": {
-   "since": "2026-12-08T16:11:11.403950+00:00",
-   "state": "review"
+   "since": "2026-12-08T16:31:18.779367+00:00",
+   "state": "red"
   },
   "OS-L51": {
    "since": "2026-12-08T15:15:47.645197+00:00",
