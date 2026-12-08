@@ -438,7 +438,7 @@
   "R-BUG1820-acfcb50": 1,
   "R-BUG1821-0e8df52": 1,
   "R-BUG1878-39d86c6": 1,
-  "R-BUG1915-4ab69a3": 13,
+  "R-BUG1915-4ab69a3": 14,
   "R-BUG2028-11a158d": 1,
   "R-N239-0f8e7fa": 1,
   "R-N239-2c0d2db": 1,
@@ -528,17 +528,16 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 55,
+  "count": 56,
   "date": "2026-12-08"
  },
  "digest": {
   "escalations": [],
-  "last_at": "2026-12-08T03:31:04.556007+00:00",
-  "last_slot": "2026-12-08T09:00:00+05:30",
+  "last_at": "2026-12-08T15:30:54.576504+00:00",
+  "last_slot": "2026-12-08T21:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
-   "owner:P2",
    "after:OS-L12",
    "after:A12",
    "after:OS-L33",
@@ -550,7 +549,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "1e944b1965ecb92b",
+  "board": "be1d346b2e23ffb9",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {
@@ -6260,12 +6259,22 @@
    "task": "BUG1915"
   },
   "R-BUG1915-4ab69a3-13": {
+   "closed": "2026-12-08T15:30:54.576504+00:00",
    "filed": "2026-12-08T15:25:50.909574+00:00",
    "head": "4ab69a3086c9d2e62d6423f59838d0af26caef74",
    "issue": 666,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
+   "task": "BUG1915"
+  },
+  "R-BUG1915-4ab69a3-14": {
+   "filed": "2026-12-08T15:30:54.576504+00:00",
+   "head": "4ab69a3086c9d2e62d6423f59838d0af26caef74",
+   "issue": 667,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-BUG1915-4ab69a3-13",
    "task": "BUG1915"
   },
   "R-BUG1915-4ab69a3-2": {
