@@ -212,6 +212,7 @@
    "scope": [
     "app/browser/session/**",
     "app/browser/securefill/**",
+    "gateway/src/main/java/**",
     "app/browser/kit.sha",
     "app/browser/build.gradle",
     "android/gradle/verification-metadata.xml",
@@ -271,6 +272,18 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Site access on the phone: request, passkey grant, revoke 🔒"
+  },
+  "A21": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Host side of OS-L42: signed approvals for ordinary Send, account creation and deletion 🔒"
   },
   "A3": {
    "dependencies": [],
@@ -3128,6 +3141,18 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Local site-access requests and refusals from the phone in What it saw 🔒"
+  },
+  "OS-L42": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Trusted review details and exact request plan in ACT commands for passkey approvals 🔒"
   },
   "OS-L5": {
    "dependencies": [],
