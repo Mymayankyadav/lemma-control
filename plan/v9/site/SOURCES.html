@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sources and method</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="sources-and-method">Sources and method</h1>
+<h2 id="inputs-read-nothing-was-modified">Inputs read (nothing was modified)</h2>
+<ul><li><strong>Google Drive</strong> (your files):<ul><li><code>lemma-v8-complete-archive.zip</code> (180,112,692 bytes), downloaded through the link you shared on 8 Dec 2026. You can set it back to Restricted.</li><li>The "Lemma redesign v2" folder, including its v7 audit and the pass-12 v8 index.</li></ul></li><li><strong>From the v8 archive:</strong><ul><li><code>v8/scope.json</code> and <code>v8/frame-inventory.csv</code> (715 aligned layouts in 246 non-frozen families; 186 frozen Today-core and Study layouts; 15 suggested)</li><li>the readability report and screen matrix</li><li>the design alignment report</li><li><code>v8/audit/pass-12-visual/*.png</code> (492 captures) with the area contact sheets</li><li>the <code>v8/visual/*</code> CSS (the palette used by the mockups)</li></ul></li><li><strong>lemma-control</strong> (read only):<ul><li>RULES, PLAN, <code>plan/*.md</code> (05 browser, 06 MCP gateway, 08 Android native, 11 design system, 13 screens, 18, 19), DECISIONS (D1–D26, REDESIGN-1, BETA-FLAGS), BOARD, <code>board/tasks.yaml</code>, <code>specs/*</code></li><li>the mockup kit (<code>plan/mockups/assets</code>: fonts, <code>icons.js</code>, <code>os-icons.js</code>)</li></ul></li><li><strong>lemma</strong> (core, read only): <code>AGENTS.md</code>, <code>NEXT.md</code>, <code>src/flags.ts</code>, <code>src/app/v7/SearchSheet.tsx</code> and the search model, <code>src/platform/*</code>, <code>supabase/functions/mcp/*</code>, <code>contracts/*</code>, the migrations list, <code>docs/current/*</code></li><li><strong>lemma-browser</strong> (read only): module layout, manifests (process split: Personal in the main process; Private, Drive and recipe lookups in their own processes), <code>BrowserRuntime</code>, <code>docs/current/BF1.md</code></li></ul>
+<h2 id="how-the-work-was-split">How the work was split</h2>
+<div class="tw"><table><thead><tr><th>Part</th><th>Made by</th><th>Checked by</th></tr></thead><tbody><tr><td>Area reviews (Money, Reader, Today/Life/components/suggested, Settings/Security/Connections, Browser) from the v8 PNGs</td><td>Sonnet reviewer agents, one per area, with a shared brief and rubric</td><td>Lead (sampled; synthesised in <code>01</code>)</td></tr><tr><td>Chrome feature list (about 500 rows)</td><td>Sonnet agent, from knowledge; <strong>not web-verified</strong> (uncertain rows marked "(?)")</td><td>Lead (structure); <code>02</code> maps it</td></tr><tr><td>Board and spec digest</td><td>Sonnet agent</td><td>Lead</td></tr><tr><td>Design documents <code>03</code>–<code>09</code>, <code>00</code>, README</td><td>Lead (Opus)</td><td>—</td></tr><tr><td>Mockup kit (<code>mockups/assets/v9.css</code>, <code>v9.js</code>, <code>render.mjs</code>) and screen B01</td><td>Lead</td><td>Rendered and checked day and night</td></tr><tr><td>42 further mockup screens</td><td>Six Sonnet agents from per-screen briefs</td><td>Each agent checked its renders; the lead reviewed contact sheets</td></tr><tr><td><code>01-screen-review.md</code> (condensed) and <code>02-chrome-parity.md</code></td><td>Written by the lead after the usage limit stopped the two synthesis agents</td><td>Lead</td></tr><tr><td><code>10-v8-reference.md</code> and <code>v8-reference/</code></td><td>Generated by the lead from the v8 archive's manifest and the reviews; images and CSS copied unchanged from the archive</td><td>Lead</td></tr><tr><td>Mockup B15 (new tab page) and spec B40</td><td>Lead, after the Chrome parity check and your note on v8</td><td>Lead</td></tr><tr><td>Spec drafts (<code>specs/*.md</code>) and <code>board/tasks-v9.yaml</code></td><td>Two Sonnet agents from <code>09</code>, <code>07</code> and <code>08</code></td><td>Lead (spot checks)</td></tr></tbody></table></div>
+<h2 id="licences-of-bundled-assets">Licences of bundled assets</h2>
+<ul><li>Icons: Lucide (ISC licence), from the lemma-control kit, plus a few more Lucide icons in <code>v9.js</code>.</li><li>Fonts: Instrument Sans, Newsreader, IBM Plex Mono and STIX Two (SIL Open Font Licence; the licence files are next to the fonts).</li></ul>
+<h2 id="caveats">Caveats</h2>
+<ul><li>Mockups are concept renders at 390 × 844 (phones) and 1180 × 820 or 1280 × 800 (wide), not pixel specifications. A few dense screens use rows under 48 px only to fit the picture, as their captions or the builders' notes say.</li><li>Specs are planner drafts. Control publishes the real ones.</li><li>Engine facts (GeckoView APIs such as <code>SessionFinder</code>, <code>saveAsPdf</code>, Translations and <code>StorageController.clearData</code> limits) come from the existing plan and code plus general knowledge, and are marked <strong>Check</strong> where a builder must confirm them.</li></ul><p class="small">Source: <code>SOURCES.md</code></p></main></body></html>

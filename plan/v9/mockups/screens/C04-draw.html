@@ -1,0 +1,36 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>C04 · Draw to ask</title>
+<meta name="caption" content="Draw to ask: the page is frozen under a canvas and your rose strokes circle the Student plan button, with an arrow and a note. The tool strip is at the top, Ask at the bottom. 04 §3.">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script><style>
+.pc{border:1px solid var(--web-line);border-radius:10px;padding:10px 12px;margin-bottom:10px;height:90px}
+.pc .r{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:16px}
+.pc .r small{font-weight:400;color:#777;font-size:13px}
+.pc .pb{margin-top:8px;height:40px;border-radius:8px;background:var(--web-link);color:var(--web-bg);font:700 14.5px/40px Arial,sans-serif;text-align:center}
+.pc .pb.alt{background:transparent;color:var(--web-link);border:1.5px solid var(--web-link);line-height:37px}
+.fine{font-size:12.5px;color:#777;line-height:1.45}
+.iconrow .ib{width:44px;height:48px}
+</style></head>
+<body><div class="phone">
+ <div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+ <div class="web" style="bottom:0"><div class="site-h"><span class="logo"></span>Studyhub</div><div class="wpad">
+   <h1 style="font-size:23px;margin:0 0 4px">Choose your plan</h1>
+   <p style="margin:0 0 12px;color:#777;font-size:14px">Switch or cancel any time from Settings.</p>
+   <div id="cards" style="position:relative;height:300px">
+    <div class="pc"><div class="r"><span>Monthly</span><small>₹299/month</small></div><div class="pb alt">Monthly plan ₹299/month</div></div>
+    <div class="pc"><div class="r"><span>Yearly</span><small>₹2,999/year</small></div><div class="pb alt">Yearly plan ₹2,999/year</div></div>
+    <div class="pc" id="stu"><div class="r"><span>Student</span><small>₹99/month</small></div><div class="pb" id="stubtn">Student plan ₹99/month</div></div>
+    
+   </div>
+   <div class="fine" style="margin-top:72px">Student price needs a college email. Prices include GST. Yearly renews at ₹2,999.</div>
+  </div></div>
+ <div class="drawbar">
+  <span class="tool on" title="Pen"><span class="i " data-i="pen-line"></span></span><span class="tool" title="Highlighter"><span class="i " data-i="highlighter"></span></span><span class="tool" title="Box"><span class="i " data-i="square"></span></span><span class="tool" title="Arrow"><span class="i " data-i="arrow-up-right"></span></span><span class="tool" title="Text"><span class="i " data-i="type"></span></span><span class="tool" title="Eraser"><span class="i " data-i="eraser"></span></span><span class="tool" title="Undo"><span class="i " data-i="undo-2"></span></span><span class="tool" title="Cancel"><span class="i " data-i="x"></span></span>
+ </div>
+ <svg class="stroke" viewBox="0 0 390 844" width="390" height="844" fill="none" stroke="var(--rose)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+  <path d="M60 404 C130 392 300 392 356 404 C378 414 372 446 340 456 C260 470 110 470 44 456 C18 446 22 418 50 408 C66 402 86 400 104 399"/>
+  <path d="M214 506 C226 492 236 482 246 470"/><path d="M230 468 L248 468 L246 486"/>
+  <text x="46" y="522" font-size="30" stroke="none" fill="var(--rose)" style="font-family:'Segoe Script','Bradley Hand','Comic Sans MS','Comic Neue','URW Chancery L','Z003',cursive;font-style:italic">this one?</text>
+ </svg>
+ <div class="btn primary" style="position:absolute;left:50%;transform:translateX(-50%);bottom:40px;height:56px;padding:0 32px;border-radius:28px;font-size:17px;box-shadow:var(--shadow-2)"><span class="i " data-i="sparkles"></span>Ask</div>
+ <div class="gesture"></div>
+</div></body></html>

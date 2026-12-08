@@ -1,0 +1,58 @@
+/* Match native PageHeaders.tsx's immersive reading chrome. */
+html[data-v8-aligned][data-v8-reader] {
+  scroll-padding-top: calc(var(--v8-reader-header-height, 56px) + 12px);
+}
+[data-v8-aligned][data-v8-reader] .v8-reader-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 6;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 48px;
+  align-items: center;
+  gap: 8px;
+  min-height: 56px;
+  height: auto;
+  padding: max(4px, env(safe-area-inset-top)) 8px 4px;
+  background: var(--v8-page);
+  color: var(--v8-ink);
+  border-block-end: 1px solid var(--v8-border);
+}
+[data-v8-aligned][data-v8-reader] .v8-reader-header > .pr-icon-btn {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  min-width: 48px;
+  height: 48px;
+  padding: 0;
+  color: var(--v8-secondary);
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+}
+[data-v8-aligned][data-v8-reader] .v8-reader-header > .pr-icon-btn svg {
+  width: 20px;
+  height: 20px;
+}
+[data-v8-aligned][data-v8-reader] .v8-reader-context {
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+  gap: 0;
+  text-align: center;
+  font: 600 16px/24px var(--v8-sans);
+}
+[data-v8-aligned][data-v8-reader] .v8-reader-context-title {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: normal;
+}
+[data-v8-aligned][data-v8-reader] .v8-reader-progress {
+  color: var(--v8-secondary);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+}
+[data-v8-aligned][data-v8-reader] .pr-main {
+  scroll-padding-top: calc(var(--v8-reader-header-height, 56px) + 12px);
+}

@@ -1,0 +1,51 @@
+/* Compact native Today rows retain room for complete destination names. */
+html[data-v8-aligned] .v8-readable-identity {
+ white-space: normal;
+ overflow-wrap: normal;
+ word-break: normal;
+}
+
+@media (max-width: 360px) {
+ html[data-v8-aligned][data-v8-area="native"] .v7-list-row {
+  gap: 8px;
+ }
+ html[data-v8-aligned][data-v8-area="native"] .v7-list-row .v7-row-lead {
+  flex-basis: 20px;
+ }
+ html[data-v8-aligned][data-v8-area="native"] .v7-list-row > svg:last-child {
+  width: 16px;
+  height: 16px;
+ }
+ html[data-v8-aligned][data-v8-area="native"] .v7-list-title {
+  overflow-wrap: normal;
+  word-break: normal;
+ }
+}
+
+/* Detailed chart data keeps complete column headings, with local panning
+   when enlarged text needs more room than the phone reading column. */
+html[data-v8-aligned] .v8-native-table-scroll {
+ max-width: 100%;
+ overflow-x: auto;
+ overscroll-behavior-inline: contain;
+ border: 1px solid var(--border);
+ border-radius: 12px;
+ padding: 4px 8px;
+ margin-block: 4px 12px;
+ background: var(--bg-card);
+}
+html[data-v8-aligned] .v8-native-table-scroll:focus-visible {
+ outline: 2px solid var(--accent);
+ outline-offset: -3px;
+}
+html[data-v8-aligned] .money-review-counts .v8-native-table-scroll > table {
+ width: 100%;
+ table-layout: auto;
+}
+html[data-v8-aligned] .money-review-counts .v8-native-table-scroll :is(th,td) {
+ min-width: max-content;
+ padding: 8px;
+ white-space: nowrap;
+ overflow-wrap: normal;
+ word-break: normal;
+}

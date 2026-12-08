@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B38 · Research run view: tab group, progress card and sources</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="b38-research-run-view-tab-group-progress-card-and-sources">B38 · Research run view: tab group, progress card and sources</h1>
+<p>Repo: <code>lemma-browser</code> · Lane: roadmap · 🔒 needs two approvals: no</p>
+<h2 id="current-state">Current state</h2>
+<p>Not started. Planner draft (v9 plan, 8 Dec 2026) for Control to edit and publish. Gated by D34: do not start before Control records it. Cross-repo contract: build against <code>specs/OS-L47.md</code> fixtures (<code>research-run</code>; stacked start).</p>
+<h2 id="specification-planner-draft-8-dec-2026">Specification (planner draft, 8 Dec 2026)</h2>
+<p>A research run turns a question into a cited report in the owner's Reader, run by the owner's own Claude chat (D25, D34: Lemma pays nothing). The phone shows the run: a visible "Research · topic" tab group the owner can watch and interrupt, a progress card, and the sources list, with a setup sheet to start it (lemma-v9-plan 04 §8; 07 §2.5, §5, module <code>browser-shell/research/**</code>; 08 §2 Research runs). The report and tables are OS-L47; this task is the phone's half.</p>
+<p>Done =</p>
+<ul><li><strong>Setup sheet.</strong> Entry points registered as hooks: omnibox <code>/research &lt;topic&gt;</code>, the menu's Research this (seeds with the current page), the Companion's Go deeper. Fields: Question (with up to 3 to 6 sub-questions Claude suggests, each editable or removable), Depth Quick (about 10 pages, 5 min), Standard (30 pages, 15 min), Deep (80 pages, up to 45 min) as D34 sets, Prefer and Avoid site lists, Show me (Visible, or In the background), and Start in Claude (Hand-off or Live through B34's transport). The never-ask list is always excluded and cannot be added to Prefer.</li><li><strong>Visible mode.</strong> A tab group "Research · &lt;topic&gt;" through B29's <code>TabGroups</code>, with the C badge; it runs only while the owner watches (Watch rules: paused in the bubble state, on leaving or locking, and a touch pauses). <strong>Background mode</strong> uses read-only lookups in the <code>ai:public</code> profile, which keep no logins or cookies (existing B20 recipes and guard).</li><li><strong>Progress card.</strong> In the browser and in the Companion (and a <code>ResearchProgress</code> model for core's Needs-you list): phase (Planning, Reading 14/30, Checking, Writing), elapsed time against budget, sources so far with favicon, title and "used for: …", and the actions Add a source, Skip this site, Pause and Stop. One Stop ends the run within 2 s, including any open research tab loads.</li><li><strong>Sources.</strong> Each source is fetched once per run and cached for the run. Sources flagged by the BF4 injection classifier are quarantined and listed as "Not used: the page tried to give Claude instructions" and never cited. The run stops at its page budget.</li><li><strong>Report.</strong> When the run is done a "Report ready" row opens the Reader's Research shelf through a host hook; Open sources as a tab group opens the cited pages in a new group. The phone never writes the report.</li><li>Private tabs and Private profiles are never used. No script or CSS is injected; the run uses existing page maps and lookups.</li><li>No flag; canary only until Harden.</li></ul>
+<p>Tests: S-10 in <code>browser-shell/src/test/**</code> and <code>testing/traps/**</code>: a research run never uses a logged-in profile; a BF4 trap-suite page is quarantined and not cited; the run stops at its page budget; Stop ends it within 2 s (fake clock). JVM tests for the depth presets and budgets (10, 30, 80 pages; 5, 15, 45 minutes), the never-ask exclusion from Prefer and Avoid, the progress state machine, and fixture contract checks against OS-L47's valid and invalid <code>research-run</code> examples. Visible-mode pause rules are a device fixture in <code>full-e2e</code>. Starting a real Quick run and opening the report is an Owner phone check.</p>
+<p>Scope: browser-shell/research/<strong>, browser-shell/tabs/</strong>, lookups/<strong>, testing/traps/</strong>, browser-shell/src/main/res/<strong>, browser-shell/src/test/</strong>, sample/**, tests, docs/current/B38.md</p>
+<p>Not: the <code>research-run</code> schema, tables, MCP <code>research</code> ops and the Reader report (OS-L47); the tab group implementation (B29 provides <code>TabGroups</code>); the Companion itself (B34); the Today Needs-you item (core); the Lemma bar's "Research '…' with Claude" entry (OS-L45); Lemma paying for any model call (D16 not taken).</p>
+<h2 id="notes">Notes</h2>
+<ul><li>Needs: B29 (OS-L47 contract: stacked, build against specs/OS-L47.md fixtures) · Gate: D34 · Wave: 9</li><li>owner_after_merge: "Run a Quick research and open the report in the Reader"</li><li>Not 🔒 because it adds no new write, approval or grant path and uses the existing Watch and lookup safeguards; reviewers check that claim (09 §2.3 and 08 §2).</li><li>No new dependencies. Rules: <code>RULES.md</code>. Builder protocol: <code>roles/BUILDER.md</code>. Review rubric: <code>REVIEW.md</code>.</li></ul><p class="small">Source: <code>specs/B38.md</code></p></main></body></html>

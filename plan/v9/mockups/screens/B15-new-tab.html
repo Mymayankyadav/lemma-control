@@ -1,0 +1,52 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>B15 · New tab page: search, shortcuts and Continue</title>
+<meta name="caption" content="Chrome's new tab page with Lemma's look (03 §3.4, B28). Search field opens the omnibox overlay. Eight shortcut tiles: most visited, worked out on the phone, or your own (long-press to edit, remove or pin). Continue lists unread Reading list items and finished research. No feed and no ads.">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script>
+<style>
+.ntp{position:absolute;left:0;right:0;top:36px;bottom:122px;background:var(--page);overflow:hidden;padding:0 16px}
+.ntp .mark{display:none}
+.wm{font:500 30px/1 var(--serif);color:var(--ink);text-align:center;margin:44px 0 22px;letter-spacing:-.01em}
+.wm b{color:var(--rose);font-weight:500}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 6px;margin:22px 0 6px}
+.sc{display:flex;flex-direction:column;align-items:center;gap:7px;min-height:76px;justify-content:flex-start}
+.sc .f{width:52px;height:52px;border-radius:16px;background:var(--card);border:1px solid var(--hair);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-1)}
+.sc .f span.g{width:28px;height:28px;border-radius:8px;color:#fff;font:700 14px/28px var(--sans);text-align:center}
+.sc .n{font:400 12.5px/1.2 var(--sans);color:var(--ink2);max-width:76px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc.add .f{background:var(--sunk);box-shadow:none;color:var(--ink2)}
+.ntp .tx{flex:1}
+.pin{position:absolute;margin:-46px 0 0 40px;width:16px;height:16px;border-radius:8px;background:var(--rose);color:var(--on-rose);display:flex;align-items:center;justify-content:center}
+</style></head>
+<body><div class="phone">
+ <div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+ <div class="ntp">
+  <div class="wm">lemma<b>.</b></div>
+  <div class="field"><span class="i s" data-i="search"></span><span style="flex:1;font:400 16px/1 var(--sans)">Search or type web address</span><span class="i s" data-i="mic"></span></div>
+  <div class="sgrid">
+   <div class="sc"><div class="f"><span class="g" style="background:#2e7d5b">U</span></div><div class="n">understory.garden</div></div>
+   <div class="sc"><div class="f"><span class="g" style="background:#c4302b">Y</span></div><div class="n">YouTube</div></div>
+   <div class="sc"><div class="f"><span class="g" style="background:#1f6feb">M</span></div><div class="n">math.stackexchange</div></div>
+   <div class="sc"><div class="f"><span class="g" style="background:#555">W</span></div><div class="n">Wikipedia</div></div>
+   <div class="sc"><div class="f"><span class="g" style="background:#d8642b">S</span></div><div class="n">Swiggy</div></div>
+   <div class="sc"><div class="f"><span class="g" style="background:#7a4cc2">A</span></div><div class="n">arXiv</div></div>
+   <div class="sc"><div class="f"><span class="g" style="background:#0a7d8c">I</span></div><div class="n">IRCTC</div></div>
+   <div class="sc add"><div class="f"><span class="i" data-i="plus"></span></div><div class="n">Add shortcut</div></div>
+  </div>
+  <div class="glabel" style="padding-left:0">Continue</div>
+  <div class="card">
+   <div class="li"><span class="lead"><span class="i s" data-i="book-open"></span></span><div class="tx"><div class="t">Reading list</div><div class="s">2 unread · 1 available offline</div></div><span class="trail"><span class="i s" data-i="chevron-right"></span></span></div>
+   <div class="li" style="border-top:1px solid var(--hair)"><span class="lead" style="background:var(--ai-soft);color:var(--ai)"><span class="i s" data-i="sparkles"></span></span><div class="tx"><div class="t">Research · orchid light needs</div><div class="s">Report ready · 9 sources</div></div><span class="trail"><span class="i s" data-i="chevron-right"></span></span></div>
+  </div>
+  <div class="t-cap" style="text-align:center;margin-top:14px">Shortcuts: Most visited · <span style="color:var(--link)">Change</span></div>
+ </div>
+ <div class="chrome">
+  <div class="omni"><span class="chipsite"><span class="i s" data-i="search"></span></span><span class="txt"><span class="path" style="color:var(--ink3)">Search or type web address</span></span><span class="ob"><span class="i s" data-i="mic"></span></span></div>
+  <div class="actions">
+   <span class="act dis"><span class="i" data-i="arrow-left"></span>Back</span>
+   <span class="act dis"><span class="i" data-i="arrow-right"></span>Forward</span>
+   <span class="act"><span class="tabcount">4</span>Tabs</span>
+   <span class="act ask"><span class="i" data-i="sparkles"></span>Ask</span>
+   <span class="act"><span class="i" data-i="ellipsis-vertical"></span>Menu</span>
+  </div>
+ </div>
+ <div class="gesture"></div>
+</div></body></html>

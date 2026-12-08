@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OS-L45 · Lemma bar on the phone: tabs, bookmarks, history and web suggestions</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="os-l45-lemma-bar-on-the-phone-tabs-bookmarks-history-and-web">OS-L45 · Lemma bar on the phone: tabs, bookmarks, history and web suggestions</h1>
+<p>Repo: <code>lemma</code> · Lane: roadmap · 🔒 needs two approvals: no</p>
+<h2 id="current-state">Current state</h2>
+<p>Not started. Planner draft (v9 plan, 8 Dec 2026) for Control to edit and publish.</p>
+<h2 id="specification-planner-draft-8-dec-2026">Specification (planner draft, 8 Dec 2026)</h2>
+<p>On the Android app, the Lemma bar also searches what the phone knows: open tabs, bookmarks and history in the Room database, plus your search engine's suggestions (06 §4, 07 §6 and §8C). This task is the core half: the TypeScript signatures, the adapters and the providers. A23 builds the native methods. On the website and iPad nothing changes, because the bridge is absent.</p>
+<p>Done =</p>
+<ul><li>Behind <code>universalSearch</code> (added by OS-L44; no new flag): <code>src/platform/bridge.ts</code> and <code>port.ts</code> declare <code>browserSearchLocal({q, limit})</code>, <code>browserSuggest({q})</code>, <code>browserSettingsOpen()</code> and the background option of <code>browserOpenTab({url, background?})</code>, matching A23's contract fixtures. Each is feature-detected with <code>platformPort.life.supports(name)</code>; no call is made when absent. A bridge error or timeout drops that provider's rows silently.</li><li>Browser provider: rows from <code>browserSearchLocal</code> (50 ms budget), grouped as Browser, with "Bookmark · on this phone" style secondary lines. Personal tabs, bookmarks and history only; Private is never searched or shown.</li><li>Web suggestions provider: rows from <code>browserSuggest</code> (300 ms budget), shown only when the phone's setting Search suggestions is on (the native side obeys it). Core also does not call <code>browserSuggest</code> for text that looks like a secret (long digit runs, card or OTP patterns) and has unit tests for that filter.</li><li>Scope chip <code>@tabs</code> and the Browser chip use <code>browserSearchLocal</code>. On the phone, web-first ranking applies for text that does not look like a Lemma item (06 §3: omnibox default scope). Saved links show bookmarks together with collection rows, captures and web activity as one group with where each was saved.</li><li>A row or footer link "Search settings" calls <code>browserSettingsOpen()</code>.</li><li>When the bridge lacks a method the bar shows exactly what OS-L44 shows. Opening a result uses <code>openBrowser(url)</code> (OS-L39) and <code>browserOpenTab</code> when present.</li><li>No history or bookmark text is sent to the server. Nothing is stored beyond the existing device-local recents.</li></ul>
+<p>Tests: unit tests with a fake bridge for present, absent, error and slow providers; the secret filter; Private never requested; stable results when suggestions arrive late; flag off. Extend <code>tests/unit/platform/port.test.ts</code> and <code>tests/unit/platform/browser.test.ts</code>. A fixture test that parses A23's contract fixtures against the TypeScript types. Cite S-14 (no query on the server). Scope: src/features/search/**, src/platform/bridge.ts, src/platform/port.ts, src/platform/browser.ts, tests, docs/current/OS-L45.md Dependencies: none (no new npm package). Not: the native methods, Settings › Browser and the Android shortcut (A23); the omnibox itself (B28); bookmark sync to Supabase (D35, later); the mini browser (OS-L48).</p>
+<h2 id="notes">Notes</h2>
+<ul><li>Rules: <code>RULES.md</code>. Builder protocol: <code>roles/BUILDER.md</code>. Review rubric: <code>REVIEW.md</code>.</li><li>No new dependencies.</li><li>Needs: OS-L44 · Gate: none · Wave: 8.</li><li>Stacked start: build against <code>specs/A23.md</code> and A23's PR and fixtures; the contract-only need is not in <code>needs</code> (OP10). Android picks up this change only after Control moves the web pin (A3).</li><li>Check: the A23 launcher shortcut "Search Lemma" must open the bar. 09 assigns no core task for the entry route or intent handling. Settle the route in A23's fixtures; if core needs a handler, Control decides whether it is in this task's Scope.</li><li>Reviewer focus: Private never reaches the bar; suggestions respect the setting and secret filter; feature detection when methods are missing; no browsing data to the server.</li></ul><p class="small">Source: <code>specs/OS-L45.md</code></p></main></body></html>

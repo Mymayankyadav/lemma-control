@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lemma v9 plan: Chrome-grade browser, browsing with Claude, mini browser, Lemma bar</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="lemma-v9-plan-chrome-grade-browser-browsing-with-claude-mini">Lemma v9 plan: Chrome-grade browser, browsing with Claude, mini browser, Lemma bar</h1>
+<p><strong>8 December 2026 · for Mayank and Control.</strong> This is a plan only: no repository was changed. Open <code>index.html</code> for the readable version (it works offline on the phone), or read the Markdown files in order.</p>
+<p><strong>Three layers.</strong> The <strong>current app</strong> has the v7 interface and the B7/BF1 browser shell. <strong>v8</strong> is a design proposal that has not shipped. <strong>v9</strong> is this plan. Wherever this plan keeps or refers to a v8 screen, <code>10-v8-reference.md</code> lists it with its image (in <code>v8-reference/</code>), what v9 does with it, and the document or task that specifies it.</p>
+<h2 id="read-in-this-order">Read in this order</h2>
+<ol><li><a href="00-brief.html">00 · What you asked for, and how this plan answers it</a>: start here (5 min)</li><li><a href="10-v8-reference.html">10 · The v8 screens: what they are and how v9 uses them</a>: v8 is a proposal, not the current app; every v8 family with its image and v9 status</li><li><a href="09-roadmap-tasks.html">09 · Roadmap, tasks and decisions</a>: the decisions you need to make (D27–D35) and the 22 tasks</li><li><a href="03-browser-chrome-parity.html">03 · The browser at Chrome parity</a></li><li><a href="04-ai-cobrowsing.html">04 · Browsing together with Claude</a>: Companion, Draw to ask, Claude's marks, Save options, image provenance, research</li><li><a href="05-mini-browser.html">05 · The mini browser</a></li><li><a href="06-lemma-bar.html">06 · The Lemma bar</a></li><li><a href="01-screen-review.html">01 · Every non-frozen screen, reviewed</a> and <a href="02-chrome-parity.html">02 · Chrome parity checklist</a> (all 170 Must features mapped)</li><li><a href="07-architecture-contracts-data.html">07 · Architecture, contracts and data</a> and <a href="08-security-privacy.html">08 · Security and privacy</a>: for builders and reviewers</li><li><a href="SOURCES.html">Sources and method</a></li></ol>
+<h2 id="what-is-in-the-package">What is in the package</h2>
+<div class="tw"><table><thead><tr><th>Folder</th><th>Contents</th></tr></thead><tbody><tr><td><code>*.md</code></td><td>The plan (00–10), SOURCES</td></tr><tr><td><code>index.html</code>, <code>site/</code></td><td>The same documents as HTML pages, readable on a phone</td></tr><tr><td><code>mockups/</code></td><td>44 v9 concept screens: <code>index.html</code> (gallery), <code>png/</code> (day and night renders at 2×), <code>screens/</code> (HTML sources), <code>assets/</code> (kit: CSS, icons, fonts), <code>render.mjs</code></td></tr><tr><td><code>specs/</code></td><td>22 planner-draft specs in lemma-control's format (OS-L43–OS-L49, B28–B40, A24–A23), with an index</td></tr><tr><td><code>v8-reference/</code></td><td>The v8 proposal, for reference: <code>screens/</code> (one phone image per family, day and night), <code>areas/</code> (contact sheets by area), <code>visual/</code> (v8's CSS with the exact tokens)</td></tr><tr><td><code>board/</code></td><td><code>tasks-v9.yaml</code>, a draft board fragment for Control</td></tr><tr><td><code>reviews/</code></td><td>The per-area screen reviews and the Chrome feature list they were built from (see <code>reviews/README.md</code>)</td></tr><tr><td><code>tools/build_site.py</code></td><td>Rebuilds <code>index.html</code>, <code>site/</code> and the gallery from the Markdown (Python 3, no packages)</td></tr></tbody></table></div>
+<h2 id="the-plan-in-six-lines">The plan in six lines</h2>
+<ol><li><strong>The browser behaves like Chrome:</strong><ul><li>omnibox with suggestions as you type</li><li>Forward and Reload in one tap</li><li>tab groups and swipe-to-close with Undo</li><li>long-press menus</li><li>translate, reader view, listen, zoom and PDF</li><li>site permissions, and clearing data by time range</li></ul></li><li><strong>Claude browses with you.</strong> A Companion that never hides the page. You can share a selection, a piece of the page, an image or a video moment. Draw to ask; Claude points back with marks.</li><li><strong>Help with hard cases, within clear limits.</strong> Save options for media (legitimate routes only), <em>Where is this image from?</em> (no face recognition), and research runs that end in a cited report in your Reader.</li><li><strong>A mini browser</strong> that floats or docks under the tutor or the Reader, and keeps your tabs.</li><li><strong>The Lemma bar searches everything:</strong> web, money answers, saved links, all your Lemma items, commands and maths, with Ask always last.</li><li><strong>The other screens.</strong> The 246 non-frozen screen families get concrete fixes (48 px targets, Undo, less chrome, search). Because v8 never shipped, RC0 first brings the v8 look to the app and B40 brings it to the existing browser screens; RC1–RC8 then apply the fixes.</li></ol>
+<h2 id="how-the-package-is-split">How the package is split</h2>
+<p>The whole package is about 71 MB. As one zip it was too large for the Drive connector to take from this session, so it comes as several smaller zips named <code>lemma-v9-plan-2026-12-08-partNN-….zip</code>.</p>
+<ul><li>Each part unzips into the same <code>lemma-v9-plan/</code> folder. Unzip all of them into one place to rebuild the whole package.</li><li><strong>Part 01</strong> holds every document, spec, the board fragment, the HTML site and the mockup sources, and is enough to read the plan.</li><li>The other parts add the mockup renders (<code>mockups/png/</code>) and the v8 reference images (<code>v8-reference/screens/</code>, <code>v8-reference/areas/</code>). Without them the pages still open, but their pictures are missing.</li></ul>
+<h2 id="sharing-note">Sharing note</h2>
+<p>You set <code>lemma-v8-complete-archive.zip</code> to "anyone with the link" so it could be downloaded. You can set it back to Restricted.</p><p class="small">Source: <code>README.md</code></p></main></body></html>

@@ -1,0 +1,85 @@
+/* The quiet middle remains the page canvas. Cards and controls keep solid surfaces. */
+html[data-v8-aligned] body:has(> .deck-lemma-ground) {
+ isolation: isolate;
+}
+
+html[data-v8-aligned] .deck-lemma-ground {
+ position: fixed;
+ inset: 0;
+ width: 100%;
+ height: 100vh;
+ height: 100lvh;
+ z-index: -1;
+ overflow: hidden;
+ pointer-events: none;
+}
+
+html[data-v8-aligned] .deck-lemma-ground[data-oled] {
+ filter: brightness(.885) contrast(1.3);
+}
+
+/* Remove the old area-wide rose wash even while the illustration is disabled. */
+html[data-v8-aligned][data-v4-area="product"] :is(.pr-app-stage, .pr-immersive),
+html[data-v8-aligned][data-v4-area="money"][data-deck-muted][data-colour-theme^="warm"] .mn-main,
+html[data-v8-aligned][data-v4-area="components"][data-deck-muted] .cp-main {
+ background-image: none;
+}
+
+html[data-v8-aligned][data-v8-ground] .br-window:not(.br-private, .br-fullscreen) {
+ background: transparent;
+}
+
+/* The original compact state drawings use a muted disc, a single ink weight and one accent. */
+html[data-v8-aligned] .v8-line-illustration {
+ --v8-illustration-paper: var(--bg-card, #fff);
+ --v8-illustration-disc: var(--bg-hover, #f0eee6);
+ --v8-illustration-ink: var(--text-primary, #141413);
+ --v8-illustration-muted: var(--text-secondary, #5e5d59);
+ --v8-illustration-accent: var(--accent, #a8476d);
+ display: block;
+ max-width: 100%;
+ flex: none;
+ overflow: visible;
+ pointer-events: none;
+}
+
+html[data-v8-aligned][data-appearance-mode="night"] .v8-line-illustration {
+ --v8-illustration-paper: var(--bg-hover, #383836);
+ --v8-illustration-disc: var(--bg-card, #30302e);
+}
+
+html[data-v8-aligned] .v8-line-illustration:not(.br-home-art) {
+ width: clamp(76px, 15vw, 108px);
+ height: auto;
+}
+
+html[data-v8-aligned] .br-private .v8-line-illustration {
+ --v8-illustration-paper: var(--br-private-card);
+ --v8-illustration-disc: var(--br-private-rail);
+ --v8-illustration-ink: var(--br-private-ink);
+ --v8-illustration-muted: var(--br-private-secondary);
+ --v8-illustration-accent: var(--br-private-accent);
+}
+
+html[data-v8-aligned] .v8-line-illustration :is(.i, .m, .a) {
+ fill: none;
+ stroke-linecap: round;
+ stroke-linejoin: round;
+ stroke-width: 3;
+}
+
+html[data-v8-aligned] .v8-line-illustration .i { stroke: var(--v8-illustration-ink); }
+html[data-v8-aligned] .v8-line-illustration .m { stroke: var(--v8-illustration-muted); }
+html[data-v8-aligned] .v8-line-illustration .a { stroke: var(--v8-illustration-accent); }
+html[data-v8-aligned] .v8-line-illustration .bg { fill: var(--v8-illustration-disc); }
+html[data-v8-aligned] .v8-line-illustration .page { fill: var(--v8-illustration-paper); }
+html[data-v8-aligned] .v8-line-illustration .f { fill: var(--v8-illustration-accent); }
+
+html[data-v8-aligned]:not([data-deck-muted]) .v8-line-illustration.br-home-art,
+html[data-v8-aligned][data-v7-reduce-effects] .v8-line-illustration.br-home-art {
+ display: none;
+}
+
+@media (forced-colors: active) {
+ html[data-v8-aligned] :is(.deck-lemma-ground, .v8-line-illustration) { display: none; }
+}

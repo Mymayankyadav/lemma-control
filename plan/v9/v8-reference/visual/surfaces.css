@@ -1,0 +1,882 @@
+/* Native Lemma roles from the approved V7 Today and Study palette.
+   The alignment flag is applied only to V4-derived After frames. */
+html[data-v8-aligned][data-v4-area] {
+  --v8-page: var(--bg-page);
+  --v8-card: var(--bg-card);
+  --v8-raised: var(--v8-card);
+  --v8-overlay: var(--v8-raised);
+  --v8-border: var(--border);
+  --v8-control: var(--text-muted);
+  --v8-ink: var(--text-primary);
+  --v8-secondary: var(--text-secondary);
+  --v8-muted: var(--text-muted);
+  --v8-link: var(--accent);
+  --v8-accent: var(--accent);
+  --v8-hover: var(--bg-hover);
+  --v8-shadow: 0 1px 2px rgb(20 20 19 / 6%);
+  --v8-radius: 16px;
+  --v8-control-radius: 12px;
+  --v8-title-size: 2.5rem;
+  --v8-card-title-size: 1.375rem;
+  --v8-serif: "Lemma v7 Newsreader", "Newsreader", Georgia, serif;
+  --v8-sans: "Lemma v7 Instrument Sans", "Instrument Sans", system-ui, sans-serif;
+}
+
+html[data-v8-aligned][data-v4-area][data-appearance-mode="night"] {
+  --v8-shadow: inset 0 1px rgb(255 255 255 / 5%);
+}
+
+html[data-v8-aligned][data-v4-area][data-colour-theme="warm-paper"] {
+  --v8-page: #f5f3ef;
+  --v8-card: #fff;
+  --v8-border: #d4d1c9;
+  --v8-control: #7d7c76;
+  --v8-ink: #181716;
+  --v8-secondary: #5e5d59;
+  --v8-muted: #6f6e69;
+  --v8-link: #a14469;
+}
+
+html[data-v8-aligned][data-v4-area][data-colour-theme="warm-graphite"] {
+  --v8-page: #262624;
+  --v8-card: #343432;
+  --v8-overlay: #3b3b39;
+  --v8-border: #50504d;
+  --v8-control: #93938b;
+  --v8-ink: #f9f9f5;
+  --v8-secondary: #cac9c1;
+  --v8-muted: #a7a79f;
+  --v8-link: #f2b8cb;
+}
+
+html[data-v8-aligned][data-v4-area][data-colour-theme="warm-graphite-oled"] {
+  --v8-page: #000;
+  --v8-card: #151514;
+  --v8-overlay: #1d1d1b;
+  --v8-border: #3c3b38;
+  --v8-control: #8d8c85;
+  --v8-ink: #f2efe7;
+  --v8-secondary: #c9c6bc;
+  --v8-muted: #a6a398;
+  --v8-link: #ea95b2;
+}
+
+html[data-v8-aligned][data-v4-area][data-colour-theme="catppuccin-latte"] {
+  --v8-page: #eff1f5;
+  --v8-card: #fff;
+  --v8-border: #ccd0da;
+  --v8-control: #878a9c;
+  --v8-ink: #4c4f69;
+  --v8-secondary: #5c5f77;
+  --v8-muted: #696c82;
+  --v8-link: #8839ef;
+}
+
+html[data-v8-aligned][data-v4-area][data-colour-theme="catppuccin-latte-dark"] {
+  --v8-page: #1c1b29;
+  --v8-card: #272738;
+  --v8-overlay: #2e2d42;
+  --v8-border: #4d4b64;
+  --v8-control: #8986a4;
+  --v8-ink: #eceaf8;
+  --v8-secondary: #c5c3d8;
+  --v8-muted: #aaa8bf;
+  --v8-link: #c1a3ff;
+}
+
+html[data-v8-aligned][data-v4-area][data-colour-theme="catppuccin-latte-dark-oled"] {
+  --v8-page: #000;
+  --v8-card: #14131d;
+  --v8-overlay: #1c1b28;
+  --v8-border: #3c3a52;
+  --v8-control: #8986a4;
+  --v8-ink: #eceaf8;
+  --v8-secondary: #c5c3d8;
+  --v8-muted: #aaa8bf;
+  --v8-link: #c1a3ff;
+}
+
+html[data-v8-aligned][data-v4-area][data-contrast="high"] {
+  --v8-control: var(--text-secondary);
+  --v8-secondary: var(--v8-ink);
+  --v8-muted: var(--v8-ink);
+}
+
+@media (max-width: 760px) {
+  html[data-v8-aligned][data-v4-area] {
+    --v8-title-size: 2rem;
+    --v8-card-title-size: 1.25rem;
+  }
+}
+
+/* Keep the surface roles local to each app family and retain semantic palettes. */
+html[data-v8-aligned][data-v4-area="money"] {
+  --mn-paper: var(--v8-page);
+  --mn-surface: var(--v8-card);
+  --mn-line: var(--v8-border);
+  --mn-control-line: var(--v8-control);
+  --mn-ink: var(--v8-ink);
+  --mn-muted: var(--v8-secondary);
+  --mn-hover: var(--v8-hover);
+}
+
+html[data-v8-aligned][data-v4-area="money"] :is(.mn-panel, .mn-cash-hero, .mn-state) {
+  border-radius: var(--v8-radius);
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-panel {
+  box-shadow: var(--v8-shadow);
+}
+
+/* A summary and its dividers form one surface. These cells have no controls. */
+html[data-v8-aligned][data-v4-area="money"] .mn-content > .mn-metrics {
+  gap: 1px;
+  background: var(--mn-line);
+  border: 1px solid var(--mn-line);
+  border-radius: var(--v8-radius);
+  overflow: clip;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-content > .mn-metrics > .mn-metric {
+  flex-basis: max-content;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  background: var(--mn-surface);
+  border: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Keep the illustration outside each standalone record list or table. */
+html[data-v8-aligned][data-v4-area="money"] .mn-section > :is(.mn-rows, .mn-ledger, .mn-exposures, .mn-shopping, .mn-timeline):not(.mn-panel *) {
+  padding-inline: 16px;
+  background: var(--mn-surface);
+  border: 1px solid var(--mn-line);
+  border-radius: var(--v8-radius);
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-section > .mn-ledger:not(.mn-panel *) {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-section > .mn-ledger:not(.mn-panel *) .mn-ledger-row:first-child {
+  border-block-start: 0;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-section > .mn-ledger:not(.mn-panel *) tbody > tr:last-child,
+html[data-v8-aligned][data-v4-area="money"] .mn-section > .mn-ledger:not(.mn-panel *) tbody > tr:last-child > td,
+html[data-v8-aligned][data-v4-area="money"] .mn-section > .mn-shopping:not(.mn-panel *) > div:last-child {
+  border-block-end: 0;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-ledger :is(th, td),
+html[data-v8-aligned][data-v4-area="money"] .mn-ledger td::before {
+  overflow-wrap: normal;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-ledger .mn-money {
+  white-space: nowrap;
+}
+
+/* Use the existing labelled rows when the workspace rail leaves little table
+   width. A field can take a full line when its enlarged label needs it. */
+@media (max-width: 800px) {
+  html[data-v8-aligned][data-v4-area="money"] :is(.mn-ledger, .mn-ledger tbody) {
+    display: block;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-ledger thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-ledger-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 0 12px;
+    padding-block: 4px 8px;
+    border-bottom: 1px solid var(--mn-line);
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-ledger td {
+    display: grid;
+    align-content: start;
+    flex: 1 1 40%;
+    min-inline-size: auto;
+    max-inline-size: 100%;
+    height: auto;
+    border: 0;
+    padding: 4px 0;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-ledger td:has(a) {
+    padding: 0;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-ledger td:not(:first-child)::before {
+    content: attr(data-label);
+    color: var(--mn-muted);
+    font-size: .75rem;
+    font-weight: 600;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-ledger-row > td:first-child {
+    flex-basis: 100%;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-ledger tr > :last-child {
+    text-align: left;
+  }
+}
+
+/* The native 248px workspace rail leaves less space for the secondary column. */
+@media (max-width: 1068px) {
+  html[data-v8-aligned][data-v4-area="money"] .mn-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 360px) {
+  /* The native select already clips its enlarged selection text. Keep its
+     intrinsic overflow local while allowing the full keyboard focus outline. */
+  html[data-v8-aligned][data-v4-area="money"] .mn-field:has(> select) {
+    overflow: clip;
+    margin: -6px;
+    padding: 6px;
+  }
+}
+
+html[data-v8-aligned][data-v4-area="money"] :is(.mn-accent-panel, .mn-cash-hero) {
+  background: var(--mn-surface);
+  border-color: var(--mn-line);
+}
+
+html[data-v8-aligned][data-v4-area="money"] :is(.mn-details, .mn-btn:not(.mn-iconbutton)) {
+  border-radius: var(--v8-control-radius);
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-heading h1 {
+  font: 400 var(--v8-title-size)/1.15 var(--v8-serif);
+  letter-spacing: -.015em;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-accent-panel h2 {
+  font: 500 var(--v8-card-title-size)/1.875rem var(--v8-serif);
+  letter-spacing: normal;
+}
+
+html[data-v8-aligned][data-v4-area="money"] :is(.mn-row-link, .mn-btn-plain):hover {
+  background-color: var(--mn-hover);
+}
+
+html[data-v8-aligned][data-v4-area="money"] .money-review .money-choice:has(input:checked) {
+  background: var(--v8-page);
+}
+
+html[data-v8-aligned][data-v4-area="product"] {
+  --pr-page: var(--v8-page);
+  --pr-card: var(--v8-card);
+  --pr-border: var(--v8-border);
+  --pr-control-stroke: var(--v8-control);
+  --pr-ink: var(--v8-ink);
+  --pr-sub: var(--v8-secondary);
+  --pr-hover: var(--v8-hover);
+}
+
+html[data-v8-aligned][data-v4-area="product"][data-deck-muted] {
+  --pr-ground: none;
+}
+
+html[data-v8-aligned][data-v4-area="product"] :is(.pr-card, .pr-rows, .pr-question, .pr-task-group) {
+  border-radius: var(--v8-radius);
+}
+
+html[data-v8-aligned][data-v4-area="product"] :is(.pr-card:not(.pr-feature), .pr-rows) {
+  box-shadow: var(--v8-shadow);
+}
+
+html[data-v8-aligned][data-v4-area="product"] .pr-rows > :is(a, button, .pr-row):first-child {
+  border-start-start-radius: calc(var(--v8-radius) - 1px);
+  border-start-end-radius: calc(var(--v8-radius) - 1px);
+}
+
+html[data-v8-aligned][data-v4-area="product"] .pr-rows > :is(a, button, .pr-row):last-child {
+  border-end-start-radius: calc(var(--v8-radius) - 1px);
+  border-end-end-radius: calc(var(--v8-radius) - 1px);
+}
+
+html[data-v8-aligned][data-v4-area="product"] .pr-feature {
+  background: var(--pr-card);
+  border-color: var(--pr-border);
+  border-radius: 24px;
+}
+
+html[data-v8-aligned][data-v4-area="product"] :is(.pr-chat-user, .pr-suggestion) {
+  background: var(--v8-page);
+}
+
+html[data-v8-aligned][data-v4-area="product"] :is(.pr-suggestion, .pr-notice, .pr-details, .pr-btn, .pr-search) {
+  border-radius: var(--v8-control-radius);
+}
+
+html[data-v8-aligned][data-v4-area="product"] .pr-sheet {
+  background: var(--v8-overlay);
+  border-radius: var(--v8-radius);
+}
+
+html[data-v8-aligned][data-v4-area="product"] :is(.pr-app, .pr-immersive) .pr-page-title h1 {
+  font: 400 var(--v8-title-size)/1.15 var(--v8-serif);
+  letter-spacing: -.015em;
+}
+
+html[data-v8-aligned][data-v4-area="product"] .pr-feature h2 {
+  font: 500 var(--v8-card-title-size)/1.875rem var(--v8-serif);
+  letter-spacing: normal;
+}
+
+html[data-v8-aligned][data-v4-area="browser"] {
+  --br-page: var(--v8-page);
+  --br-card: var(--v8-card);
+  --br-line: var(--v8-border);
+  --br-ink: var(--v8-ink);
+  --br-secondary: var(--v8-secondary);
+  --br-muted: var(--v8-muted);
+  --br-accent-text: var(--v8-link);
+}
+
+html[data-v8-aligned][data-v4-area="browser"] .br-newtab::before {
+  background: var(--br-card);
+}
+
+html[data-v8-aligned][data-v4-area="browser"] :is(.br-handoff-hero, .br-drive-bar) {
+  background: var(--br-card);
+}
+
+html[data-v8-aligned][data-v4-area="browser"] .br-window:not(.br-private) .br-chat-user {
+  background: var(--v8-page);
+}
+
+html[data-v8-aligned][data-v4-area="browser"] .br-window:not(.br-private) .br-overlay-panel {
+  background: var(--v8-overlay);
+  border-radius: var(--v8-radius);
+}
+
+html[data-v8-aligned][data-v4-area="browser"] :is(.br-page-header .br-h1, .br-newtab .br-display) {
+  font: 400 var(--v8-title-size)/1.15 var(--v8-serif);
+  letter-spacing: -.015em;
+}
+
+html[data-v8-aligned][data-v4-area="components"] {
+  --cp-page: var(--v8-page);
+  --cp-card: var(--v8-card);
+  --cp-line: var(--v8-border);
+  --cp-ink: var(--v8-ink);
+  --cp-sub: var(--v8-secondary);
+}
+
+html[data-v8-aligned][data-v4-area="components"] :is(.cp-primary-card, .cp-banner, .cp-card.cp-error) {
+  background: var(--cp-card);
+}
+
+html[data-v8-aligned][data-v4-area="components"] .cp-banner {
+  border: 1px solid var(--cp-line);
+}
+
+html[data-v8-aligned][data-v4-area="components"] .cp-btn {
+  border-radius: var(--v8-control-radius);
+}
+
+html[data-v8-aligned][data-v4-area="components"] .cp-main h1 {
+  font: 400 var(--v8-title-size)/1.15 var(--v8-serif);
+  letter-spacing: -.015em;
+}
+
+/* Native controls use the stronger boundary role. Match it without changing
+   control geometry or validation, focus, and selected-state styling. */
+html[data-v8-aligned][data-v4-area="browser"] .br-window:not(.br-private) .br-field :is(input, textarea, select):not([aria-invalid="true"], :disabled, [readonly]),
+html[data-v8-aligned][data-v4-area="components"] .cp-field :is(input, select):not([aria-invalid="true"], :disabled, [readonly]) {
+  border-color: var(--v8-control);
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-main .mn-btn-primary,
+html[data-v8-aligned][data-v4-area="product"] .pr-main .pr-primary,
+html[data-v8-aligned][data-v4-area="browser"] .br-window :is(.br-panel, .br-page-header, .br-overlay-panel) .br-btn.br-primary,
+html[data-v8-aligned][data-v4-area="components"] .cp-main .cp-btn-primary {
+  font-weight: 600;
+}
+
+/* Use the same title and amount arrangement for every exposure. */
+html[data-v8-aligned][data-v4-area="money"] .mn-exposures > div {
+  gap: 6px;
+  padding-block: 14px;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-exposures > div > div:first-child {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 46%);
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .mn-exposures > div > div:first-child > span {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 520px) {
+  html[data-v8-aligned][data-v4-area="money"] .mn-exposures > div > div:first-child {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-exposures > div > div:first-child > span {
+    text-align: start;
+  }
+}
+
+/* Measure each tool by its complete label before wrapping the toolbar. */
+@media (max-width: 760px) {
+  html[data-v8-aligned][data-v4-area="product"] .pr-reading-tools {
+    display: flex;
+    gap: 8px 6px;
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-reading-tools .pr-btn {
+    box-sizing: border-box;
+    flex: 1 0 5.25em;
+    min-inline-size: max-content;
+    padding-inline: 4px;
+    white-space: nowrap;
+  }
+}
+
+/* Keep the equation inside the reading column, including at enlarged text. */
+html[data-v8-aligned][data-v4-area="product"] .pr-reading {
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: break-word;
+}
+
+html[data-v8-aligned][data-v4-area="product"] .pr-reading h2 {
+  hyphens: auto;
+}
+
+@media (max-width: 520px) {
+  html[data-v8-aligned][data-v4-area="product"] .pr-reading h2 {
+    font-size: clamp(1.45rem, 7vw, 1.9375rem);
+  }
+}
+
+html[data-v8-aligned][data-v4-area="product"] .pr-reading .pr-equation {
+  overflow-wrap: normal;
+}
+
+/* On narrow screens each palette has room for its full name and mode. */
+@media (max-width: 460px) {
+  html[data-v8-aligned][data-v4-area="product"] .pr-palette-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-swatch {
+    display: grid;
+    grid-template-columns: minmax(40px, 18%) minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-swatch .pr-check {
+    gap: 8px;
+    overflow-wrap: break-word;
+  }
+}
+
+html[data-v8-aligned][data-v4-area="components"] .cp-spec > header {
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+/* The Life history is the four-column table with dates as row headings.
+   Keep the existing columns on wide screens and pair labels with values on mobile. */
+@media (max-width: 600px) {
+  html[data-v8-aligned][data-v4-area="product"] .pr-table:has(thead th:nth-child(4)):has(tbody th[scope="row"]) {
+    display: block;
+
+    & thead {
+      position: absolute;
+      inline-size: 1px;
+      block-size: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      overflow-wrap: normal;
+    }
+
+    & thead th {
+      overflow-wrap: normal;
+    }
+
+    & tbody {
+      display: block;
+    }
+
+    & tbody tr {
+      display: block;
+      padding-block: 10px;
+      border-block-end: 1px solid var(--pr-border);
+    }
+
+    & tbody tr:last-child {
+      border-block-end: 0;
+    }
+
+    & tbody :is(th, td) {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 12px;
+      padding: 4px 0;
+      border: 0;
+      overflow-wrap: normal;
+    }
+
+    & tbody th {
+      color: var(--pr-ink);
+    }
+
+    & tbody td {
+      text-align: end;
+      font-variant-numeric: tabular-nums;
+    }
+
+    & td::before {
+      color: var(--pr-sub);
+      text-align: start;
+    }
+
+    & td:nth-child(2)::before {
+      content: "Study";
+    }
+
+    & td:nth-child(3)::before {
+      content: "Sleep";
+    }
+
+    & td:nth-child(4)::before {
+      content: "Screen";
+    }
+  }
+}
+
+/* On phones, treat Portfolio's summary as a single list with aligned values. */
+@media (max-width: 520px) {
+  html[data-v8-aligned][data-v4-area="money"] .mn-portfolio-band > .mn-metrics > .mn-metric {
+    display: flex;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding-block: 12px;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-portfolio-band .mn-metric + .mn-metric {
+    border-block-start: 1px solid var(--mn-line);
+    border-inline-start: 0;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-portfolio-band .mn-metric > strong {
+    margin-inline-start: auto;
+    font-size: 1.625rem;
+    text-align: end;
+    font-variant-numeric: tabular-nums;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-portfolio-band .mn-metric > p {
+    flex-basis: 100%;
+    text-align: end;
+  }
+}
+
+@media (max-width: 520px) {
+  /* Give record titles the whole reading line on phones. The value occupies
+     a second line only when the row actually contains one. */
+  html[data-v8-aligned][data-v4-area="money"] .mn-row:has(> .mn-row-value:not(:empty)) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 4px 8px;
+    padding-block: 12px;
+
+    &:has(> .mn-iconbox) {
+      grid-template-columns: auto minmax(0, 1fr) auto;
+    }
+
+    & > .mn-iconbox {
+      grid-column: 1;
+      grid-row: 1 / span 2;
+    }
+
+    & > :is(.mn-row-text, .mn-row-value) {
+      grid-column: -3 / -2;
+      overflow-wrap: break-word;
+    }
+
+    & > .mn-row-value {
+      text-align: start;
+      font-variant-numeric: tabular-nums;
+    }
+
+    & > .mn-icon,
+    & > .money-chevron {
+      grid-column: -2 / -1;
+      grid-row: 1 / span 2;
+      align-self: center;
+    }
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-stats > div,
+  html[data-v8-aligned][data-v4-area="product"] .pr-facts > div {
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-stats :is(dt, dd),
+  html[data-v8-aligned][data-v4-area="product"] .pr-facts :is(dt, dd) {
+    max-inline-size: 100%;
+    overflow-wrap: break-word;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-stats dd,
+  html[data-v8-aligned][data-v4-area="product"] .pr-facts dd {
+    margin-inline-start: auto;
+    text-align: end;
+  }
+}
+
+@media (max-width: 390px) {
+  html[data-v8-aligned][data-v4-area="product"] .pr-row:has(> .pr-book-cover),
+  html[data-v8-aligned][data-v4-area="product"] #pr-book-results > .pr-row,
+  html[data-v8-aligned][data-v4-area="product"] .pr-row:is([data-deck-target="source-reader"], [data-deck-target="reader-source-pending"]):has(> .pr-glyph),
+  html[data-v8-aligned][data-v4-area="product"] .pr-immersive .pr-row:has(> .pr-glyph) {
+    position: relative;
+    flex-wrap: wrap;
+    padding-inline-end: 36px;
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-row:has(> .pr-book-cover) > .pr-row-copy,
+  html[data-v8-aligned][data-v4-area="product"] #pr-book-results > .pr-row > .pr-row-copy,
+  html[data-v8-aligned][data-v4-area="product"] .pr-row:is([data-deck-target="source-reader"], [data-deck-target="reader-source-pending"]):has(> .pr-glyph) > .pr-row-copy,
+  html[data-v8-aligned][data-v4-area="product"] .pr-immersive .pr-row:has(> .pr-glyph) > .pr-row-copy {
+    flex-basis: min-content;
+    max-inline-size: 100%;
+    overflow-wrap: break-word;
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-row:has(> .pr-book-cover) > .pr-row-end,
+  html[data-v8-aligned][data-v4-area="product"] #pr-book-results > .pr-row > .pr-row-end,
+  html[data-v8-aligned][data-v4-area="product"] .pr-row:is([data-deck-target="source-reader"], [data-deck-target="reader-source-pending"]):has(> .pr-glyph) > .pr-row-end,
+  html[data-v8-aligned][data-v4-area="product"] .pr-immersive .pr-row:has(> .pr-glyph) > .pr-row-end {
+    position: absolute;
+    inset-inline-end: 12px;
+    inset-block-start: calc(50% - 8px);
+  }
+}
+
+@media (max-width: 390px) {
+  html[data-v8-aligned][data-v4-area="money"] .money-review .money-comparison {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .money-review .money-task:has(.money-row-state) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .money-task > .money-row-state {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: start;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .money-task:has(.money-row-state) > .money-chevron {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .money-review .money-task :is(strong, .mn-row-sub) {
+    overflow-wrap: break-word;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-section-head h2 {
+    font-size: 1.125rem;
+    overflow-wrap: break-word;
+  }
+}
+
+@media (max-width: 390px) {
+  html[data-v8-aligned][data-v4-area="money"] .mn-row-link:has(> .mn-iconbox):has(> .mn-row-value:empty) {
+    position: relative;
+    flex-wrap: wrap;
+    padding-inline-end: 24px;
+
+    & > .mn-row-text {
+      flex-basis: min-content;
+      max-inline-size: 100%;
+      overflow-wrap: break-word;
+    }
+
+    & > .mn-icon {
+      position: absolute;
+      inset-inline-end: 0;
+      inset-block-start: calc(50% - 8px);
+    }
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-row:has(> .mn-row-value:not(:empty)):has(> .mn-pill) {
+    & > .mn-row-text {
+      grid-row: 1;
+    }
+
+    & > .mn-row-value {
+      grid-row: 2;
+    }
+
+    & > .mn-pill {
+      grid-column: -3 / -2;
+      grid-row: 3;
+      justify-self: start;
+    }
+
+    & > :is(.mn-iconbox, .mn-icon) {
+      grid-row: 1 / span 3;
+    }
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-item-detail > div:first-of-type {
+    flex-basis: min-content;
+  }
+
+  html[data-v8-aligned][data-v4-area="money"] .mn-item-detail h2 {
+    overflow-wrap: break-word;
+  }
+}
+
+/* The low point's date is supporting detail for the amount. */
+html[data-v8-aligned][data-v4-area="money"] [data-money-cash-result] [data-money-output="cashLowDate"] {
+  display: block;
+  margin-block-start: 2px;
+  font-weight: 400;
+}
+
+@media (max-width: 520px) {
+  /* The sign-in preview uses a compact heading within its single-column flow. */
+  html[data-v8-aligned][data-v4-area="product"] .money-consent:not(:has(.pr-facts)) .pr-page-title h1 {
+    font-size: clamp(1.5rem, 8.5vw, 2rem);
+    line-height: 1.15;
+  }
+
+  /* Native source details can contain a full mailbox address. Constrain the
+     inherited grid tracks so the address wraps inside the example card. */
+  html[data-v8-aligned][data-v4-area="product"] .pr-native :is(.pr-page-body, .pr-facts) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Share the label and control tracks in the availability and study grids.
+   A longer label can wrap without stretching the neighboring input. */
+html[data-v8-aligned][data-v4-area="product"] .pr-form > .pr-grid:has(> .pr-field > :is(input[name="minimum"], input[name="recall"], input[name="cycles"], input[name="cards"])):not(:has(> :not(.pr-field), > .pr-field > small)) > .pr-field {
+  grid-template-rows: subgrid;
+  grid-row: span 2;
+}
+
+@media (max-width: 520px) {
+  /* A daily duration precedes the paired start/end times on phone forms. */
+  html[data-v8-aligned][data-v4-area="product"] .pr-form > .pr-grid:has(> .pr-field > input[name="start"][type="time"]) > .pr-field:has(> input[name="minimum"]) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 350px) {
+  html[data-v8-aligned][data-v4-area="product"] .pr-sheet .pr-grid:has(> .pr-field > input[name="wednesday"]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  /* The cover and its reading details share a row only while the text fits. */
+  html[data-v8-aligned][data-v4-area="product"] .pr-book {
+    flex-wrap: wrap;
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-book > .pr-book-cover {
+    min-inline-size: min-content;
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-book > div:last-child {
+    flex: 1 0 min-content;
+    max-inline-size: 100%;
+  }
+
+  html[data-v8-aligned][data-v4-area="product"] .pr-book .pr-support {
+    overflow-wrap: normal;
+  }
+
+  /* Share width after the labels and units have their minimum widths. */
+  html[data-v8-aligned][data-v4-area="product"] :is(.pr-immersive .pr-page-body, .pr-page-body:has(.pr-row[data-deck-target="life-progress"])) > .pr-metrics {
+    grid-template-columns: repeat(3, minmax(min-content, 1fr));
+
+    & > .pr-metric :is(span, strong) {
+      overflow-wrap: normal;
+    }
+  }
+}
+
+@media (max-width: 350px) {
+  /* Crash Plan and Life Weekly need space for both units and complete labels. */
+  html[data-v8-aligned][data-v4-area="product"] :is(.pr-immersive .pr-page-body, .pr-page-body:has(.pr-row[data-deck-target="life-progress"])) > .pr-metrics {
+    grid-template-columns: minmax(0, 1fr);
+
+    & > .pr-metric {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 12px;
+      padding: 10px 12px;
+      border-inline-end: 0;
+      border-block-end: 1px solid var(--pr-border);
+    }
+
+    & > .pr-metric:last-child {
+      border-block-end: 0;
+    }
+
+    & > .pr-metric strong {
+      margin-inline-start: auto;
+      text-align: end;
+    }
+  }
+
+  /* Keep the reading size and recover width from the paper inset. */
+  html[data-v8-aligned][data-v4-area="product"] .pr-immersive .pr-reading {
+    padding-inline: 8px;
+  }
+}
+
+/* These two decision panels already have a 12px grid gap between their
+   heading, explanation, facts and actions. Keep their supporting copy close. */
+html[data-v8-aligned][data-v4-area="money"] .money-suggested .mn-accent-panel:has(> .money-actions > [data-deck-target="money-v7-cash-check"]) > p,
+html[data-v8-aligned][data-v4-area="money"] .money-suggested .mn-accent-panel:has(> [data-money-form="supply"]) > p {
+  margin-block-start: 0;
+}
+
+html[data-v8-aligned][data-v4-area="money"] .money-suggested .mn-accent-panel:has(> .money-actions > [data-deck-target="money-v7-cash-check"]) > .money-actions,
+html[data-v8-aligned][data-v4-area="money"] .money-suggested .mn-accent-panel > [data-money-form="supply"] {
+  margin-block-start: 4px;
+}

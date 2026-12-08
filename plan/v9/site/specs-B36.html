@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B36 · Save options for media and Save this moment 🔒</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="b36-save-options-for-media-and-save-this-moment">B36 · Save options for media and Save this moment 🔒</h1>
+<p>Repo: <code>lemma-browser</code> · Lane: roadmap · 🔒 needs two approvals: yes</p>
+<h2 id="current-state">Current state</h2>
+<p>Not started. Planner draft (v9 plan, 8 Dec 2026) for Control to edit and publish. Gated by D32: do not start before Control records it.</p>
+<h2 id="specification-planner-draft-8-dec-2026">Specification (planner draft, 8 Dec 2026)</h2>
+<p>When a site has no download button the owner is stuck. Save options finds every legitimate way to keep a video or audio and says plainly when there is none. It never breaks copy protection, stitches streams or recommends tools that do (lemma-v9-plan 04 §6; 07 §2.3, §5; invariant 13). It adds the <code>media_info</code> read step and the site-rule action <code>media.save</code> (D32) to the rule engine, whose defaults are security-sensitive.</p>
+<p>Done =</p>
+<ul><li>**<code>media_info</code> step.** A read step that reports for each media element on the page: kind, title, duration and current time, <code>source</code> (<code>direct</code>, <code>stream</code>, <code>protected</code>, <code>unknown</code>), the page's own download links, licence hints (<code>rel="license"</code>, schema.org <code>license</code>, Creative Commons badges, archive hosts), caption tracks and an app-link flag. Classification: direct means an unprotected <code>.mp4</code>, <code>.webm</code>, <code>.mp3</code> or <code>.m4a</code> URL; stream means HLS, DASH or a <code>blob:</code> MediaSource; protected means EME active (from the media and content-permission delegates and page map). The direct media URL is never put in a result for the chat; only <code>source</code> and the options are.</li><li>**Rule action <code>media.save</code> (D32).** Values Off, Ask, Allow in <code>rules/**</code>, with a schema branch and a defaults revision. Default Ask for sites with a licence hint or an archive host (Internet Archive, Wikimedia Commons, NPTEL, MIT OCW, arXiv) and Off elsewhere. Merge order and strictness follow B11: loosening needs this phone's signature. Claude cannot save in Drive unless the rule is Allow, and every save is logged. The action is never granted to never-ask origins.</li><li><strong>Save options sheet</strong> (long-press video, media controls ⋯, menu, Companion "How can I save this?"), showing only what applies, in this order: Download (offered by the site: taps the site's own link); Save video file (direct and unprotected and rule Ask or Allow; saved through the download manager with title, source and any licence hint; Ask confirms each time); Open in the app to save offline (after the B9 confirmation); Save captions as text (timestamped transcript to Lemma notes or the Reader through host hooks that hide when unregistered); Save this moment (always: a bookmark at the current time with thumbnail, title and link in Lemma's Capture inbox; reopening resumes there); Ask Claude for a legitimate copy (a read-only lookup request through the Companion hook); and "Why can't I save this?" for streams and protected media: "This video is streamed in protected pieces, so Lemma can't save it. The site's app may offer offline viewing." No workaround is ever offered.</li><li>Normal download warnings and Safe Browsing apply to every save. No script or CSS is injected; reading media state uses the page map and engine delegates.</li><li>No flag; canary only until Harden.</li></ul>
+<p>Invariants that must hold: no save row or advice for stream, protected or unknown sources, in the sheet or in any string Claude reads; Off means no save; Ask asks every time; only the owner loosens <code>media.save</code>, on the phone with the lock; the AI cannot save media unless the rule is Allow; the audit entry exists before any result reaches the chat.</p>
+<p>Tests: S-7 fixture pages with HLS, DASH, MSE blob and EME media show no save row; a direct MP4 on an Off site shows no save row and on an Ask site asks. <code>RuleEngine</code> unit tests: default per host class, merge order, a looser value without the signature is refused, never-ask never allowed, schema loading of the new defaults revision (older revisions still load), and existing <code>ruleEngineTest</code> and B22 and B27 suites pass. JVM tests for <code>media_info</code> classification and for the sheet's option order. Fixtures in <code>testing/**</code> run in <code>full-e2e</code>; saving a real Internet Archive file is an Owner phone check.</p>
+<p>Scope: browser-shell/media/<strong>, browser-shell/menu/</strong>, rules/<strong>, agent/</strong>, guard-extension/pagemap/<strong>, testing/</strong>, browser-shell/src/main/res/<strong>, browser-shell/src/test/</strong>, sample/**, tests, docs/current/B36.md</p>
+<p>Not: the <code>media-info</code> schema, MCP <code>media_info</code> op and tool-description text (OS-L46; test S-11 is core's); the long-press menu rows (B30 registers them); the Companion (B34); image provenance (B37); streaming or DRM handling of any kind.</p>
+<h2 id="notes">Notes</h2>
+<ul><li>Needs: B30 · Gate: D32 · Wave: 9</li><li>owner_after_merge: "Open an Internet Archive video › Save options › Save video file; a streaming site says why it can't"</li><li>Cross-repo: whether <code>life_site_rules</code> constrains <code>media.save</code> in SQL is a core check (07 §4.1); this task builds the engine side against the OS-L46 <code>site-rule</code> fixtures. If the contract is not published yet, record the assumed value names in <code>docs/current/B36.md</code>.</li><li>Reviewer focus (08 §5): S-7 passes; invariant 13; <code>media.save</code> cannot be loosened without the signature; audit before result; no dependency beyond the spec. Two approvals on the same head.</li><li>No new dependencies. Rules: <code>RULES.md</code>. Builder protocol: <code>roles/BUILDER.md</code>. Review rubric: <code>REVIEW.md</code>.</li></ul><p class="small">Source: <code>specs/B36.md</code></p></main></body></html>

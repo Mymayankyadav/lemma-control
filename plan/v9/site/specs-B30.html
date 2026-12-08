@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B30 · Menu sheet, long-press menus and the selection toolbar</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="b30-menu-sheet-long-press-menus-and-the-selection-toolbar">B30 · Menu sheet, long-press menus and the selection toolbar</h1>
+<p>Repo: <code>lemma-browser</code> · Lane: roadmap · 🔒 needs two approvals: no</p>
+<h2 id="current-state">Current state</h2>
+<p>Not started. Planner draft (v9 plan, 8 Dec 2026) for Control to edit and publish.</p>
+<h2 id="specification-planner-draft-8-dec-2026">Specification (planner draft, 8 Dec 2026)</h2>
+<p>The v8 menu is a short list and the page has no long-press or selection actions. This task adds Chrome's menu sheet, the link, image and media long-press sheets, and the text-selection toolbar, with Lemma's strongest link between browsing and study: Make a card and Highlight (lemma-v9-plan 03 §5 and §6; 07 §5, module <code>browser-shell/menu/**</code>). B31, B34, B36 and B37 hang their rows on the action registry built here.</p>
+<p>Done =</p>
+<ul><li><strong>Action registry.</strong> <code>MenuAction</code> (id, group, label, visibility predicate, handler) and <code>MenuHost</code> hooks so later tasks add rows without editing this module. Rows whose handler is not registered are absent, not disabled. Hooks defined here: <code>MakeCard</code>, <code>Highlight</code>, <code>SaveToLemma</code>, <code>OpenInMiniBrowser</code>, <code>AskAbout</code>, <code>SaveOptions</code>, <code>FindImageSource</code>, <code>ResearchThis</code>, <code>WatchWithClaude</code>, <code>LetClaudeDrive</code>, <code>WhatClaudeSaw</code>, <code>BackToWorkspace</code>.</li><li><strong>Menu sheet.</strong> A bottom sheet at half height, scrollable to full, in the order of 03 §5: icon row (Forward, Bookmark star that toggles with the snackbar "Saved to Bookmarks · Edit", Download page, Site information, Reload); Tabs; Your browsing (Bookmarks, History, Downloads, Reading list, Recent tabs); This page (Share, Find in page, Desktop site switch, Zoom row hook, Print hook, plus rows for B31 tools); With Claude; Lemma. A Quick delete row (Last 15 minutes) that calls B33's <code>clearData</code> hook once present. The private menu shows only the icon row, Tabs, This page and Back to workspace; With Claude and Lemma rows are absent, not disabled.</li><li><strong>Long-press sheets.</strong> From <code>ContentDelegate.onContextMenu</code> (element type, link, image or media source): a bottom sheet with a header (thumbnail or link, host) and rows per target.<ul><li>Link: Open in new tab, in a group, in a private tab, Open in mini browser, Preview, Copy link, Copy link text, Share link, Download link, Ask about this link, Add to Reading list.</li><li>Image: Open in new tab, Download, Copy, Share, Search with… (Google Lens, Bing, TinEye, Yandex; default first), Ask about this image, Find where this image comes from, Save to Lemma.</li><li>Video or audio: Picture-in-picture, Ask about this moment, Save this moment, Save options…, Copy media address (direct file only), Loop, Show controls.</li></ul></li><li><strong>Selection toolbar.</strong> A custom <code>SelectionActionDelegate</code> shows Copy, Search, Ask, Explain, Translate, Define, Highlight, Make a card, Share, Select all. Make a card hands <code>{quote, url, title}</code> to the <code>MakeCard</code> host hook; Highlight hands the same to <code>Highlight</code>. Neither sends anything to Claude. Ask, Explain and Define route to <code>AskAbout</code> and do nothing when no Companion is registered.</li><li><strong>Safety.</strong> Menus render in the owner's UI layer, never inside the page. A link's own text is shown as data, never run. <code>Copy media address</code> only for direct files, never for stream or protected sources (invariant 13). Private tabs get no Ask, Claude, Lemma or Save-to-Lemma rows.</li><li>No flag; reaches testers in the canary build until Harden.</li><li><strong>Accessibility.</strong> Every new control has a TalkBack label and state, focus order follows the visual order, touch targets are at least 48 px, and text scaled to 200 % does not clip. The device fixtures check labels on the new screens, and the Owner check includes one pass with TalkBack on.</li></ul>
+<p>Tests: JVM unit tests in <code>browser-shell/src/test/**</code> for registry visibility (Private menu, missing hooks), row order per target, <code>MakeCard</code> and <code>Highlight</code> payloads, Quick delete wiring, and that no row appears for stream or protected media. Fixture checks in <code>testing/**</code> and <code>sample/**</code> for the context-menu element types on a fixture page (link, image, video, selection) run in <code>full-e2e</code>. Owner phone check below.</p>
+<p>Scope: browser-shell/menu/<strong>, browser-shell/src/main/java/org/lemma/browser/shell/ManualTabView.kt, browser-shell/src/main/res/</strong>, browser-shell/src/test/<strong>, sample/</strong>, testing/fixtures/**, tests, docs/current/B30.md</p>
+<p>Not: the omnibox and toolbar (B28); Translate, Reader view, Listen, Zoom, Print and QR behaviour (B31); the Companion and Ask handlers (B34); Save options (B36); Where is this image from (B37); the mini browser itself (B39); the Settings screens (B32); the core and bridge side of Make a card, Highlight and Save to Lemma (host tasks).</p>
+<h2 id="notes">Notes</h2>
+<ul><li>Needs: B28 · Gate: none · Wave: 8</li><li>owner_after_merge: "Long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card"</li><li>Rows for later features (Open in mini browser, Ask, Save options, Where is this image from) stay hidden until their task registers a handler, so this task merges alone.</li><li>No new dependencies. Rules: <code>RULES.md</code>. Builder protocol: <code>roles/BUILDER.md</code>. Review rubric: <code>REVIEW.md</code>.</li></ul><p class="small">Source: <code>specs/B30.md</code></p></main></body></html>

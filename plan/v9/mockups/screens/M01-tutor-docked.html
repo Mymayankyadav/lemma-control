@@ -1,0 +1,44 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>M1 · Tutor with the mini browser docked</title>
+<meta name="caption" content="The tutor chat takes the top half; the mini browser is docked below a draggable divider with a Wikipedia page open. A chip in the composer sends the page to the tutor (05 §2.3).">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script>
+<style>
+.fav{width:24px;height:24px;border-radius:6px;background:#54595d;color:#fff;font:700 13px/24px var(--sans);text-align:center;flex:none}
+.fav.g{background:#3f6b52}.fav.a{background:#b04a2f}
+.ministrip{position:relative}
+.ministrip .ib,.minitb .ib{width:44px;height:44px}.minitb .ib{height:48px;width:42px}
+.minitb .askb{display:flex;align-items:center;gap:4px;height:44px;padding:0 8px;color:var(--ai);font:600 14px/1 var(--sans)}
+.pg{background:var(--web-bg);color:var(--web-ink);font:400 14px/1.5 Arial,Roboto,sans-serif;padding:12px 16px;overflow:hidden;position:relative}
+.pg h1{font:400 22px/1.2 Georgia,serif;margin:0 0 4px;border-bottom:1px solid var(--web-line);padding-bottom:4px}
+.pg p{margin:6px 0}.pg a{color:var(--web-link)}.pg .sm{font-size:12px;color:var(--web-mute)}
+.pg .mut{color:var(--web-ink);opacity:.62;font-size:12px}
+.mx{display:inline-grid;grid-template-columns:auto auto;gap:2px 14px;border-left:2px solid currentColor;border-right:2px solid currentColor;border-radius:4px;padding:1px 7px;vertical-align:middle;font:15px/1.25 Georgia,serif;text-align:center}
+.msgs .msg{padding:6px 16px}.msgs .msg .t{font-size:14.5px;line-height:1.42}
+.msgs .msg.ai .t{color:var(--ink);background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:10px 12px}
+.msgs .msg.you{display:flex;flex-direction:column;align-items:flex-end}
+.pagechip{display:flex;margin:0 12px;height:34px;align-items:center}
+.pagechip .attach{height:34px;border-radius:17px;color:var(--ink);border-color:var(--border)}
+.pagechip .i{color:var(--ink3)}
+.reading p{margin:0 0 14px}
+.gripc{position:absolute;right:3px;bottom:3px;width:16px;height:16px;color:var(--ink3)}
+.divider:has(>span):after{display:none}
+.tbar{position:absolute;left:0;right:0;height:56px;display:flex;align-items:center;gap:10px;padding:0 16px;background:var(--page);border-top:1px solid var(--hair);font:500 13px/1 var(--sans);color:var(--ink2)}
+.tbar .pr{flex:1;height:4px;border-radius:2px;background:var(--sunk)}.tbar .pr i{display:block;height:4px;width:46%;border-radius:2px;background:var(--rose)}
+</style></head>
+<body><div class="phone"><div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div><div style="position:absolute;left:0;right:0;top:36px;height:384px;display:flex;flex-direction:column">
+<div class="apphdr"><span class="ib"><span class="i " data-i="arrow-left"></span></span><span class="ttl ell">Tutor · Linear algebra</span><span class="ib"><span class="i " data-i="ellipsis"></span></span></div>
+<div class="msgs grow" style="overflow:hidden">
+ <div class="msg you"><div class="bubble2" style="font-size:14.5px">What is an eigenvalue, in plain words?</div></div>
+ <div class="msg ai"><div class="who">Tutor</div><div class="t">An eigenvalue is a number &lambda; for which some nonzero vector v satisfies <b>Av = &lambda;v</b>. The matrix only stretches or flips v; it does not turn it.
+ <div class="row" style="margin-top:8px"><span class="chip" style="height:30px;font-size:13px"><span class="i xs" data-i="globe"></span>Look it up</span></div></div></div>
+</div>
+<div class="pagechip"><span class="attach"><span class="i xs" data-i="globe"></span><span class="ell" style="max-width:250px">Page: Eigenvalues and eigenvectors</span><span class="i xs" data-i="x"></span></span></div>
+<div class="composer" style="margin-bottom:8px"><span class="grow">Ask the tutor</span><span class="send"><span class="i " data-i="arrow-up"></span></span></div>
+</div>
+<div class="divider" style="top:420px"></div>
+<div style="position:absolute;left:0;right:0;top:442px;bottom:18px;display:flex;flex-direction:column;background:var(--overlay)">
+<div class="ministrip"><span class="fav ">W</span><span class="grow ell">en.wikipedia.org</span><span class="ib"><span class="i s" data-i="maximize-2"></span></span><span class="ib"><span class="i s" data-i="x"></span></span></div><div class="pg grow"><h1>Eigenvalues and eigenvectors</h1>
+<div class="mut">From Wikipedia, the free encyclopedia</div>
+<p>In linear algebra, an <b>eigenvector</b> of a linear map is a nonzero vector that changes only by a scalar factor when the map is applied. That factor is the <b>eigenvalue</b> &lambda;.</p>
+<p>For <span class="mx"><span>2</span><span>1</span><span>1</span><span>2</span></span> the vector (1, 1) is sent to (3, 3), so &lambda; = 3. The vector (1, &minus;1) is sent to itself, so &lambda; = 1.</p></div><div class="minitb"><span class="ib"><span class="i " data-i="arrow-left"></span></span><span class="ib"><span class="i s" data-i="rotate-cw"></span></span><span class="mo"><span class="i xs" data-i="lock"></span><span class="ell">en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors</span></span><span class="askb"><span class="i s" data-i="sparkles"></span>Ask</span><span class="ib"><span class="i " data-i="ellipsis"></span></span></div></div>
+<div class="gesture"></div></div></body></html>

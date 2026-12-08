@@ -1,0 +1,49 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>C05 · What the drawing sends, with secrets hidden</title>
+<meta name="caption" content="The Companion at about 60% height after Ask. Your message carries a thumbnail of the captured area with strokes; the one-time code field is covered by a solid grey box. 04 §3.2–3.3.">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script><style>
+.thumb{width:300px;border-radius:10px;overflow:hidden;border:1px solid var(--border);background:var(--web-bg);color:var(--web-ink);font:13px Arial,sans-serif;position:relative;padding:10px 12px 12px}
+.hid{height:34px;border-radius:6px;background:var(--control);color:var(--page);display:flex;align-items:center;justify-content:center;gap:6px;font:600 12px var(--sans);background-image:repeating-linear-gradient(45deg,transparent 0 6px,color-mix(in srgb,var(--page) 12%,transparent) 6px 12px)}
+</style><style>
+.pc{border:1px solid var(--web-line);border-radius:10px;padding:10px 12px;margin-bottom:10px;height:90px}
+.pc .r{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:16px}
+.pc .r small{font-weight:400;color:#777;font-size:13px}
+.pc .pb{margin-top:8px;height:40px;border-radius:8px;background:var(--web-link);color:var(--web-bg);font:700 14.5px/40px Arial,sans-serif;text-align:center}
+.pc .pb.alt{background:transparent;color:var(--web-link);border:1.5px solid var(--web-link);line-height:37px}
+.fine{font-size:12.5px;color:#777;line-height:1.45}
+.iconrow .ib{width:44px;height:48px}
+</style></head>
+<body><div class="phone">
+ <div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+ <div class="web" style="bottom:0"><div class="site-h"><span class="logo"></span>Studyhub</div><div class="wpad">
+   <h1 style="font-size:23px;margin:0 0 4px">Choose your plan</h1>
+   <p style="margin:0 0 12px;color:#777;font-size:14px">Switch or cancel any time from Settings.</p>
+   <div id="cards" style="position:relative;height:300px">
+    <div class="pc"><div class="r"><span>Monthly</span><small>₹299/month</small></div><div class="pb alt">Monthly plan ₹299/month</div></div>
+    <div class="pc"><div class="r"><span>Yearly</span><small>₹2,999/year</small></div><div class="pb alt">Yearly plan ₹2,999/year</div></div>
+    <div class="pc" id="stu"><div class="r"><span>Student</span><small>₹99/month</small></div><div class="pb" id="stubtn">Student plan ₹99/month</div></div>
+    
+   </div>
+   <div class="fine" style="margin-top:10px">Student price needs a college email. Prices include GST. Yearly renews at ₹2,999.</div>
+  </div></div>
+ <div class="sheet" style="height:520px;display:flex;flex-direction:column">
+  <div class="grab"></div>
+  <div class="aihead"><span class="aidot">C</span><b style="font:600 16px var(--sans);color:var(--ai)">Claude</b><span class="live">listening · 14 min</span><span class="grow"></span><span class="ib" style="width:40px"><span class="i " data-i="ellipsis"></span></span><span class="btn sm">Stop</span></div>
+  <div class="msg you"><div class="who">You · 18:04</div><div class="bubble2">
+   <div class="thumb">
+    <div style="font-weight:700;font-size:13.5px;margin-bottom:6px">Verify student status</div>
+    <div style="font-size:11.5px;color:#777;margin-bottom:3px">One-time code</div>
+    <div class="hid"><span class="i xs" data-i="eye-off"></span>Hidden by Lemma</div>
+    <div style="position:relative;margin-top:10px"><div style="height:36px;border-radius:7px;background:var(--web-link);color:var(--web-bg);font:700 13.5px/36px Arial;text-align:center">Student plan ₹99/month</div>
+    <svg class="stroke" viewBox="0 0 276 36" style="overflow:visible"><path d="M12 6 C60 -8 230 -8 266 10 C276 24 230 46 120 44 C40 44 -8 32 8 12 C14 4 30 2 44 4" fill="none" stroke="var(--rose)" stroke-width="3" stroke-linecap="round"/></svg></div>
+   </div>
+   <div class="t-supp" style="margin-top:8px"><span class="i xs" data-i="pen-line"></span> Drawing · 3 marks · 2 page elements</div>
+   <div style="margin-top:8px">Is this the right button for the student discount?</div>
+  </div>
+  <div class="t-cap" style="margin-top:6px">Passwords, codes and card fields are always hidden before anything is sent.</div></div>
+  <div class="grow"></div>
+  <div class="chips"><span class="chip on">Drawing <span class="i xs" data-i="x"></span></span><span class="chip"><span class="i xs" data-i="plus"></span></span></div>
+  <div class="composer" style="flex:none"><span class="grow">Ask about this page…</span><span class="ib" style="width:40px"><span class="i " data-i="mic"></span></span><span class="ib" style="width:40px"><span class="i " data-i="pen-line"></span></span><span class="send"><span class="i " data-i="arrow-up"></span></span></div>
+ </div>
+ <div class="gesture"></div>
+</div></body></html>

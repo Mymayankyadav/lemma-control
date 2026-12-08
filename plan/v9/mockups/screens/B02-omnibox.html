@@ -1,0 +1,57 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>B2 · Omnibox focused</title>
+<meta name="caption" content="Omnibox focused (03 §3.2). The page is dimmed; the field sits above the keyboard with inline completion, edit-action chips, and suggestions stacking upward with the best match nearest the thumb. Scope chips at the top.">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script>
+<style>
+.osheet{position:absolute;left:0;right:0;top:36px;bottom:288px;background:var(--overlay);border-radius:20px 20px 0 0;border-top:1px solid var(--hair);display:flex;flex-direction:column;overflow:hidden}
+.osheet .chips{padding:8px 10px 6px;flex:none;gap:4px;padding-left:8px;padding-right:8px}
+.osheet .chip{height:30px;padding:0 6px;font-size:11.5px;gap:0}
+.sg{display:flex;flex-direction:column;justify-content:flex-end;flex:1;min-height:0}
+.sg .li{min-height:38px;height:38px;padding:0 14px;gap:12px}
+.sg .li .lead{width:24px;height:24px;border-radius:7px;background:transparent}
+.sg .li .lead.fav{width:22px;height:22px;font-size:12px}
+.sg .li .t{font:500 14.5px/1.2 var(--sans)}
+.sg .li .s{font:400 12.5px/1.2 var(--sans);color:var(--ink3)}
+.sg .glabel{padding:6px 14px 2px;font-size:11px}
+.sg .li .aidot{width:22px;height:22px;font-size:11px}
+.sg .li .go{color:var(--ink3);transform:rotate(-45deg)}
+.edit{display:flex;gap:8px;padding:6px 12px;overflow:hidden;border-top:1px solid var(--hair);flex:none}
+.edit .chip{height:32px;padding:0 8px;font-size:12px;gap:3px}.edit{gap:5px;padding:6px 8px}
+.ofield{margin:2px 10px 8px;height:48px;border-radius:24px;background:var(--sunk);border:2px solid var(--rose);display:flex;align-items:center;gap:8px;padding:0 6px 0 14px;font-size:16px;flex:none}
+.comp{background:var(--rose-soft);color:var(--rose-ink);border-radius:4px;padding:2px 0}
+.caret{display:inline-block;width:2px;height:20px;background:var(--ink);vertical-align:-4px}
+</style></head>
+<body><div class="phone">
+ <div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+ <div class="web" style="bottom:0">
+  <div class="site-h"><span class="logo"></span>Understory Garden</div>
+  <div class="wpad"><div style="font:12px Arial;color:#777">NOTES · NORTHERN WINDOWS</div><h1>Orchids that like a north-facing window</h1>
+  <div class="img" style="height:170px;margin:4px 0 12px"></div>
+  <p>Most moth orchids (Phalaenopsis) do well in bright, indirect light. A north window gives steady light with no midday scorch.</p><div class="line w90"></div><div class="line w70"></div></div>
+ </div>
+ <div class="scrim"></div>
+ <div class="osheet">
+  <div class="chips"><span class="chip on">All on</span><span class="chip">Tabs</span><span class="chip">Bookmarks</span><span class="chip">History</span><span class="chip">Lemma</span><span class="chip">Money</span><span class="chip">Ask</span></div>
+  <div class="sg">
+   <div class="li"><span class="aidot">C</span><span class="grow t ell">Ask Claude about “orch…”</span><span class="chip ai" style="height:24px;padding:0 8px;font-size:11.5px">with this page</span></div>
+   <div class="glabel">Search suggestions</div>
+   <div class="li"><span class="lead"><span class="i s" data-i="search"></span></span><span class="grow t ell">orchid <b>food</b></span><span class="i s go" data-i="arrow-left"></span></div>
+   <div class="li"><span class="lead"><span class="i s" data-i="search"></span></span><span class="grow t ell">orchid <b>care</b></span><span class="i s go" data-i="arrow-left"></span></div>
+   <div class="glabel">Lemma</div>
+   <div class="li"><span class="lead"><span class="i s" data-i="folder"></span></span><span class="grow t ell">Collection · Plants to buy</span><span class="trail">4 saved links</span></div>
+   <div class="li"><span class="lead"><span class="i s" data-i="sticky-note"></span></span><span class="grow t ell">Note · <b>Orch</b>id watering log</span></div>
+   <div class="li"><span class="lead"><span class="i s" data-i="star"></span></span><span class="grow t ell">Bookmark · <b>Orch</b>id potting mix guide</span></div>
+   <div class="li"><span class="lead"><span class="i s" data-i="layers"></span></span><span class="grow t ell">Switch to tab · <b>Orch</b>ids that like a north-facing window</span></div>
+   <div class="li"><span class="lead"><span class="i s" data-i="history"></span></span><span class="grow"><span class="t"><b>orch</b>ids.org/care</span></span><span class="i s go" data-i="arrow-left"></span></div>
+  </div>
+  <div class="edit"><span class="chip"><span class="i xs" data-i="copy"></span>Paste and go</span><span class="chip">Copy link</span><span class="chip">Share</span><span class="chip"><span class="i xs" data-i="mic"></span>Voice</span><span class="chip"><span class="i xs" data-i="camera"></span>Search image</span></div>
+  <div class="ofield"><span class="i s" data-i="search"></span><span class="grow ell">orch<span class="comp">ids.org/care</span><span class="caret" style="margin-left:-1px"></span></span><span class="ib" style="width:40px;height:40px"><span class="i s" data-i="x"></span></span></div>
+ </div>
+ <div class="kbd">
+  <div class="kr"><span class="k">q</span><span class="k">w</span><span class="k">e</span><span class="k">r</span><span class="k">t</span><span class="k">y</span><span class="k">u</span><span class="k">i</span><span class="k">o</span><span class="k">p</span></div>
+  <div class="kr" style="padding:0 16px"><span class="k">a</span><span class="k">s</span><span class="k">d</span><span class="k">f</span><span class="k">g</span><span class="k">h</span><span class="k">j</span><span class="k">k</span><span class="k">l</span></div>
+  <div class="kr"><span class="k m"><span class="i s" data-i="arrow-up"></span></span><span class="k">z</span><span class="k">x</span><span class="k">c</span><span class="k">v</span><span class="k">b</span><span class="k">n</span><span class="k">m</span><span class="k m">⌫</span></div>
+  <div class="kr"><span class="k m">?123</span><span class="k m">,</span><span class="k w"></span><span class="k m">.</span><span class="k m" style="background:var(--rose);color:var(--on-rose)"><span class="i s" data-i="arrow-right"></span></span></div>
+ </div>
+ <div class="gesture"></div>
+</div></body></html>

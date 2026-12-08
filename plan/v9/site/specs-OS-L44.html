@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OS-L44 · The Lemma bar: one search for Lemma, Money, the web and commands</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="os-l44-the-lemma-bar-one-search-for-lemma-money-the-web-and-">OS-L44 · The Lemma bar: one search for Lemma, Money, the web and commands</h1>
+<p>Repo: <code>lemma</code> · Lane: roadmap · 🔒 needs two approvals: no</p>
+<h2 id="current-state">Current state</h2>
+<p>Not started. Planner draft (v9 plan, 8 Dec 2026) for Control to edit and publish.</p>
+<h2 id="specification-planner-draft-8-dec-2026">Specification (planner draft, 8 Dec 2026)</h2>
+<p>The Search sheet becomes the Lemma bar (06 §1–§4): one field that takes an address, a question about money, a command, a calculation or plain words, and shows grouped results with Ask Claude always last. This task builds the engine, the overlay and the client providers. Phone providers come in OS-L45. The full-width bar at the top of Today needs D27 and is a redesign candidate (RC2), not part of this task.</p>
+<p>Done =</p>
+<ul><li>Behind the new flag <code>universalSearch</code>: add it to <code>FLAG_DEFAULTS</code> as <code>false</code> with a doc comment naming OS-L44, and <code>true</code> in <code>betaDefaults</code>; extend <code>tests/unit/flags.test.ts</code>. With the flag off, <code>SearchSheet.tsx</code> behaves exactly as today.</li><li>With the flag on, the sheet opens as the Lemma bar through the same <code>v7:search</code> event and Ctrl/Cmd+K: full screen on phones, a centred 640 px panel on wide screens. It keeps combobox and listbox semantics; each group is announced with its count and the answer card is read first.</li><li>Engine in <code>src/features/search/**</code>: intent detection (URL, maths, money, command, scope prefix such as <code>@tabs</code>), providers in parallel with the budgets of 06 §4, merge and rank (intent rows fixed at the top; +0.3 exact title match; recency up to +0.1 over 30 days; up to +0.15 for items opened from the bar before, device-local), groups ordered by best row, Ask always last. Late rows are added below the visible ones until the next keystroke ("stable results").</li><li>Providers in this task: Go to (OS-L39's rule, kept), Commands (<code>/task</code>, <code>/note</code>, <code>/timer</code>, <code>/log</code>, <code>/review</code>, <code>/read</code>, <code>/settings …</code>, each with a preview and Undo), Answers (arithmetic, percentages, units, dates and durations, using the existing safe maths parser, no <code>eval</code>), Money (client only, from the Money snapshot via <code>moneySearchItems</code> plus a new deterministic intent parser as in 06 §4; masked when amounts are hidden; never sent to the server), Lemma (<code>search_everything</code> from OS-L43, 250 ms budget, results stream in), Search the web, Ask (existing <code>chatLink</code>; sends only the query), Recents and Pinned (device-local, long-press to pin).</li><li>Rows are 56 px with groups of at most 4 and "Show all N". Keyboard: arrows, Enter, Alt+Enter (web or saved link, falls back to the normal open until OS-L48), Ctrl+Enter searches the web, Tab between scope chips, Esc closes. The action key says Go or Search.</li><li>Empty state: recents, pinned, one true suggestion line, and the hint line.</li><li>Money routes keep <code>[data-money-search]</code> scoped behaviour, now with answers; clearing the chip searches everything.</li><li>Settings › Privacy gets Clear search history (recents, pins and open counts).</li><li>Queries are not stored on the server (S-14).</li></ul>
+<p>Tests: unit tests for intent detection, the Money parser (spend by category, payee, period; balance; bills; last payment; "can I afford"), the answers parser, ranking and the stable-results rule, flag off/on, and privacy (no query leaves the device for Money; extend <code>tests/unit/v7/search-privacy.test.tsx</code>). Extend <code>tests/unit/v7/search-browser.test.tsx</code>. Playwright at 390x844 and 1180x820 for open, type, group, Esc, Back restores the query. Screenshot tests in both themes. Scope: src/features/search/<strong>, src/app/v7/SearchSheet.tsx, src/app/v7/searchModel.ts, src/app/v7/moneySearch.ts, src/app/v7/searchIcons.ts, src/app/v7/V7Shell.tsx, src/features/settings/</strong>, src/flags.ts, tests, docs/current/OS-L44.md Dependencies: none (no new npm package). Not: the index and RPC (OS-L43); phone tabs, bookmarks, history and web suggestions (OS-L45); the mini browser behind Alt+Enter (OS-L48); <code>/research</code> (OS-L47); the Today bar and the Needs-you list (RC2, D27); the Reader's scoped chip.</p>
+<h2 id="notes">Notes</h2>
+<ul><li>Rules: <code>RULES.md</code>. Builder protocol: <code>roles/BUILDER.md</code>. Review rubric: <code>REVIEW.md</code>.</li><li>No new dependencies.</li><li>Needs: OS-L43 · Gate: none · Wave: 8.</li><li>owner_after_merge: "Search "spent on food in November", "orchid", "/timer 25"".</li><li>Check: where web search opens on the website (a new tab with which engine); 06 does not name the engine. Ask Control through a Spec question rather than choosing.</li><li>Check: <code>docs/v7</code> screenshot rules and <code>ci/review-required.json</code> captures apply to the new overlay.</li><li>Reviewer focus: no Money text reaches <code>search_everything</code> or any network call; amounts masked when hidden; the flag-off path is unchanged; no <code>eval</code>.</li></ul><p class="small">Source: <code>specs/OS-L44.md</code></p></main></body></html>

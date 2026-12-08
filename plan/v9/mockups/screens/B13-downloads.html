@@ -1,0 +1,23 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>B13 · Downloads</title>
+<meta name="caption" content="The Downloads page with filter chips and rows for a running, paused, failed, finished PDF (with Add to Reader) and an image download; a snackbar offers Undo after removing one. 03 §9.">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script>
+<style>
+.chips{gap:6px;padding:0 12px!important}.chips .chip{padding:0 10px;font-size:13.5px}.drow{display:flex;gap:12px;padding:10px 16px;border-bottom:1px solid var(--hair);align-items:flex-start}
+.ft{width:40px;height:40px;border-radius:10px;background:var(--sunk);color:var(--ink2);display:flex;align-items:center;justify-content:center;flex:none}
+.drow .n{font:500 15px/1.3 var(--sans)}
+.pb{height:4px;border-radius:2px;background:var(--sunk);margin:8px 0 2px}.pb i{display:block;height:4px;border-radius:2px;background:var(--rose)}
+.drow .ib{width:48px;height:48px;margin:-4px -4px -4px 0}
+.acts{display:flex;align-items:center;margin-top:2px}
+</style></head>
+<body><div class="phone">
+ <div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+ <div class="apphdr"><span class="ib"><span class="i" data-i="arrow-left"></span></span><span class="ttl">Downloads</span><span class="ib"><span class="i" data-i="search"></span></span><span class="ib"><span class="i" data-i="ellipsis-vertical"></span></span></div>
+ <div class="chips" style="padding:4px 16px 10px"><span class="chip on">All</span><span class="chip">Documents</span><span class="chip">Images</span><span class="chip">Video</span><span class="chip">Audio</span><span class="chip">Other</span></div>
+ <div class="drow"><span class="ft"><span class="i" data-i="film"></span></span><div class="grow"><div class="n ell">lecture-07.mp4</div><div class="t-cap">254 of 412 MB · archive.org</div><div class="pb"><i style="width:62%"></i></div></div><span class="ib"><span class="i" data-i="pause"></span></span><span class="ib"><span class="i" data-i="x"></span></span></div>
+ <div class="drow"><span class="ft"><span class="i" data-i="film"></span></span><div class="grow"><div class="n ell">lecture-06.mp4</div><div class="t-cap">Paused · 88 of 390 MB · archive.org</div><div class="pb"><i style="width:23%;background:var(--control)"></i></div></div><span class="btn sm" style="align-self:center">Resume</span></div>
+ <div class="drow"><span class="ft" style="color:var(--danger)"><span class="i" data-i="circle-alert"></span></span><div class="grow"><div class="n ell">notes-week-3.zip</div><div class="t-cap" style="color:var(--danger)">Failed · network</div><div class="t-cap">nptel.ac.in</div></div><span class="btn sm" style="align-self:center">Retry</span></div>
+ <div class="drow"><span class="ft"><span class="i" data-i="file-text"></span></span><div class="grow"><div class="n ell">Rooftop solar guidelines.pdf</div><div class="t-cap">2.1 MB · mnre.gov.in · 17:30</div><div style="margin-top:8px"><span class="chip on" style="height:32px"><span class="i xs" data-i="book-open"></span>Add to Reader</span></div></div><span class="ib"><span class="i" data-i="ellipsis-vertical"></span></span></div>
+ <div class="drow"><span class="ft"><span class="i" data-i="image-plus"></span></span><div class="grow"><div class="n ell">orchid-roots.jpg</div><div class="t-cap">840 KB · understory.garden · Yesterday</div></div><span class="ib"><span class="i" data-i="ellipsis-vertical"></span></span></div>
+ <div class="snackbar" style="bottom:40px"><span>Removed from list</span><b>Undo</b></div>
+ <div class="gesture"></div></div></body></html>

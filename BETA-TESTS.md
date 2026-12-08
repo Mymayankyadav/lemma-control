@@ -21,4 +21,29 @@ Mayank, 7 Dec 2026: every check that needs Mayank goes here, and he runs them to
 - [ ] OS-L33: open the reader on the iPad website.
 
 ## Release (needs a computer)
-- [ ] P1/P2: private release repo and signing key; install the private release over the current app and confirm your data stays.
+- [x] P1/P2: private release repo and signing key; install the private release over the current app and confirm your data stays. (8 Dec 2026: release-v1, Lemma 3.0.1, installed over the old app with your data kept)
+
+## Beta 2 (v9 features and the new look; Mayank, 8 Dec 2026)
+Run these once Beta 2 is feature-complete, in the canary app on the POCO and on the website or iPad. Control adds the redesign checks as their specs are written.
+
+### POCO, beta app
+- [ ] OS-F5 and A23: search an open tab and a bookmark in the Lemma bar; turn Search suggestions off in Settings › Browser and check suggestions stop; long-press the app icon › Search Lemma.
+- [ ] A23: share text and a photo from another app to "Ask Claude" and check the preview shows exactly what will be sent.
+- [ ] B28: open a new tab and check the shortcut tiles; type a site and a search in the omnibox; swipe the address bar to switch tabs; pull to refresh.
+- [ ] B29: make a group of three tabs, close one with a swipe and undo; lock Private tabs and reopen with your fingerprint.
+- [ ] B30: long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card.
+- [ ] B31: translate a Hindi page; open Reader view and Listen; save a page as PDF; share a page as a QR code.
+- [ ] B32: turn the camera off for a site in Site information; change Address bar to Top.
+- [ ] B33: delete the last hour of browsing; pause and resume a download.
+- [ ] B34: ask about a table with Hand-off, then attach Live and ask again.
+- [ ] B35: circle a button and ask; ask Claude to show where, and clear the marks.
+- [ ] B36: open an Internet Archive video › Save options › Save video file; a streaming site says why it can't.
+- [ ] B37: ask where a news photo comes from.
+- [ ] B38 and OS-L47: run a Quick research and open the report in the Reader.
+- [ ] A24 and B39: open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore.
+- [ ] OS-L48: Reader › select a word › Look up (opens in the mini browser).
+- [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png).
+
+### iPad, website
+- [ ] OS-F5: search "spent on food in November", "orchid" and "/timer 25" in the Lemma bar.
+- [ ] OS-L49: on a laptop, pop out the tutor and browse another site.

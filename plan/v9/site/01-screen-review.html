@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>01 · Every non-frozen screen, reviewed</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1 id="01-every-non-frozen-screen-reviewed">01 · Every non-frozen screen, reviewed</h1>
+<p><strong>Lemma v9 plan · 8 December 2026.</strong> The review covers all 246 non-frozen v8 screen families: 715 device layouts, reviewed from the pass-12 day and night captures. The 186 frozen Today-core and Study layouts were not reviewed and are not changed.</p>
+<p>Remember that <strong>v8 is a proposal, not the current app</strong> (<code>10-v8-reference.md</code>). Every finding below improves the v8 target before anyone builds it.</p>
+<p>Where to find the detail:</p>
+<ul><li><code>10-v8-reference.md</code>: one row per family, with its v8 image, v9 status and priority</li><li><code>reviews/&lt;area&gt;.md</code>: per-family Purpose, Keep, Problems, Improve, AI hooks and Priority</li></ul>
+<h2 id="1-how-the-review-was-done">1. How the review was done</h2>
+<p>Five reviewer agents each took one area and used the same brief and rubric:</p>
+<ul><li><strong>U1</strong> clear purpose</li><li><strong>U2</strong> fewer steps for frequent tasks</li><li><strong>U3</strong> accessibility (48 px targets, contrast, text size, screen reader labels)</li><li><strong>U4</strong> Chrome-grade patterns where they fit</li><li><strong>U5</strong> honest states (loading, empty, error, offline)</li><li><strong>U6</strong> consistency with the v8 language</li><li><strong>U7</strong> deeper AI and browser integration where it helps</li></ul>
+<p>The reviewers proposed changes, not just problems. Each family has a priority from P0 (fix before building) to P3.</p>
+<h2 id="2-what-recurs-everywhere-fix-once-in-the-foundation">2. What recurs everywhere (fix once, in the foundation)</h2>
+<div class="tw"><table class="w4"><thead><tr><th>#</th><th>Finding</th><th>Where</th><th>Fix</th></tr></thead><tbody><tr><td>1</td><td>Touch targets under 48 px: row pencils and ×, chips, small icon buttons</td><td>All areas, worst in Browser, Money and Settings</td><td>48 px minimum in the RC0 components. Rows get a ⋯ menu instead of tiny glyphs.</td></tr><tr><td>2</td><td>The floating dock overlaps the last rows and primary buttons</td><td>Money, Settings, Life lists</td><td>Bottom padding equal to the dock height plus 16 px. Primary actions sit above the dock or in sheets.</td></tr><tr><td>3</td><td>Preview, sample and fixture scaffolding visible as screens ("preview", "sample payment", alias pages)</td><td>Money (many), Settings, Suggested</td><td>Remove from the product. Keep fixtures only in tests and the component library.</td></tr><tr><td>4</td><td>Confirmation pages and dialogs where Undo would do</td><td>Money entries, memories, bookmarks, downloads</td><td>Act at once with a snackbar Undo (5 s). Confirm only destructive, irreversible actions.</td></tr><tr><td>5</td><td>Large serif titles and headers spending 100–120 px before content</td><td>Library pages, Settings, Money</td><td>A 56 px app bar on task pages. Serif titles only on overview pages and inside content.</td></tr><tr><td>6</td><td>No search where lists are long</td><td>Settings, Money entries, history, bookmarks</td><td>Settings search, plus the Lemma bar (<code>06</code>) with per-area scopes</td></tr><tr><td>7</td><td>Toggles that need a separate Save</td><td>Settings, Security</td><td>Toggles apply immediately, with Undo where it matters</td></tr><tr><td>8</td><td>Missing loading, empty and offline states</td><td>Life, Money, Reader tools</td><td>Skeleton loading, honest empty states with one action, and offline banners</td></tr><tr><td>9</td><td>Full-page forms for quick tasks</td><td>Browser Ask, Money logging, Reader Ask</td><td>Bottom sheets that keep context: the Companion, the Log money sheet, the Reader Ask sheet</td></tr><tr><td>10</td><td>AI as a separate destination rather than next to the thing</td><td>Browser, Reader, Money</td><td>Ask in place: the Companion, Reader margin answers, Money "Check price" and answers in the Lemma bar</td></tr></tbody></table></div>
+<h2 id="3-area-by-area">3. Area by area</h2>
+<h3 id="browser-and-claude-61-families-see-03-04-and-05">Browser and Claude (61 families): see <code>03</code>, <code>04</code> and <code>05</code></h3>
+<p>The v8 browser looks calm but behaves like a set of app pages. It has no omnibox overlay, two- or three-tap Forward, Reload and New tab, and a full-page Ask. v9 replaces most of these families with the Chrome-grade shell (<code>03</code>) and the Companion (<code>04</code>). Drive, approval, payment, memories, fullscreen and PiP are kept as v8 with calmer details (B40).</p>
+<p>Top changes:</p>
+<ol><li>Omnibox overlay with grouped suggestions (B28)</li><li>Companion sheet or side panel instead of the full-page Ask (B34)</li><li>Menu sheet with the Chrome order (B30)</li><li>Tab grid with groups and swipe-close with Undo (B29)</li><li>History with clear data by time range, and downloads with progress (B33)</li><li>48 px Stop and a collapsible activity card while driving (B40)</li></ol>
+<h3 id="money-74-families-rc3-and-rc4">Money (74 families): RC3 and RC4</h3>
+<p>Money has strong parts but too many pages for one job, and sample scaffolding.</p>
+<p>Top changes:</p>
+<ol><li>One review sheet (Approve · Edit · Reject with Undo) that merges Inbox and To check</li><li>Overview and Forecast merged into one answer-first screen with a Balance · Reserve · Safe-to-spend strip</li><li>A fast Log money sheet (amount first, category chips, Undo)</li><li>A dense Entries list with natural-language search (shared with the Lemma bar's money parser, <code>06</code> §4)</li><li><strong>Check price in the mini browser</strong> on decisions, wishlist, shopping list and Kite basket (OS-L48)</li><li>Remove the preview and alias pages</li><li>48 px targets and dock-overlap fixes</li></ol>
+<h3 id="reader-29-families-rc5">Reader (29 families): RC5</h3>
+<p>Reading itself is good. The tools around it cost too much space and too many steps.</p>
+<p>Top changes:</p>
+<ol><li>A selection toolbar plus a half-height <strong>Ask sheet</strong>, so the page stays visible</li><li>Answers pinned to the passage as margin notes</li><li>The top and bottom chrome collapse on scroll (about 300 px back)</li><li>Look up and references in the <strong>mini browser</strong>, side by side on iPad (OS-L48)</li><li>Circle or draw on figures to ask (the same pattern as Draw to ask)</li><li>Real Contents, Marks and Find tools instead of placeholder pages</li></ol>
+<h3 id="today-life-components-and-suggested-46-families-rc1-rc2-rc7-">Today, Life, components and suggested (46 families): RC1, RC2, RC7, RC8</h3>
+<p>Today core is frozen. Around it, the opportunity is one place that says what needs you.</p>
+<p>Top changes:</p>
+<ol><li>A <strong>Needs you</strong> list on Today (approvals waiting, reviews due, bills, research done) and a full-width Lemma bar (D27)</li><li>The dock with Browser (Option B, D28)</li><li>Mail and activity: swipe Done and Snooze; prefilled task and calendar actions with Undo</li><li>Toggles that apply immediately</li><li>Skeleton loading</li></ol>
+<p>The suggested-feature screens (cash check, supply check, Money hub) fold into Money, which avoids parallel hubs.</p>
+<h3 id="settings-security-and-connections-36-families-rc6">Settings, Security and Connections (36 families): RC6</h3>
+<p>The structure is right, but finding things is slow, and consent texts differ from screen to screen.</p>
+<p>Top changes:</p>
+<ol><li><strong>Settings search</strong> and a <strong>Safety check</strong> card (connections, sites Claude may use, devices, passkey)</li><li>A new <strong>Browser</strong> section (<code>03</code> §10)</li><li>One shared consent component (scope, duration, what it cannot do, revoke) used by OAuth consent, site grants and connections</li><li>Security as the single console for grants and what Claude saw</li><li>Remove the preview wording; auto-save with Undo</li><li>Fix the contrast and logic of Reminders</li><li>Expand Appearance (themes in day and night, text size, the muted background switch from REDESIGN-1)</li></ol>
+<h2 id="4-open-questions-for-mayank">4. Open questions for Mayank</h2>
+<ol><li>Navigation: Browser in the dock as the default (D28)?</li><li>Today: allow the Lemma bar and the Needs you list above the frozen overview (D27)?</li><li>Money: merge the suggested hubs (cash check, supply check) into Money proper rather than keeping a separate Suggested area?</li><li>Settings: should Security stay a separate destination, or become a Settings section with a Safety check card on Today?</li></ol>
+<h2 id="5-note-on-this-document">5. Note on this document</h2>
+<p>The synthesis agent for this document stopped at the usage limit, so this version was written directly from the area reviews. It is condensed: the per-family table lives in <code>10-v8-reference.md</code> (status and priority for all 246 families), and the full findings live in <code>reviews/</code>.</p><p class="small">Source: <code>01-screen-review.md</code></p></main></body></html>

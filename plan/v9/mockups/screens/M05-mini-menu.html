@@ -1,0 +1,41 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>M5 · Mini window options</title>
+<meta name="caption" content="The floating mini window with its menu open as a popover: open in full browser, dock, minimise, size, move, separate window, desktop site, find, share, close. Each row is 48 px (05 §2.1, §4.7).">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script>
+<style>
+.fav{width:24px;height:24px;border-radius:6px;background:#54595d;color:#fff;font:700 13px/24px var(--sans);text-align:center;flex:none}
+.fav.g{background:#3f6b52}.fav.a{background:#b04a2f}
+.ministrip{position:relative}
+.ministrip .ib,.minitb .ib{width:44px;height:44px}.minitb .ib{height:48px;width:42px}
+.minitb .askb{display:flex;align-items:center;gap:4px;height:44px;padding:0 8px;color:var(--ai);font:600 14px/1 var(--sans)}
+.pg{background:var(--web-bg);color:var(--web-ink);font:400 14px/1.5 Arial,Roboto,sans-serif;padding:12px 16px;overflow:hidden;position:relative}
+.pg h1{font:400 22px/1.2 Georgia,serif;margin:0 0 4px;border-bottom:1px solid var(--web-line);padding-bottom:4px}
+.pg p{margin:6px 0}.pg a{color:var(--web-link)}.pg .sm{font-size:12px;color:var(--web-mute)}
+.pg .mut{color:var(--web-ink);opacity:.62;font-size:12px}
+.mx{display:inline-grid;grid-template-columns:auto auto;gap:2px 14px;border-left:2px solid currentColor;border-right:2px solid currentColor;border-radius:4px;padding:1px 7px;vertical-align:middle;font:15px/1.25 Georgia,serif;text-align:center}
+.msgs .msg{padding:6px 16px}.msgs .msg .t{font-size:14.5px;line-height:1.42}
+.msgs .msg.ai .t{color:var(--ink);background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:10px 12px}
+.msgs .msg.you{display:flex;flex-direction:column;align-items:flex-end}
+.pagechip{display:flex;margin:0 12px;height:34px;align-items:center}
+.pagechip .attach{height:34px;border-radius:17px;color:var(--ink);border-color:var(--border)}
+.pagechip .i{color:var(--ink3)}
+.reading p{margin:0 0 14px}
+.gripc{position:absolute;right:3px;bottom:3px;width:16px;height:16px;color:var(--ink3)}
+.divider:has(>span):after{display:none}
+.tbar{position:absolute;left:0;right:0;height:56px;display:flex;align-items:center;gap:10px;padding:0 16px;background:var(--page);border-top:1px solid var(--hair);font:500 13px/1 var(--sans);color:var(--ink2)}
+.tbar .pr{flex:1;height:4px;border-radius:2px;background:var(--sunk)}.tbar .pr i{display:block;height:4px;width:46%;border-radius:2px;background:var(--rose)}
+</style></head>
+<body><div class="phone"><div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+<div class="apphdr"><span class="ib"><span class="i " data-i="arrow-left"></span></span><span class="ttl ell">Chapter 7 · Operators</span><span class="ib"><span class="i " data-i="type"></span></span><span class="ib"><span class="i " data-i="bookmark"></span></span></div>
+<div style="padding:4px 20px"><div class="t-eyebrow">Linear Algebra Done Right · 7.C</div>
+<div class="reading" style="font-size:17.5px;margin-top:10px">
+<p>An operator on an inner product space is called <i>self-adjoint</i> if it equals its own adjoint. For these operators the eigenvalues are real, and eigenvectors for different eigenvalues are orthogonal.</p>
+<p>These two facts are the heart of the spectral theorem. It says that a self-adjoint operator can be diagonalised by an orthonormal basis, so every such operator is a sum of scaled projections onto mutually perpendicular lines.</p>
+<p>The proof has two steps. First, show that a self-adjoint operator has at least one eigenvector. Second, restrict the operator to the orthogonal complement of that eigenvector and repeat the argument on the smaller space.</p></div></div>
+<div class="scrim" style="position:absolute;inset:0"></div>
+<div class="miniwin" style="left:16px;top:416px;width:358px;height:380px;display:flex;flex-direction:column">
+<div class="ministrip"><span class="grip"></span><span class="fav ">W</span><span class="grow ell">en.wikipedia.org</span><span class="ib"><span class="i s" data-i="maximize-2"></span></span><span class="ib"><span class="i s" data-i="x"></span></span></div><div class="pg grow"><h1>Spectral theorem</h1><div class="mut">From Wikipedia, the free encyclopedia</div>
+<p>The <b>spectral theorem</b> states when a linear operator can be diagonalised in an orthonormal basis. For a real symmetric matrix <i>A</i> there is an orthogonal <i>Q</i> and a diagonal <i>D</i> with <i>A</i> = <i>QDQ</i><sup>T</sup>.</p>
+<p>Its eigenvalues are real, and eigenvectors of distinct eigenvalues are orthogonal. See also <a>normal matrix</a>.</p></div><div class="minitb"><span class="ib"><span class="i " data-i="arrow-left"></span></span><span class="ib"><span class="i s" data-i="rotate-cw"></span></span><span class="mo"><span class="i xs" data-i="lock"></span><span class="ell">en.wikipedia.org/wiki/Spectral_theorem</span></span><span class="askb"><span class="i s" data-i="sparkles"></span>Ask</span><span class="ib"><span class="i " data-i="ellipsis"></span></span></div></div>
+<div style="position:absolute;right:20px;top:258px;width:318px;height:484px;border-radius:16px;background:var(--overlay);box-shadow:var(--shadow-2);border:1px solid var(--hair);padding:2px 0;overflow:hidden"><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="external-link"></span></span><span style="font:500 15.5px/1 var(--sans)">Open in full browser</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="panel-bottom"></span></span><span style="font:500 15.5px/1 var(--sans)">Dock to bottom</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="minimize-2"></span></span><span style="font:500 15.5px/1 var(--sans)">Minimise to bubble</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px"><span style="width:22px;display:flex"><span class="i " data-i="zoom-in"></span></span><span style="font:500 15.5px/1 var(--sans)">Size</span><span class="grow"></span><span class="seg" style="padding:2px"><span style="padding:0 10px;height:32px;font-size:13px">Small</span><span class="on" style="padding:0 10px;height:32px;font-size:13px">Medium</span><span style="padding:0 10px;height:32px;font-size:13px">Large</span></span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="arrow-up"></span></span><span style="font:500 15.5px/1 var(--sans)">Move to top</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="app-window"></span></span><span style="font:500 15.5px/1 var(--sans)">Open in a separate window</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="monitor"></span></span><span style="font:500 15.5px/1 var(--sans)">Desktop site</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="search"></span></span><span style="font:500 15.5px/1 var(--sans)">Find in page</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="share-2"></span></span><span style="font:500 15.5px/1 var(--sans)">Share</span></div><div class="row" style="height:48px;padding:0 14px;gap:12px;border-top:1px solid var(--hair);"><span style="width:22px;display:flex;color:var(--ink2)"><span class="i " data-i="x"></span></span><span style="font:500 15.5px/1 var(--sans)">Close</span></div></div>
+<div class="gesture"></div></div></body></html>

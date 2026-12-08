@@ -1,0 +1,220 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>board/tasks-v9.yaml</title><style>
+@import url("../mockups/assets/fonts/fonts.css");
+:root{--page:#f5f3ef;--card:#fff;--ink:#181716;--ink2:#5e5d59;--hair:#e4e1da;--border:#d4d1c9;--rose:#a8476d;--link:#a14469;--sunk:#ece9e2;--code:#efece6}
+@media (prefers-color-scheme:dark){:root{--page:#262624;--card:#343432;--ink:#f9f9f5;--ink2:#cac9c1;--hair:#444441;--border:#50504d;--rose:#e993b2;--link:#f2b8cb;--sunk:#2e2e2c;--code:#2e2e2c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16.5px/1.6 "Lemma v7 Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px 18px 80px}
+nav.top{position:sticky;top:0;z-index:2;background:var(--page);border-bottom:1px solid var(--hair);padding:10px 18px;font-size:14.5px;display:flex;gap:14px;flex-wrap:wrap}
+nav.top a{color:var(--link);text-decoration:none;font-weight:600}
+h1{font:500 30px/1.15 "Lemma v7 Newsreader",Georgia,serif;margin:22px 0 10px}
+h2{font:600 21px/1.25 inherit;margin:30px 0 8px;padding-top:8px;border-top:1px solid var(--hair)}
+h3{font:600 17.5px/1.3 inherit;margin:22px 0 6px}h4{font:600 16px/1.3 inherit;margin:18px 0 4px;color:var(--ink2)}
+p{margin:8px 0 12px}a{color:var(--link)}strong{font-weight:700}
+ul,ol{padding-left:24px;margin:6px 0 12px}li{margin:3px 0}
+code{font:400 .9em/1.4 "Lemma v7 IBM Plex Mono",ui-monospace,monospace;background:var(--code);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{background:var(--code);border:1px solid var(--hair);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;overflow-wrap:normal}
+blockquote{margin:10px 0;padding:4px 14px;border-left:3px solid var(--rose);color:var(--ink2)}
+.tw{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--hair);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top;min-width:90px}
+th{background:var(--sunk);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+table.w4{min-width:600px}table.w5{min-width:720px}table.w6{min-width:860px}
+hr{border:0;border-top:1px solid var(--hair);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 20px}
+.cards a{display:block;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cards a b{display:block;color:var(--link);margin-bottom:2px}.cards a span{font-size:14px;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.shot{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:12px}
+.shot .pair{display:flex;gap:8px}.shot .pair a{flex:1}.shot img{width:100%;border-radius:8px;border:1px solid var(--hair);display:block}
+.shot.wide .pair{flex-direction:column}
+.shot h3{margin:4px 0 2px;font-size:15.5px}.shot p{font-size:13.5px;color:var(--ink2);margin:4px 0 8px}
+.small{font-size:13.5px;color:var(--ink2)}
+</style></head><body><nav class="top"><a href="../index.html">Lemma v9 plan</a><a href="../index.html#docs">Documents</a><a href="../mockups/index.html">Mockups</a><a href="../site/specs-README.html">Specs</a></nav><main><h1>board/tasks-v9.yaml</h1><pre><code># Draft from the v9 plan (8 Dec 2026). Control edits and merges; not for direct use.
+# Source: 09-roadmap-tasks.md (tasks, needs, gates, waves, owner checks). Same fields as board/tasks.yaml.
+# - `gate` names the open decision(s) (D27 to D35 are proposed in 09 §1); Control records them in DECISIONS.md first.
+# - Cross-repo contract needs are stacked starts (OP10) and are not in `needs`; see each spec's Notes.
+# - owner_after_merge comes from 09 §2.5; tasks without a line there have none.
+# - B-task specs (B28 to B40) are written separately; titles and fields follow 09.
+tasks:
+  - id: OS-L43
+    repo: "lemma"
+    title: "Search index and `search_everything`"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+  - id: OS-L44
+    repo: "lemma"
+    title: "The Lemma bar: one search for Lemma, Money, the web and commands"
+    wave: 8
+    needs: [OS-L43]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Search \"spent on food in November\", \"orchid\", \"/timer 25\""
+  - id: OS-L45
+    repo: "lemma"
+    title: "Lemma bar on the phone: tabs, bookmarks, history and web suggestions"
+    wave: 8
+    needs: [OS-L44]   # builds against specs/A23.md and its fixtures (stacked, OP10)
+    lock: false
+    lane: "roadmap"
+  - id: OS-L46
+    repo: "lemma"
+    title: "Co-browsing contracts and MCP: view steps, owner captures, media info, hand-off turns 🔒"
+    wave: 8
+    needs: []
+    lock: true
+    lane: "roadmap"
+  - id: OS-L47
+    repo: "lemma"
+    title: "Research runs: tables, MCP ops and the report in the Reader"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "roadmap"
+    gate: "D34"
+  - id: OS-L48
+    repo: "lemma"
+    title: "Mini browser in the workspace: Look it up, Check price, links, Send to tutor"
+    wave: 9
+    needs: []   # builds against specs/A24.md and its fixtures (stacked, OP10)
+    lock: false
+    lane: "roadmap"
+    gate: "D33"
+    owner_after_merge: "Reader › select a word › Look up"
+  - id: OS-L49
+    repo: "lemma"
+    title: "Website and iPad: Open beside and Pop out (Document Picture-in-Picture)"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "On a laptop, pop out the tutor and browse another site"
+  - id: B28
+    repo: "lemma-browser"
+    title: "Toolbar and omnibox overlay"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Open a new tab and check the shortcut tiles; type a site and a search in the omnibox; swipe the address bar to switch tabs; pull to refresh"
+  - id: B29
+    repo: "lemma-browser"
+    title: "Tab switcher: groups, search, swipe to close, inactive and pinned tabs, Private lock"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Make a group of three tabs, close one with a swipe and undo; lock Private tabs and reopen with fingerprint"
+  - id: B30
+    repo: "lemma-browser"
+    title: "Menu sheet, long-press menus and the selection toolbar"
+    wave: 8
+    needs: [B28]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card"
+  - id: B31
+    repo: "lemma-browser"
+    title: "Page tools: Translate, Reader view, Listen, Zoom, Print/PDF, Add to Home screen, QR"
+    wave: 9
+    needs: [B30]
+    lock: false
+    lane: "roadmap"
+    gate: "D29, D30"
+    owner_after_merge: "Translate a Hindi page; open Reader view and Listen; save a page as PDF"
+  - id: B32
+    repo: "lemma-browser"
+    title: "Site information and permissions; Settings › Browser"
+    wave: 8
+    needs: [B28]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Turn camera off for a site in Site information; change Address bar to Top"
+  - id: B33
+    repo: "lemma-browser"
+    title: "Library pages: Bookmarks, Reading list, History, Delete browsing data, Downloads"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Delete the last hour of browsing; pause and resume a download"
+  - id: B34
+    repo: "lemma-browser"
+    title: "The Companion: Ask sheet and side panel with Live and Hand-off modes 🔒"
+    wave: 8
+    needs: [B30]   # builds against specs/OS-L46.md and its fixtures (stacked, OP10)
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Ask about a table with Hand-off, then attach Live and ask again"
+  - id: B35
+    repo: "lemma-browser"
+    title: "Draw to ask and Claude's marks on the page 🔒"
+    wave: 8
+    needs: [B34]
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Circle a button and ask; ask Claude to show where, and clear the marks"
+  - id: B36
+    repo: "lemma-browser"
+    title: "Save options for media and Save this moment 🔒"
+    wave: 9
+    needs: [B30]
+    lock: true
+    lane: "roadmap"
+    gate: "D32"
+    owner_after_merge: "Open an Internet Archive video › Save options › Save video file; a streaming site says why it can't"
+  - id: B37
+    repo: "lemma-browser"
+    title: "Where is this image from? (provenance helper) 🔒"
+    wave: 9
+    needs: [B30]
+    lock: true
+    lane: "roadmap"
+    gate: "D31"
+    owner_after_merge: "Ask where a news photo comes from"
+  - id: B38
+    repo: "lemma-browser"
+    title: "Research run view: tab group, progress card and sources"
+    wave: 9
+    needs: [B29]   # builds against specs/OS-L47.md and its contract (stacked, OP10)
+    lock: false
+    lane: "roadmap"
+    gate: "D34"
+    owner_after_merge: "Run a Quick research and open the report in the Reader"
+  - id: B39
+    repo: "lemma-browser"
+    title: "Mini browser view kit: states, moving tabs between views, Watch pause rules"
+    wave: 9
+    needs: [B28]
+    lock: false
+    lane: "roadmap"
+    gate: "D33"
+  - id: A24
+    repo: "lemma-android"
+    title: "Mini browser in the Lemma app: window, dock, bubble and bridge"
+    wave: 9
+    needs: [B39]
+    lock: false
+    lane: "roadmap"
+    gate: "D33"
+    owner_after_merge: "Open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore"
+  - id: A23
+    repo: "lemma-android"
+    title: "Bridge for search and Ask: local browser search, suggestions, the Search shortcut and the \"Ask Claude\" share target"
+    wave: 8
+    needs: [B28]   # share target builds against specs/B34.md (stacked); see specs/A23.md Notes
+    lock: false
+    lane: "roadmap"
+  - id: B40
+    repo: "lemma-browser"
+    title: "The v8 look for the existing browser surfaces: tokens, Drive band, approval and payment sheets, memories, fullscreen, PiP and Send to devices"
+    wave: 8
+    needs: []
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Start a Drive task, check the band and Stop, approve a step with the countdown, and compare with v8-reference/screens/native-drive-phone-*.png"
+</code></pre></main></body></html>

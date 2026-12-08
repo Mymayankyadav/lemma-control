@@ -1,0 +1,31 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>B4 · Tab search and list view</title>
+<meta name="caption" content="Tab search and list view (03 §4.1). Search is open with the text orch; a pinned tab and two matches in one-line rows, one row mid-swipe with a red Close area, and a Recently closed group with Restore.">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script>
+<style>
+.fav{width:28px;height:28px;border-radius:8px;color:#fff;font:700 13px/28px var(--sans);text-align:center;flex:none}
+.li{min-height:56px}
+.swipe{position:relative;overflow:hidden;background:var(--danger)}
+.swipe .rev{position:absolute;right:0;top:0;bottom:0;width:110px;display:flex;align-items:center;justify-content:center;gap:6px;color:#fff;font:700 14px/1 var(--sans)}
+html[data-theme=night] .swipe .rev{color:#2a0f0b}
+.swipe .li{position:relative;background:var(--page);transform:translateX(-96px)}
+.hrx{height:1px;background:var(--hair);margin:8px 0 0}
+.sf{margin:0;flex:1;border:2px solid var(--rose);background:var(--sunk);height:44px}
+</style></head>
+<body><div class="phone">
+ <div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+ <div class="apphdr" style="padding:0 6px 0 4px"><span class="ib"><span class="i" data-i="arrow-left"></span></span>
+  <div class="field sf"><span class="i s" data-i="search"></span><span class="grow" style="color:var(--ink);font-size:16px">orch</span><span class="i s" data-i="x"></span></div>
+  <span class="ib"><span class="i" data-i="plus"></span></span><span class="ib"><span class="i" data-i="ellipsis-vertical"></span></span></div>
+ <div class="glabel" style="padding-top:8px">Pinned</div>
+ <div class="li"><span class="fav" style="background:#3d7a4a">U</span><div class="grow"><div class="t ell"><b>Orch</b>ids that like a north-facing window</div><div class="s ell">understory.garden</div></div><span class="i s" data-i="pin" style="color:var(--ink3)"></span><span class="ib"><span class="i s" data-i="x"></span></span></div>
+ <div class="glabel">Matching tabs · 2</div>
+ <div class="swipe"><div class="rev"><span class="i s" data-i="trash"></span>Close</div>
+  <div class="li"><span class="fav" style="background:#7a3d6b">P</span><div class="grow"><div class="t ell">Repotting <b>orch</b>ids: bark or moss?</div><div class="s ell">plantclinic.in</div></div><span class="ib"><span class="i s" data-i="x"></span></span></div></div>
+ <div class="li"><span class="fav" style="background:#c8572a">F</span><div class="grow"><div class="t ell"><b>Orch</b>id potting mix, 2 kg</div><div class="s ell">flipkart.com</div></div><span class="ib"><span class="i s" data-i="x"></span></span></div>
+ <div class="hrx"></div>
+ <div class="glabel" style="display:flex;justify-content:space-between;align-items:center"><span>Recently closed</span></div>
+ <div class="li"><span class="fav" style="background:#555">W</span><div class="grow"><div class="t ell"><b>Orch</b>idaceae, Wikipedia</div><div class="s ell">en.wikipedia.org · closed 2 min ago</div></div><span class="btn ghost sm">Restore</span></div>
+ <div class="li"><span class="fav" style="background:#2f6db5">A</span><div class="grow"><div class="t ell">Orchid mist spray, 500 ml</div><div class="s ell">amazon.in · closed yesterday</div></div><span class="btn ghost sm">Restore</span></div>
+ <div class="gesture"></div>
+</div></body></html>

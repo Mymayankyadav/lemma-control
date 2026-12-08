@@ -1,0 +1,55 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>B3 · Tab switcher with groups</title>
+<meta name="caption" content="Tab switcher with groups (03 §4.1). Personal | Private, search, new tab and menu in a 56 px header; an inactive tabs card; Claude and Research groups and four tab cards with 48 px close targets; snackbar with Undo.">
+<link rel="stylesheet" href="../assets/v9.css"><script src="../assets/icons.js"></script><script src="../assets/os-icons.js"></script><script src="../assets/v9.js"></script>
+<style>
+.fav{width:22px;height:22px;border-radius:6px;color:#fff;font:700 12px/22px var(--sans);text-align:center;flex:none}
+.tcard .th{height:112px}
+.tcard .tt .x{width:48px;height:48px;margin:-12px -6px -12px 0;display:flex;align-items:center;justify-content:center;color:var(--ink2);flex:none}
+.tcard .tt .tx{flex:1;min-width:0}.tcard .tt .h{font-size:11.5px;color:var(--ink3);font-weight:400}
+.tcard .tt .n{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.inact{margin:4px 14px 0;height:52px;border-radius:14px;background:var(--card);border:1px solid var(--hair);display:flex;align-items:center;gap:10px;padding:0 6px 0 14px}
+.grpcard{position:relative;display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow-1)}
+.stack{position:relative;height:128px}
+.stack .m{position:absolute;width:80px;height:96px;border-radius:9px;background:var(--web-bg);border:1px solid var(--web-line);overflow:hidden;box-shadow:var(--shadow-1)}
+.stack .m i{display:block;height:7px;border-radius:3px;background:var(--web-mute);margin:6px 6px 0}
+.stack .m u{display:block;height:30px;background:var(--web-mute);opacity:.6;margin:6px 6px 0;border-radius:4px;text-decoration:none}
+.grpcard .gh{display:flex;align-items:center;gap:8px;padding:2px 2px 0;font:600 13px/1.25 var(--sans)}
+.grpcard .gc{font:400 12px/1 var(--sans);color:var(--ink3);padding:0 2px 4px}
+.snackbar{bottom:34px}
+.th .thc{padding:8px}.th .thc i{display:block;height:7px;border-radius:3px;background:var(--web-mute);margin:6px 0}
+.th .thc u{display:block;height:44px;border-radius:5px;background:var(--web-mute);opacity:.55}
+.th .thc b{display:block;font:700 12px/1.2 Georgia,serif;color:var(--web-ink);margin:4px 0}
+.tabgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}</style></head>
+<body><div class="phone">
+ <div class="statusbar"><span>18:02</span><span class="icons"><span class="i" data-i="signal"></span><span class="i" data-i="wifi"></span><span class="i" data-i="battery"></span></span></div>
+ <div class="apphdr" style="padding:0 6px 0 12px"><div class="seg"><span class="on">Personal</span><span>Private</span></div><span class="grow"></span><span class="ib"><span class="i" data-i="search"></span></span><span class="ib"><span class="i" data-i="plus"></span></span><span class="ib"><span class="i" data-i="ellipsis-vertical"></span></span></div>
+ <div class="inact"><span class="i" data-i="clock" style="color:var(--ink2)"></span><div class="grow"><div style="font:600 14px/1.2 var(--sans)">Inactive tabs · 6</div><div class="t-cap">not used for 14 days</div></div><span class="btn ghost sm">Close all</span></div>
+ <div class="tabgrid">
+  <div class="grpcard">
+   <div class="stack">
+    <div class="m" style="left:0;top:14px"><i style="width:60%"></i><u></u><i></i><i style="width:70%"></i></div>
+    <div class="m" style="left:28px;top:6px"><i style="width:70%"></i><u></u><i></i><i style="width:50%"></i></div>
+    <div class="m" style="left:56px;top:0"><i style="width:50%"></i><u></u><i></i><i style="width:80%"></i></div>
+   </div>
+   <div class="gh"><span class="aidot" style="width:20px;height:20px;font-size:10px">C</span><span class="grow ell">Claude · Compare kettles</span></div>
+   <div class="gc">3 tabs</div>
+   <span class="cbadge" style="top:6px;right:8px">C</span>
+  </div>
+  <div class="grpcard" style="border-top:4px solid var(--ok)">
+   <div class="stack">
+    <div class="m" style="left:0;top:14px"><i style="width:60%"></i><u></u><i></i></div>
+    <div class="m" style="left:28px;top:6px"><i style="width:40%"></i><u></u><i></i></div>
+    <div class="m" style="left:56px;top:0"><i style="width:70%"></i><u></u><i style="width:60%"></i></div>
+   </div>
+   <div class="gh"><span class="dot" style="background:var(--ok)"></span><span class="grow ell">Research · solar tariffs</span></div>
+   <div class="gc">5 tabs</div>
+  </div>
+  <div class="tcard cur"><div class="th"><div class="thc"><i style="width:40%"></i><b>Orchids that like a north-facing window</b><u></u><i></i><i style="width:70%"></i></div></div><div class="tt"><span class="fav" style="background:#3d7a4a">U</span><div class="tx"><div class="n">Orchids that like a north-facing window</div><div class="h ell">understory.garden</div></div><span class="x"><span class="i s" data-i="x"></span></span></div></div>
+  <div class="tcard"><div class="th"><div class="thc"><i style="width:30%"></i><u></u><i></i><i style="width:80%"></i><i style="width:50%"></i></div></div><div class="tt"><span class="fav" style="background:#c8572a">A</span><div class="tx"><div class="n">Prestige 1.8 L electric kettle, steel</div><div class="h ell">amazon.in</div></div><span class="x"><span class="i s" data-i="x"></span></span></div></div>
+  <div class="tcard"><div class="th"><div class="thc"><i style="width:60%"></i><b>Linear algebra, lecture 4</b><u></u><i></i></div></div><div class="tt"><span class="fav" style="background:#2f6db5">N</span><div class="tx"><div class="n">Linear algebra, lecture 4: vector spaces</div><div class="h ell">nptel.ac.in</div></div><span class="x"><span class="i s" data-i="x"></span></span></div></div>
+  <div class="tcard"><div class="th"><div class="thc"><b>Phalaenopsis</b><i></i><i style="width:90%"></i><u></u><i style="width:60%"></i></div></div><div class="tt"><span class="fav" style="background:#555">W</span><div class="tx"><div class="n">Phalaenopsis, Wikipedia</div><div class="h ell">en.wikipedia.org</div></div><span class="x"><span class="i s" data-i="x"></span></span></div></div>
+ </div>
+ <div class="snackbar"><span>Tab closed</span><b>Undo</b></div>
+ <div class="gesture"></div>
+</div></body></html>

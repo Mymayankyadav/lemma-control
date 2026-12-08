@@ -1102,3 +1102,182 @@ tasks:
     lock: true
     lane: "roadmap"
     owner_after_merge: "Phone run in the beta app: let Claude ask for a new site, grant Read only for this session, then revoke it from the website"
+  # Beta 2 (Mayank, 8 Dec 2026): every v9 feature in one beta, built in parallel. Plan: plan/v9/ (images on branch
+  # assets-v9). Gates D27 to D34 approved by Mayank on 8 Dec 2026; cross-repo needs start at once with an adapter (BETA2).
+  - id: OS-L43
+    repo: "lemma"
+    title: "Search index and `search_everything`"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+  - id: OS-L44
+    repo: "lemma"
+    title: "The Lemma bar: one search for Lemma, Money, the web and commands"
+    wave: 8
+    needs: [OS-L43]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Search \"spent on food in November\", \"orchid\", \"/timer 25\""
+  - id: OS-L45
+    repo: "lemma"
+    title: "Lemma bar on the phone: tabs, bookmarks, history and web suggestions"
+    wave: 8
+    needs: [OS-L44]   # in bundle OS-F5; builds against specs/A23.md and A23's PR with one adapter file (Beta 2, Control 8 Dec 2026)
+    lock: false
+    lane: "roadmap"
+  - id: OS-F5
+    repo: "lemma"
+    title: "The Lemma bar: search index, one search, and the phone's browser results"
+    wave: 8
+    members: [OS-L43, OS-L44, OS-L45]   # Control, 8 Dec 2026: one builder, one PR (specs/OS-F5.md)
+    lane: "roadmap"
+    owner_after_merge: "Website: search \"spent on food in November\", \"orchid\", \"/timer 25\". Phone (canary, after A23): search an open tab and a bookmark; long-press the app icon › Search Lemma"
+  - id: OS-L46
+    repo: "lemma"
+    title: "Co-browsing contracts and MCP: view steps, owner captures, media info, hand-off turns 🔒"
+    wave: 8
+    needs: []
+    lock: true
+    lane: "roadmap"
+  - id: OS-L47
+    repo: "lemma"
+    title: "Research runs: tables, MCP ops and the report in the Reader"
+    wave: 8
+    needs: []   # Beta 2 (Control, 8 Dec 2026): the /research command row builds against specs/OS-L44.md (OS-F5) with one adapter file
+    lock: false
+    lane: "roadmap"
+  - id: OS-L48
+    repo: "lemma"
+    title: "Mini browser in the workspace: Look it up, Check price, links, Send to tutor"
+    wave: 8
+    needs: []   # Beta 2 (Control, 8 Dec 2026): starts now; builds against specs/A24.md and A24's PR with one adapter file
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Reader › select a word › Look up"
+  - id: OS-L49
+    repo: "lemma"
+    title: "Website and iPad: Open beside and Pop out (Document Picture-in-Picture)"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "On a laptop, pop out the tutor and browse another site"
+  - id: A23
+    repo: "lemma-android"
+    title: "Bridge for search and Ask: local browser search, suggestions, the Search shortcut and the \"Ask Claude\" share target"
+    wave: 8
+    needs: []   # Beta 2 (Control, 8 Dec 2026): starts now; builds against specs/B28.md and specs/B34.md and their PRs (adapter; kit.sha stays on lemma-browser main)
+    lock: false
+    lane: "roadmap"
+  - id: A24
+    repo: "lemma-android"
+    title: "Mini browser in the Lemma app: window, dock, bubble and bridge"
+    wave: 8
+    needs: []   # Beta 2 (Control, 8 Dec 2026): starts now; builds against specs/B39.md and B39's PR (adapter; kit.sha stays on lemma-browser main)
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore"
+  - id: B28
+    repo: "lemma-browser"
+    title: "Toolbar and omnibox overlay"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Open a new tab and check the shortcut tiles; type a site and a search in the omnibox; swipe the address bar to switch tabs; pull to refresh"
+  - id: B29
+    repo: "lemma-browser"
+    title: "Tab switcher: groups, search, swipe to close, inactive and pinned tabs, Private lock"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Make a group of three tabs, close one with a swipe and undo; lock Private tabs and reopen with fingerprint"
+  - id: B30
+    repo: "lemma-browser"
+    title: "Menu sheet, long-press menus and the selection toolbar"
+    wave: 8
+    needs: [B28]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card"
+  - id: B31
+    repo: "lemma-browser"
+    title: "Page tools: Translate, Reader view, Listen, Zoom, Print/PDF, Add to Home screen, QR"
+    wave: 8
+    needs: [B30]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Translate a Hindi page; open Reader view and Listen; save a page as PDF"
+  - id: B32
+    repo: "lemma-browser"
+    title: "Site information and permissions; Settings › Browser"
+    wave: 8
+    needs: [B28]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Turn camera off for a site in Site information; change Address bar to Top"
+  - id: B33
+    repo: "lemma-browser"
+    title: "Library pages: Bookmarks, Reading list, History, Delete browsing data, Downloads"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Delete the last hour of browsing; pause and resume a download"
+  - id: B34
+    repo: "lemma-browser"
+    title: "The Companion: Ask sheet and side panel with Live and Hand-off modes 🔒"
+    wave: 8
+    needs: [B30]   # stacked on B30 (same repo); builds against specs/OS-L46.md and its PR with one adapter file (Beta 2)
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Ask about a table with Hand-off, then attach Live and ask again"
+  - id: B35
+    repo: "lemma-browser"
+    title: "Draw to ask and Claude's marks on the page 🔒"
+    wave: 8
+    needs: [B34]
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Circle a button and ask; ask Claude to show where, and clear the marks"
+  - id: B36
+    repo: "lemma-browser"
+    title: "Save options for media and Save this moment 🔒"
+    wave: 8
+    needs: [B30]
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Open an Internet Archive video › Save options › Save video file; a streaming site says why it can't"
+  - id: B37
+    repo: "lemma-browser"
+    title: "Where is this image from? (provenance helper) 🔒"
+    wave: 8
+    needs: [B30]
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Ask where a news photo comes from"
+  - id: B38
+    repo: "lemma-browser"
+    title: "Research run view: tab group, progress card and sources"
+    wave: 8
+    needs: [B29]   # stacked on B29 (same repo); builds against specs/OS-L47.md and its PR with one adapter file (Beta 2)
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Run a Quick research and open the report in the Reader"
+  - id: B39
+    repo: "lemma-browser"
+    title: "Mini browser view kit: states, moving tabs between views, Watch pause rules"
+    wave: 8
+    needs: [B28]
+    lock: false
+    lane: "roadmap"
+  - id: B40
+    repo: "lemma-browser"
+    title: "The v8 look for the existing browser surfaces: tokens, Drive band, approval and payment sheets, memories, fullscreen, PiP and Send to devices"
+    wave: 8
+    needs: []
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Start a Drive task, check the band and Stop, approve a step with the countdown, and compare with v8-reference/screens/native-drive-phone-*.png"
