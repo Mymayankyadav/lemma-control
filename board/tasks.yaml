@@ -576,6 +576,7 @@ tasks:
     lock: false
     lane: "control"
     owner: "Create PRIVATE_RELEASE_TOKEN (lemma-private contents read/write) in lemma-android's release environment; tag release-v1 and approve; install over the current app on the POCO with data kept"
+    done: true   # 8 Dec 2026: lemma-android #27; release-v1 (run 48068720156) published Lemma 3.0.1 to lemma-private, production certificate; Mayank installed it over the app with data kept
   - id: P3
     repo: "lemma-private"
     title: "Weekly encrypted backup"
