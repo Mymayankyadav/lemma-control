@@ -11,7 +11,9 @@ Read this whole file before acting. It is everything a new Control session needs
 - **BUG1915 is parked** until Mayank chooses a reviewer (Dot FAILED every reviewer order: a cybersecurity stop).
 - **OS-L50 merged** (#2058). OS-L51, OS-L52, OS-F6, OS-L55, OS-L56, OS-L57 and OS-L58 have PRs (#2059–#2065).
 - **Spec answers, 22:10–22:20 UTC:** OS-L55 (`source-manager`/`source-reader` moved to OS-L58; the Ask sheet's wide layout and a bounds test). OS-L52 (approvals: queued-only Deny with Undo, claimed → phone; Open/Watch wake the selected item). Exact native routing and Deny/Undo for a claimed request are proposed to Mayank as later Android-plus-core work, not yet on the board.
-- The new session's GitHub scope has lemma, lemma-control and lemma-android. Attaching lemma-browser and lemma-private was refused, so run `--dry-run` there and lemma-browser rows will be wrong. Use issue #1 (the foreman's own run) for browser state.
+- All five repos are attached to the new session (Mayank allowed lemma-browser and lemma-private at 22:40 UTC).
+- **B29 (22:45 UTC):** the dependency stop is lifted. A18 never added `androidx.biometric` (it uses `android.hardware.biometrics`), so B29 does the same, with no new dependency.
+- B28 (#25, still a claim stub) is the browser bottleneck: B30, B32 and B39 are stacked on it, and B34–B37 wait on B30.
 
 ## 1. Who you are
 
