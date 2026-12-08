@@ -172,7 +172,13 @@
    "at": "2026-12-06T08:05:34.503145+00:00"
   }
  },
- "ci_failures": {},
+ "ci_failures": {
+  "OS-L55": {
+   "fast-gate": [
+    "f669490c31fd8f5e1e65003f872932329dc5313d"
+   ]
+  }
+ },
  "counters": {
   "B-A16": 1,
   "B-A18": 1,
@@ -296,7 +302,7 @@
   "C-OS-L50": 2,
   "C-OS-L51": 1,
   "C-OS-L52": 1,
-  "C-OS-L55": 1,
+  "C-OS-L55": 2,
   "C-OS-L56": 3,
   "C-OS-L57": 6,
   "C-OS-L6": 4,
@@ -548,8 +554,8 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 102,
-  "date": "2026-12-08"
+  "count": 1,
+  "date": "2026-12-09"
  },
  "digest": {
   "escalations": [],
@@ -569,7 +575,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "bc906eece62ddc1f",
+  "board": "86364ff6c04361b5",
   "prompts": "29c98318e7e12cb9"
  },
  "main_red_since": {},
@@ -4136,6 +4142,15 @@
    "issue": 698,
    "kind": "continue",
    "launched": "2026-12-08T18:00:58+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L55"
+  },
+  "C-OS-L55-2": {
+   "filed": "2026-12-08T18:32:11.617143+00:00",
+   "head": "f669490c31fd8f5e1e65003f872932329dc5313d",
+   "issue": 714,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L55"
@@ -8097,15 +8112,18 @@
    "head": "5f45fa285c72520b52dd2ab13a81274857f0d85c",
    "issue": 713,
    "kind": "reviewer",
+   "launched": "2026-12-08T18:30:53+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L52"
   },
   "R-OS-L55-f669490-1": {
+   "closed": "2026-12-08T18:32:11.617143+00:00",
    "filed": "2026-12-08T18:22:06.589885+00:00",
    "head": "f669490c31fd8f5e1e65003f872932329dc5313d",
    "issue": 711,
    "kind": "reviewer",
+   "launched": "2026-12-08T18:30:41+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L55"
@@ -8827,8 +8845,8 @@
    "state": "bundled"
   },
   "OS-L55": {
-   "since": "2026-12-08T18:22:06.589885+00:00",
-   "state": "review"
+   "since": "2026-12-08T18:32:11.617143+00:00",
+   "state": "red"
   },
   "OS-L56": {
    "since": "2026-12-08T17:57:48.001478+00:00",
