@@ -27,7 +27,7 @@ bug_share: 0            # one of every N builder slots goes to the bugs lane (0 
                         # Bug PRs already open keep their reviews and continuations; no new bug builders until the beta ships
 
 timing:
-  stall_minutes: 15     # Control, 8 Dec 2026 15:00 UTC: 15 for one run so the 11 Codex builds Mayank stopped reach his chats now; back to 90 after. Control, 8 Dec 2026: manual again (Mayank), back to 90. open PR, no push, no Ready -> stalled -> continuation order (Control, 7 Dec 2026 auto overnight: was 90; crashed chats can't resume)
+  stall_minutes: 90     # Control, 8 Dec 2026 15:10 UTC: back to 90 (was 15 for one run to hand the 11 stopped Codex builds to chats). Control, 8 Dec 2026: manual again (Mayank), back to 90. open PR, no push, no Ready -> stalled -> continuation order (Control, 7 Dec 2026 auto overnight: was 90; crashed chats can't resume)
   chat_claim_minutes: 120  # Control, 8 Dec 2026: manual again (Mayank), back to 120. a chat named on PR line 1 owns the round this long (Control, 7 Dec 2026 auto overnight: was 120) (Prompts stop offering it)
   launch_timeout_minutes: 30   # order without LAUNCHED -> re-file once
   silent_minutes: 45    # LAUNCHED but no PR activity or verdict -> re-file once
