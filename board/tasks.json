@@ -285,6 +285,23 @@
    "scope_unreadable": [],
    "title": "Host side of OS-L42: signed approvals for ordinary Send, account creation and deletion 🔒"
   },
+  "A22": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "scripts/build-community-android.sh",
+    "android/app/build.gradle",
+    "tests/**",
+    "docs/current/A22.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Production release build of the real app (communityRelease) 🔒"
+  },
   "A3": {
    "dependencies": [],
    "done": true,
