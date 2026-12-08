@@ -13,6 +13,9 @@ Read this whole file before acting. It is everything a new Control session needs
 - **Spec answers, 22:10–22:20 UTC:** OS-L55 (`source-manager`/`source-reader` moved to OS-L58; the Ask sheet's wide layout and a bounds test). OS-L52 (approvals: queued-only Deny with Undo, claimed → phone; Open/Watch wake the selected item). Exact native routing and Deny/Undo for a claimed request are proposed to Mayank as later Android-plus-core work, not yet on the board.
 - All five repos are attached to the new session (Mayank allowed lemma-browser and lemma-private at 22:40 UTC).
 - **B29 (22:45 UTC):** the dependency stop is lifted. A18 never added `androidx.biometric` (it uses `android.hardware.biometrics`), so B29 does the same, with no new dependency.
+- **OS-L51 (22:30 UTC):** Android shortcuts are gated on what the bridge reports; links go through `browser-hub/openBeside.ts`, wired by whichever of OS-L49 and OS-L51 merges second (added to OS-L49's Scope). Codex retries OS-L51 after `blocked_retry_minutes`.
+- **Later Android work proposed to Mayank (not on the board):** exact routing to an approval or Drive session, Deny/Undo for a claimed approval (OS-L52), an atomic new tab and session discovery in the bridge (OS-L51).
+- `chat_claim_minutes` is 120 (22:20 UTC) while Mayank's 9 chats from 22:08 UTC build; auto stays on. Mayank was given a message for Dot lifting the stop on the stopped batch.
 - B28 (#25, still a claim stub) is the browser bottleneck: B30, B32 and B39 are stacked on it, and B34–B37 wait on B30.
 
 ## 1. Who you are
