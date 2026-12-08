@@ -1281,3 +1281,81 @@ tasks:
     lock: true
     lane: "roadmap"
     owner_after_merge: "Start a Drive task, check the band and Stop, approve a step with the countdown, and compare with v8-reference/screens/native-drive-phone-*.png"
+  # Beta 2 redesign (Control, 8 Dec 2026): the v9 plan's RC0 to RC8 as OS-L50 to OS-L58 under REDESIGN-1, behind `v8Look`.
+  - id: OS-L50
+    repo: "lemma"
+    title: "The v8 look in core: roles, type, Quiet Grounds without the grid, the dock, and the shared components"
+    wave: 8
+    needs: []   # base of the Beta 2 redesign; OS-L51, OS-L52, OS-F6, OS-L55, OS-L56 and OS-L57 stack on its PR
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Settings › Appearance: turn Muted background off and on; look at Money, Settings, Life and the Reader in day and night (no grid anywhere); approve or reject the v8 golden candidates"
+  - id: OS-L51
+    repo: "lemma"
+    title: "Navigation: Browser in the dock (Option B by default) and the Browser destination on the website and iPad"
+    wave: 8
+    needs: [OS-L50]   # D28 (approved by Mayank, 8 Dec 2026); stacked on OS-L50
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "The dock shows Today · Study · Money · Browser · More; Browser opens your last tab on the phone and the Browser page on the iPad; switch to Option A in Settings › Beta and back"
+  - id: OS-L52
+    repo: "lemma"
+    title: "Today: the Lemma bar and a Needs you list above the calm overview"
+    wave: 8
+    needs: [OS-L50]   # D27 (approved by Mayank, 8 Dec 2026); stacked on OS-L50; builds against OS-F5 and OS-L47 with one adapter file
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Today: the Lemma bar at the top and the Needs you list; Deny a waiting approval and Undo it"
+  - id: OS-L53
+    repo: "lemma"
+    title: "Money: one review sheet, an answer-first overview and a fast Log sheet"
+    wave: 8
+    needs: [OS-L50]   # in bundle OS-F6
+    lock: false
+    lane: "roadmap"
+  - id: OS-L54
+    repo: "lemma"
+    title: "Money: dense Entries with natural-language search, Bills first, and decision verdicts"
+    wave: 8
+    needs: [OS-L50]   # in bundle OS-F6; builds against OS-F5 (OS-L44 parser) with one adapter file
+    lock: false
+    lane: "roadmap"
+  - id: OS-F6
+    repo: "lemma"
+    title: "Money: one review sheet, an answer-first overview, a fast Log sheet and dense Entries"
+    wave: 8
+    members: [OS-L53, OS-L54]   # Control, 8 Dec 2026: one builder, one PR (specs/OS-F6.md); needs OS-L50 through its members (stacked)
+    lane: "roadmap"
+    owner_after_merge: "Money: approve a proposal in the review sheet and Undo it; log ₹50 for chai from the Log sheet; search Entries for \"food in November\""
+  - id: OS-L55
+    repo: "lemma"
+    title: "Reader: selection toolbar and Ask sheet, margin answers, collapsing chrome, and real Contents, Marks and Find"
+    wave: 8
+    needs: [OS-L50]   # stacked on OS-L50
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Reader: select a sentence, Ask in the sheet, see the answer pinned in the margin; scroll and check the chrome folds away and comes back"
+  - id: OS-L56
+    repo: "lemma"
+    title: "Settings: search, Safety check, one consent component, Security as the grants console, auto-save with Undo, and Appearance 🔒"
+    wave: 8
+    needs: [OS-L50]   # stacked on OS-L50; 🔒 consent and grants screens
+    lock: true
+    lane: "roadmap"
+    owner_after_merge: "Settings: search for “reminders”; read the Safety check; revoke a connection and Undo; change text size and theme in Appearance"
+  - id: OS-L57
+    repo: "lemma"
+    title: "Life and mail: swipe Done and Snooze, prefilled actions with Undo, links in the mini browser, and skeletons"
+    wave: 8
+    needs: [OS-L50]   # stacked on OS-L50
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Life › Mail: swipe a mail to Snooze until tomorrow and Undo; Add a seminar mail to the calendar"
+  - id: OS-L58
+    repo: "lemma"
+    title: "Every non-frozen screen: 48 px targets, the dock clear of content, no scaffolding, immediate toggles and consistent headers"
+    wave: 8
+    needs: [OS-L51, OS-L52, OS-F6, OS-L55, OS-L56, OS-L57]   # the cross-cutting sweep goes last
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "Walk the app in the beta on the POCO in day and night: nothing hidden under the dock, no sample or preview screens"

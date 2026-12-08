@@ -24,7 +24,7 @@ Mayank, 7 Dec 2026: every check that needs Mayank goes here, and he runs them to
 - [x] P1/P2: private release repo and signing key; install the private release over the current app and confirm your data stays. (8 Dec 2026: release-v1, Lemma 3.0.1, installed over the old app with your data kept)
 
 ## Beta 2 (v9 features and the new look; Mayank, 8 Dec 2026)
-Run these once Beta 2 is feature-complete, in the canary app on the POCO and on the website or iPad. Control adds the redesign checks as their specs are written.
+Run these once Beta 2 is feature-complete, in the canary app on the POCO and on the website or iPad (Settings › Beta testing on, so `v8Look` and the other Beta 2 flags are on).
 
 ### POCO, beta app
 - [ ] OS-F5 and A23: search an open tab and a bookmark in the Lemma bar; turn Search suggestions off in Settings › Browser and check suggestions stop; long-press the app icon › Search Lemma.
@@ -44,6 +44,15 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] OS-L48: Reader › select a word › Look up (opens in the mini browser).
 - [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png).
 
+- [ ] OS-L50: Settings › Appearance: turn Muted background off and on; look at Money, Settings, Life and the Reader in day and night (no grid anywhere). Approve or reject the v8 golden candidates (Control sends the images).
+- [ ] OS-L51: the dock shows Today · Study · Money · Browser · More; Browser opens your last tab; switch to Option A in Settings › Beta and back.
+- [ ] OS-L52: Today shows the Lemma bar at the top and the Needs you list; Deny a waiting approval and Undo it.
+- [ ] OS-F6: Money: approve a proposal in the review sheet and Undo it; log ₹50 for chai from the Log sheet; search Entries for "food in November".
+- [ ] OS-L55: Reader: select a sentence, Ask in the sheet, see the answer pinned in the margin; scroll and check the top bar folds away and comes back.
+- [ ] OS-L56: Settings: search for "reminders"; read the Safety check; revoke a connection and Undo; change text size and theme in Appearance.
+- [ ] OS-L57: Life › Mail: swipe a mail to Snooze until tomorrow and Undo; add a seminar mail to the calendar.
+- [ ] OS-L58: walk the app in day and night: nothing hidden under the dock, no sample or preview screens.
 ### iPad, website
 - [ ] OS-F5: search "spent on food in November", "orchid" and "/timer 25" in the Lemma bar.
 - [ ] OS-L49: on a laptop, pop out the tutor and browse another site.
+- [ ] OS-L51: on the iPad, the Browser tab opens the Browser page (no sample rows; bookmarks stay on the phone).
