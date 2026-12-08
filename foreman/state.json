@@ -1,29 +1,11 @@
 {
  "blocked": {
-  "A23|build": "stalled:ec3c742c8a4c1625760bd93e4d0f332170cf29bf",
-  "A24|build": "stalled:74153f76249a1b3a5bf307c27eea48cd2fae1c5c",
-  "B28|build": "stalled:879c955e466f4ca819ac71a281a2683173cc3a13",
-  "B29|build": "stalled:c4644089089117e233df095849a37aaca7d39edf",
-  "B33|build": "stalled:c0bff003041931336515f58dae869904de565a05",
-  "B40|build": "stalled:73e0e385887a53b87a03919446f8d4d68526a291",
   "OS-F5|build": "stalled:9faa732889405e94c6f681b1eea217e16192b463",
-  "OS-L46|build": "stalled:c477831ac7ba6defb6690b7302e7fcf56ec51f01",
-  "OS-L47|build": "stalled:f4e70dbd6dd5e84737bb3fb52e094cfe4387fd8f",
-  "OS-L48|build": "stalled:f5bae8e3bb9b1722b1653a4bd2f1411f62d8176a",
-  "OS-L49|build": "stalled:d62de0fa1412674d4a1679e71d4b237001d2b617"
+  "OS-L47|build": "stalled:f4e70dbd6dd5e84737bb3fb52e094cfe4387fd8f"
  },
  "blocked_at": {
-  "A23|build": "2026-12-08T16:26:18.011378+00:00",
-  "A24|build": "2026-12-08T16:26:18.011378+00:00",
-  "B28|build": "2026-12-08T16:26:18.011378+00:00",
-  "B29|build": "2026-12-08T16:26:18.011378+00:00",
-  "B33|build": "2026-12-08T16:26:18.011378+00:00",
-  "B40|build": "2026-12-08T16:26:18.011378+00:00",
   "OS-F5|build": "2026-12-08T17:06:31.157912+00:00",
-  "OS-L46|build": "2026-12-08T16:26:18.011378+00:00",
-  "OS-L47|build": "2026-12-08T17:01:31.586309+00:00",
-  "OS-L48|build": "2026-12-08T16:26:18.011378+00:00",
-  "OS-L49|build": "2026-12-08T16:26:18.011378+00:00"
+  "OS-L47|build": "2026-12-08T17:01:31.586309+00:00"
  },
  "builder_slots": 60,
  "chat_claims": {
@@ -245,8 +227,8 @@
   "C-A18": 5,
   "C-A19": 6,
   "C-A20": 1,
-  "C-A23": 2,
-  "C-A24": 2,
+  "C-A23": 3,
+  "C-A24": 3,
   "C-A3": 6,
   "C-A5": 1,
   "C-A7": 2,
@@ -261,12 +243,12 @@
   "C-B25": 7,
   "C-B26": 1,
   "C-B27": 4,
-  "C-B28": 2,
-  "C-B29": 2,
+  "C-B28": 3,
+  "C-B29": 3,
   "C-B3": 4,
-  "C-B33": 2,
+  "C-B33": 3,
   "C-B4": 4,
-  "C-B40": 2,
+  "C-B40": 3,
   "C-B6": 12,
   "C-B7": 9,
   "C-BF1": 9,
@@ -295,10 +277,10 @@
   "C-OS-L34": 1,
   "C-OS-L35": 9,
   "C-OS-L37": 2,
-  "C-OS-L46": 2,
+  "C-OS-L46": 3,
   "C-OS-L47": 2,
-  "C-OS-L48": 2,
-  "C-OS-L49": 2,
+  "C-OS-L48": 3,
+  "C-OS-L49": 3,
   "C-OS-L50": 2,
   "C-OS-L51": 2,
   "C-OS-L52": 2,
@@ -559,7 +541,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 11,
+  "count": 20,
   "date": "2026-12-09"
  },
  "digest": {
@@ -580,8 +562,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "1668ee8027657f0b",
-  "prompts": "29c98318e7e12cb9"
+  "board": "8129d426748e8c9d",
+  "prompts": "e10fcb03bd693f09"
  },
  "main_red_since": {},
  "merged": {
@@ -1759,6 +1741,15 @@
    "refile_of": "C-A23-1",
    "task": "A23"
   },
+  "C-A23-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "ec3c742c8a4c1625760bd93e4d0f332170cf29bf",
+   "issue": 727,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "A23"
+  },
   "C-A24-1": {
    "closed": "2026-12-08T15:51:02.708856+00:00",
    "filed": "2026-12-08T15:46:15.594308+00:00",
@@ -1777,6 +1768,15 @@
    "kind": "continue",
    "ready_only": false,
    "refile_of": "C-A24-1",
+   "task": "A24"
+  },
+  "C-A24-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "74153f76249a1b3a5bf307c27eea48cd2fae1c5c",
+   "issue": 728,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
    "task": "A24"
   },
   "C-A3-1": {
@@ -2437,6 +2437,15 @@
    "refile_of": "C-B28-1",
    "task": "B28"
   },
+  "C-B28-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "879c955e466f4ca819ac71a281a2683173cc3a13",
+   "issue": 725,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B28"
+  },
   "C-B29-1": {
    "closed": "2026-12-08T15:51:02.708856+00:00",
    "filed": "2026-12-08T15:46:15.594308+00:00",
@@ -2455,6 +2464,15 @@
    "kind": "continue",
    "ready_only": false,
    "refile_of": "C-B29-1",
+   "task": "B29"
+  },
+  "C-B29-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "c4644089089117e233df095849a37aaca7d39edf",
+   "issue": 726,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
    "task": "B29"
   },
   "C-B3-1": {
@@ -2517,6 +2535,15 @@
    "refile_of": "C-B33-1",
    "task": "B33"
   },
+  "C-B33-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "c0bff003041931336515f58dae869904de565a05",
+   "issue": 729,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B33"
+  },
   "C-B4-1": {
    "closed": "2026-12-04T15:42:30.996250+00:00",
    "filed": "2026-12-04T15:33:31.762873+00:00",
@@ -2573,6 +2600,15 @@
    "kind": "continue",
    "ready_only": false,
    "refile_of": "C-B40-1",
+   "task": "B40"
+  },
+  "C-B40-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "73e0e385887a53b87a03919446f8d4d68526a291",
+   "issue": 730,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
    "task": "B40"
   },
   "C-B6-1": {
@@ -4047,6 +4083,15 @@
    "refile_of": "C-OS-L46-1",
    "task": "OS-L46"
   },
+  "C-OS-L46-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "c477831ac7ba6defb6690b7302e7fcf56ec51f01",
+   "issue": 731,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L46"
+  },
   "C-OS-L47-1": {
    "closed": "2026-12-08T16:26:18.011378+00:00",
    "filed": "2026-12-08T15:51:02.708856+00:00",
@@ -4087,6 +4132,15 @@
    "refile_of": "C-OS-L48-1",
    "task": "OS-L48"
   },
+  "C-OS-L48-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "f5bae8e3bb9b1722b1653a4bd2f1411f62d8176a",
+   "issue": 732,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L48"
+  },
   "C-OS-L49-1": {
    "closed": "2026-12-08T15:51:02.708856+00:00",
    "filed": "2026-12-08T15:46:15.594308+00:00",
@@ -4105,6 +4159,15 @@
    "kind": "continue",
    "ready_only": false,
    "refile_of": "C-OS-L49-1",
+   "task": "OS-L49"
+  },
+  "C-OS-L49-3": {
+   "filed": "2026-12-08T19:27:40.984213+00:00",
+   "head": "d62de0fa1412674d4a1679e71d4b237001d2b617",
+   "issue": 733,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
    "task": "OS-L49"
   },
   "C-OS-L50-1": {
