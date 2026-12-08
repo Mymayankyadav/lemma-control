@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "BUG1915|review": "review:4ab69a3086c9d2e62d6423f59838d0af26caef74"
- },
- "blocked_at": {
-  "BUG1915|review": "2026-12-08T05:41:54.539313+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 46,
  "chat_claims": {
   "A18": {
@@ -384,7 +380,7 @@
   "R-BUG1820-acfcb50": 1,
   "R-BUG1821-0e8df52": 1,
   "R-BUG1878-39d86c6": 1,
-  "R-BUG1915-4ab69a3": 8,
+  "R-BUG1915-4ab69a3": 9,
   "R-BUG2028-11a158d": 1,
   "R-N239-0f8e7fa": 1,
   "R-N239-2c0d2db": 1,
@@ -474,7 +470,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 35,
+  "count": 36,
   "date": "2026-12-08"
  },
  "digest": {
@@ -496,7 +492,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "124fe0ad4c790127",
+  "board": "304a2c99e0176536",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -6072,6 +6068,15 @@
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": "R-BUG1915-4ab69a3-7",
+   "task": "BUG1915"
+  },
+  "R-BUG1915-4ab69a3-9": {
+   "filed": "2026-12-08T08:43:08.211039+00:00",
+   "head": "4ab69a3086c9d2e62d6423f59838d0af26caef74",
+   "issue": 647,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
    "task": "BUG1915"
   },
   "R-BUG2028-11a158d-1": {
