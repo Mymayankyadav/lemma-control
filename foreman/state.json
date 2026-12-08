@@ -301,7 +301,7 @@
   "C-OS-L49": 2,
   "C-OS-L50": 2,
   "C-OS-L51": 1,
-  "C-OS-L52": 1,
+  "C-OS-L52": 2,
   "C-OS-L55": 2,
   "C-OS-L56": 3,
   "C-OS-L57": 6,
@@ -555,7 +555,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 2,
+  "count": 3,
   "date": "2026-12-09"
  },
  "digest": {
@@ -576,7 +576,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "add5fa5886e12955",
+  "board": "85209fd57a9bac31",
   "prompts": "29c98318e7e12cb9"
  },
  "main_red_since": {},
@@ -4136,6 +4136,15 @@
    "refile_of": null,
    "task": "OS-L52"
   },
+  "C-OS-L52-2": {
+   "filed": "2026-12-08T18:43:09.826038+00:00",
+   "head": "5f45fa285c72520b52dd2ab13a81274857f0d85c",
+   "issue": 716,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L52"
+  },
   "C-OS-L55-1": {
    "closed": "2026-12-08T18:07:13.512078+00:00",
    "filed": "2026-12-08T17:57:48.001478+00:00",
@@ -4148,10 +4157,12 @@
    "task": "OS-L55"
   },
   "C-OS-L55-2": {
+   "closed": "2026-12-08T18:43:09.826038+00:00",
    "filed": "2026-12-08T18:32:11.617143+00:00",
    "head": "f669490c31fd8f5e1e65003f872932329dc5313d",
    "issue": 714,
    "kind": "continue",
+   "launched": "2026-12-08T18:40:38+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L55"
@@ -7191,6 +7202,7 @@
    "head": "48124e0581b986f59697963542c096d35a8b3e1b",
    "issue": 715,
    "kind": "reviewer",
+   "launched": "2026-12-08T18:40:50+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-F6"
@@ -8118,6 +8130,7 @@
    "task": "OS-L50"
   },
   "R-OS-L52-5f45fa2-1": {
+   "closed": "2026-12-08T18:43:09.826038+00:00",
    "filed": "2026-12-08T18:27:10.139854+00:00",
    "head": "5f45fa285c72520b52dd2ab13a81274857f0d85c",
    "issue": 713,
@@ -8843,8 +8856,8 @@
    "state": "building"
   },
   "OS-L52": {
-   "since": "2026-12-08T18:27:10.139854+00:00",
-   "state": "review"
+   "since": "2026-12-08T18:43:09.826038+00:00",
+   "state": "rework"
   },
   "OS-L53": {
    "since": "2026-12-08T14:40:34.026946+00:00",
@@ -8855,8 +8868,8 @@
    "state": "bundled"
   },
   "OS-L55": {
-   "since": "2026-12-08T18:32:11.617143+00:00",
-   "state": "red"
+   "since": "2026-12-08T18:43:09.826038+00:00",
+   "state": "spec-question"
   },
   "OS-L56": {
    "since": "2026-12-08T17:57:48.001478+00:00",
