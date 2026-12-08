@@ -48,7 +48,7 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] OS-L51: the dock shows Today · Study · Money · Browser · More; Browser opens your last tab; switch to Option A in Settings › Beta and back.
 - [ ] OS-L52: Today shows the Lemma bar at the top and the Needs you list; Deny a waiting approval and Undo it.
 - [ ] OS-F6: Money: approve a proposal in the review sheet and Undo it; log ₹50 for chai from the Log sheet; search Entries for "food in November".
-- [ ] OS-L55: Reader: select a sentence, Ask in the sheet, see the answer pinned in the margin; scroll and check the top bar folds away and comes back.
+- [ ] OS-L55: Reader: select a sentence, Ask in the sheet, see the answer pinned in the margin; scroll and check the top bar folds away and comes back. (OS-L55 merged 8 Dec, #2062)
 - [ ] OS-L56: Settings: search for "reminders"; read the Safety check; revoke a connection and Undo; change text size and theme in Appearance.
 - [ ] OS-L57: Life › Mail: swipe a mail to Snooze until tomorrow and Undo; add a seminar mail to the calendar. (OS-L57 merged 8 Dec, #2064)
 - [ ] OS-L58: walk the app in day and night: nothing hidden under the dock, no sample or preview screens.
