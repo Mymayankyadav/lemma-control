@@ -25,7 +25,7 @@
   "OS-L48|build": "2026-12-08T16:26:18.011378+00:00",
   "OS-L49|build": "2026-12-08T16:26:18.011378+00:00"
  },
- "builder_slots": 59,
+ "builder_slots": 60,
  "chat_claims": {
   "A18": {
    "agent": "chat-114120#xozm",
@@ -196,13 +196,7 @@
    "at": "2026-12-08T15:20:50.210143+00:00"
   }
  },
- "ci_failures": {
-  "OS-L50": {
-   "fast-gate": [
-    "3fd7d632612b14ecf000281ff289d41010042af4"
-   ]
-  }
- },
+ "ci_failures": {},
  "counters": {
   "B-A16": 1,
   "B-A18": 1,
@@ -263,6 +257,7 @@
   "B-OS-L48": 1,
   "B-OS-L49": 1,
   "B-OS-L50": 1,
+  "B-OS-L58": 1,
   "C-A15": 2,
   "C-A17": 1,
   "C-A18": 5,
@@ -307,6 +302,7 @@
   "C-OS-F2": 7,
   "C-OS-F3": 10,
   "C-OS-F5": 2,
+  "C-OS-F6": 1,
   "C-OS-L15": 7,
   "C-OS-L15c": 1,
   "C-OS-L2": 1,
@@ -322,6 +318,11 @@
   "C-OS-L48": 2,
   "C-OS-L49": 2,
   "C-OS-L50": 2,
+  "C-OS-L51": 1,
+  "C-OS-L52": 1,
+  "C-OS-L55": 1,
+  "C-OS-L56": 1,
+  "C-OS-L57": 1,
   "C-OS-L6": 4,
   "D-B6": 1,
   "D-B7": 3,
@@ -569,7 +570,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 83,
+  "count": 90,
   "date": "2026-12-08"
  },
  "digest": {
@@ -590,7 +591,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "cc182e18552b26e8",
+  "board": "f0c15fdbe3f687f3",
   "prompts": "29c98318e7e12cb9"
  },
  "main_red_since": {},
@@ -973,6 +974,11 @@
   "OS-L40": {
    "at": "2026-12-06T09:25:51+00:00",
    "pr": 2011,
+   "repo": "lemma"
+  },
+  "OS-L50": {
+   "at": "2026-12-08T17:56:01+00:00",
+   "pr": 2058,
    "repo": "lemma"
   },
   "OS-L6": {
@@ -1577,6 +1583,15 @@
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L50"
+  },
+  "B-OS-L58-1": {
+   "filed": "2026-12-08T17:57:48.001478+00:00",
+   "head": null,
+   "issue": 701,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L58"
   },
   "C-A15-1": {
    "closed": "2026-12-04T16:06:05.452981+00:00",
@@ -3576,6 +3591,15 @@
    "refile_of": "C-OS-F5-1",
    "task": "OS-F5"
   },
+  "C-OS-F6-1": {
+   "filed": "2026-12-08T17:57:48.001478+00:00",
+   "head": "9569772ff955483eefd20e6988208b1d28fb2d1f",
+   "issue": 695,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F6"
+  },
   "C-OS-L15-1": {
    "closed": "2026-12-05T04:25:21.692941+00:00",
    "filed": "2026-12-05T03:48:34.079318+00:00",
@@ -4069,6 +4093,51 @@
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L50"
+  },
+  "C-OS-L51-1": {
+   "filed": "2026-12-08T17:57:48.001478+00:00",
+   "head": "41904b975d8f3c8d3d2b87ae76ccf6c9236f8368",
+   "issue": 696,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L51"
+  },
+  "C-OS-L52-1": {
+   "filed": "2026-12-08T17:57:48.001478+00:00",
+   "head": "e98ae766d63e0d5ae281bc2d7365c42a0a3dc0ff",
+   "issue": 697,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L52"
+  },
+  "C-OS-L55-1": {
+   "filed": "2026-12-08T17:57:48.001478+00:00",
+   "head": "26cab5d96ce64be98ccac86be96fbab701d0bec6",
+   "issue": 698,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L55"
+  },
+  "C-OS-L56-1": {
+   "filed": "2026-12-08T17:57:48.001478+00:00",
+   "head": "8000975c016794fcc25289b910fba97e6faeb6af",
+   "issue": 699,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L56"
+  },
+  "C-OS-L57-1": {
+   "filed": "2026-12-08T17:57:48.001478+00:00",
+   "head": "bfd327596ef75684d1dc7d70b35f63ff09d5559f",
+   "issue": 700,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L57"
   },
   "C-OS-L6-1": {
    "filed": "2026-12-04T15:33:31.762873+00:00",
@@ -7990,31 +8059,47 @@
   "OS-F6": {
    "bases": [
     "OS-L50"
-   ]
+   ],
+   "unstacked_at": "2026-12-08T17:57:48.001478+00:00"
   },
   "OS-L51": {
    "bases": [
     "OS-L50"
-   ]
+   ],
+   "unstacked_at": "2026-12-08T17:57:48.001478+00:00"
   },
   "OS-L52": {
    "bases": [
     "OS-L50"
-   ]
+   ],
+   "unstacked_at": "2026-12-08T17:57:48.001478+00:00"
   },
   "OS-L55": {
    "bases": [
     "OS-L50"
-   ]
+   ],
+   "unstacked_at": "2026-12-08T17:57:48.001478+00:00"
   },
   "OS-L56": {
    "bases": [
     "OS-L50"
-   ]
+   ],
+   "unstacked_at": "2026-12-08T17:57:48.001478+00:00"
   },
   "OS-L57": {
    "bases": [
     "OS-L50"
+   ],
+   "unstacked_at": "2026-12-08T17:57:48.001478+00:00"
+  },
+  "OS-L58": {
+   "bases": [
+    "OS-L51",
+    "OS-L52",
+    "OS-F6",
+    "OS-L55",
+    "OS-L56",
+    "OS-L57"
    ]
   }
  },
@@ -8448,8 +8533,8 @@
    "state": "stalled"
   },
   "OS-F6": {
-   "since": "2026-12-08T15:15:47.645197+00:00",
-   "state": "waiting"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "building"
   },
   "OS-L1": {
    "since": "2026-12-04T11:37:24.793483+00:00",
@@ -8644,16 +8729,16 @@
    "state": "control"
   },
   "OS-L50": {
-   "since": "2026-12-08T17:51:55.432002+00:00",
-   "state": "merging"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "done"
   },
   "OS-L51": {
-   "since": "2026-12-08T15:15:47.645197+00:00",
-   "state": "waiting"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "stalled"
   },
   "OS-L52": {
-   "since": "2026-12-08T15:15:47.645197+00:00",
-   "state": "waiting"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "stalled"
   },
   "OS-L53": {
    "since": "2026-12-08T14:40:34.026946+00:00",
@@ -8664,20 +8749,20 @@
    "state": "bundled"
   },
   "OS-L55": {
-   "since": "2026-12-08T15:15:47.645197+00:00",
-   "state": "waiting"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "stalled"
   },
   "OS-L56": {
-   "since": "2026-12-08T15:20:50.210143+00:00",
-   "state": "waiting"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "building"
   },
   "OS-L57": {
-   "since": "2026-12-08T15:20:50.210143+00:00",
-   "state": "waiting"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "building"
   },
   "OS-L58": {
-   "since": "2026-12-08T14:40:34.026946+00:00",
-   "state": "waiting"
+   "since": "2026-12-08T17:57:48.001478+00:00",
+   "state": "early"
   },
   "OS-L6": {
    "since": "2026-12-04T20:58:03.793097+00:00",
