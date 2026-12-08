@@ -28,7 +28,7 @@ Mayank confirmed OP1–OP7 as written on 4 December 2026.
 | D4 | Jetpack Compose for native screens |
 | D5 | GeckoView, the selected Mozilla Android Components (plan §05.2), Room, Kotlin coroutines and Compose are approved dependencies |
 | D6 | OAuth for Life MCP clients runs through Supabase Auth's OAuth 2.1 server, with Lemma's own consent page (Mayank, 5 Dec 2026). Owner step: turn the OAuth server on in the Supabase dashboard and set the consent page URL |
-| D10 | Sign production APKs in protected private GitHub Actions with the original release identity, from Owner-controlled tags only. Local signing (P7) not selected |
+| D10 | Sign production APKs with the original release identity in **lemma-android's protected `release` environment** (public repo: environment protection is free), opened only by Owner-created `release-v*` tags and the Owner's approval; personal parts come from lemma-private by read-only token and the APK is published privately in lemma-private. Revised by Mayank, 8 Dec 2026: lemma-private is on GitHub Free (no protected environments) and there is no PC, so local signing (P7) stays out. The key is copied from core by the one-off core#2047 |
 | D12 | Weekly encrypted backups; private release assets kept 90 days; quarterly copy with Mayank |
 | D15 | MPL-2.0 for `lemma-browser` |
 | P1-canary | The canary environment accepts the `main` branch only |
