@@ -184,6 +184,7 @@ tasks:
     needs: [A1]
     lock: false
     lane: "control"
+    done: true   # core #2048 merged 8 Dec 2026 (9f13fc9): scope rules ANDROID-FROZEN and ANDROID-FORWARD-PORT
   - id: P1
     repo: "lemma-private"
     title: "Repository bootstrap"
@@ -191,6 +192,7 @@ tasks:
     needs: []
     lock: false
     lane: "control"
+    done: true   # Control, 8 Dec 2026 (D10 revised by Mayank): lemma-private has AGENTS.md and CODEOWNERS; GitHub Free cannot protect its branches or environments, so release protection lives in lemma-android (release environment with Owner approval and release-v* tags; tag ruleset). See specs/P2.md
   - id: BUG1747
     repo: "lemma"
     title: "Fix core bug #1747"
@@ -570,10 +572,10 @@ tasks:
     repo: "lemma-private"
     title: "Private release with the same key"
     wave: 2
-    needs: [P1]
+    needs: [P1, A22]   # Control, 8 Dec 2026: key copied into lemma-android's release environment (core#2047); A22 builds communityRelease; then Control's release.yml rules: PR
     lock: false
     lane: "control"
-    owner: "Signing key into the private release environment; install-over on the POCO with data kept"
+    owner: "Create PRIVATE_RELEASE_TOKEN (lemma-private contents read/write) in lemma-android's release environment; tag release-v1 and approve; install over the current app on the POCO with data kept"
   - id: P3
     repo: "lemma-private"
     title: "Weekly encrypted backup"
