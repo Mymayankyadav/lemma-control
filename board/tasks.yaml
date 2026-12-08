@@ -360,6 +360,7 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    parked: "Control, 8 Dec 2026 15:50 UTC: Dot reports FAILED on every reviewer order for PR #2039 (a cybersecurity stop; 14 attempts), and each refile uses an order. Parked until Mayank chooses a reviewer; PR #2039 and its branch stay as they are"
   - id: BUG1759
     repo: "lemma"
     title: "Fix core bug #1759"
