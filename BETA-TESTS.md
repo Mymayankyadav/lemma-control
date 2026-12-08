@@ -10,7 +10,7 @@ Mayank, 7 Dec 2026: every check that needs Mayank goes here, and he runs them to
 - [ ] A12: sign in to IMSc mail; confirm it syncs on campus and off campus.
 - [ ] OS-L33: open the reader with Beta testing on.
 - [ ] OS-L36: start Read with Claude on a real book and ask about a passage.
-- [ ] A19: a real one-time-code sign-in, and a ₹1 UPI hand-over. (after A19 merges)
+- [ ] A19 (merged 8 Dec): a real one-time-code sign-in (the SMS consent screen appears), a saved-password fill, a passkey approval, and a ₹1 UPI hand-over from your own tap. Claude asking to Send, create an account or delete is refused in the beta (OS-L42 and A21 come after it).
 - [ ] A20: let Claude ask for a new site, grant Read only for this session, then revoke it from the website. (A20 merged 7 Dec; needs the canary build with web-2026.12.07.2)
 - [ ] BF4 (merged 7 Dec): in the browser, save a filter on YouTube or Amazon results and check the "N hidden · Show" chip; ask Claude to collect a list from a page (it arrives as a draft collection).
 - [ ] B1: screen-off lookups.
