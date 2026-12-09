@@ -27,7 +27,7 @@ Mayank, 7 Dec 2026: every check that needs Mayank goes here, and he runs them to
 Run these once Beta 2 is feature-complete, in the canary app on the POCO and on the website or iPad (Settings › Beta testing on, so `v8Look` and the other Beta 2 flags are on).
 
 ### POCO, beta app
-- [ ] OS-F5 and A23: search an open tab and a bookmark in the Lemma bar; turn Search suggestions off in Settings › Browser and check suggestions stop; long-press the app icon › Search Lemma.
+- [ ] OS-F5 and A23: search an open tab and a bookmark in the Lemma bar; turn Search suggestions off in Settings › Browser and check suggestions stop; long-press the app icon › Search Lemma. (OS-F5 merged 9 Dec, #2053; A23 merged 8 Dec.)
 - [ ] A23: share text and a photo from another app to "Ask Claude" and check the preview shows exactly what will be sent. (A23 merged 8 Dec, lemma-android #28)
 - [ ] B28: open a new tab and check the shortcut tiles; type a site and a search in the omnibox; swipe the address bar to switch tabs; pull to refresh.
 - [ ] B29: make a group of three tabs, close one with a swipe and undo; lock Private tabs and reopen with your fingerprint. (B29 merged 9 Dec, lemma-browser #26; needs a browser build with it.)
@@ -53,6 +53,6 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] OS-L57: Life › Mail: swipe a mail to Snooze until tomorrow and Undo; add a seminar mail to the calendar. (OS-L57 merged 8 Dec, #2064)
 - [ ] OS-L58: walk the app in day and night: nothing hidden under the dock, no sample or preview screens.
 ### iPad, website
-- [ ] OS-F5: search "spent on food in November", "orchid" and "/timer 25" in the Lemma bar.
+- [ ] OS-F5: search "spent on food in November", "orchid" and "/timer 25" in the Lemma bar. (OS-F5 merged 9 Dec, #2053.)
 - [ ] OS-L49: on a laptop, pop out the tutor and browse another site.
 - [ ] OS-L51: on the iPad, the Browser tab opens the Browser page (no sample rows; bookmarks stay on the phone).
