@@ -107,6 +107,10 @@ Within ready tasks: lower `wave` first; then tasks that unblock the most downstr
 
 Unit tests with recorded API fixtures for every state in the table, every order rule, caps, the bug share, re-filing, and the digest mention rule. A `--dry-run` against live GitHub must print a board Control can check by hand during the shadow hour.
 
+## Chat crew (Mayank, 9 Dec 2026)
+
+A task with `crew: chat` in `board/tasks.yaml` is built by a chat Control handed it to (an Astra session). The foreman files no Codex builder, continuation or debugger order for it, closes such an order that has not launched, and offers no chat prompt; reviewer orders still follow (after the chat's push or Ready, see the chat claim). Control sets `crew: chat`, waits for one foreman run, checks that no Codex build order for the task is open or launched, and only then gives Mayank the prompt; it removes the line when the chat's round is over. (On 9 Dec a Codex continuation for B35 was filed a minute before the chat claimed it, and OS-L48 went to a chat while a Codex fix was finishing.)
+
 ## Claude crew (Mayank, 6 Dec 2026)
 
 A task with `crew: claude` in `board/tasks.yaml` has GPT out of its flow (OpenAI's cyber filter blocked its chats). The foreman files no order for it, closes any open order, and offers no chat prompt. Control starts Claude sessions instead: a builder session on the PR branch, and for each reviewer it files the order issue itself with only the `order-reviewer` label (so Dot never launches it), comments `LAUNCHED <session link>` and starts a fresh Claude session with the reviewer order. CI accepts the verdict because the order exists in lemma-control and the verdict is signed `claude-<order>` (rules PRs lemma#2020 and lemma-browser#21; until they merge, `codex-<order>`, the only reviewer name CI read before); the order issue and the verdict name the Claude session. The board shows "Claude crew: …" with what Control does next, and the Escalations list carries the same line.

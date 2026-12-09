@@ -6,7 +6,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
-from .engine import CONFLICT, claude_crew, failed_repairs, priority_key, dependents
+from .engine import CONFLICT, chat_crew, claude_crew, failed_repairs, priority_key, dependents
 from .model import Order, TaskView, World
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -398,6 +398,8 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
             reason = "chats only (Mayank, 6 Dec 2026): the task goes to a chat"
         if not reason and v is not None and claude_crew(v.task):
             reason = "Claude crew (Mayank, 6 Dec 2026): Claude sessions that Control starts build and review this task"
+        if not reason and v is not None and chat_crew(v.task) and o.kind in BUILD_KINDS and o.launched_at is None:
+            reason = "chat crew (Mayank, 9 Dec 2026): Control handed this task's build to a chat"
         if reason:
             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=reason))
             continue
@@ -494,7 +496,7 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         if build_open >= caps["codex_builders"] or not can_file():
             break
         if ((v.state not in ("stalled", "rework", "red") and not v.rebase_due and not v.needs_ready)
-                or v.id in build_tasks or f"{v.id}|build" in blocked or v.capped or v.chat_claim):
+                or v.id in build_tasks or f"{v.id}|build" in blocked or v.capped or v.chat_claim or chat_crew(v.task)):
             continue
         if v.needs_ready:
             file("continue", v, reason=READY_ONLY)
@@ -517,7 +519,7 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         build_tasks.add(v.id)
 
     window = 0 if s.get("codex_first") else s["chat_window_minutes"]
-    eligible = [v for v in live if v.id not in build_tasks and f"{v.id}|build" not in blocked and (
+    eligible = [v for v in live if v.id not in build_tasks and f"{v.id}|build" not in blocked and not chat_crew(v.task) and (
                 (v.state == "ready" and v.since and now - v.since >= timedelta(minutes=window))
                 or v.state == "early")]  # a stacked start goes to Codex at once (no chat window)
     roadmap = [v for v in eligible if v.lane != "bugs"]
@@ -571,7 +573,7 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
     chats_only = bool(world.settings.get("chats_only"))
 
     def wants_chat(v: TaskView) -> bool:
-        if v.id in covered or v.capped or v.chat_claim or claude_crew(v.task):
+        if v.id in covered or v.capped or v.chat_claim or claude_crew(v.task) or chat_crew(v.task):
             return False
         if v.state == "ready":
             return v.repo not in full

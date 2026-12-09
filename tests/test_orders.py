@@ -195,6 +195,25 @@ class ContinuationAndReview(unittest.TestCase):
         st["chat_claims"]["B4"]["at"] = (NOW - timedelta(minutes=121)).isoformat()
         self.assertEqual(filed(run_plan(world(tasks(task("B4")), {"B4": [p]}), st)[0]), [("reviewer", "B4")])
 
+    def test_a_chat_crew_task_gets_no_codex_build_order_but_still_gets_reviews(self):
+        from foreman.render import next_action
+        h = sha(7)
+        rework = pr(7, head=h, verdicts=[verdict("rework", "R-B4-x-1", h)])
+        acts, _, _, views = run_plan(world(tasks(task("B4", crew="chat")), {"B4": [rework]}))
+        self.assertEqual(filed(acts), [])
+        self.assertTrue(next_action(views["B4"], [], world(tasks(task("B4")), {}).settings).startswith("Chat crew"))
+        acts = run_plan(world(tasks(task("B4", crew="chat")), {}))[0]
+        self.assertEqual(filed(acts), [])  # a ready task gets no new Codex builder either
+        ready_pr = pr(7, head=h, readies=[ready(h)])
+        self.assertEqual(filed(run_plan(world(tasks(task("B4", crew="chat")), {"B4": [ready_pr]}))[0]), [("reviewer", "B4")])
+
+    def test_a_chat_crew_task_closes_an_unlaunched_codex_build_order(self):
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("rework", "R-B4-x-1", h)])
+        w = world(tasks(task("B4", crew="chat")), {"B4": [p]}, orders=[order("C-B4-1", "continue", "B4")])
+        acts = run_plan(w, {"orders": {"C-B4-1": {"head": h}}})[0]
+        self.assertIn("C-B4-1", [oid for oid, _ in closed(acts)])
+
     def test_reviews_are_filed_before_builders_when_the_daily_cap_is_tight(self):
         h = sha(8)
         ts = tasks(task("A9", wave=0), task("B4", wave=3))

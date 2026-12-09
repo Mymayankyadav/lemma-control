@@ -58,6 +58,13 @@ def claude_crew(t: dict) -> bool:
     return str(t.get("crew") or "").lower() == "claude"
 
 
+def chat_crew(t: dict) -> bool:
+    """Mayank, 9 Dec 2026: Control handed the task's build to a chat (Astra). The foreman files no Codex builder,
+    continuation or debugger order and offers no chat prompt for it; reviews still follow the chat's push or Ready.
+    Control sets `crew: chat` before it gives the prompt and removes it when the chat's round is over."""
+    return str(t.get("crew") or "").lower() == "chat"
+
+
 def count_approvals(pr: PR, known_orders: set[str]) -> int:
     ids = {v.order_id for v in pr.verdicts
            if v.kind == "approve" and v.head == pr.head and v.order_id in known_orders
