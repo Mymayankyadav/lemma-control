@@ -195,6 +195,21 @@ class ContinuationAndReview(unittest.TestCase):
         st["chat_claims"]["B4"]["at"] = (NOW - timedelta(minutes=121)).isoformat()
         self.assertEqual(filed(run_plan(world(tasks(task("B4")), {"B4": [p]}), st)[0]), [("reviewer", "B4")])
 
+    def test_a_chat_that_opened_its_pr_and_posted_ready_gets_a_review_at_once(self):
+        # 9 Dec 2026: BB45 opened its PR at 16:19 and posted Ready at 16:20; the foreman first saw the PR at 16:22,
+        # dated the chat's claim then, and ordered no review for over an hour.
+        h = sha(7)
+        p = pr(7, head=h, created=10, pushed=12, updated=2, body="Task: B4 · Agent: chat-123456#ab12\n",
+               readies=[ready(h, at=8)])
+        acts, _, st, views = run_plan(world(tasks(task("B4")), {"B4": [p]}))
+        self.assertEqual(views["B4"].chat_claim, "")
+        self.assertEqual(filed(acts), [("reviewer", "B4")])
+        # an old PR a chat claims afresh keeps the claim until the chat pushes or posts Ready again
+        old = pr(7, head=h, created=600, pushed=300, updated=2, body="Task: B4 · Agent: chat-123456#ab12\n",
+                 readies=[ready(h, at=290)])
+        views = compute(world(tasks(task("B4")), {"B4": [old]}), {})[0]
+        self.assertEqual(views["B4"].chat_claim, "chat-123456#ab12")
+
     def test_a_chat_crew_task_gets_no_codex_build_order_but_still_gets_reviews(self):
         from foreman.render import next_action
         h = sha(7)

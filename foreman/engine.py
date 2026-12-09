@@ -265,6 +265,11 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
                 # check or a new verdict is a new round for the Prompts issue.
                 moved = ((v.pr.last_push and v.pr.last_push > since)
                          or any(r.at > since for r in v.pr.readies if r.head == v.pr.head))
+                # A chat that opened the PR itself claimed it when it opened it, so a Ready it posted on the head before
+                # the foreman first saw the PR already ends that round (9 Dec 2026: BB42, BB43 and BB45 opened, posted
+                # Ready within minutes and then waited over an hour for a review behind their own claim).
+                if since - v.pr.created_at < timedelta(minutes=30):
+                    moved = moved or any(r.at > v.pr.created_at for r in v.pr.readies if r.head == v.pr.head)
                 if not moved and now - since < timedelta(minutes=int(timing.get("chat_claim_minutes", 120))):
                     v.chat_claim = agent
             elif mem:
