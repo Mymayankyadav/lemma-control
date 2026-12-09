@@ -310,3 +310,4 @@ done
   - Routine (clean merge from main, Ready on an approved head): main chat Instant; no sub-agents.
   - Medium (merge with conflicts across features, small integration): main GPT-6.2 Astra Max, effort high; 1 sub-agent, Verifier, GPT-6.2 Astra Max, effort high.
   - Hard (device-test regression, crash, blocking review finding): main GPT-6.2 Astra Max, effort ultra; 3 sub-agents: Diagnose (Astra Max, high), Fix (Astra Max, ultra), Verify (Astra Max, ultra; reads every changed line, runs all JVM tests, push only on its OK).
+- **Chat model (Mayank, 9 Dec 14:23 UTC: "for chat just gpt 6.2 Astra ultra").** Replaces the tiers above: every chat prompt, routine ones included, runs the main chat and every sub-agent on GPT-6.2 Astra at effort ultra. Only the sub-agent count varies by round: routine none, medium 1 (Verifier), hard 3 (Diagnose, Fix, Verify).
