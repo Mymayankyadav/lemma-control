@@ -1316,6 +1316,7 @@
    "title": "Menu sheet, long-press menus and the selection toolbar"
   },
   "B31": {
+   "bundle": "BF5",
    "dependencies": [
     "Android Components `feature-readerview` and `feature-pwa` at the version of the release train already pinned for the other Android Components (B2); GeckoView Translations from the pinned GeckoView; `com.google.zxing:core` (encoder only; D30). Pre-name transitive artefacts in verification-metadata.xml (as BF1 did for Room and Guava): run `./gradlew --write-verification-metadata sha256 help :browser-shell:javaPreCompileDebug` and list the resulting additions in `docs/current/B31.md`. D29 and D30 are in `09-roadmap-tasks.md` §1"
    ],
@@ -1357,6 +1358,7 @@
    "title": "Page tools: Translate, Reader view, Listen, Zoom, Print/PDF, Add to Home screen, QR"
   },
   "B32": {
+   "bundle": "BF5",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1427,6 +1429,7 @@
    "title": "Library pages: Bookmarks, Reading list, History, Delete browsing data, Downloads"
   },
   "B34": {
+   "bundle": "BF6",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1461,6 +1464,7 @@
    "title": "The Companion: Ask sheet and side panel with Live and Hand-off modes 🔒"
   },
   "B35": {
+   "bundle": "BF6",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1495,6 +1499,7 @@
    "title": "Draw to ask and Claude's marks on the page 🔒"
   },
   "B36": {
+   "bundle": "BF5",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1530,6 +1535,7 @@
    "title": "Save options for media and Save this moment 🔒"
   },
   "B37": {
+   "bundle": "BF5",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1597,6 +1603,7 @@
    "title": "Research run view: tab group, progress card and sources"
   },
   "B39": {
+   "bundle": "BF5",
    "dependencies": [],
    "done": false,
    "lane": "roadmap",
@@ -1804,6 +1811,7 @@
    "title": "Downloads, prompts and media"
   },
   "BB42": {
+   "bundle": "BF5",
    "dependencies": [],
    "done": false,
    "lane": "bugs",
@@ -1820,6 +1828,7 @@
    "title": "Fix browser bug #42: B24 payment handover test fails intermittently after Give back"
   },
   "BB43": {
+   "bundle": "BF5",
    "dependencies": [],
    "done": false,
    "lane": "bugs",
@@ -2056,6 +2065,124 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Classifier and trap suite, Watch, Collector 🔒"
+  },
+  "BF5": {
+   "dependencies": [
+    "Android Components `feature-readerview` and `feature-pwa` at the version of the release train already pinned for the other Android Components (B2); GeckoView Translations from the pinned GeckoView; `com.google.zxing:core` (encoder only; D30). Pre-name transitive artefacts in verification-metadata.xml (as BF1 did for Room and Guava): run `./gradlew --write-verification-metadata sha256 help :browser-shell:javaPreCompileDebug` and list the resulting additions in `docs/current/B31.md`. D29 and D30 are in `09-roadmap-tasks.md` §1"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "members": [
+    "BB42",
+    "BB43",
+    "B39",
+    "B32",
+    "B36",
+    "B31",
+    "B37"
+   ],
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "docs/current/BB42.md",
+    "docs/current/BB43.md",
+    "browser-shell/mini/**",
+    "browser-shell/tabs/**",
+    "browser-shell/src/main/res/**",
+    "browser-shell/src/test/**",
+    "sample/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/B39.md",
+    "browser-shell/menu/**",
+    "browser-shell/siteinfo/**",
+    "browser-shell/settings/**",
+    "browser-shell/src/main/java/org/lemma/browser/shell/ManualTabView.kt",
+    "browser-shell/tabs/src/main/java/**",
+    "browser-shell/build.gradle",
+    "docs/current/B32.md",
+    "browser-shell/media/**",
+    "browser-shell/features/**",
+    "rules/**",
+    "agent/**",
+    "guard-extension/pagemap/**",
+    "docs/current/B36.md",
+    "browser-shell/pagetools/**",
+    "browser-shell/src/main/java/org/lemma/browser/shell/FindBar.kt",
+    "browser-shell/features/src/main/java/org/lemma/browser/shell/features/MediaPlaybackService.kt",
+    "browser-shell/src/main/AndroidManifest.xml",
+    "testing/fixtures/**",
+    "gradle/libs.versions.toml",
+    "gradle/verification-metadata.xml",
+    "docs/current/B31.md",
+    "browser-shell/provenance/**",
+    "lookups/**",
+    "guard-extension/guard/**",
+    "docs/current/B37.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "open : the members' files and whatever the integration fixes need",
+    "the files the fix needs",
+    "outside .github/**",
+    "ci/** and scripts/ci/**"
+   ],
+   "title": "Wave 8 landing: B31, B32, B36, B37, B39, BB42, BB43 🔒"
+  },
+  "BF6": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "members": [
+    "B34",
+    "B35"
+   ],
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/companion/**",
+    "browser-shell/menu/**",
+    "browser-shell/ask/**",
+    "guard-extension/pagemap/**",
+    "sanitiser/**",
+    "browser-shell/src/main/res/**",
+    "browser-shell/src/test/**",
+    "sample/**",
+    "testing/**",
+    "tests/**",
+    "test/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/B34.md",
+    "browser-shell/marks/**",
+    "agent/watch/**",
+    "guard-extension/view/**",
+    "docs/current/B35.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "open : the members' files and whatever the fixes need"
+   ],
+   "title": "Companion landing: B34 and B35 🔒"
   },
   "BUG1747": {
    "dependencies": [],
