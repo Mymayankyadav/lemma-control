@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "B39|build": "fixing:cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7"
- },
- "blocked_at": {
-  "B39|build": "2026-12-09T11:09:49.810674+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 65,
  "chat_claims": {
   "A18": {
@@ -177,6 +173,11 @@
     "3862d8174072eab7df8479e0f7e05a07d07b8dac"
    ]
   },
+  "B39": {
+   "merge-conflict": [
+    "cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7"
+   ]
+  },
   "B40": {
    "full-e2e": [
     "bc2f3f3c985f668c3fd9a2f3fa1525fd25f2b7c4"
@@ -287,7 +288,7 @@
   "C-B36": 2,
   "C-B37": 2,
   "C-B38": 5,
-  "C-B39": 4,
+  "C-B39": 5,
   "C-B4": 4,
   "C-B40": 11,
   "C-B6": 12,
@@ -424,6 +425,7 @@
   "R-B32-c7c1cdd": 1,
   "R-B33-69f4584": 1,
   "R-B33-879a45f": 1,
+  "R-B33-fbf6a42": 1,
   "R-B34-0d8a0a9": 2,
   "R-B34-320c38d": 2,
   "R-B34-4079a0a": 2,
@@ -702,7 +704,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 292,
+  "count": 294,
   "date": "2026-12-09"
  },
  "digest": {
@@ -728,7 +730,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "24e3225c71232668",
+  "board": "2cd118c7ca9ef5e1",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -3386,6 +3388,15 @@
    "launched": "2026-12-09T10:20:23+00:00",
    "ready_only": true,
    "refile_of": "C-B39-3",
+   "task": "B39"
+  },
+  "C-B39-5": {
+   "filed": "2026-12-09T11:14:50.441614+00:00",
+   "head": "cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7",
+   "issue": 1009,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
    "task": "B39"
   },
   "C-B4-1": {
@@ -7441,6 +7452,15 @@
    "issue": 811,
    "kind": "reviewer",
    "launched": "2026-12-09T01:50:25+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B33"
+  },
+  "R-B33-fbf6a42-1": {
+   "filed": "2026-12-09T11:14:50.441614+00:00",
+   "head": "fbf6a42bc585423b9ea096c3323f60298d7f023d",
+   "issue": 1008,
+   "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
    "task": "B33"
@@ -11793,8 +11813,8 @@
    "state": "building"
   },
   "B33": {
-   "since": "2026-12-09T06:43:54.030531+00:00",
-   "state": "building"
+   "since": "2026-12-09T11:14:50.441614+00:00",
+   "state": "review"
   },
   "B34": {
    "since": "2026-12-09T09:29:02.790868+00:00",
@@ -11817,8 +11837,8 @@
    "state": "building"
   },
   "B39": {
-   "since": "2026-12-09T09:19:09.171364+00:00",
-   "state": "fixing"
+   "since": "2026-12-09T11:14:50.441614+00:00",
+   "state": "red"
   },
   "B4": {
    "since": "2026-12-05T04:35:25.938847+00:00",
