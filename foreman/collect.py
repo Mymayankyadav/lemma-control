@@ -121,8 +121,25 @@ def fetch_checks(gh: GitHub, full: str, sha: str) -> dict[str, str]:
     for s in status.get("statuses", []):  # newest first
         if s["context"] in checks:
             continue
-        checks[s["context"]] = {"success": "success", "pending": "pending"}.get(s["state"], "failure")
+        state = {"success": "success", "pending": "pending"}.get(s["state"], "failure")
+        if state == "failure" and _rerunning(gh, full, s.get("target_url") or ""):
+            state = "pending"
+        checks[s["context"]] = state
     return checks
+
+
+def _rerunning(gh: GitHub, full: str, url: str) -> bool:
+    """A failed status whose Actions run is running again (Control re-ran it, 9 Dec 2026: a Maven 429 or the
+    "Loading page" flake) is pending: the status only changes when the re-run reports, and until then the task
+    would sit red with no review."""
+    m = re.search(r"/actions/runs/(\d+)", url)
+    if not m or not url.startswith(f"https://github.com/{full}/"):
+        return False
+    try:
+        run = gh.get(f"repos/{full}/actions/runs/{m.group(1)}") or {}
+    except GitHubError:
+        return False
+    return run.get("status") in ("queued", "in_progress", "waiting", "pending", "requested")
 
 
 def fetch_mergeable(gh: GitHub, full: str, pr: PR) -> bool | None:

@@ -289,3 +289,22 @@ class EndToEnd(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RerunChecks(unittest.TestCase):
+    def test_a_failed_status_whose_run_is_running_again_reads_as_pending(self):
+        # 9 Dec 2026: Control re-ran BB45's full-e2e after the "Loading page" flake; the status stayed failure until
+        # the re-run reported, so the foreman kept the task red and ordered no review.
+        from foreman.collect import fetch_checks
+        full, h = "Mymayankyadav/lemma-browser", sha(5)
+        url = f"https://github.com/{full}/actions/runs/777"
+        routes = {f"repos/{full}/commits/{h}/check-runs": {"check_runs": []},
+                  f"repos/{full}/commits/{h}/status": {"statuses": [
+                      {"context": "full-e2e", "state": "failure", "target_url": url}]},
+                  f"repos/{full}/actions/runs/777": {"status": "in_progress"}}
+        self.assertEqual(fetch_checks(FakeGitHub(routes), full, h), {"full-e2e": "pending"})
+        routes[f"repos/{full}/actions/runs/777"] = {"status": "completed", "conclusion": "failure"}
+        self.assertEqual(fetch_checks(FakeGitHub(routes), full, h), {"full-e2e": "failure"})
+        routes[f"repos/{full}/commits/{h}/status"]["statuses"][0]["target_url"] = "https://example.com/actions/runs/777"
+        routes[f"repos/{full}/actions/runs/777"] = {"status": "in_progress"}
+        self.assertEqual(fetch_checks(FakeGitHub(routes), full, h), {"full-e2e": "failure"})
