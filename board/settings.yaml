@@ -25,7 +25,7 @@ max_open_prs:           # a product repo's own open-PR limit: no new builder ord
 open_pr_headroom: 10    # bug builders stop this many below the limit (core: at 10 open). CI has 20 job slots for all
                         #   four repos and checks about 3 core PRs an hour, so more open PRs only make each one wait longer
 roadmap_open_pr_headroom: 2  # roadmap builders (the critical path) may start up to 2 below the limit (core: 18 open)
-bug_share: 0            # one of every N builder slots goes to the bugs lane (0 = never). Beta push, 5 Dec 2026: was 3.
+bug_share: 2            # Mayank, 9 Dec 2026 22:14 UTC: Harden overnight ("start hardening tasks overnight"): bugs get every other builder slot, all of them while no roadmap task is ready. Was 0: one of every N builder slots goes to the bugs lane (0 = never). Beta push, 5 Dec 2026: was 3.
                         # Bug PRs already open keep their reviews and continuations; no new bug builders until the beta ships
 
 timing:

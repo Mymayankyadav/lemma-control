@@ -1423,3 +1423,347 @@ tasks:
     lock: false
     lane: "bugs"
     # crew: chat removed by Control, 9 Dec 2026 22:08 UTC (Mayank: auto mode). needs BF5: full-e2e already green on 6540d93; after BF5 merges a continuation merges main and posts Ready (specs/BB48.md)
+  - id: BUG2088
+    repo: "lemma"
+    title: "Harden OS-L56: reviewers' notes from #2063 (lemma issue #2088) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 6 verdict(s) with notes
+  - id: BUG2091
+    repo: "lemma"
+    title: "Harden OS-L28: reviewers' notes from #2016 (lemma issue #2091) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BUG2093
+    repo: "lemma"
+    title: "Harden OS-F3: reviewers' notes from #1991 (lemma issue #2093) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 8 verdict(s) with notes
+  - id: BUG2094
+    repo: "lemma"
+    title: "Harden OS-L38: reviewers' notes from #2033 (lemma issue #2094) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 4 verdict(s) with notes
+  - id: BUG2095
+    repo: "lemma"
+    title: "Harden OS-L35: reviewers' notes from #2006 (lemma issue #2095) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 5 verdict(s) with notes
+  - id: BUG2097
+    repo: "lemma"
+    title: "Harden OS-F1: reviewers' notes from #1987 (lemma issue #2097) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 6 verdict(s) with notes
+  - id: BUG2084
+    repo: "lemma"
+    title: "Harden OS-L49: reviewers' notes from #2057 (lemma issue #2084)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 3 verdict(s) with notes
+  - id: BUG2085
+    repo: "lemma"
+    title: "Harden incident #2035: reviewers' notes from #2036 (lemma issue #2085)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2086
+    repo: "lemma"
+    title: "Harden incident #2023: reviewers' notes from #2024 (lemma issue #2086)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2087
+    repo: "lemma"
+    title: "Harden OS-L48: reviewers' notes from #2056 (lemma issue #2087)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 5 verdict(s) with notes
+  - id: BUG2089
+    repo: "lemma"
+    title: "Harden incident #2069: reviewers' notes from #2070 (lemma issue #2089)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2090
+    repo: "lemma"
+    title: "Harden incident #2031: reviewers' notes from #2032 (lemma issue #2090)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2092
+    repo: "lemma"
+    title: "Harden OS-L36: reviewers' notes from #2019 (lemma issue #2092)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BUG2096
+    repo: "lemma"
+    title: "Harden OS-L51: reviewers' notes from #2061 (lemma issue #2096)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BUG2098
+    repo: "lemma"
+    title: "Harden OS-F5: reviewers' notes from #2053 (lemma issue #2098)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BUG2099
+    repo: "lemma"
+    title: "Harden bug #1759: reviewers' notes from #2045 (lemma issue #2099)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2100
+    repo: "lemma"
+    title: "Harden OS-L33: reviewers' notes from #2005 (lemma issue #2100)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2101
+    repo: "lemma"
+    title: "Harden OS-L37: reviewers' notes from #2017 (lemma issue #2101)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2102
+    repo: "lemma"
+    title: "Harden OS-L32: reviewers' notes from #2007 (lemma issue #2102)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2103
+    repo: "lemma"
+    title: "Harden N239: reviewers' notes from #1862 (lemma issue #2103)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 4 verdict(s) with notes
+  - id: BUG2104
+    repo: "lemma"
+    title: "Harden OS-F6: reviewers' notes from #2059 (lemma issue #2104)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2105
+    repo: "lemma"
+    title: "Harden OS-L57: reviewers' notes from #2064 (lemma issue #2105)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2106
+    repo: "lemma"
+    title: "Harden OS-L58: reviewers' notes from #2065 (lemma issue #2106)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 3 verdict(s) with notes
+  - id: BUG2107
+    repo: "lemma"
+    title: "Harden OS-L55: reviewers' notes from #2062 (lemma issue #2107)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2108
+    repo: "lemma"
+    title: "Harden OS-L31: reviewers' notes from #2002 (lemma issue #2108)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BUG2109
+    repo: "lemma"
+    title: "Harden bug #1812: reviewers' notes from #1980 (lemma issue #2109)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BUG2110
+    repo: "lemma"
+    title: "Harden OS-L30: reviewers' notes from #2003 (lemma issue #2110)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: AB30
+    repo: "lemma-android"
+    title: "Harden A18: reviewers' notes from #17 (lemma-android issue #30) 🔒"
+    wave: 9
+    needs: [BF5]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: AB32
+    repo: "lemma-android"
+    title: "Harden AF1: reviewers' notes from #23 (lemma-android issue #32) 🔒"
+    wave: 9
+    needs: [BF5]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 3 verdict(s) with notes
+  - id: AB33
+    repo: "lemma-android"
+    title: "Harden A20: reviewers' notes from #25 (lemma-android issue #33) 🔒"
+    wave: 9
+    needs: [BF5]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: AB34
+    repo: "lemma-android"
+    title: "Harden A19: reviewers' notes from #24 (lemma-android issue #34) 🔒"
+    wave: 9
+    needs: [BF5]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: AB31
+    repo: "lemma-android"
+    title: "Harden A24: reviewers' notes from #29 (lemma-android issue #31)"
+    wave: 9
+    needs: [BF5]
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BB52
+    repo: "lemma-browser"
+    title: "Harden B25: reviewers' notes from #19 (lemma-browser issue #52) 🔒"
+    wave: 9
+    needs: [BF6]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 3 verdict(s) with notes
+  - id: BB53
+    repo: "lemma-browser"
+    title: "Harden B23: reviewers' notes from #20 (lemma-browser issue #53) 🔒"
+    wave: 9
+    needs: [BF6]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 6 verdict(s) with notes
+  - id: BB56
+    repo: "lemma-browser"
+    title: "Harden B24: reviewers' notes from #18 (lemma-browser issue #56) 🔒"
+    wave: 9
+    needs: [BF6]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BB58
+    repo: "lemma-browser"
+    title: "Harden BF3: reviewers' notes from #12 (lemma-browser issue #58) 🔒"
+    wave: 9
+    needs: [BF6]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 6 verdict(s) with notes
+  - id: BB59
+    repo: "lemma-browser"
+    title: "Harden BF2: reviewers' notes from #11 (lemma-browser issue #59) 🔒"
+    wave: 9
+    needs: [BF6]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 10 verdict(s) with notes
+  - id: BB61
+    repo: "lemma-browser"
+    title: "Harden BF4: reviewers' notes from #15 (lemma-browser issue #61) 🔒"
+    wave: 9
+    needs: [BF6]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BB54
+    repo: "lemma-browser"
+    title: "Harden B28: reviewers' notes from #25 (lemma-browser issue #54)"
+    wave: 9
+    needs: [BF6]
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BB55
+    repo: "lemma-browser"
+    title: "Harden B38: reviewers' notes from #31 (lemma-browser issue #55)"
+    wave: 9
+    needs: [BF6]
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BB57
+    repo: "lemma-browser"
+    title: "Harden B30: reviewers' notes from #29 (lemma-browser issue #57)"
+    wave: 9
+    needs: [BF6]
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BB60
+    repo: "lemma-browser"
+    title: "Harden B33: reviewers' notes from #27 (lemma-browser issue #60)"
+    wave: 9
+    needs: [BF6]
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
+  - id: BB62
+    repo: "lemma-browser"
+    title: "Harden BF1: reviewers' notes from #14 (lemma-browser issue #62)"
+    wave: 9
+    needs: [BF6]
+    lock: false
+    lane: "bugs"
+    priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 4 verdict(s) with notes
