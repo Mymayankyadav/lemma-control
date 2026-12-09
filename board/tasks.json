@@ -1364,6 +1364,7 @@
    "pr": null,
    "repo": "lemma-browser",
    "scope": [
+    "browser-shell/menu/**",
     "browser-shell/siteinfo/**",
     "browser-shell/settings/**",
     "browser-shell/src/main/java/org/lemma/browser/shell/ManualTabView.kt",
