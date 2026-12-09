@@ -895,7 +895,7 @@ tasks:
     members: [BB42, BB43, B39, B32, B36, B31, B37]
     lane: "bugs"   # open scope: the integration fixes may touch files outside the members' Scopes
     crew: chat   # Mayank, 9 Dec 2026 18:12 UTC: land the open wave PRs as one PR, one merge of main and one full-e2e (specs/BF5.md)
-    review_rounds_cap: 4
+    review_rounds_cap: 6   # Control, 9 Dec 2026 20:27 UTC: rounds 1-2 (a2949b0, 4e43603) found one build-wiring fix (done) and two integration bugs in mini (downloads, B32 permissions); the 4e43603 Ready came before those fixes. Room for the fix round and one more
   - id: BF6
     repo: "lemma-browser"
     title: "Companion landing: B34 and B35 🔒"
