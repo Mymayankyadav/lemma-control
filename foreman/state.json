@@ -364,6 +364,7 @@
   "C-BF2": 10,
   "C-BF3": 10,
   "C-BF4": 8,
+  "C-BF5": 1,
   "C-BUG1770": 2,
   "C-BUG1778": 1,
   "C-BUG1791": 2,
@@ -793,7 +794,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 22,
+  "count": 23,
   "date": "2026-12-10"
  },
  "digest": {
@@ -839,7 +840,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "01245b8af8969a15",
+  "board": "da909fb5e84c7ed6",
   "prompts": "57cae7ec876ca4e2"
  },
  "main_red_since": {},
@@ -4359,6 +4360,15 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BF4"
+  },
+  "C-BF5-1": {
+   "filed": "2026-12-09T23:19:34.592625+00:00",
+   "head": "3d374c5a2ea114cace7d9101ffa2a67eda112ac2",
+   "issue": 1055,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF5"
   },
   "C-BUG1770-1": {
    "closed": "2026-12-05T05:10:35.392138+00:00",
@@ -10126,6 +10136,7 @@
    "task": "BUG2097"
   },
   "R-BUG2097-1583197-2": {
+   "closed": "2026-12-09T23:19:34.592625+00:00",
    "filed": "2026-12-09T22:49:19.173818+00:00",
    "head": "1583197e5d85a9af6a684c3b2506c3b3eb4e88b6",
    "issue": 1048,
@@ -12562,8 +12573,8 @@
    "state": "done"
   },
   "BF5": {
-   "since": "2026-12-09T20:38:28.279483+00:00",
-   "state": "building"
+   "since": "2026-12-09T23:19:34.592625+00:00",
+   "state": "stalled"
   },
   "BF6": {
    "since": "2026-12-09T22:14:16.413525+00:00",
