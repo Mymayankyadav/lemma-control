@@ -586,6 +586,7 @@
   "R-OS-L46-8b92b94": 2,
   "R-OS-L46-a908e8c": 2,
   "R-OS-L46-b0da8c0": 2,
+  "R-OS-L47-271f6ce": 1,
   "R-OS-L47-2a8d122": 1,
   "R-OS-L47-d0c8a43": 1,
   "R-OS-L47-eb76676": 1,
@@ -617,13 +618,13 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 121,
+  "count": 122,
   "date": "2026-12-09"
  },
  "digest": {
   "escalations": [],
-  "last_at": "2026-12-08T15:30:54.576504+00:00",
-  "last_slot": "2026-12-08T21:00:00+05:30",
+  "last_at": "2026-12-09T03:32:30.759503+00:00",
+  "last_slot": "2026-12-09T09:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -633,12 +634,17 @@
    "after:OS-L36",
    "owner:B26",
    "after:A19",
-   "after:A20"
+   "after:A20",
+   "after:B29",
+   "after:OS-L50",
+   "after:OS-L52",
+   "after:OS-L55",
+   "after:OS-L57"
   ],
   "urgent": {}
  },
  "hashes": {
-  "board": "d9a76d09169e2265",
+  "board": "6c40d78a182c852f",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -2803,6 +2809,7 @@
    "head": "237468ff989efb8d843b1fc4f2a04b671fa33d9d",
    "issue": 836,
    "kind": "continue",
+   "launched": "2026-12-09T03:30:25+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B33"
@@ -4613,6 +4620,7 @@
    "task": "OS-L47"
   },
   "C-OS-L47-7": {
+   "closed": "2026-12-09T03:32:30.759503+00:00",
    "filed": "2026-12-09T03:16:09.813987+00:00",
    "head": "e4455fff2ece54f736d59325fc46390d40e339db",
    "issue": 835,
@@ -9193,6 +9201,15 @@
    "refile_of": null,
    "task": "OS-L46"
   },
+  "R-OS-L47-271f6ce-1": {
+   "filed": "2026-12-09T03:32:30.759503+00:00",
+   "head": "271f6ce1747e103a8e79f294ff57c62ecb398b03",
+   "issue": 837,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L47"
+  },
   "R-OS-L47-2a8d122-1": {
    "closed": "2026-12-09T00:00:06.011970+00:00",
    "filed": "2026-12-08T23:45:04.561004+00:00",
@@ -9238,6 +9255,7 @@
    "task": "OS-L48"
   },
   "R-OS-L48-47d6485-1": {
+   "closed": "2026-12-09T03:32:30.759503+00:00",
    "filed": "2026-12-09T03:16:09.813987+00:00",
    "head": "47d6485ced3a70c847b3d51ec4d14c3d635fa671",
    "issue": 834,
@@ -10181,12 +10199,12 @@
    "state": "merging"
   },
   "OS-L47": {
-   "since": "2026-12-09T03:16:09.813987+00:00",
-   "state": "stalled"
+   "since": "2026-12-09T03:32:30.759503+00:00",
+   "state": "review"
   },
   "OS-L48": {
-   "since": "2026-12-09T03:16:09.813987+00:00",
-   "state": "review"
+   "since": "2026-12-09T03:32:30.759503+00:00",
+   "state": "merging"
   },
   "OS-L49": {
    "since": "2026-12-09T03:06:49.675601+00:00",
