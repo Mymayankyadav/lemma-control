@@ -34,7 +34,7 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] B30: long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card.
 - [ ] B31: translate a Hindi page; open Reader view and Listen; save a page as PDF; share a page as a QR code.
 - [ ] B32: turn the camera off for a site in Site information; change Address bar to Top.
-- [ ] B33: delete the last hour of browsing; pause and resume a download.
+- [ ] B33: delete the last hour of browsing; pause and resume a download. (B33 merged 9 Dec, lemma-browser #27.)
 - [ ] B34: ask about a table with Hand-off, then attach Live and ask again.
 - [ ] B35: circle a button and ask; ask Claude to show where, and clear the marks.
 - [ ] B36: open an Internet Archive video › Save options › Save video file; a streaming site says why it can't.
