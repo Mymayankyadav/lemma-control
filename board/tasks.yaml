@@ -1240,7 +1240,7 @@ tasks:
     lock: true
     lane: "roadmap"
     crew: chat   # Mayank, 9 Dec 2026 12:40 IST: handed to Astra (chat-633524#qpj2); no Codex build orders until Control removes this after the chat's round
-    review_rounds_cap: 6   # Control triage, 9 Dec 2026, 08:33 UTC: round 5 approved once; one finding left (Hand-off reply after recreation), sent back to the B34 Astra chat (specs/B34.md)
+    review_rounds_cap: 6   # Control triage, 9 Dec 2026, 08:31 UTC: round 5 approved once; one finding left (Hand-off reply after recreation), sent back to the B34 Astra chat (specs/B34.md)
     owner_after_merge: "Ask about a table with Hand-off, then attach Live and ask again"
   - id: B35
     repo: "lemma-browser"
