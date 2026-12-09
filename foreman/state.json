@@ -168,11 +168,6 @@
     "7bc93b0e1603dae3969ba3feb03a58c4eac298eb"
    ]
   },
-  "B38": {
-   "full-e2e": [
-    "3862d8174072eab7df8479e0f7e05a07d07b8dac"
-   ]
-  },
   "B39": {
    "merge-conflict": [
     "cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7"
@@ -731,7 +726,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "52abdae001187d7b",
+  "board": "292b786cab6da771",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -864,6 +859,11 @@
   "B3": {
    "at": "2026-12-05T07:22:09+00:00",
    "pr": 6,
+   "repo": "lemma-browser"
+  },
+  "B38": {
+   "at": "2026-12-09T11:33:42+00:00",
+   "pr": 31,
    "repo": "lemma-browser"
   },
   "B4": {
@@ -3136,6 +3136,7 @@
    "head": "fbf6a42bc585423b9ea096c3323f60298d7f023d",
    "issue": 1011,
    "kind": "continue",
+   "launched": "2026-12-09T11:30:33+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B33"
@@ -8028,10 +8029,12 @@
    "task": "B38"
   },
   "R-B38-7be3f2f-1": {
+   "closed": "2026-12-09T11:35:00.011537+00:00",
    "filed": "2026-12-09T11:24:56.759784+00:00",
    "head": "7be3f2f137c45171384b3aa21ead94635d54238c",
    "issue": 1010,
    "kind": "reviewer",
+   "launched": "2026-12-09T11:30:18+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B38"
@@ -11866,8 +11869,8 @@
    "state": "waiting"
   },
   "B38": {
-   "since": "2026-12-09T11:24:56.759784+00:00",
-   "state": "review"
+   "since": "2026-12-09T11:35:00.011537+00:00",
+   "state": "done"
   },
   "B39": {
    "since": "2026-12-09T11:29:56.240727+00:00",
