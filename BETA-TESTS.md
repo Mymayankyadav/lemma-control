@@ -42,7 +42,7 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] B38 and OS-L47: run a Quick research and open the report in the Reader. (OS-L47 merged 9 Dec, #2054; B38 merged 9 Dec, lemma-browser #31.)
 - [ ] A24 and B39: open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore. (A24 merged 9 Dec, lemma-android #29; B39 still building.)
 - [ ] OS-L48: Reader › select a word › Look up (opens in the mini browser). (OS-L48 merged 9 Dec, #2056.)
-- [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png).
+- [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png). (B40 merged 9 Dec, lemma-browser #28.)
 
 - [ ] OS-L50: Settings › Appearance: turn Muted background off and on; look at Money, Settings, Life and the Reader in day and night (no grid anywhere). Approve or reject the v8 golden candidates (Control sends the images).
 - [ ] OS-L51: the dock shows Today · Study · Money · Browser · More; Browser opens your last tab; switch to Option A in Settings › Beta and back. (OS-L51 merged 9 Dec, #2061.)
