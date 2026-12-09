@@ -1268,7 +1268,7 @@ tasks:
     lane: "roadmap"
     owner_after_merge: "Ask where a news photo comes from"
     review_rounds_cap: 5   # Control triage, 9 Dec 2026, 08:02 UTC: findings settled in specs/B37.md; one build round
-    crew: chat   # Control, 9 Dec 2026 08:02 UTC: offered to Mayank for Astra; no Codex build orders until Control removes this
+    crew: chat   # Mayank, 9 Dec 2026 ~08:06 UTC: handed to Astra (chat-742906#k3v8); no Codex build orders until Control removes this after the chat's round
   - id: B38
     repo: "lemma-browser"
     title: "Research run view: tab group, progress card and sources"
