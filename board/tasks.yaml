@@ -1214,6 +1214,7 @@ tasks:
     lock: false
     lane: "roadmap"
     owner_after_merge: "Translate a Hindi page; open Reader view and Listen; save a page as PDF"
+    review_rounds_cap: 5   # Control triage, 9 Dec 2026, 08:30 UTC: Scope gap (active shell, FindBar, B9 service); Control supplied the missing verification hashes (specs/B31.md)
   - id: B32
     repo: "lemma-browser"
     title: "Site information and permissions; Settings › Browser"
