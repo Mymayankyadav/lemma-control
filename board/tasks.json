@@ -3888,6 +3888,7 @@
     "contracts/v2/media-info.*",
     "contracts/v2/handoff-turn.*",
     "contracts/v2/site-rule*",
+    "contracts/generate.mjs",
     "contracts/manifest.json",
     "src/contracts/index.ts",
     "supabase/migrations/*_cobrowse_*.sql",
