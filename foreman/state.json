@@ -833,7 +833,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "a456d53dbf09d97f",
+  "board": "0c60cb19b3178b77",
   "prompts": "57cae7ec876ca4e2"
  },
  "main_red_since": {},
@@ -1791,55 +1791,67 @@
    "task": "BUG1821"
   },
   "B-BUG2088-1": {
+   "closed": "2026-12-09T22:24:09.599313+00:00",
    "filed": "2026-12-09T22:19:07.927385+00:00",
    "head": null,
    "issue": 1037,
    "kind": "builder",
+   "launched": "2026-12-09T22:20:29+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2088"
   },
   "B-BUG2091-1": {
+   "closed": "2026-12-09T22:24:09.599313+00:00",
    "filed": "2026-12-09T22:19:07.927385+00:00",
    "head": null,
    "issue": 1038,
    "kind": "builder",
+   "launched": "2026-12-09T22:20:42+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2091"
   },
   "B-BUG2093-1": {
+   "closed": "2026-12-09T22:24:09.599313+00:00",
    "filed": "2026-12-09T22:19:07.927385+00:00",
    "head": null,
    "issue": 1039,
    "kind": "builder",
+   "launched": "2026-12-09T22:20:53+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2093"
   },
   "B-BUG2094-1": {
+   "closed": "2026-12-09T22:24:09.599313+00:00",
    "filed": "2026-12-09T22:19:07.927385+00:00",
    "head": null,
    "issue": 1040,
    "kind": "builder",
+   "launched": "2026-12-09T22:21:05+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2094"
   },
   "B-BUG2095-1": {
+   "closed": "2026-12-09T22:24:09.599313+00:00",
    "filed": "2026-12-09T22:19:07.927385+00:00",
    "head": null,
    "issue": 1041,
    "kind": "builder",
+   "launched": "2026-12-09T22:21:15+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2095"
   },
   "B-BUG2097-1": {
+   "closed": "2026-12-09T22:24:09.599313+00:00",
    "filed": "2026-12-09T22:19:07.927385+00:00",
    "head": null,
    "issue": 1042,
    "kind": "builder",
+   "launched": "2026-12-09T22:21:28+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2097"
@@ -12568,8 +12580,8 @@
    "state": "ready"
   },
   "BUG2088": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-09T22:24:09.599313+00:00",
+   "state": "building"
   },
   "BUG2089": {
    "since": "2026-12-09T22:19:07.927385+00:00",
@@ -12580,32 +12592,32 @@
    "state": "ready"
   },
   "BUG2091": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-09T22:24:09.599313+00:00",
+   "state": "building"
   },
   "BUG2092": {
    "since": "2026-12-09T22:19:07.927385+00:00",
    "state": "ready"
   },
   "BUG2093": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-09T22:24:09.599313+00:00",
+   "state": "building"
   },
   "BUG2094": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-09T22:24:09.599313+00:00",
+   "state": "building"
   },
   "BUG2095": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-09T22:24:09.599313+00:00",
+   "state": "building"
   },
   "BUG2096": {
    "since": "2026-12-09T22:19:07.927385+00:00",
    "state": "ready"
   },
   "BUG2097": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-09T22:24:09.599313+00:00",
+   "state": "building"
   },
   "BUG2098": {
    "since": "2026-12-09T22:19:07.927385+00:00",
