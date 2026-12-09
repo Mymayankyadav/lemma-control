@@ -160,8 +160,13 @@ def main_is_red(gh: GitHub, full: str, workflows: list[str] | None) -> bool:
     return any(r.get("conclusion") in FAILED for r in latest.values())
 
 
-def collect_orders(gh: GitHub, control: str, crew: str) -> list[Order]:
+def collect_orders(gh: GitHub, control: str, crew: str, owner: str = "") -> list[Order]:
+    """Open order issues with their launch state. LAUNCHED and FAILED count from Dot's account (crew) and, since
+    9 Dec 2026, from the Owner's account, which only Mayank and Control post as: Dot sometimes starts a task but
+    cannot comment, and then gives the exact LAUNCHED line for Control to post (Mayank, 9 Dec 2026). Anyone else's
+    comment on these public issues is ignored."""
     orders: list[Order] = []
+    trusted = {login for login in (crew, owner) if login}
     for issue in gh.list(f"repos/{control}/issues", {"labels": "order", "state": "open"}):
         if "pull_request" in issue:
             continue
@@ -172,7 +177,7 @@ def collect_orders(gh: GitHub, control: str, crew: str) -> list[Order]:
                   created_at=parse.ts(issue["created_at"]))
         if issue.get("comments"):
             for c in gh.list(f"repos/{control}/issues/{issue['number']}/comments"):
-                if (c.get("user") or {}).get("login") != crew:
+                if (c.get("user") or {}).get("login") not in trusted:
                     continue
                 lc = parse.launch_comment(c.get("body") or "")
                 if lc and lc[0] == "launched" and o.launched_at is None:
@@ -243,7 +248,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
         if key not in seen_keys:
             del cache[key]
     control = settings["control_repo"]
-    orders = collect_orders(gh, control, settings.get("crew_login", ""))
+    orders = collect_orders(gh, control, settings.get("crew_login", ""), settings.get("owner_login", ""))
     spec_changed: dict[str, datetime] = {}
     for tid, lst in prs.items():
         open_prs = [p for p in lst if p.state == "open"]
