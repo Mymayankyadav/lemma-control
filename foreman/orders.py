@@ -194,6 +194,18 @@ E2E_CLAIM_LINE = (  # Mayank, 9 Dec 2026: core's PR gate runs one audit e2e shar
     "CI runs every shard before merging, which costs runners and time.")
 
 
+def chat_round_over(v: TaskView, timing: dict, now) -> bool:
+    """A chat-crew PR's chat has finished its round: it posted Ready on the head after its last push, or it has not
+    pushed for chat_review_quiet_minutes (a stacked PR gets no Ready until its base merges). Mayank, 9 Dec 2026: the
+    B34 chat pushed three times in ten minutes, and each push had started two reviews of a head it was replacing."""
+    pr = v.pr
+    if not pr or not pr.last_push:
+        return bool(pr)
+    if any(r.head == pr.head and r.at >= pr.last_push for r in pr.readies):
+        return True
+    return now - pr.last_push >= timedelta(minutes=int(timing.get("chat_review_quiet_minutes", 30)))
+
+
 def base_diff(v: TaskView) -> str:
     """The command that shows only a stacked PR's own changes (its bases merged together, then diffed)."""
     if len(v.stack) == 1:
@@ -478,8 +490,11 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
 
     # 2. Reviews first. A chat that claimed the PR (line 1) is changing it: review its push, not the head it is
     # replacing (9 Dec 2026: B34 and B35 went to Astra chats while reviews of the old heads were being ordered).
+    # A chat-crew PR is reviewed only once its chat has finished: a Ready on the head, or no push for a while.
     for v in live:
         if v.state not in ("review", "fixing") or f"{v.id}|review" in blocked or v.capped or v.chat_claim:
+            continue
+        if chat_crew(v.task) and not chat_round_over(v, timing, now):
             continue
         need = (v.required - v.approvals) - review_heads[(v.id, v.head)]
         while need > 0 and review_open < caps["codex_reviewers"] and can_file():

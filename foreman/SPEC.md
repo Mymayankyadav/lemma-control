@@ -109,7 +109,7 @@ Unit tests with recorded API fixtures for every state in the table, every order 
 
 ## Chat crew (Mayank, 9 Dec 2026)
 
-A task with `crew: chat` in `board/tasks.yaml` is built by a chat Control handed it to (an Astra session). The foreman files no Codex builder, continuation or debugger order for it, closes such an order that has not launched, and offers no chat prompt; reviewer orders still follow (after the chat's push or Ready, see the chat claim). Control sets `crew: chat`, waits for one foreman run, checks that no Codex build order for the task is open or launched, and only then gives Mayank the prompt; it removes the line when the chat's round is over. (On 9 Dec a Codex continuation for B35 was filed a minute before the chat claimed it, and OS-L48 went to a chat while a Codex fix was finishing.)
+A task with `crew: chat` in `board/tasks.yaml` is built by a chat Control handed it to (an Astra session). The foreman files no Codex builder, continuation or debugger order for it, closes such an order that has not launched, and offers no chat prompt; reviewer orders follow only once the chat has finished its round: a Ready on the head after its last push, or no push for `chat_review_quiet_minutes` (30; a stacked PR gets no Ready until its base merges). Control sets `crew: chat`, waits for one foreman run, checks that no Codex build order for the task is open or launched, and only then gives Mayank the prompt; it removes the line when the chat's round is over. (On 9 Dec a Codex continuation for B35 was filed a minute before the chat claimed it, and OS-L48 went to a chat while a Codex fix was finishing.)
 
 ## Claude crew (Mayank, 6 Dec 2026)
 

@@ -207,6 +207,16 @@ class ContinuationAndReview(unittest.TestCase):
         ready_pr = pr(7, head=h, readies=[ready(h)])
         self.assertEqual(filed(run_plan(world(tasks(task("B4", crew="chat")), {"B4": [ready_pr]}))[0]), [("reviewer", "B4")])
 
+    def test_a_chat_crew_pr_is_reviewed_only_after_its_chat_has_gone_quiet(self):
+        h = sha(7)
+        fresh = pr(7, head=h, pushed=10, body="Task: B4 · Agent: codex-x\nWaiting for base: #3\n",
+                   verdicts=[verdict("fixed", "R-B4-x-1", h, at=12)])
+        quiet = pr(7, head=h, pushed=31, body="Task: B4 · Agent: codex-x\nWaiting for base: #3\n",
+                   verdicts=[verdict("fixed", "R-B4-x-1", h, at=33)])
+        self.assertEqual(filed(run_plan(world(tasks(task("B4", crew="chat")), {"B4": [fresh]}))[0]), [])
+        self.assertEqual(filed(run_plan(world(tasks(task("B4", crew="chat")), {"B4": [quiet]}))[0]), [("reviewer", "B4")])
+        self.assertEqual(filed(run_plan(world(tasks(task("B4")), {"B4": [fresh]}))[0]), [("reviewer", "B4")])
+
     def test_a_chat_crew_task_closes_an_unlaunched_codex_build_order(self):
         h = sha(7)
         p = pr(7, head=h, verdicts=[verdict("rework", "R-B4-x-1", h)])

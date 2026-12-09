@@ -37,6 +37,7 @@ DEFAULTS = {
         "review_rounds_escalate": 3,
         "review_rounds_cap": 0,  # 0 = no cap
         "rebase_quiet_minutes": 20,
+        "chat_review_quiet_minutes": 30,  # Mayank, 9 Dec 2026: a chat-crew PR is reviewed after its Ready or this long without a push
         "ci_repairs_before_debugger": 2,
         "main_red_alert_minutes": 30,
         "building_escalate_hours": 6,
