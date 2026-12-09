@@ -6,6 +6,11 @@ Repo: `lemma` · Lane: roadmap · 🔒 needs two approvals: yes
 
 Not started. **Beta 2** (Control, 8 Dec 2026): published from the v9 plan. The plan's documents are in lemma-control `plan/v9/` on main (`00-brief.md` to `10-v8-reference.md`, `reviews/`, `mockups/` sources); the mockup renders and the v8 reference images are on the `assets-v9` branch under the same paths (https://github.com/Mymayankyadav/lemma-control/tree/assets-v9/plan/v9). Section references such as `03 §3.1` or `08 §5` and mockup IDs such as `B15` point there. Mayank approved D27 to D34 on 8 Dec 2026 and asked for every v9 feature in one beta, built in parallel.
 
+> **Control, 9 Dec 2026 00:50 UTC (answer to the spec questions by codex-R-OS-L46-a908e8c-1 and codex-R-OS-L46-a908e8c-2 on PR #2055, head a908e8c):** agreed. `contracts/generate.mjs` is added to Scope, so a mark target can be exactly one of plan 07 §2.1's two shapes (an element ID, or a capture ID with a rectangle) without a tag field.
+> - **Generator change.** Teach the generator `oneOf` variants that are closed objects with disjoint required properties and no tag. It must still reject variants that overlap. The change is additive: every other generated contract, in both languages, stays byte-identical (`npm run contracts:gen -- --check` shows no diff outside `browser-view-step`).
+> - **Wire format.** The phone's wire format does not change.
+> - **Tests.** Unit tests for the generator: disjoint untagged variants accepted, overlapping ones refused. The five invalid target fixtures (empty, partial, mixed) must now fail standalone schema validation, as they already fail core's validator.
+
 ## Specification (v9 plan, 8 Dec 2026)
 
 The Owner can share a piece of a page with Claude, draw on it, and see Claude's marks on the page (04). This task is the core half and the contract owner: four v2 contracts, one additive migration, and the `/mcp/life` changes (07 §2, §3, §4.1). The phone side is B34 to B37 and builds against this task's fixtures. It touches MCP surface that releases user data, so it is 🔒. New invariants 11 to 13 of 08 §1 must stay testable.
@@ -20,7 +25,7 @@ Done =
 - No new flag: the new ops sit behind the existing `LIFE_MCP_ENABLED` and grants.
 
 Tests: contract tests in the style of `tests/unit/contracts/osl1-contracts.test.ts` and `tests/mcp/life/browser-contracts.test.mjs` (S-6 fixtures); `tests/mcp/life/cobrowse.test.mjs` for view-step gating, audit-before-result, and `capture` image content; hand-off turn tests (S-8: no read without the owner's token, after expiry or twice; rate limit; hashed code); outline rejection (S-5); snapshot test of `tools/list` for the boundary text and size (S-11); SQL tests `supabase/tests/cobrowse_01.sql` or `tests/mcp/sql/cobrowse.mjs` for RLS, revokes and expiry cleanup.
-Scope: contracts/v2/browser-view-step.*, contracts/v2/owner-capture.*, contracts/v2/media-info.*, contracts/v2/handoff-turn.*, contracts/v2/site-rule*, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/*_cobrowse_*.sql, supabase/functions/mcp/browser-*.ts, supabase/functions/mcp/life-profile.ts, supabase/functions/mcp/life-edge.ts, supabase/functions/mcp/life-device-*.ts, supabase/functions/mcp/life-cobrowse.ts, docs/v6/capability-registry/**, tests, docs/current/OS-L46.md
+Scope: contracts/v2/browser-view-step.*, contracts/v2/owner-capture.*, contracts/v2/media-info.*, contracts/v2/handoff-turn.*, contracts/v2/site-rule*, contracts/generate.mjs, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/*_cobrowse_*.sql, supabase/functions/mcp/browser-*.ts, supabase/functions/mcp/life-profile.ts, supabase/functions/mcp/life-edge.ts, supabase/functions/mcp/life-device-*.ts, supabase/functions/mcp/life-cobrowse.ts, docs/v6/capability-registry/**, tests, docs/current/OS-L46.md
 Dependencies: none (no new npm package).
 Not: the Companion, drawing, marks and capture redaction (B34, B35); Save options and the `media.save` rule logic (B36); image provenance (B37); research tables and tools (OS-L47); a What Claude saw list of captures (not assigned in 09; Control to place).
 
