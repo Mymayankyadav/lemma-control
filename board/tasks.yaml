@@ -1259,7 +1259,7 @@ tasks:
     lock: true
     lane: "roadmap"
     owner_after_merge: "Open an Internet Archive video › Save options › Save video file; a streaming site says why it can't"
-    review_rounds_cap: 5   # Control, 9 Dec 2026 12:44 UTC: room for the merge-main review after B30 (merge-only). Earlier: Control triage, 9 Dec 2026, 08:02 UTC: held until B30 (#29) merges (its only blocker is B30's shell integration); then 5 (specs/B36.md)
+    review_rounds_cap: 6   # Control, 9 Dec 2026 17:36 UTC: one more round for the H4 DownloadController integration (Scope + browser-shell/features/**, specs/B36.md). Earlier: 5   # Control, 9 Dec 2026 12:44 UTC: room for the merge-main review after B30 (merge-only). Earlier: Control triage, 9 Dec 2026, 08:02 UTC: held until B30 (#29) merges (its only blocker is B30's shell integration); then 5 (specs/B36.md)
   - id: B37
     repo: "lemma-browser"
     title: "Where is this image from? (provenance helper) 🔒"
