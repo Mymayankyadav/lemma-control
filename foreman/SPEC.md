@@ -34,7 +34,7 @@ Evaluate in this order; the first that matches wins.
 | `waiting` | any `needs:` task is not `done` (a `needs` on a time gate like `P4+14d` counts days since that task merged) |
 | `spec-question` | latest verdict on the PR is `Spec question` and Control has not answered (answer = spec commit newer than the verdict); once answered on the same head the task is `rework`: a continuation applies the answer |
 | `merging` | Ready + required approvals + green checks on the same head (gate will merge) |
-| `red` | Ready on head H and a required check failed on H |
+| `red` | Ready on head H and a required check failed on H, or H is approved without a Ready but cannot merge (a required check failed on H, or it conflicts with main): the builder must push, so no Ready-only order (9 Dec 2026, B39) |
 | `review` | Ready on head H, checks green or running, approvals on H fewer than required |
 | `fixing` | latest verdict is `Fixed, re-review` on head H (a fresh reviewer is needed for H) |
 | `rework` | latest verdict is `Rework` and no push since |

@@ -232,7 +232,10 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
                 else:
                     fetch_details(gh, full, pr, trusted)
                     cache[key] = _details_to_cache(pr)
-                if any(r.head == pr.head for r in pr.readies):
+                # checks and mergeability matter once a Ready or an approval names the head (an approved head that
+                # cannot merge needs a push, not a Ready-only order: 9 Dec 2026, B39)
+                if any(r.head == pr.head for r in pr.readies) or any(
+                        x.kind == "approve" and x.head == pr.head for x in pr.verdicts):
                     pr.checks = fetch_checks(gh, full, pr.head)
                     pr.mergeable = fetch_mergeable(gh, full, pr)
                     if "full" in pr.checks.values():

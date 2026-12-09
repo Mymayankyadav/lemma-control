@@ -405,6 +405,23 @@ class ReviewRoundCap(unittest.TestCase):
         p.readies.append(ready(h, at=1))
         self.assertEqual(compute(w, dict(known))[0]["B4"].state, "merging")
 
+    def test_an_approved_head_that_cannot_merge_gets_a_fix_order_not_a_ready_only_one(self):
+        """9 Dec 2026: B39's approved head conflicted with main and failed its device tests; two no-push orders missed."""
+        from foreman.orders import READY_ONLY
+        h = sha(7)
+        p = pr(7, head=h, verdicts=[verdict("approve", "R-B4-y-1", h, at=2)], checks={"gate": "failure"})
+        known = {"orders": {"R-B4-y-1": {"head": h}}}
+        w = world(tasks(task("B4")), {"B4": [p]})
+        v = compute(w, dict(known))[0]["B4"]
+        self.assertEqual((v.state, v.needs_ready, v.failed_check, v.approvals), ("red", False, "gate", 1))
+        reasons = [a.reason for a in run_plan(w, dict(known))[0] if a.op == "file"]
+        self.assertEqual(reasons, ["CI failed: gate"])
+        p.checks, p.mergeable = {}, False
+        v = compute(w, dict(known))[0]["B4"]
+        self.assertEqual((v.state, v.failed_check), ("red", "merge-conflict"))
+        reasons = [a.reason for a in run_plan(w, dict(known))[0] if a.op == "file"]
+        self.assertTrue(reasons and reasons[0].startswith("Conflicts with main") and not reasons[0].startswith(READY_ONLY))
+
     def _approved_unready(self):
         h = sha(7)
         p = pr(7, head=h, pushed=200, verdicts=[verdict("fixed", "R-B4-x-1", h, at=150),

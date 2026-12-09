@@ -343,9 +343,19 @@ def _pr_state(v: TaskView, pr: PR, world: World, known: set[str], timing: dict, 
         return "review"
     approvals = count_approvals(pr, known)
     if approvals >= v.required:
+        v.approvals = approvals
+        # An approved head that cannot merge (a conflict with main, or a required check failed on it) is no Ready-only
+        # case: the builder must push, which voids the approval (9 Dec 2026: B39 missed two no-push orders because its
+        # approved head conflicted with main and failed its own device tests).
+        names = world.settings.get("required_checks", {}).get(pr.repo) or sorted(pr.checks)
+        failed = [n for n in names if pr.checks.get(n) == "failure"]
+        if pr.mergeable is False:
+            failed.insert(0, CONFLICT)
+        if failed:
+            v.failed_check = failed[0]
+            return "red"
         # Approved, but no Ready names the head: a reviewer's fix was the last push (6 Dec 2026: BUG1770 and OS-L29 sat
         # approved for hours). The merge bot needs a Ready on the head; a continuation posts it without pushing.
-        v.approvals = approvals
         v.needs_ready = True
         return "fixing"
     if any(x.kind == "fixed" and x.head == pr.head for x in pr.verdicts):
