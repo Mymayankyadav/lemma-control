@@ -1291,6 +1291,7 @@
    "scope": [
     "browser-shell/menu/**",
     "browser-shell/src/main/java/org/lemma/browser/shell/ManualTabView.kt",
+    "browser-shell/src/main/java/org/lemma/browser/shell/PrivateTabsActivity.kt",
     "browser-shell/tabs/src/main/java/**",
     "browser-shell/src/main/res/**",
     "browser-shell/src/test/**",
