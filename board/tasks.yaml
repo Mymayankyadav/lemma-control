@@ -1258,7 +1258,7 @@ tasks:
     lock: true
     lane: "roadmap"
     owner_after_merge: "Open an Internet Archive video › Save options › Save video file; a streaming site says why it can't"
-    review_rounds_cap: 3   # Control triage, 9 Dec 2026, 08:05 UTC: held until B30 (#29) merges (its only blocker is B30's shell integration); then 5 (specs/B36.md)
+    review_rounds_cap: 3   # Control triage, 9 Dec 2026, 08:02 UTC: held until B30 (#29) merges (its only blocker is B30's shell integration); then 5 (specs/B36.md)
   - id: B37
     repo: "lemma-browser"
     title: "Where is this image from? (provenance helper) 🔒"
@@ -1267,8 +1267,8 @@ tasks:
     lock: true
     lane: "roadmap"
     owner_after_merge: "Ask where a news photo comes from"
-    review_rounds_cap: 5   # Control triage, 9 Dec 2026, 08:05 UTC: findings settled in specs/B37.md; one build round
-    crew: chat   # Control, 9 Dec 2026 08:05 UTC: offered to Mayank for Astra; no Codex build orders until Control removes this
+    review_rounds_cap: 5   # Control triage, 9 Dec 2026, 08:02 UTC: findings settled in specs/B37.md; one build round
+    crew: chat   # Control, 9 Dec 2026 08:02 UTC: offered to Mayank for Astra; no Codex build orders until Control removes this
   - id: B38
     repo: "lemma-browser"
     title: "Research run view: tab group, progress card and sources"
