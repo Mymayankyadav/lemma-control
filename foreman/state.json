@@ -170,7 +170,8 @@
   },
   "B39": {
    "merge-conflict": [
-    "cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7"
+    "cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7",
+    "517ddf45aeb269a1d7fe3f96271b0d346e50eada"
    ]
   },
   "B40": {
@@ -730,8 +731,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6af26d086ef757da",
-  "prompts": "3c9ddaea640bce2d"
+  "board": "6a3902efb2e9d59d",
+  "prompts": "715e8ab191cc94ba"
  },
  "main_red_since": {},
  "merged": {
@@ -8096,6 +8097,7 @@
    "task": "B39"
   },
   "R-B39-517ddf4-1": {
+   "closed": "2026-12-09T12:30:21.418808+00:00",
    "filed": "2026-12-09T12:15:13.822423+00:00",
    "head": "517ddf45aeb269a1d7fe3f96271b0d346e50eada",
    "issue": 1016,
@@ -11927,8 +11929,8 @@
    "state": "done"
   },
   "B39": {
-   "since": "2026-12-09T12:15:13.822423+00:00",
-   "state": "review"
+   "since": "2026-12-09T12:30:21.418808+00:00",
+   "state": "red"
   },
   "B4": {
    "since": "2026-12-05T04:35:25.938847+00:00",
