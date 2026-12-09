@@ -187,11 +187,6 @@
     "c4c8e25e0a613a0c6d89ae50239d9f8f653e1e63",
     "7762ab7fcf296b365855412e3bfe5d3ba377b7d9"
    ]
-  },
-  "OS-L56": {
-   "fast-gate": [
-    "2621c269b6361b43017e9f2894fa17edfbe5978e"
-   ]
   }
  },
  "counters": {
@@ -285,7 +280,7 @@
   "C-B29": 5,
   "C-B3": 4,
   "C-B30": 2,
-  "C-B31": 2,
+  "C-B31": 3,
   "C-B32": 3,
   "C-B33": 9,
   "C-B34": 1,
@@ -691,7 +686,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 259,
+  "count": 260,
   "date": "2026-12-09"
  },
  "digest": {
@@ -717,7 +712,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "20706a49051e929b",
+  "board": "d8bcfa29df650366",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -1160,6 +1155,11 @@
   "OS-L55": {
    "at": "2026-12-08T23:00:02+00:00",
    "pr": 2062,
+   "repo": "lemma"
+  },
+  "OS-L56": {
+   "at": "2026-12-09T08:29:23+00:00",
+   "pr": 2063,
    "repo": "lemma"
   },
   "OS-L57": {
@@ -3000,6 +3000,15 @@
    "issue": 964,
    "kind": "continue",
    "launched": "2026-12-09T08:01:38+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B31"
+  },
+  "C-B31-3": {
+   "filed": "2026-12-09T08:33:42.724604+00:00",
+   "head": "91ee5a28dece60958ad624c65ac8912735c79f7f",
+   "issue": 975,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "B31"
@@ -5753,6 +5762,7 @@
    "head": "e005b17494ac2552fd442aa72d2a64809b84d2a8",
    "issue": 973,
    "kind": "continue",
+   "launched": "2026-12-09T08:30:34+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L58"
@@ -7170,6 +7180,7 @@
    "head": "94c3d2971f2ab0e67ca92a99194c489c94c04098",
    "issue": 974,
    "kind": "reviewer",
+   "launched": "2026-12-09T08:30:48+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B32"
@@ -11014,6 +11025,7 @@
    "task": "OS-L56"
   },
   "R-OS-L56-fac3964-2": {
+   "closed": "2026-12-09T08:33:42.724604+00:00",
    "filed": "2026-12-09T07:58:29.215300+00:00",
    "head": "fac39646da630f9046c58a1824523c3fea2055ce",
    "issue": 962,
@@ -11198,11 +11210,6 @@
   "B39": {
    "bases": [
     "B28"
-   ]
-  },
-  "OS-L58": {
-   "bases": [
-    "OS-L56"
    ]
   }
  },
@@ -11856,8 +11863,8 @@
    "state": "done"
   },
   "OS-L56": {
-   "since": "2026-12-09T07:58:29.215300+00:00",
-   "state": "review"
+   "since": "2026-12-09T08:33:42.724604+00:00",
+   "state": "done"
   },
   "OS-L57": {
    "since": "2026-12-08T22:35:02.460740+00:00",

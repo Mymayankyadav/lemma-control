@@ -1327,6 +1327,9 @@
     "browser-shell/pagetools/**",
     "browser-shell/menu/**",
     "browser-shell/build.gradle",
+    "browser-shell/tabs/src/main/java/**",
+    "browser-shell/src/main/java/org/lemma/browser/shell/FindBar.kt",
+    "browser-shell/features/src/main/java/org/lemma/browser/shell/features/MediaPlaybackService.kt",
     "browser-shell/src/main/AndroidManifest.xml",
     "browser-shell/src/main/res/**",
     "browser-shell/src/test/**",
@@ -4279,7 +4282,7 @@
    "dependencies": [
     "none (no new npm package)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
