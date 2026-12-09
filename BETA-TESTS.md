@@ -30,7 +30,7 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] OS-F5 and A23: search an open tab and a bookmark in the Lemma bar; turn Search suggestions off in Settings › Browser and check suggestions stop; long-press the app icon › Search Lemma.
 - [ ] A23: share text and a photo from another app to "Ask Claude" and check the preview shows exactly what will be sent. (A23 merged 8 Dec, lemma-android #28)
 - [ ] B28: open a new tab and check the shortcut tiles; type a site and a search in the omnibox; swipe the address bar to switch tabs; pull to refresh.
-- [ ] B29: make a group of three tabs, close one with a swipe and undo; lock Private tabs and reopen with your fingerprint.
+- [ ] B29: make a group of three tabs, close one with a swipe and undo; lock Private tabs and reopen with your fingerprint. (B29 merged 9 Dec, lemma-browser #26; needs a browser build with it.)
 - [ ] B30: long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card.
 - [ ] B31: translate a Hindi page; open Reader view and Listen; save a page as PDF; share a page as a QR code.
 - [ ] B32: turn the camera off for a site in Site information; change Address bar to Top.
