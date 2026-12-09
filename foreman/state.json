@@ -414,10 +414,12 @@
   "R-B35-7ad1566": 2,
   "R-B35-b572311": 2,
   "R-B35-dd28a7a": 2,
+  "R-B36-3bf691f": 2,
   "R-B37-2a919b2": 2,
   "R-B39-2d78d96": 1,
   "R-B39-96fa932": 1,
   "R-B39-a7a2edc": 1,
+  "R-B39-cae8c85": 1,
   "R-B39-d4e443b": 1,
   "R-B4-ae85739": 1,
   "R-B40-2342eb1": 2,
@@ -656,7 +658,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 206,
+  "count": 209,
   "date": "2026-12-09"
  },
  "digest": {
@@ -682,7 +684,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "09e625a4b3e6f42e",
+  "board": "f5faa731f64f6a39",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -7069,6 +7071,24 @@
    "refile_of": null,
    "task": "B35"
   },
+  "R-B36-3bf691f-1": {
+   "filed": "2026-12-09T06:54:21.466475+00:00",
+   "head": "3bf691f6851992c52724a43f52533e84ff478b11",
+   "issue": 922,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B36"
+  },
+  "R-B36-3bf691f-2": {
+   "filed": "2026-12-09T06:54:21.466475+00:00",
+   "head": "3bf691f6851992c52724a43f52533e84ff478b11",
+   "issue": 923,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B36"
+  },
   "R-B37-2a919b2-1": {
    "closed": "2026-12-09T06:51:20.777433+00:00",
    "filed": "2026-12-09T06:33:10.583156+00:00",
@@ -7103,6 +7123,7 @@
    "task": "B39"
   },
   "R-B39-96fa932-1": {
+   "closed": "2026-12-09T06:54:21.466475+00:00",
    "filed": "2026-12-09T06:51:20.777433+00:00",
    "head": "96fa9328f580be8cbda6605268eeea7879d194a9",
    "issue": 916,
@@ -7118,6 +7139,15 @@
    "issue": 874,
    "kind": "reviewer",
    "launched": "2026-12-09T06:01:32+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B39"
+  },
+  "R-B39-cae8c85-1": {
+   "filed": "2026-12-09T06:54:21.466475+00:00",
+   "head": "cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7",
+   "issue": 924,
+   "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
    "task": "B39"
@@ -10797,8 +10827,8 @@
    "state": "review"
   },
   "B36": {
-   "since": "2026-12-09T05:54:49.807826+00:00",
-   "state": "building"
+   "since": "2026-12-09T06:54:21.466475+00:00",
+   "state": "review"
   },
   "B37": {
    "since": "2026-12-09T06:51:20.777433+00:00",
