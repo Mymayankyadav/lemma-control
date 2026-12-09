@@ -45,7 +45,7 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png).
 
 - [ ] OS-L50: Settings › Appearance: turn Muted background off and on; look at Money, Settings, Life and the Reader in day and night (no grid anywhere). Approve or reject the v8 golden candidates (Control sends the images).
-- [ ] OS-L51: the dock shows Today · Study · Money · Browser · More; Browser opens your last tab; switch to Option A in Settings › Beta and back.
+- [ ] OS-L51: the dock shows Today · Study · Money · Browser · More; Browser opens your last tab; switch to Option A in Settings › Beta and back. (OS-L51 merged 9 Dec, #2061.)
 - [ ] OS-L52: Today shows the Lemma bar at the top and the Needs you list; Deny a waiting approval and Undo it. (OS-L52 merged 9 Dec, #2060; Deny with Undo applies while the request is still waiting, a request the phone has picked up says Deny on phone. Its Today captures in core `docs/v7/golden-candidates/v8/` wait for your approval with OS-L50's.)
 - [ ] OS-F6: Money: approve a proposal in the review sheet and Undo it; log ₹50 for chai from the Log sheet; search Entries for "food in November". (OS-F6 merged 9 Dec, #2059; actions with no existing server command open the ledger editor instead.)
 - [ ] OS-L55: Reader: select a sentence, Ask in the sheet, see the answer pinned in the margin; scroll and check the top bar folds away and comes back. (OS-L55 merged 8 Dec, #2062)
