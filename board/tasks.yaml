@@ -894,16 +894,17 @@ tasks:
     wave: 8
     members: [BB42, BB43, B39, B32, B36, B31, B37]
     lane: "bugs"   # open scope: the integration fixes may touch files outside the members' Scopes
-    crew: chat   # Mayank, 9 Dec 2026 18:12 UTC: land the open wave PRs as one PR, one merge of main and one full-e2e (specs/BF5.md)
     review_rounds_cap: 6   # Control, 9 Dec 2026 20:27 UTC: rounds 1-2 (a2949b0, 4e43603) found one build-wiring fix (done) and two integration bugs in mini (downloads, B32 permissions); the 4e43603 Ready came before those fixes. Room for the fix round and one more
+    # crew: chat removed by Control, 9 Dec 2026 22:08 UTC (Mayank: auto mode). The chat (chat-814396#k7m2) keeps pushing while it works; when it stops for stall_minutes, or a review or red check sends the round back, Codex (Astra 6.2 ultra via Dot) continues in #51
   - id: BF6
     repo: "lemma-browser"
     title: "Companion landing: B34 and B35 🔒"
     wave: 8
+    needs: [BF5]
     members: [B34, B35]
     lane: "bugs"   # open scope, as BF5
-    crew: chat   # Mayank, 9 Dec 2026 18:12 UTC: the stacked pair as one PR; Ready only once BF5 has merged and main is in it (specs/BF6.md)
     review_rounds_cap: 4
+    # crew: chat removed by Control, 9 Dec 2026 22:08 UTC (Mayank: auto mode). needs BF5: waits until BF5 merges, then the chat or a Codex continuation merges main, finishes and posts Ready (specs/BF6.md)
   - id: AF1
     repo: "lemma-android"
     title: "Gateway, Watch and Drive host, lookup service 🔒"
@@ -1418,7 +1419,7 @@ tasks:
     repo: "lemma-browser"
     title: "Fix browser bug #48: intermittent 'Loading page' group in full-e2e"
     wave: 8
-    needs: []
+    needs: [BF5]
     lock: false
     lane: "bugs"
-    crew: chat   # Control, 9 Dec 2026 18:05 UTC: the last live cross-PR flake (about 1 run in 6); a fresh chat fixes it (specs/BB48.md)
+    # crew: chat removed by Control, 9 Dec 2026 22:08 UTC (Mayank: auto mode). needs BF5: full-e2e already green on 6540d93; after BF5 merges a continuation merges main and posts Ready (specs/BB48.md)

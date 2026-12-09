@@ -7,7 +7,7 @@ chat_window_minutes: 30 # a ready task waits this long for a chat before a Codex
 codex_first: false      # true = window 0
 chats_only: false       # set by build_mode below (manual = true). Mayank, 7 Dec 2026 20:01 UTC: auto overnight. Mayank, 6 Dec 2026: builds and fixes go to his chats from the Prompts issue; Codex reviews only.
                         #   Unlaunched build orders close; Prompts lists Ready, rework, CI and stalled rounds (SPEC)
-build_mode: manual      # Mayank, 9 Dec 2026 12:02 UTC: manual ("Ok switch to manual mode"; Codex reviews, builds and fixes go to his chats). Mayank, 8 Dec 2026 15:21 UTC: auto (Codex builds, fixes and picks up stalled chat rounds). Mayank, 8 Dec 2026 14:55 UTC: manual (Beta 2 builds and fixes in his chats; Codex reviews). Mayank, 7 Dec 2026 20:01 UTC: auto (Codex does new review fixes and picks up stalled chat rounds). 6 Dec 2026: manual = his chats build and fix (chats_only); auto = Codex builds and follows up,
+build_mode: auto        # Mayank, 9 Dec 2026 22:05 UTC: auto ("you have to switch to auto mode"; Codex builds, fixes and takes over stalled or sent-back chat rounds; Dot launches each order with the model it names). Mayank, 9 Dec 2026 12:02 UTC: manual ("Ok switch to manual mode"; Codex reviews, builds and fixes go to his chats). Mayank, 8 Dec 2026 15:21 UTC: auto (Codex builds, fixes and picks up stalled chat rounds). Mayank, 8 Dec 2026 14:55 UTC: manual (Beta 2 builds and fixes in his chats; Codex reviews). Mayank, 7 Dec 2026 20:01 UTC: auto (Codex does new review fixes and picks up stalled chat rounds). 6 Dec 2026: manual = his chats build and fix (chats_only); auto = Codex builds and follows up,
                         #   chats already at work finish their round first. Mayank tells Control when to switch.
 missed_builds_to_chats: false # Control, 8 Dec 2026 15:21 UTC: auto (Mayank). Control, 8 Dec 2026: back to manual (Mayank). 7 Dec 2026 auto overnight: false. Was true, Mayank 6 Dec 2026: a launched build order with no push in silent_minutes goes to the Prompts issue for a chat (Codex retries after blocked_retry_minutes)
 stacked_starts: true    # Mayank, 5 Dec 2026 (8 Dec beta): a task whose unmet needs are open PRs in its repo starts on their branch
@@ -44,14 +44,14 @@ timing:
   building_escalate_hours: 6
 
 models:
-  builder: GPT-6.2 Sol Max
-  builder_effort: max
+  builder: GPT-6.2 Astra   # Mayank, 9 Dec 2026 22:05 UTC: Astra 6.2 ultra from Dot (was GPT-6.2 Sol Max)
+  builder_effort: ultra
   builder_subagents: 3
   reviewer: GPT-6.2 Sol Max   # Mayank, 5 Dec 2026: was GPT-6.2 Astra Max (usage). Debugger orders use this model too
   reviewer_effort: high   # Mayank, 8 Dec 2026 (Codex budget): was max
   reviewer_subagents: 1  # Mayank, 8 Dec 2026 (Codex budget): was 3
-  last_cycle: GPT-6.2 Astra Max   # Mayank, 6 Dec 2026: a stuck task's last-cycle fix runs on Astra and is told to be thorough
-  last_cycle_effort: max          #   (continue orders only; foreman/SPEC.md "Last review cycle")
+  last_cycle: GPT-6.2 Astra   # Mayank, 9 Dec 2026 22:05 UTC: Astra 6.2 ultra (was GPT-6.2 Astra Max). Mayank, 6 Dec 2026: a stuck task's last-cycle fix runs on Astra and is told to be thorough
+  last_cycle_effort: ultra         #   (continue orders only; foreman/SPEC.md "Last review cycle")
 
 digest:
   times_ist: ["09:00", "21:00"]
