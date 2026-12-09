@@ -2624,7 +2624,7 @@
     "none (no new npm package; no new extension: `pg_trgm` is not used)",
     "none (no new npm package)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "members": [
@@ -3775,7 +3775,7 @@
    "dependencies": [
     "none (no new npm package; no new extension: `pg_trgm` is not used)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -3808,7 +3808,7 @@
    "dependencies": [
     "none (no new npm package)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -3845,7 +3845,7 @@
    "dependencies": [
     "none (no new npm package)"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
