@@ -1837,7 +1837,7 @@
   },
   "BB45": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -1850,6 +1850,22 @@
     "ci/** and scripts/ci/**"
    ],
    "title": "Fix browser bug #45: main fails three B40 device tests after B30 landed"
+  },
+  "BB48": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside .github/**",
+    "ci/** and scripts/ci/**"
+   ],
+   "title": "Fix browser bug #48: intermittent 'Loading page' group in full-e2e"
   },
   "BF1": {
    "dependencies": [
