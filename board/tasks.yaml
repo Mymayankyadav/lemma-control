@@ -1203,6 +1203,7 @@ tasks:
     needs: [B28]
     lock: false
     lane: "roadmap"
+    crew: chat   # Control, 9 Dec 2026 12:06 UTC: back to Astra (chat-618407#k3vd) after Codex's device run failed again (Mayank, 12:00: "give it to astra if it fails again"); no Codex build orders until Control removes this
     review_rounds_cap: 6   # Control, 9 Dec 2026, 10:44 UTC: approved on ec6d192 but full-e2e red on its own test testB30MenuAndSelectionAccessibilityAt200Percent; one more review for that fix only (specs/B30.md). Earlier: Control triage, 9 Dec 2026, 07:31 UTC: rounds 2-3 named one Scope gap (B29TabView.kt is the compiled shell); Scope widened, one build cycle and one review round (specs/B30.md)
     owner_after_merge: "Long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card"
   - id: B31
