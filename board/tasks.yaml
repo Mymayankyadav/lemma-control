@@ -1204,7 +1204,6 @@ tasks:
     lock: false
     lane: "roadmap"
     review_rounds_cap: 5   # Control triage, 9 Dec 2026, 07:31 UTC: rounds 2-3 named one Scope gap (B29TabView.kt is the compiled shell); Scope widened, one build cycle and one review round (specs/B30.md)
-    crew: chat   # Control, 9 Dec 2026 07:31 UTC: offered to Mayank for Astra (root of B30 -> B34 -> B35); no Codex build orders until Control removes this
     owner_after_merge: "Long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card"
   - id: B31
     repo: "lemma-browser"
