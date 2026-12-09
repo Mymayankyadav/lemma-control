@@ -1398,3 +1398,11 @@ tasks:
     lock: false
     lane: "bugs"
     crew: chat   # Control, 9 Dec 2026 16:04 UTC: S1 on main (B39, B37 fail the same three B40 tests); a fresh chat fixes it first, every other browser PR waits (specs/BB45.md)
+  - id: BB48
+    repo: "lemma-browser"
+    title: "Fix browser bug #48: intermittent 'Loading page' group in full-e2e"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "bugs"
+    crew: chat   # Control, 9 Dec 2026 18:05 UTC: the last live cross-PR flake (about 1 run in 6); a fresh chat fixes it (specs/BB48.md)
