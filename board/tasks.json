@@ -1834,6 +1834,22 @@
    ],
    "title": "Fix browser bug #43: B30 bookmark star and snackbar Edit act on stale state"
   },
+  "BB45": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside .github/**",
+    "ci/** and scripts/ci/**"
+   ],
+   "title": "Fix browser bug #45: main fails three B40 device tests after B30 landed"
+  },
   "BF1": {
    "dependencies": [
     "androidx.room:room-runtime:2.7.2",
