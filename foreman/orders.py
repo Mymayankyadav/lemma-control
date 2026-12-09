@@ -163,6 +163,8 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
                                   f"'{pr.verdicts[-1].kind}' by {pr.verdicts[-1].agent}. Read them first.")
     if kind == "reviewer":
         f["hard_stop_line"] = hard_stop_line(v)
+    if kind == "reviewer" and t["repo"] == "lemma":
+        f["e2e_claim_line"] = E2E_CLAIM_LINE
     if kind == "reviewer" and pr and v.prereview and v.stack:
         bases = ", ".join(f"{b[0]} (PR #{b[1]}, branch `{b[2]}`)" for b in v.stack)
         f["prereview_line"] = (
@@ -182,6 +184,14 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
                 f"stacked PR, after its base merged), start from `git diff {h0} {v.head}` and check how the merge "
                 f"resolved this task's files; your verdict still covers the whole head.")
     return f
+
+
+E2E_CLAIM_LINE = (  # Mayank, 9 Dec 2026: core's PR gate runs one audit e2e shard and trusts the reviewers' runs
+    "E2E claim (core AGENTS.md, 9 Dec 2026): CI runs only one audit shard of the affected Playwright specs. Run this "
+    "PR's own specs and the specs of every screen it changes in Chromium on exactly this head, and put the line "
+    "`E2E: <passed>/<total> passed` (Playwright cases) in your verdict under Tests run. Count a case as passed only if "
+    "it passed in that run or a plain rerun; never claim a run you did not make on this head. Without a passing claim "
+    "CI runs every shard before merging, which costs runners and time.")
 
 
 def base_diff(v: TaskView) -> str:

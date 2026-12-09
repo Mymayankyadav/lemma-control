@@ -9,5 +9,6 @@ and https://github.com/Mymayankyadav/lemma-control/blob/main/specs/{id}.md
 {prereview_line}
 {prior_approval_line}
 {hard_stop_line}
+{e2e_claim_line}
 Post exactly one verdict on the PR, signed "Order: {order_id} · Head: <sha> · Agent: codex-{order_id}".
 {ready_rule_line}

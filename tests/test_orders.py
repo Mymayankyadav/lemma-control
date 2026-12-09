@@ -514,6 +514,22 @@ class StackedStarts(unittest.TestCase):
         self.assertIn(f"git diff {h0} {h1}", f["prior_approval_line"])
 
 
+
+class E2EClaim(unittest.TestCase):
+    """Mayank, 9 Dec 2026: core reviewers write `E2E: <passed>/<total> passed`; other repos keep their CI runs."""
+
+    def test_core_reviewer_orders_ask_for_the_e2e_claim_and_browser_ones_do_not(self):
+        from foreman.orders import fields_for
+        from foreman.render import order_body
+        tmpl = {"order-reviewer": Path("templates/order-reviewer.md").read_text()}
+        for repo, wanted in (("lemma", True), ("lemma-browser", False)):
+            p = pr(9, repo=repo, verdicts=[])
+            w = world(tasks(task("X1", repo=repo)), {"X1": [p]})
+            views, _ = compute(w, {})
+            body = order_body(tmpl, "reviewer", fields_for("reviewer", views["X1"], w, {}))
+            self.assertEqual("`E2E: <passed>/<total> passed`" in body, wanted, repo)
+
+
 if __name__ == "__main__":
     unittest.main()
 

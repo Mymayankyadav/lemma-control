@@ -68,6 +68,8 @@ Tests run: commands and results
 Notes: non-blocking observations
 ```
 
+Core (`lemma`) only, Mayank 9 Dec 2026: CI's PR gate runs one audit shard of the affected Playwright specs and trusts your run for the rest. Put `E2E: <passed>/<total> passed` under Tests run: the Playwright cases you ran in Chromium on exactly this head (the PR's own specs and those of every screen it changes). Without a passing claim CI runs every shard before it merges. A claim you did not run on that head is a blocking review failure.
+
 ## Limits
 
 - Three review rounds without approval (heads that got a `Rework` or `Fixed, re-review` verdict; the two reviews of a 🔒 head are one round): the foreman stops ordering builders and reviewers for the task and Control triages it. Control may allow more rounds for one task (`review_rounds_cap` in `board/tasks.yaml`).
