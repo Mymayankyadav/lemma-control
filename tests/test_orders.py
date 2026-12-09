@@ -184,6 +184,17 @@ class ContinuationAndReview(unittest.TestCase):
         p = pr(7, head=h, verdicts=[verdict("fixed", "R-B4-x-1", h)])
         self.assertEqual(filed(run_plan(world(tasks(task("B4")), {"B4": [p]}))[0]), [("reviewer", "B4")])
 
+    def test_no_review_while_a_chat_holds_the_pr(self):
+        # 9 Dec 2026: a chat that claimed the PR is replacing this head; its push gets the review.
+        h = sha(7)
+        p = pr(7, head=h, updated=2, body="Task: B4 · Agent: chat-123456#ab12\n",
+               verdicts=[verdict("fixed", "R-B4-x-1", h)])
+        acts, _, st, views = run_plan(world(tasks(task("B4")), {"B4": [p]}))
+        self.assertEqual(views["B4"].chat_claim, "chat-123456#ab12")
+        self.assertEqual(filed(acts), [])
+        st["chat_claims"]["B4"]["at"] = (NOW - timedelta(minutes=121)).isoformat()
+        self.assertEqual(filed(run_plan(world(tasks(task("B4")), {"B4": [p]}), st)[0]), [("reviewer", "B4")])
+
     def test_reviews_are_filed_before_builders_when_the_daily_cap_is_tight(self):
         h = sha(8)
         ts = tasks(task("A9", wave=0), task("B4", wave=3))

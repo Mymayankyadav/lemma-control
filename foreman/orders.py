@@ -474,9 +474,10 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
             review_open += 1
             review_heads[(v.id, v.head)] += 1
 
-    # 2. Reviews first.
+    # 2. Reviews first. A chat that claimed the PR (line 1) is changing it: review its push, not the head it is
+    # replacing (9 Dec 2026: B34 and B35 went to Astra chats while reviews of the old heads were being ordered).
     for v in live:
-        if v.state not in ("review", "fixing") or f"{v.id}|review" in blocked or v.capped:
+        if v.state not in ("review", "fixing") or f"{v.id}|review" in blocked or v.capped or v.chat_claim:
             continue
         need = (v.required - v.approvals) - review_heads[(v.id, v.head)]
         while need > 0 and review_open < caps["codex_reviewers"] and can_file():

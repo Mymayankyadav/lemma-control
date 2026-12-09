@@ -1234,6 +1234,7 @@ tasks:
     needs: [B30]   # stacked on B30 (same repo); builds against specs/OS-L46.md and its PR with one adapter file (Beta 2)
     lock: true
     lane: "roadmap"
+    review_rounds_cap: 5   # Control triage, 9 Dec 2026, 07:10 UTC: every round found new real B1/B2 findings and fixed the earlier ones; one build cycle (Astra chat-633524#qpj2) for the four open findings, then one review round (specs/B34.md)
     owner_after_merge: "Ask about a table with Hand-off, then attach Live and ask again"
   - id: B35
     repo: "lemma-browser"
