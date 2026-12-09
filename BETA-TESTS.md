@@ -54,5 +54,5 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] OS-L58: walk the app in day and night: nothing hidden under the dock, no sample or preview screens.
 ### iPad, website
 - [ ] OS-F5: search "spent on food in November", "orchid" and "/timer 25" in the Lemma bar. (OS-F5 merged 9 Dec, #2053.)
-- [ ] OS-L49: on a laptop, pop out the tutor and browse another site.
+- [ ] OS-L49: on a laptop, pop out the tutor and browse another site. (OS-L49 merged 9 Dec, #2057.)
 - [ ] OS-L51: on the iPad, the Browser tab opens the Browser page (no sample rows; bookmarks stay on the phone).
