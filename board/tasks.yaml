@@ -1242,6 +1242,7 @@ tasks:
     needs: [B34]
     lock: true
     lane: "roadmap"
+    review_rounds_cap: 6   # Control triage, 9 Dec 2026, 06:45 UTC: three Reworks repeated one cause, a Scope gap (B34's Companion lives in browser-shell/ask, the spec said browser-shell/companion); Scope widened, one build cycle and two reviews (specs/B35.md)
     owner_after_merge: "Circle a button and ask; ask Claude to show where, and clear the marks"
   - id: B36
     repo: "lemma-browser"
@@ -1343,6 +1344,7 @@ tasks:
     needs: [OS-L50]   # stacked on OS-L50; 🔒 consent and grants screens
     lock: true
     lane: "roadmap"
+    review_rounds_cap: 5   # Control triage, 9 Dec 2026, 06:45 UTC: approved once on 51426f5; round 3's only finding (the Lemma bar's /settings privacy route) was fixed in review at 2621c26; two reviews of that head for the 🔒 approvals (specs/OS-L56.md)
     owner_after_merge: "Settings: search for “reminders”; read the Safety check; revoke a connection and Undo; change text size and theme in Appearance"
   - id: OS-L57
     repo: "lemma"

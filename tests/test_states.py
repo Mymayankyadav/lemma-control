@@ -189,3 +189,13 @@ class Priority(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RevertTitles(unittest.TestCase):
+    def test_a_batch_revert_reopens_every_pr_it_names(self):
+        from foreman.collect import reverted_numbers
+        self.assertEqual(reverted_numbers("revert #2101"), [2101])
+        self.assertEqual(reverted_numbers("revert #2101 #2102 #2104"), [2101, 2102, 2104])
+        self.assertEqual(reverted_numbers("Revert #7"), [7])
+        self.assertEqual(reverted_numbers("OS-L58 fix the revert of #12"), [])
+        self.assertEqual(reverted_numbers(""), [])

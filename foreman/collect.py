@@ -138,6 +138,14 @@ def fetch_mergeable(gh: GitHub, full: str, pr: PR) -> bool | None:
     return m if isinstance(m, bool) else None
 
 
+def reverted_numbers(title: str) -> list[int]:
+    """The PRs a merged revert PR undoes: `revert #12`, or `revert #12 #15` (core reverts a red batch of merges in one
+    PR; its full suite runs in batches since 9 Dec 2026). Any other title: none."""
+    if not REVERT.match(title or ""):
+        return []
+    return [int(n) for n in re.findall(r"#(\d+)", title)]
+
+
 def main_is_red(gh: GitHub, full: str, workflows: list[str] | None) -> bool:
     # Any event on main: core's full suite (CI) runs on main by workflow_dispatch after each merge, not on push
     # (incident #2012, 6 Dec 2026, went unseen while this asked for push runs only).
@@ -203,9 +211,8 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
         open_counts[short] = sum(1 for p in open_prs if (parse.line1_agent(p["body"]) or "").lower() != "ci")
         merged = [p for p in closed if p.get("merged_at") and parse.ts(p["merged_at"]) >= cutoff]
         for p in merged:
-            m = REVERT.match(p["title"])
-            if m:
-                reverted.add((short, int(m.group(1))))
+            for n in reverted_numbers(p["title"]):
+                reverted.add((short, n))
         for slim in open_prs + merged:
             tid = parse.task_for_pr(slim["title"], slim["body"], short, tasks, pr_map, slim["number"])
             if not tid:
