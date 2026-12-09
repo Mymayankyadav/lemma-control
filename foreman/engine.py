@@ -123,11 +123,18 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
     def open_pr(tid: str) -> PR | None:
         return next((p for p in world.prs.get(tid, []) if p.state == "open"), None)
 
-    def stack_bases(tid: str, t: dict) -> list[tuple[str, int, str]] | None:
+    def stack_bases(tid: str, t: dict, depth: int | None = None) -> list[tuple[str, int, str]] | None:
         """Stacked start (Mayank, 5 Dec 2026, for the 8 Dec beta): a roadmap task whose every unmet need is in
         flight in the same repo (an open PR on a task that itself waits for nothing) starts on that PR's branch
-        instead of waiting for the merge. One level only. None when it cannot stack."""
+        instead of waiting for the merge. None when it cannot stack.
+        `stack_depth` (Mayank, 9 Dec 2026: start every waiting task now) sets how deep: 1 is one level only. Above 1
+        a base may itself be stacked, and a need with no PR yet that could start stacked is built against its spec
+        on that need's own bases (the order says so; the PR waits for that need to merge)."""
         if not s.get("stacked_starts") or t.get("lane") != "roadmap":
+            return None
+        if depth is None:
+            depth = int(s.get("stack_depth", 1) or 1)
+        if depth < 1:
             return None
         bases: dict[str, tuple[str, int, str]] = {}
         for n in t.get("needs", []):
@@ -136,11 +143,18 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             base, days = parse.parse_need(n)
             owner = tasks.get(base, {}).get("bundle") or base
             o = tasks.get(owner)
-            p = open_pr(owner)
-            if (days or not o or o.get("repo") != t.get("repo") or p is None or o.get("parked") or o.get("gate")
-                    or o.get("lane") not in ("roadmap", "bugs") or not all(need_ok(x) for x in o.get("needs", []))):
+            if (days or not o or o.get("repo") != t.get("repo") or o.get("parked") or o.get("gate")
+                    or o.get("lane") not in ("roadmap", "bugs")):
                 return None
-            bases[owner] = (owner, p.number, p.branch)
+            p = open_pr(owner)
+            o_ready = all(need_ok(x) for x in o.get("needs", []))
+            if p is not None and (o_ready or (depth > 1 and stack_bases(owner, o, depth - 1))):
+                bases[owner] = (owner, p.number, p.branch)
+            elif p is None and depth > 1 and not o_ready and (inherited := stack_bases(owner, o, depth - 1)):
+                for b in inherited:  # build on the need's own bases, against the need's spec
+                    bases.setdefault(b[0], b)
+            else:
+                return None
         return list(bases.values()) or None
 
     stacked_mem = state.setdefault("stacked", {})

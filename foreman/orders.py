@@ -230,6 +230,9 @@ def stack_line(kind: str, v: TaskView, state: dict) -> str:
     if v.stack:
         first, rest = v.stack[0], v.stack[1:]
         names = ", ".join(f"{b[0]} (PR #{b[1]}, branch `{b[2]}`)" for b in v.stack)
+        on = {b[0] for b in v.stack}
+        # stack_depth > 1: a need with no PR yet is built against its spec (Mayank, 9 Dec 2026)
+        spec_only = [m.split(" ")[0] for m in v.missing_needs if m.split(" ")[0] not in on]
         start = (f"start your branch from `{first[2]}` (`git fetch origin {first[2]}` and branch from FETCH_HEAD)"
                  if not (v.pr and v.pr.state == "open") else f"merge `{first[2]}` into your branch")
         more = "".join(f", then `git fetch origin {b[2]} && git merge FETCH_HEAD`" for b in rest)
@@ -239,12 +242,18 @@ def stack_line(kind: str, v: TaskView, state: dict) -> str:
                 f"the tests and the self-review, but do not add `ready` or post Ready while a base is unmerged. When "
                 f"every base PR has merged: `git fetch origin main && git merge origin/main` (no rebase, no force-push), "
                 f"fix conflicts, re-run the tests, push, then post Ready. If you finish while a base is still open: "
-                f"push, add the line `Waiting for base: {', '.join('#' + str(b[1]) for b in v.stack)}` to the PR body "
-                f"and stop; a continuation finishes once it merges.")
+                f"push, add the line `Waiting for base: {', '.join(['#' + str(b[1]) for b in v.stack] + spec_only)}` "
+                f"to the PR body and stop; a continuation finishes once it merges."
+                + (f" {', '.join(spec_only)} {'has' if len(spec_only) == 1 else 'have'} no PR yet: build against "
+                   f"{', '.join('specs/' + x + '.md' for x in spec_only)} through one small adapter file (its interfaces "
+                   f"exactly as specified, no fake behaviour) and keep the `Waiting for base` line until "
+                   f"{'it merges' if len(spec_only) == 1 else 'they merge'}; the continuation then replaces the "
+                   f"adapter's declarations with the merged code." if spec_only else ""))
     if state.get("stacked", {}).get(v.id, {}).get("unstacked_at"):
         return ("This PR was built on other PRs that have now merged. First `git fetch origin main && git merge "
                 "origin/main` (no rebase, no force-push), fix conflicts, remove the `Waiting for base` line from the "
-                "PR body, re-run the tests; then finish and post Ready.")
+                "PR body, replace any adapter declarations for a merged dependency with its real code, re-run the "
+                "tests; then finish and post Ready.")
     return ""
 
 

@@ -450,6 +450,32 @@ class StackedStarts(unittest.TestCase):
         run_plan(world(self._ts(), prs, stacked_starts=True), st)
         self.assertNotIn("BF3", st["stacked"])
 
+    def test_deeper_stacking_starts_a_task_on_a_stacked_base_and_on_a_need_with_no_pr(self):
+        ts = tasks(task("B6", needs=["B2"]), task("B2"), task("BF3", needs=["B6"]), task("BF4", needs=["BF3"]),
+                   task("BF5", needs=["BF4"]))
+        prs = {"B2": [pr(2)], "B6": [pr(3)]}  # B2 open (waits for nothing), B6 open and stacked on it
+        views = run_plan(world(ts, prs, stacked_starts=True))[3]
+        self.assertEqual(views["BF3"].state, "waiting")  # depth 1: B6 is itself stacked
+        acts, _, _, views = run_plan(world(ts, prs, stacked_starts=True, stack_depth=3))
+        self.assertEqual((views["BF3"].state, views["BF3"].stack), ("early", [("B6", 3, "task/3")]))
+        self.assertEqual((views["BF4"].state, views["BF4"].stack), ("early", [("B6", 3, "task/3")]))  # BF3: spec only
+        self.assertEqual(views["BF5"].state, "waiting")  # beyond the depth
+        f = [a for a in acts if a.op == "file" and a.task == "BF4"][0].fields["stack_line"]
+        self.assertIn("Waiting for base: #3, BF3", f)
+        self.assertIn("specs/BF3.md through one small adapter file", f)
+        f3 = [a for a in acts if a.op == "file" and a.task == "BF3"][0].fields["stack_line"]
+        self.assertNotIn("adapter", f3)
+
+    def test_a_task_built_against_a_spec_waits_until_that_need_merges(self):
+        ts = tasks(task("B6", needs=["B2"]), task("B2"), task("BF3", needs=["B6"]), task("BF4", needs=["BF3"]))
+        body = "Task: BF4\nWaiting for base: #3, BF3"
+        prs = {"B2": [pr(2, state="merged", merged=500)], "B6": [pr(3, state="merged", merged=400)],
+               "BF3": [pr(8)], "BF4": [pr(9, pushed=200, body=body)]}
+        acts, _, _, views = run_plan(world(ts, prs, stacked_starts=True, stack_depth=3))
+        self.assertEqual((views["BF4"].state, views["BF4"].stack), ("waiting", [("BF3", 8, "task/8")]))
+        self.assertNotIn(("reviewer", "BF4"), filed(acts))
+        self.assertNotIn(("continue", "BF4"), filed(acts))
+
 
 if __name__ == "__main__":
     unittest.main()
