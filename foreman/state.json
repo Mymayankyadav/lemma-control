@@ -43,6 +43,10 @@
    "agent": "chat-985815#fer3",
    "at": "2026-12-09T07:16:58.633878+00:00"
   },
+  "B36": {
+   "agent": "chat-071454#tfcn",
+   "at": "2026-12-09T15:31:23.966856+00:00"
+  },
   "B37": {
    "agent": "chat-742906#k3v8",
    "at": "2026-12-09T08:08:31.325769+00:00"
@@ -712,9 +716,15 @@
   "date": "2026-12-09"
  },
  "digest": {
-  "escalations": [],
-  "last_at": "2026-12-09T03:32:30.759503+00:00",
-  "last_slot": "2026-12-09T09:00:00+05:30",
+  "escalations": [
+   "rounds:B31:4",
+   "rounds:B32:5",
+   "rounds:B34:6",
+   "rounds:B36:3",
+   "rounds:B37:4"
+  ],
+  "last_at": "2026-12-09T15:31:23.966856+00:00",
+  "last_slot": "2026-12-09T21:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -725,17 +735,31 @@
    "owner:B26",
    "after:A19",
    "after:A20",
+   "after:OS-L44",
+   "after:OS-F5",
+   "after:OS-L48",
+   "after:OS-L49",
+   "after:A24",
+   "after:B28",
    "after:B29",
+   "after:B30",
+   "after:B33",
+   "after:B38",
+   "after:B40",
    "after:OS-L50",
+   "after:OS-L51",
    "after:OS-L52",
+   "after:OS-F6",
    "after:OS-L55",
-   "after:OS-L57"
+   "after:OS-L56",
+   "after:OS-L57",
+   "after:OS-L58"
   ],
   "urgent": {}
  },
  "hashes": {
-  "board": "87a16475f7fc8a96",
-  "prompts": "41913987cea75230"
+  "board": "9b71db69821d290a",
+  "prompts": "bc14fddb9ef0925b"
  },
  "main_red_since": {},
  "merged": {
@@ -11955,8 +11979,8 @@
    "state": "red"
   },
   "B32": {
-   "since": "2026-12-09T15:16:22.784073+00:00",
-   "state": "red"
+   "since": "2026-12-09T15:31:23.966856+00:00",
+   "state": "building"
   },
   "B33": {
    "since": "2026-12-09T12:25:18.338185+00:00",
@@ -11971,8 +11995,8 @@
    "state": "waiting"
   },
   "B36": {
-   "since": "2026-12-09T07:58:29.215300+00:00",
-   "state": "rework"
+   "since": "2026-12-09T15:31:23.966856+00:00",
+   "state": "building"
   },
   "B37": {
    "since": "2026-12-09T15:11:20.655173+00:00",
@@ -11983,8 +12007,8 @@
    "state": "done"
   },
   "B39": {
-   "since": "2026-12-09T15:16:22.784073+00:00",
-   "state": "red"
+   "since": "2026-12-09T15:31:23.966856+00:00",
+   "state": "building"
   },
   "B4": {
    "since": "2026-12-05T04:35:25.938847+00:00",
