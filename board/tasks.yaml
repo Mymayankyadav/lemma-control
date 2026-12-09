@@ -1223,7 +1223,7 @@ tasks:
     lock: false
     lane: "roadmap"
     owner_after_merge: "Turn camera off for a site in Site information; change Address bar to Top"
-    review_rounds_cap: 5   # Control triage, 9 Dec 2026, 08:16 UTC: Scope gap (B29TabView.kt, build.gradle); A20 registration and device checks moved out (specs/B32.md)
+    review_rounds_cap: 6   # Control triage, 9 Dec 2026, 08:49 UTC: round 5 fixed its one H2 in review (8fc6e47); one more review. Earlier: 08:16 Scope gap, A20 registration and device checks moved out (specs/B32.md)
   - id: B33
     repo: "lemma-browser"
     title: "Library pages: Bookmarks, Reading list, History, Delete browsing data, Downloads"
