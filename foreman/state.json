@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 60,
+ "builder_slots": 65,
  "chat_claims": {
   "A18": {
    "agent": "chat-114120#xozm",
@@ -226,7 +226,12 @@
   "B-B27": 1,
   "B-B28": 1,
   "B-B29": 1,
+  "B-B31": 1,
   "B-B33": 1,
+  "B-B34": 1,
+  "B-B35": 1,
+  "B-B36": 1,
+  "B-B37": 1,
   "B-B40": 1,
   "B-BF1": 1,
   "B-BF2": 1,
@@ -637,7 +642,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 149,
+  "count": 154,
   "date": "2026-12-09"
  },
  "digest": {
@@ -663,7 +668,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "1094b8179046e275",
+  "board": "085f15a914e0b19c",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -1276,6 +1281,15 @@
    "refile_of": null,
    "task": "B29"
   },
+  "B-B31-1": {
+   "filed": "2026-12-09T05:48:12.276061+00:00",
+   "head": null,
+   "issue": 866,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B31"
+  },
   "B-B33-1": {
    "closed": "2026-12-08T14:45:37.658248+00:00",
    "filed": "2026-12-08T14:30:29.322238+00:00",
@@ -1286,6 +1300,42 @@
    "ready_only": false,
    "refile_of": null,
    "task": "B33"
+  },
+  "B-B34-1": {
+   "filed": "2026-12-09T05:48:12.276061+00:00",
+   "head": null,
+   "issue": 865,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B34"
+  },
+  "B-B35-1": {
+   "filed": "2026-12-09T05:48:12.276061+00:00",
+   "head": null,
+   "issue": 867,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B35"
+  },
+  "B-B36-1": {
+   "filed": "2026-12-09T05:48:12.276061+00:00",
+   "head": null,
+   "issue": 868,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B36"
+  },
+  "B-B37-1": {
+   "filed": "2026-12-09T05:48:12.276061+00:00",
+   "head": null,
+   "issue": 869,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B37"
   },
   "B-B40-1": {
    "closed": "2026-12-08T14:45:37.658248+00:00",
@@ -2904,6 +2954,7 @@
    "task": "B38"
   },
   "C-B38-2": {
+   "closed": "2026-12-09T05:48:12.276061+00:00",
    "filed": "2026-12-09T05:32:34.627925+00:00",
    "head": "c55c64605c85de9e1ef3510cf92580b01b15c6cf",
    "issue": 861,
@@ -4930,6 +4981,7 @@
    "task": "OS-L49"
   },
   "C-OS-L49-8": {
+   "closed": "2026-12-09T05:48:12.276061+00:00",
    "filed": "2026-12-09T05:33:50.550044+00:00",
    "head": "ef98fd8554eb29964d84c2954ea1aa7e038d3a2d",
    "issue": 864,
@@ -9901,9 +9953,34 @@
     "B28"
    ]
   },
+  "B31": {
+   "bases": [
+    "B30"
+   ]
+  },
   "B32": {
    "bases": [
     "B28"
+   ]
+  },
+  "B34": {
+   "bases": [
+    "B30"
+   ]
+  },
+  "B35": {
+   "bases": [
+    "B30"
+   ]
+  },
+  "B36": {
+   "bases": [
+    "B30"
+   ]
+  },
+  "B37": {
+   "bases": [
+    "B30"
    ]
   },
   "B39": {
@@ -10125,8 +10202,8 @@
    "state": "waiting"
   },
   "B31": {
-   "since": "2026-12-08T14:30:29.322238+00:00",
-   "state": "waiting"
+   "since": "2026-12-09T05:48:12.276061+00:00",
+   "state": "early"
   },
   "B32": {
    "since": "2026-12-08T14:55:40.451812+00:00",
@@ -10137,24 +10214,24 @@
    "state": "building"
   },
   "B34": {
-   "since": "2026-12-08T14:30:29.322238+00:00",
-   "state": "waiting"
+   "since": "2026-12-09T05:48:12.276061+00:00",
+   "state": "early"
   },
   "B35": {
-   "since": "2026-12-08T14:30:29.322238+00:00",
-   "state": "waiting"
+   "since": "2026-12-09T05:48:12.276061+00:00",
+   "state": "early"
   },
   "B36": {
-   "since": "2026-12-08T14:30:29.322238+00:00",
-   "state": "waiting"
+   "since": "2026-12-09T05:48:12.276061+00:00",
+   "state": "early"
   },
   "B37": {
-   "since": "2026-12-08T14:30:29.322238+00:00",
-   "state": "waiting"
+   "since": "2026-12-09T05:48:12.276061+00:00",
+   "state": "early"
   },
   "B38": {
-   "since": "2026-12-09T05:32:34.627925+00:00",
-   "state": "stalled"
+   "since": "2026-12-09T05:48:12.276061+00:00",
+   "state": "building"
   },
   "B39": {
    "since": "2026-12-08T14:55:40.451812+00:00",
@@ -10537,8 +10614,8 @@
    "state": "red"
   },
   "OS-L49": {
-   "since": "2026-12-09T05:33:50.550044+00:00",
-   "state": "red"
+   "since": "2026-12-09T05:48:12.276061+00:00",
+   "state": "building"
   },
   "OS-L5": {
    "since": "2026-12-04T11:37:24.793483+00:00",
