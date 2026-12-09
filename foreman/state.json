@@ -224,6 +224,11 @@
    "full-e2e": [
     "6b34def56f3e873b2c7c8f1e38d09ae5b5498289"
    ]
+  },
+  "BB43": {
+   "full-e2e": [
+    "0a76d1e3f192920ed6610d31a8efebb36dc526a5"
+   ]
   }
  },
  "counters": {
@@ -796,7 +801,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "3df4ecf5f7e78ea0",
+  "board": "78145077b8135415",
   "prompts": "c205a8ff2b13a306"
  },
  "main_red_since": {},
@@ -12112,8 +12117,8 @@
    "state": "red"
   },
   "BB43": {
-   "since": "2026-12-09T16:11:41.013841+00:00",
-   "state": "review"
+   "since": "2026-12-09T16:52:10.022235+00:00",
+   "state": "red"
   },
   "BB45": {
    "since": "2026-12-09T16:21:45.906400+00:00",
