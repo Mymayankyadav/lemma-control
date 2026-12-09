@@ -1802,6 +1802,38 @@
    "scope_unreadable": [],
    "title": "Downloads, prompts and media"
   },
+  "BB42": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside .github/**",
+    "ci/** and scripts/ci/**"
+   ],
+   "title": "Fix browser bug #42: B24 payment handover test fails intermittently after Give back"
+  },
+  "BB43": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside .github/**",
+    "ci/** and scripts/ci/**"
+   ],
+   "title": "Fix browser bug #43: B30 bookmark star and snackbar Edit act on stale state"
+  },
   "BF1": {
    "dependencies": [
     "androidx.room:room-runtime:2.7.2",
