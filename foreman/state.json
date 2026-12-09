@@ -177,6 +177,9 @@
   "OS-L47": {
    "fast-gate": [
     "eb766763583ee47232f1962ca4ccd08235765043"
+   ],
+   "merge-conflict": [
+    "271f6ce1747e103a8e79f294ff57c62ecb398b03"
    ]
   },
   "OS-L48": {
@@ -317,7 +320,7 @@
   "C-OS-L35": 9,
   "C-OS-L37": 2,
   "C-OS-L46": 6,
-  "C-OS-L47": 7,
+  "C-OS-L47": 8,
   "C-OS-L48": 8,
   "C-OS-L49": 6,
   "C-OS-L50": 2,
@@ -618,7 +621,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 125,
+  "count": 126,
   "date": "2026-12-09"
  },
  "digest": {
@@ -644,7 +647,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "803108064b5612e4",
+  "board": "7ea204bffda50d32",
   "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
@@ -4642,6 +4645,15 @@
    "issue": 835,
    "kind": "continue",
    "launched": "2026-12-09T03:20:39+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L47"
+  },
+  "C-OS-L47-8": {
+   "filed": "2026-12-09T04:06:26.799943+00:00",
+   "head": "271f6ce1747e103a8e79f294ff57c62ecb398b03",
+   "issue": 841,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L47"
@@ -10236,8 +10248,8 @@
    "state": "done"
   },
   "OS-L47": {
-   "since": "2026-12-09T03:52:14.605331+00:00",
-   "state": "merging"
+   "since": "2026-12-09T04:06:26.799943+00:00",
+   "state": "red"
   },
   "OS-L48": {
    "since": "2026-12-09T03:32:30.759503+00:00",
