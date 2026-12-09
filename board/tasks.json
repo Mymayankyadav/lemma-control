@@ -538,6 +538,81 @@
    "scope_unreadable": [],
    "title": "Bridge methods for Life"
   },
+  "AB30": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden A18: reviewers' notes from #17 (lemma-android issue #30) 🔒"
+  },
+  "AB31": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden A24: reviewers' notes from #29 (lemma-android issue #31)"
+  },
+  "AB32": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden AF1: reviewers' notes from #23 (lemma-android issue #32) 🔒"
+  },
+  "AB33": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden A20: reviewers' notes from #25 (lemma-android issue #33) 🔒"
+  },
+  "AB34": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden A19: reviewers' notes from #24 (lemma-android issue #34) 🔒"
+  },
   "AF1": {
    "dependencies": [
     "androidx.room:room-common 2.7.2",
@@ -1876,6 +1951,171 @@
    ],
    "title": "Fix browser bug #48: intermittent 'Loading page' group in full-e2e"
   },
+  "BB52": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden B25: reviewers' notes from #19 (lemma-browser issue #52) 🔒"
+  },
+  "BB53": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden B23: reviewers' notes from #20 (lemma-browser issue #53) 🔒"
+  },
+  "BB54": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden B28: reviewers' notes from #25 (lemma-browser issue #54)"
+  },
+  "BB55": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden B38: reviewers' notes from #31 (lemma-browser issue #55)"
+  },
+  "BB56": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden B24: reviewers' notes from #18 (lemma-browser issue #56) 🔒"
+  },
+  "BB57": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden B30: reviewers' notes from #29 (lemma-browser issue #57)"
+  },
+  "BB58": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden BF3: reviewers' notes from #12 (lemma-browser issue #58) 🔒"
+  },
+  "BB59": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden BF2: reviewers' notes from #11 (lemma-browser issue #59) 🔒"
+  },
+  "BB60": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden B33: reviewers' notes from #27 (lemma-browser issue #60)"
+  },
+  "BB61": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden BF4: reviewers' notes from #15 (lemma-browser issue #61) 🔒"
+  },
+  "BB62": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden BF1: reviewers' notes from #14 (lemma-browser issue #62)"
+  },
   "BF1": {
    "dependencies": [
     "androidx.room:room-runtime:2.7.2",
@@ -2630,6 +2870,411 @@
    "scope_open": true,
    "scope_unreadable": [],
    "title": "Fix core bug #2028"
+  },
+  "BUG2084": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L49: reviewers' notes from #2057 (lemma issue #2084)"
+  },
+  "BUG2085": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden incident #2035: reviewers' notes from #2036 (lemma issue #2085)"
+  },
+  "BUG2086": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden incident #2023: reviewers' notes from #2024 (lemma issue #2086)"
+  },
+  "BUG2087": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L48: reviewers' notes from #2056 (lemma issue #2087)"
+  },
+  "BUG2088": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L56: reviewers' notes from #2063 (lemma issue #2088) 🔒"
+  },
+  "BUG2089": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden incident #2069: reviewers' notes from #2070 (lemma issue #2089)"
+  },
+  "BUG2090": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden incident #2031: reviewers' notes from #2032 (lemma issue #2090)"
+  },
+  "BUG2091": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L28: reviewers' notes from #2016 (lemma issue #2091) 🔒"
+  },
+  "BUG2092": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L36: reviewers' notes from #2019 (lemma issue #2092)"
+  },
+  "BUG2093": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-F3: reviewers' notes from #1991 (lemma issue #2093) 🔒"
+  },
+  "BUG2094": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L38: reviewers' notes from #2033 (lemma issue #2094) 🔒"
+  },
+  "BUG2095": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L35: reviewers' notes from #2006 (lemma issue #2095) 🔒"
+  },
+  "BUG2096": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L51: reviewers' notes from #2061 (lemma issue #2096)"
+  },
+  "BUG2097": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-F1: reviewers' notes from #1987 (lemma issue #2097) 🔒"
+  },
+  "BUG2098": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-F5: reviewers' notes from #2053 (lemma issue #2098)"
+  },
+  "BUG2099": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden bug #1759: reviewers' notes from #2045 (lemma issue #2099)"
+  },
+  "BUG2100": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L33: reviewers' notes from #2005 (lemma issue #2100)"
+  },
+  "BUG2101": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L37: reviewers' notes from #2017 (lemma issue #2101)"
+  },
+  "BUG2102": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L32: reviewers' notes from #2007 (lemma issue #2102)"
+  },
+  "BUG2103": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden N239: reviewers' notes from #1862 (lemma issue #2103)"
+  },
+  "BUG2104": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-F6: reviewers' notes from #2059 (lemma issue #2104)"
+  },
+  "BUG2105": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L57: reviewers' notes from #2064 (lemma issue #2105)"
+  },
+  "BUG2106": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L58: reviewers' notes from #2065 (lemma issue #2106)"
+  },
+  "BUG2107": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L55: reviewers' notes from #2062 (lemma issue #2107)"
+  },
+  "BUG2108": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L31: reviewers' notes from #2002 (lemma issue #2108)"
+  },
+  "BUG2109": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden bug #1812: reviewers' notes from #1980 (lemma issue #2109)"
+  },
+  "BUG2110": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fixes need",
+    "outside protected paths"
+   ],
+   "title": "Harden OS-L30: reviewers' notes from #2003 (lemma issue #2110)"
   },
   "N239": {
    "dependencies": [],
