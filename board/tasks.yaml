@@ -1390,3 +1390,11 @@ tasks:
     lock: false
     lane: "bugs"
     crew: chat   # Control, 9 Dec 2026 15:49 UTC: cross-PR full-e2e flake; a fresh chat fixes it so the device runs go green (specs/BB42.md)
+  - id: BB45
+    repo: "lemma-browser"
+    title: "Fix browser bug #45: main fails three B40 device tests after B30 landed"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "bugs"
+    crew: chat   # Control, 9 Dec 2026 16:04 UTC: S1 on main (B39, B37 fail the same three B40 tests); a fresh chat fixes it first, every other browser PR waits (specs/BB45.md)
