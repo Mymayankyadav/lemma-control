@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "OS-L51|build": "stalled:45494ce28962aaa7b46cc153532f7088cdf5ddd5"
- },
- "blocked_at": {
-  "OS-L51|build": "2026-12-08T22:18:53.135784+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 60,
  "chat_claims": {
   "A18": {
@@ -299,7 +295,7 @@
   "C-OS-L48": 7,
   "C-OS-L49": 5,
   "C-OS-L50": 2,
-  "C-OS-L51": 4,
+  "C-OS-L51": 5,
   "C-OS-L52": 4,
   "C-OS-L55": 2,
   "C-OS-L56": 7,
@@ -584,7 +580,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 89,
+  "count": 90,
   "date": "2026-12-09"
  },
  "digest": {
@@ -605,8 +601,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "2d4af6faf95006e2",
-  "prompts": "c774eb9bb4894fac"
+  "board": "e419972dd9deb50c",
+  "prompts": "ff79f22e7823e4de"
  },
  "main_red_since": {},
  "merged": {
@@ -4610,6 +4606,15 @@
    "launched": "2026-12-08T21:30:34+00:00",
    "ready_only": false,
    "refile_of": "C-OS-L51-3",
+   "task": "OS-L51"
+  },
+  "C-OS-L51-5": {
+   "filed": "2026-12-09T01:20:19.496874+00:00",
+   "head": "45494ce28962aaa7b46cc153532f7088cdf5ddd5",
+   "issue": 805,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
    "task": "OS-L51"
   },
   "C-OS-L52-1": {
