@@ -1374,3 +1374,19 @@ tasks:
     lane: "roadmap"
     owner_after_merge: "Walk the app in the beta on the POCO in day and night: nothing hidden under the dock, no sample or preview screens"
     review_rounds_cap: 5   # Control triage, 9 Dec 2026, 08:23 UTC: merge bar bounded to five items (specs/OS-L58.md)
+  - id: BB43
+    repo: "lemma-browser"
+    title: "Fix browser bug #43: B30 bookmark star and snackbar Edit act on stale state"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "bugs"
+    crew: chat   # Control, 9 Dec 2026 15:49 UTC: B30's post-merge review (Rework) found two blocking data-loss bugs; B30's chat chat-902731#q7mx fixes them (specs/BB43.md)
+  - id: BB42
+    repo: "lemma-browser"
+    title: "Fix browser bug #42: B24 payment handover test fails intermittently after Give back"
+    wave: 8
+    needs: []
+    lock: false
+    lane: "bugs"
+    crew: chat   # Control, 9 Dec 2026 15:49 UTC: cross-PR full-e2e flake; a fresh chat fixes it so the device runs go green (specs/BB42.md)
