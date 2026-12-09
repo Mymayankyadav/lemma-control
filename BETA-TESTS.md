@@ -40,7 +40,7 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] B36: open an Internet Archive video › Save options › Save video file; a streaming site says why it can't.
 - [ ] B37: ask where a news photo comes from.
 - [ ] B38 and OS-L47: run a Quick research and open the report in the Reader. (OS-L47 merged 9 Dec, #2054; B38 still building.)
-- [ ] A24 and B39: open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore.
+- [ ] A24 and B39: open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore. (A24 merged 9 Dec, lemma-android #29; B39 still building.)
 - [ ] OS-L48: Reader › select a word › Look up (opens in the mini browser).
 - [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png).
 
