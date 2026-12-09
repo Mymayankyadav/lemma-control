@@ -10,6 +10,15 @@ Not started. **Beta 2** (Control, 8 Dec 2026): written by Control from the v9 pl
 
 > **Control, 8 Dec 2026 22:10 UTC (from OS-L55's spec question, PR #2062):** the Sources screens are OS-L58's. Build `source-manager` and `source-reader` (`/p/:slug`; `src/features/project/v7/SourcesV7.tsx`, `src/features/project/SourcesPanel.tsx`, `src/features/project/SourceTranscriptionView.tsx`) to their v8 images, with the Improve lines in `plan/v9/reviews/reader.md` ("source-manager" and "source-reader") and item 10 of its Top 10, and give them captures like every screen here. Also check OS-L50's `Sheet` at 900 px and wider on every route: where the legacy v6 rule `dialog:modal { margin: auto }` (`src/ui/v6/mockup-bindings.css`) centres it, fix that once in `src/ui/**` so the Sheet keeps its v8 position, and record it in `docs/current/OS-L58.md`.
 
+> **Control, 9 Dec 2026 08:27 UTC (triage after three review rounds on PR #2065):** OS-L58 is a sweep, so its merge bar is bounded here. Fix these, each with a test, and nothing else:
+> 1. **Queued uploads (H2).** Deleting an existing source must not discard other queued uploads (R-OS-L58-d017ba8-1, `src/features/project/SourcesPanel.tsx:128`): keep the queue mounted while the deletion's Undo shows, as the stack base did.
+> 2. **Transcribe the remaining pages: remove it.** The new hand-off that asks Claude to transcribe and save later pages fails on the ordinary fixture (the connector refuses pages beyond `page_count`), and its save path is `supabase/functions/**`, outside Scope. Take the action out of OS-L58; Control files it as a later task.
+> 3. **Money captures (test).** The UPI hand-off and Kite basket audit scenes must show their populated review screens: serve the status as JSON `null`, seed a chosen purchase proof for UPI, and wait for the payment form and basket controls. No Money command is sent.
+> 4. **Changed states captured, task headers (H4).** Capture the states the reviews named (Source Reader checked and editing; the onboarding path-creation step of `RoomWelcome` and `WelcomeV7`) at both sizes in day and night, and give those task screens the 56 px app bar.
+> 5. **Long income list (H4).** The income list in `BillsOverview` gets scoped search (Done: "search where they are long").
+>
+> Not merge blockers: screens only reachable with `v6Shell` on and `v7Shell` off (beta devices run the v7 shell with `v8Look`; the audit covers that combination), and the OS-F6 Money journal account-deletion e2e failure, which reproduces on the stack parent (Control files it as a bug). OS-L51 (#2061) and OS-F6 (#2059) have merged: merge main, and the `Waiting for base` line lists only #2063 (OS-L56). Reviewers of the next head: check 1 to 5; a new merge-blocking finding must be H1 to H3, or H4 on a screen this PR changes, with a failing test. Everything else goes under Notes for Harden.
+
 ## Specification (Control, 8 Dec 2026)
 
 The cross-cutting findings of `01` §2 recur on screens that no single task owns. This task sweeps them after the screen tasks merge, so it does not fight their changes.
