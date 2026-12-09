@@ -98,6 +98,7 @@ class TaskView:
     chat_claim: str = ""  # a chat named itself on PR line 1 within chat_claim_minutes: it is working on the round
     needs_ready: bool = False  # approved on its head, but no Ready names the head (a reviewer pushed the last fix)
     rebase_due: bool = False  # its stack bases merged and nobody has pushed since: a continuation merges main
+    prereview: bool = False  # a finished stacked PR reviewed while its base is open (prereview_stacked, 9 Dec 2026)
     failed_check: str | None = None
     missing_needs: list[str] = field(default_factory=list)
     extra_prs: list[PR] = field(default_factory=list)

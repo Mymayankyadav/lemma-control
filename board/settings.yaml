@@ -11,7 +11,8 @@ build_mode: auto        # Mayank, 8 Dec 2026 15:21 UTC: auto (Codex builds, fixe
                         #   chats already at work finish their round first. Mayank tells Control when to switch.
 missed_builds_to_chats: false # Control, 8 Dec 2026 15:21 UTC: auto (Mayank). Control, 8 Dec 2026: back to manual (Mayank). 7 Dec 2026 auto overnight: false. Was true, Mayank 6 Dec 2026: a launched build order with no push in silent_minutes goes to the Prompts issue for a chat (Codex retries after blocked_retry_minutes)
 stacked_starts: true    # Mayank, 5 Dec 2026 (8 Dec beta): a task whose unmet needs are open PRs in its repo starts on their branch
-stack_depth: 3          # Mayank, 9 Dec 2026 05:50 UTC ("finish within 5 hours"): start every waiting task now: stack on a stacked base, or build against a need's spec when it has no PR yet (it waits to merge)
+stack_depth: 3          # Mayank, 9 Dec 2026 05:46 UTC ("finish within 5 hours"): start every waiting task now: stack on a stacked base, or build against a need's spec when it has no PR yet (it waits to merge)
+prereview_stacked: true # Mayank, 9 Dec 2026 05:48 UTC: a finished stacked PR (Waiting for base) is reviewed while its base is open; no Ready until the base merges, then a short re-review
 chats_at_once: 10       # how many chats the Prompts issue asks Mayank to open at a time (10: Mayank, 6 Dec 2026)
 
 caps:
@@ -35,7 +36,7 @@ timing:
   review_silent_minutes: 120  # a reviewer order LAUNCHED with no verdict this long -> re-file once (PR activity does not count)
   blocked_retry_minutes: 180  # a twice-missed task is tried again after this long even if nothing changed
   review_rounds_escalate: 3
-  rebase_quiet_minutes: 5  # Control, 9 Dec 2026 05:50 UTC: was 20; the browser chain merges level by level, so take main sooner. a stacked PR whose bases merged gets a continuation once nobody has pushed for this long
+  rebase_quiet_minutes: 5  # Control, 9 Dec 2026 05:46 UTC: was 20; the browser chain merges level by level, so take main sooner. a stacked PR whose bases merged gets a continuation once nobody has pushed for this long
   review_rounds_cap: 3   # Mayank, 5 Dec 2026: after this many Rework/Fixed verdicts, no more orders until Control triages
                          #   (Control raises it per task with review_rounds_cap in tasks.yaml)
   ci_repairs_before_debugger: 2

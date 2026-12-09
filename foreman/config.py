@@ -23,6 +23,7 @@ DEFAULTS = {
     "missed_builds_to_chats": False,  # true: a launched build order with no push goes to a chat, not back to Codex
     "stacked_starts": False,  # Mayank, 5 Dec 2026: settings.yaml turns it on for the 8 Dec beta
     "stack_depth": 1,  # Mayank, 9 Dec 2026: how many levels a stacked start may reach (1 = one level only)
+    "prereview_stacked": False,  # Mayank, 9 Dec 2026: review a finished stacked PR while its base is open
     "chats_at_once": 6,
     "caps": {"codex_builders": 4, "codex_reviewers": 3, "codex_orders_per_day": 40},
     "bug_share": 3,

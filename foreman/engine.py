@@ -195,9 +195,23 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             if pr is None:
                 v.state = "early"
             else:
-                st = _pr_state(v, pr, world, _known(known_orders, tid, t, pr), timing, now)
+                known = _known(known_orders, tid, t, pr)
+                st = _pr_state(v, pr, world, known, timing, now)
                 waiting_for_base = "waiting for base" in (pr.body or "").lower()
-                v.state = st if st in ("building", "stalled", "rework") and not waiting_for_base else "waiting"
+                if waiting_for_base and s.get("prereview_stacked"):
+                    # Mayank, 9 Dec 2026: a finished stacked PR is reviewed while its base is still open, so after
+                    # the base merges only the take-main merge needs a second look. No Ready until the base merges.
+                    v.needs_ready = False
+                    v.approvals = count_approvals(pr, known)
+                    if st == "rework":
+                        v.state = "rework"
+                    elif v.approvals >= v.required:
+                        v.state = "waiting"
+                    else:
+                        v.prereview = True
+                        v.state = "review"
+                else:
+                    v.state = st if st in ("building", "stalled", "rework") and not waiting_for_base else "waiting"
         elif v.missing_needs:
             v.state = "waiting"
         elif pr is None:

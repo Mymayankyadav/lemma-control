@@ -122,6 +122,9 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
         "check": v.failed_check or "", "runs": "", "reuse": "",
         "bundle_line": bundle_line(kind, v),
         "stack_line": stack_line(kind, v, state),
+        "prereview_line": "", "prior_approval_line": "",
+        "ready_rule_line": ('If you push a fix, or approve a head that no "Ready · Head:" comment names, also post that '
+                            'Ready (roles/REVIEWER.md, step 4).'),
     }
     if kind == "continue" and pr and v.last_cycle and m.get("last_cycle"):
         # Last review cycle: a fresh work task on the stronger model (no Reuse: a reused task keeps its model).
@@ -160,7 +163,34 @@ def fields_for(kind: str, v: TaskView, world: World, state: dict, reason: str = 
                                   f"'{pr.verdicts[-1].kind}' by {pr.verdicts[-1].agent}. Read them first.")
     if kind == "reviewer":
         f["hard_stop_line"] = hard_stop_line(v)
+    if kind == "reviewer" and pr and v.prereview and v.stack:
+        bases = ", ".join(f"{b[0]} (PR #{b[1]}, branch `{b[2]}`)" for b in v.stack)
+        f["prereview_line"] = (
+            f"Pre-review (Mayank, 9 Dec 2026): this PR is built on {bases}, not merged yet, so its diff against main "
+            f"also shows the base's changes and the gate fails on the base's files: expected, not a finding. Review "
+            f"only this task's own changes: {base_diff(v)}. Do not "
+            f"post Ready, even when you approve; the builder posts it after the base merges, and a short re-review "
+            f"follows then.")
+        f["ready_rule_line"] = ("This is a pre-review: post no Ready on this PR, even after a fix you push (roles/"
+                                "REVIEWER.md step 4 does not apply until the base merges).")
+    if kind == "reviewer" and pr:
+        old = [x for x in pr.verdicts if x.kind == "approve" and x.head != pr.head]
+        if old:
+            h0 = old[-1].head
+            f["prior_approval_line"] = (
+                f"{old[-1].agent} approved an earlier head, {h0[:7]}. If the commits since then only merge main (for a "
+                f"stacked PR, after its base merged), start from `git diff {h0} {v.head}` and check how the merge "
+                f"resolved this task's files; your verdict still covers the whole head.")
     return f
+
+
+def base_diff(v: TaskView) -> str:
+    """The command that shows only a stacked PR's own changes (its bases merged together, then diffed)."""
+    if len(v.stack) == 1:
+        return f"`git fetch origin {v.stack[0][2]} && git diff FETCH_HEAD...{v.head}`"
+    br = [b[2] for b in v.stack]
+    return (f"`git fetch origin {' '.join(br)} && git checkout -b bases origin/{br[0]} && git merge --no-edit "
+            f"{' '.join('origin/' + b for b in br[1:])} && git diff bases...{v.head}`")
 
 
 SELF_REVIEW_LINE = (  # Mayank, 7 Dec 2026: at most 3 self-review rounds, then Ready (was: no round limit, 6 Dec)

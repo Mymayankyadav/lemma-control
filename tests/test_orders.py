@@ -476,6 +476,43 @@ class StackedStarts(unittest.TestCase):
         self.assertNotIn(("reviewer", "BF4"), filed(acts))
         self.assertNotIn(("continue", "BF4"), filed(acts))
 
+    def test_a_finished_stacked_pr_gets_a_pre_review_and_then_waits_approved(self):
+        prs = self._prs(BF3=[pr(9, pushed=200, body="Task: BF3\nWaiting for base: #3")])
+        acts, _, _, views = run_plan(world(self._ts(), prs, stacked_starts=True, prereview_stacked=True))
+        self.assertEqual((views["BF3"].state, views["BF3"].prereview), ("review", True))
+        self.assertEqual(filed(acts), [("reviewer", "BF3")])
+        f = [a for a in acts if a.op == "file" and a.task == "BF3"][0].fields
+        self.assertIn("Pre-review", f["prereview_line"])
+        self.assertIn("git fetch origin task/3", f["prereview_line"])
+        self.assertIn("Do not post Ready", f["prereview_line"])
+        self.assertIn("post no Ready", f["ready_rule_line"])
+        h = prs["BF3"][0].head
+        prs["BF3"][0].verdicts = [verdict("approve", "R-BF3-x-1", h, at=4)]
+        acts, _, _, views = run_plan(world(self._ts(), prs, stacked_starts=True, prereview_stacked=True),
+                                     {"orders": {"R-BF3-x-1": {"head": h}}})
+        self.assertEqual((views["BF3"].state, views["BF3"].needs_ready), ("waiting", False))
+        self.assertEqual(filed(acts), [])
+
+    def test_a_pre_review_rework_goes_back_to_the_builder(self):
+        prs = self._prs(BF3=[pr(9, pushed=200, body="Waiting for base: #3")])
+        h = prs["BF3"][0].head
+        prs["BF3"][0].verdicts = [verdict("rework", "R-BF3-x-1", h, at=4)]
+        acts, _, _, views = run_plan(world(self._ts(), prs, stacked_starts=True, prereview_stacked=True),
+                                     {"orders": {"R-BF3-x-1": {"head": h}}})
+        self.assertEqual(views["BF3"].state, "rework")
+        self.assertEqual(filed(acts), [("continue", "BF3")])
+
+    def test_a_re_review_after_take_main_names_the_earlier_approval(self):
+        h0, h1 = sha(1), sha(2)
+        p = pr(9, head=h1, verdicts=[verdict("approve", "R-BF3-x-1", h0, at=40)])
+        prs = self._prs(B6=[pr(3, state="merged", merged=100)], BF3=[p])
+        w = world(self._ts(), prs, stacked_starts=True, prereview_stacked=True)
+        acts, _, _, views = run_plan(w, {"orders": {"R-BF3-x-1": {"head": h0}}})
+        from foreman.orders import fields_for
+        f = fields_for("reviewer", views["BF3"], w, {})
+        self.assertIn(f"approved an earlier head, {h0[:7]}", f["prior_approval_line"])
+        self.assertIn(f"git diff {h0} {h1}", f["prior_approval_line"])
+
 
 if __name__ == "__main__":
     unittest.main()
