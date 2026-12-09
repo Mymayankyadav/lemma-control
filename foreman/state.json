@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 71,
+ "builder_slots": 72,
  "chat_claims": {
   "A18": {
    "agent": "chat-114120#xozm",
@@ -90,10 +90,6 @@
   "BF4": {
    "agent": "chat-188810#70g4",
    "at": "2026-12-07T22:24:12.785597+00:00"
-  },
-  "BF5": {
-   "agent": "chat-814396#k7m2",
-   "at": "2026-12-09T18:37:44.945756+00:00"
   },
   "BF6": {
    "agent": "chat-648107#k7r2",
@@ -296,6 +292,7 @@
   "B-BUG1813": 1,
   "B-BUG1820": 1,
   "B-BUG1821": 1,
+  "B-BUG2084": 1,
   "B-BUG2088": 1,
   "B-BUG2091": 1,
   "B-BUG2093": 1,
@@ -642,7 +639,7 @@
   "R-BUG2091-3bc078d": 2,
   "R-BUG2093-77f01c1": 2,
   "R-BUG2094-1873bdd": 2,
-  "R-BUG2094-c08877a": 2,
+  "R-BUG2094-c08877a": 3,
   "R-BUG2095-2e571d3": 2,
   "R-BUG2097-1583197": 2,
   "R-N239-0f8e7fa": 1,
@@ -794,7 +791,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 23,
+  "count": 25,
   "date": "2026-12-10"
  },
  "digest": {
@@ -840,8 +837,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "da909fb5e84c7ed6",
-  "prompts": "57cae7ec876ca4e2"
+  "board": "e8917bc076d6b635",
+  "prompts": "ef27df2575430356"
  },
  "main_red_since": {},
  "merged": {
@@ -1158,6 +1155,11 @@
   "BUG2028": {
    "at": "2026-12-07T09:48:09+00:00",
    "pr": 2029,
+   "repo": "lemma"
+  },
+  "BUG2097": {
+   "at": "2026-12-09T23:20:58+00:00",
+   "pr": 2116,
    "repo": "lemma"
   },
   "N239": {
@@ -1796,6 +1798,15 @@
    "kind": "builder",
    "refile_of": null,
    "task": "BUG1821"
+  },
+  "B-BUG2084-1": {
+   "filed": "2026-12-09T23:24:46.965050+00:00",
+   "head": null,
+   "issue": 1057,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2084"
   },
   "B-BUG2088-1": {
    "closed": "2026-12-09T22:24:09.599313+00:00",
@@ -4362,10 +4373,12 @@
    "task": "BF4"
   },
   "C-BF5-1": {
+   "closed": "2026-12-09T23:24:46.965050+00:00",
    "filed": "2026-12-09T23:19:34.592625+00:00",
    "head": "3d374c5a2ea114cace7d9101ffa2a67eda112ac2",
    "issue": 1055,
    "kind": "continue",
+   "launched": "2026-12-09T23:21:18+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF5"
@@ -10026,6 +10039,7 @@
    "task": "BUG2028"
   },
   "R-BUG2091-3bc078d-1": {
+   "closed": "2026-12-09T23:24:46.965050+00:00",
    "filed": "2026-12-09T22:54:24.246554+00:00",
    "head": "3bc078df1c9564287ad95d4f30fbf3cd43e0c3a6",
    "issue": 1049,
@@ -10050,6 +10064,7 @@
    "head": "77f01c1ee03e390b691e310d970cf29ad8668cc6",
    "issue": 1051,
    "kind": "reviewer",
+   "launched": "2026-12-09T23:20:22+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2093"
@@ -10059,6 +10074,7 @@
    "head": "77f01c1ee03e390b691e310d970cf29ad8668cc6",
    "issue": 1052,
    "kind": "reviewer",
+   "launched": "2026-12-09T23:20:34+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2093"
@@ -10090,17 +10106,28 @@
    "head": "c08877a2217db269abf86735b779af6bc7d0cc9a",
    "issue": 1053,
    "kind": "reviewer",
+   "launched": "2026-12-09T23:20:47+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2094"
   },
   "R-BUG2094-c08877a-2": {
+   "closed": "2026-12-09T23:24:46.965050+00:00",
    "filed": "2026-12-09T23:09:59.265973+00:00",
    "head": "c08877a2217db269abf86735b779af6bc7d0cc9a",
    "issue": 1054,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
+   "task": "BUG2094"
+  },
+  "R-BUG2094-c08877a-3": {
+   "filed": "2026-12-09T23:24:46.965050+00:00",
+   "head": "c08877a2217db269abf86735b779af6bc7d0cc9a",
+   "issue": 1056,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-BUG2094-c08877a-2",
    "task": "BUG2094"
   },
   "R-BUG2095-2e571d3-1": {
@@ -10126,6 +10153,7 @@
    "task": "BUG2095"
   },
   "R-BUG2097-1583197-1": {
+   "closed": "2026-12-09T23:24:46.965050+00:00",
    "filed": "2026-12-09T22:49:19.173818+00:00",
    "head": "1583197e5d85a9af6a684c3b2506c3b3eb4e88b6",
    "issue": 1047,
@@ -12573,8 +12601,8 @@
    "state": "done"
   },
   "BF5": {
-   "since": "2026-12-09T23:19:34.592625+00:00",
-   "state": "stalled"
+   "since": "2026-12-09T23:24:46.965050+00:00",
+   "state": "building"
   },
   "BF6": {
    "since": "2026-12-09T22:14:16.413525+00:00",
@@ -12753,8 +12781,8 @@
    "state": "ready"
   },
   "BUG2097": {
-   "since": "2026-12-09T22:49:19.173818+00:00",
-   "state": "review"
+   "since": "2026-12-09T23:24:46.965050+00:00",
+   "state": "done"
   },
   "BUG2098": {
    "since": "2026-12-09T22:19:07.927385+00:00",
