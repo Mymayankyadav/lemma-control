@@ -3294,6 +3294,234 @@
    ],
    "title": "Accept a signed phone result after Pause for a released owner-wait call (lemma issue #2133) 🔒"
   },
+  "BUG2134": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2134.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests"
+   ],
+   "title": "Keep unsaved editor input across save receipts, refreshes and conflicts (lemma issue #2134)"
+  },
+  "BUG2135": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2135.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests"
+   ],
+   "title": "Close Day keeps drafts, saves the chosen items and counts the right day (lemma issue #2135)"
+  },
+  "BUG2136": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2136.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests"
+   ],
+   "title": "Review rounds use the answer time, the current round and the current card version (lemma issue #2136)"
+  },
+  "BUG2137": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2137.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests"
+   ],
+   "title": "Calendar and time log keep owner-zone times, DST folds and saved exclusions (lemma issue #2137)"
+  },
+  "BUG2138": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2138.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests"
+   ],
+   "title": "Today, Progress and goals count saved exclusions, full windows and owner dates (lemma issue #2138)"
+  },
+  "BUG2139": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2139.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests"
+   ],
+   "title": "Reader web: LaTeX dollars, 200% text layout and canonical Hindi search (lemma issue #2139)"
+  },
+  "BUG2140": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2140.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests",
+    "one or more new migrations"
+   ],
+   "title": "MCP card, review and checkpoint edits apply to the right cards and order (lemma issue #2140) 🔒"
+  },
+  "BUG2141": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2141.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests",
+    "one or more new migrations"
+   ],
+   "title": "MCP sessions, proposals, transcription and generated names stay consistent (lemma issue #2141) 🔒"
+  },
+  "BUG2142": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2142.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests",
+    "one or more new migrations"
+   ],
+   "title": "MCP reads and searches return complete, current results (lemma issue #2142) 🔒"
+  },
+  "BUG2143": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2143.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests",
+    "one or more new migrations"
+   ],
+   "title": "Notifications: owner rotation, repeats, leases and timer-stop retries (lemma issue #2143) 🔒"
+  },
+  "BUG2144": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2144.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests",
+    "one or more new migrations"
+   ],
+   "title": "Money broker sync: empty and older snapshots, forecasts, market dates and owner batches (lemma issue #2144) 🔒"
+  },
+  "BUG2145": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2145.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests",
+    "one or more new migrations"
+   ],
+   "title": "Money insights and supplies: snoozes, reversals, recurring series and stock estimates (lemma issue #2145) 🔒"
+  },
+  "BUG2146": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/bug-2146.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the findings name and their direct helpers",
+    "the new tests",
+    "one or more new migrations"
+   ],
+   "title": "Reader import, capture replay, Gmail sync continuation and account deletion (lemma issue #2146) 🔒"
+  },
   "N239": {
    "dependencies": [],
    "done": true,
