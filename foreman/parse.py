@@ -58,10 +58,16 @@ def task_for_pr(title: str, body: str | None, repo: str, tasks: dict[str, dict],
     return None
 
 
-def parse_ready(body: str) -> tuple[str, str | None] | None:
-    """`Ready · Head: <sha>` (new) or `Ready · Agent: x` + `Head: <sha>` footer (core legacy)."""
+def parse_ready(body: str, footer: bool = False) -> tuple[str, str | None] | None:
+    """`Ready · Head: <sha>` (new) or `Ready · Agent: x` + `Head: <sha>` footer (core legacy). With `footer` (core,
+    whose verdicts.parseReady ignores a footer after a `---` line since rules PR #2161), the new form may carry one."""
     text = (body or "").strip()
     match = _READY_V4.fullmatch(text)
+    if not match and footer:
+        lines = text.splitlines()
+        cut = next((i for i, line in enumerate(lines) if line.strip() == "---"), None)
+        if cut is not None:
+            match = _READY_V4.fullmatch("\n".join(lines[:cut]).strip())
     if match:
         return match.group(1), match.group(2)
     # The legacy signal's footer binds it to exactly one immutable head (core verdicts.forHead).

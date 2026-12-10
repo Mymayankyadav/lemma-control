@@ -25,6 +25,8 @@ CACHE_VERSION = 4  # bump when what fetch_details derives changes, so cached PR 
 # count the same signals, or it reads a PR as merging while the bot waits for an approval nobody will post (BF5,
 # 10 Dec 2026: one of two approvals was edited 6 seconds after posting). Core's CI counts edited comments.
 IGNORE_EDITED_SIGNALS = {"lemma-android", "lemma-browser"}
+# Core reads a v4 Ready apart from a footer after a `---` line (rules PR #2161); android and browser read the whole comment.
+READY_FOOTER_REPOS = {"lemma"}
 
 
 def is_ci_commit(c: dict) -> bool:
@@ -106,7 +108,7 @@ def fetch_details(gh: GitHub, full: str, pr: PR, trusted: set[str]) -> None:
             continue  # the android and browser merge bots ignore every edited signal
         at = parse.ts(c["created_at"])
         body = c.get("body") or ""
-        r = parse.parse_ready(body)
+        r = parse.parse_ready(body, footer=pr.repo in READY_FOOTER_REPOS)
         if r:
             if not edited:  # B-016: core's forHead accepts only unedited Ready and Approve
                 pr.readies.append(Ready(r[0], r[1], author, at))
