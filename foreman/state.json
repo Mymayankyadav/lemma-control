@@ -869,7 +869,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "8985a01b114b0d28",
+  "board": "3a4bc6c2f26c9d67",
   "prompts": "ebe150be5e1d69c4"
  },
  "main_red_since": {},
@@ -1923,10 +1923,12 @@
    "task": "BUG2089"
   },
   "B-BUG2090-1": {
+   "closed": "2026-12-10T06:32:19.588229+00:00",
    "filed": "2026-12-10T06:22:15.735518+00:00",
    "head": null,
    "issue": 1093,
    "kind": "builder",
+   "launched": "2026-12-10T06:30:49+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2090"
@@ -4696,6 +4698,7 @@
    "head": "c2f48900b66c9d941f3b8b5b7fcda8f9afb5929a",
    "issue": 1094,
    "kind": "continue",
+   "launched": "2026-12-10T06:31:05+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2093"
@@ -9546,6 +9549,7 @@
    "head": "9e4fb6697a1739d7ff0c8287e79de5ca023f8e3f",
    "issue": 1091,
    "kind": "reviewer",
+   "launched": "2026-12-10T06:30:22+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF5"
@@ -9555,6 +9559,7 @@
    "head": "9e4fb6697a1739d7ff0c8287e79de5ca023f8e3f",
    "issue": 1092,
    "kind": "reviewer",
+   "launched": "2026-12-10T06:30:35+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF5"
@@ -13212,8 +13217,8 @@
    "state": "review"
   },
   "BUG2090": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-10T06:32:19.588229+00:00",
+   "state": "building"
   },
   "BUG2091": {
    "since": "2026-12-09T23:29:33.121968+00:00",
