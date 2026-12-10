@@ -31,16 +31,16 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] A23: share text and a photo from another app to "Ask Claude" and check the preview shows exactly what will be sent. (A23 merged 8 Dec, lemma-android #28)
 - [ ] B28: open a new tab and check the shortcut tiles; type a site and a search in the omnibox; swipe the address bar to switch tabs; pull to refresh. (B28 merged 9 Dec, lemma-browser #25; needs a browser build with it.)
 - [ ] B29: make a group of three tabs, close one with a swipe and undo; lock Private tabs and reopen with your fingerprint. (B29 merged 9 Dec, lemma-browser #26; needs a browser build with it.)
-- [ ] B30: long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card. (B30 merged 9 Dec, #29, by Mayank's decision before the review of its last changes; that review runs after the merge.)
-- [ ] B31: translate a Hindi page; open Reader view and Listen; save a page as PDF; share a page as a QR code.
-- [ ] B32: turn the camera off for a site in Site information; change Address bar to Top.
+- [ ] B30: long-press a link › Open in mini browser (after B39) or new tab; select text › Make a card. (B30 merged 9 Dec, #29, by Mayank's decision before the review of its last changes; that review runs after the merge.) Also star a page and tap Edit on the snackbar: it edits the page you starred (bug #43, fixed in BF5 on 10 Dec).
+- [ ] B31: translate a Hindi page; open Reader view and Listen; save a page as PDF; share a page as a QR code. (Merged 10 Dec in BF5, lemma-browser #51; needs a browser build with it.)
+- [ ] B32: turn the camera off for a site in Site information; change Address bar to Top. (Merged 10 Dec in BF5, lemma-browser #51.)
 - [ ] B33: delete the last hour of browsing; pause and resume a download. (B33 merged 9 Dec, lemma-browser #27.)
 - [ ] B34: ask about a table with Hand-off, then attach Live and ask again.
 - [ ] B35: circle a button and ask; ask Claude to show where, and clear the marks.
-- [ ] B36: open an Internet Archive video › Save options › Save video file; a streaming site says why it can't.
-- [ ] B37: ask where a news photo comes from.
+- [ ] B36: open an Internet Archive video › Save options › Save video file; a streaming site says why it can't. (Merged 10 Dec in BF5, lemma-browser #51.)
+- [ ] B37: ask where a news photo comes from. (Merged 10 Dec in BF5, lemma-browser #51.)
 - [ ] B38 and OS-L47: run a Quick research and open the report in the Reader. (OS-L47 merged 9 Dec, #2054; B38 merged 9 Dec, lemma-browser #31.)
-- [ ] A24 and B39: open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore. (A24 merged 9 Dec, lemma-android #29; B39 still building.)
+- [ ] A24 and B39: open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore. (A24 merged 9 Dec, lemma-android #29; B39 merged 10 Dec in BF5, lemma-browser #51.)
 - [ ] OS-L48: Reader › select a word › Look up (opens in the mini browser). (OS-L48 merged 9 Dec, #2056.)
 - [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png). (B40 merged 9 Dec, lemma-browser #28.)
 
