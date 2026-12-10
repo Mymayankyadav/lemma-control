@@ -375,7 +375,12 @@
   },
   "A25": {
    "dependencies": [
-    "none (no new artifacts)"
+    "org.mozilla.components:feature-readerview 145.0.2",
+    "org.mozilla.components:feature-pwa 145.0.2",
+    "org.mozilla.components:browser-state 145.0.2",
+    "org.mozilla.components:concept-engine 145.0.2",
+    "com.google.zxing:core 3.5.4",
+    "their transitive artifacts exactly as lemma-browser main's verification-metadata.xml verifies them (B31; Control note of 10 Dec 12:55 UTC)"
    ],
    "done": false,
    "lane": "roadmap",
@@ -389,6 +394,8 @@
     "android/app/src/main/res/**",
     "android/app/src/canary/**",
     "android/app/build.gradle",
+    "android/settings.gradle",
+    "android/gradle/verification-metadata.xml",
     "tests/**",
     "test/**",
     "testing/**",
