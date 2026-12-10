@@ -620,6 +620,7 @@
   "R-BUG2086-1e66fa9": 1,
   "R-BUG2088-8deb945": 2,
   "R-BUG2089-23bd887": 1,
+  "R-BUG2090-117b92b": 1,
   "R-BUG2091-3bc078d": 2,
   "R-BUG2093-223ad38": 2,
   "R-BUG2093-626885d": 2,
@@ -783,7 +784,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 78,
+  "count": 79,
   "date": "2026-12-10"
  },
  "digest": {
@@ -825,7 +826,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "8beb4c01b7852f39",
+  "board": "401f44b6a959c1f3",
   "prompts": "8ad6f3f1cd4ebf70"
  },
  "main_red_since": {},
@@ -10456,6 +10457,15 @@
    "refile_of": null,
    "task": "BUG2089"
   },
+  "R-BUG2090-117b92b-1": {
+   "filed": "2026-12-10T07:17:37.860181+00:00",
+   "head": "117b92b93ae58f98dee1c29ffba4f0da1304102c",
+   "issue": 1111,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2090"
+  },
   "R-BUG2091-3bc078d-1": {
    "closed": "2026-12-09T23:24:46.965050+00:00",
    "filed": "2026-12-09T22:54:24.246554+00:00",
@@ -13352,8 +13362,8 @@
    "state": "done"
   },
   "BUG2090": {
-   "since": "2026-12-10T06:32:19.588229+00:00",
-   "state": "building"
+   "since": "2026-12-10T07:17:37.860181+00:00",
+   "state": "review"
   },
   "BUG2091": {
    "since": "2026-12-09T23:29:33.121968+00:00",
