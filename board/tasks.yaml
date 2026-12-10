@@ -904,6 +904,7 @@ tasks:
     members: [B34, B35]
     lane: "bugs"   # open scope, as BF5
     review_rounds_cap: 4
+    crew: "claude"   # Control, 10 Dec 2026 11:45 UTC (Mayank: "simple triage review and then merge bf6"): Dot is out of capacity, so Control files BF6's reviewer orders and Claude sessions review them. The chat still builds and posts Ready.
     # crew: chat removed by Control, 9 Dec 2026 22:08 UTC (Mayank: auto mode). needs BF5: waits until BF5 merges, then the chat or a Codex continuation merges main, finishes and posts Ready (specs/BF6.md)
   - id: AF1
     repo: "lemma-android"
