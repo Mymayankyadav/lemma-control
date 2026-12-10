@@ -1,0 +1,13 @@
+diff --git a/foreman/engine.py b/foreman/engine.py
+index 6aad46c..3d4ac99 100644
+--- a/foreman/engine.py
++++ b/foreman/engine.py
+@@ -109,6 +109,8 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
+         if b in merged_mem:
+             return parse.ts(merged_mem[b]["at"])
+         d = tasks.get(tid, {}).get("done_at")
++        if not d and b and tasks.get(b, {}).get("done"):
++            d = tasks[b].get("done_at")
+         return parse.ts(str(d) + ("T00:00:00+00:00" if len(str(d)) == 10 else "")) if d else None
+ 
+     def is_done(tid: str) -> bool:

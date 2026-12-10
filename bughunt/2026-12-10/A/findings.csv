@@ -1,0 +1,61 @@
+id,severity,confidence,repo,file,line,title
+A-001,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/reader-import/handler.ts,57,Markdown import receipt replay consumes hourly quota
+A-002,High,Confirmed,Mymayankyadav/lemma,supabase/functions/push/tick.ts,85,A stable eligible cohort leaves notification owners after the first 200 unprocessed
+A-003,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/push/notice.ts,211,Rhythm notification ignores prior-day sends and violates its three-day cooldown
+A-004,High,Confirmed,Mymayankyadav/lemma,supabase/functions/push/notice.ts,136,Weekly overdue reminder cannot be queued again after its first delivery
+A-005,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,198,MCP due edit silently succeeds without updating a card beyond the 1000-row cap
+A-006,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/write.ts,77,MCP card proposals miss active duplicate notes beyond the 1000-row cap
+A-007,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,294,Future learning sibling hides an already due review card in MCP
+A-008,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,88,MCP path history disappears behind 1000 unrelated owner actions
+A-009,High,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218007100_money_22_kite_holdings.sql,22,Successful empty broker snapshot leaves old holdings confirmed and nonzero
+A-010,High,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218007100_money_22_kite_holdings.sql,38,Older overlapping broker sync overwrites a newer same-day portfolio snapshot
+A-011,Medium,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261222062001_bug2097_capture_text_replay.sql,57,Deleted capture reappears on delayed identical capture retry
+A-012,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,251,MCP book placeholder prevents transcription beyond the first saved batch
+A-013,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/transcribe.ts,19,Concurrent disjoint transcription batches can shrink source page_count
+A-014,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/atlas.ts,21,Atlas ignores study attempts after the oldest 5000
+A-015,Critical,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/write.ts,24,Stale MCP session writes overwrite a concurrently completed session summary and goal
+A-016,High,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218022300_money_58_skip_deleting_owners.sql,3,Money daily enqueue processes only the first 25 eligible owners
+A-017,Medium,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218007100_money_22_kite_holdings.sql,50,Repeated unchanged broker discrepancy creates duplicate review cards
+A-018,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,194,Combined note type and due edits use a stale card set
+A-019,Medium,Confirmed,Mymayankyadav/lemma,contracts/manifest.json,29,Published Life contracts omit current request and response shapes
+A-020,High,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218005900_money_10_domain_commands.sql,163,Broker refresh queues a forecast without the watermark required to run it
+A-021,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/push/notice.ts,74,Not today uses 19:00 instead of the displayed default 09:00 study time
+A-022,High,Confirmed,Mymayankyadav/lemma,supabase/functions/push/notice.ts,117,Due-card Later action never sends its promised two-hour repeat
+A-023,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/reader-import/markdown.ts,66,Markdown import extracts false headings inside opaque HTML and math blocks
+A-024,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,199,Moving a checkpoint to the front treats position zero as absent
+A-025,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,304,MCP review exposes cloze answers and loses ordinal-specific prompts
+A-026,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,277,A New card explicitly rescheduled into the future remains immediately reviewable
+A-027,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,199,Repeated checkpoint moves exhaust float position precision and create tied order
+A-028,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/text.ts,14,Valid project and concept names produce database-invalid generated slugs
+A-030,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,199,Concurrent checkpoint prerequisite replacements merge instead of replace
+A-031,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,185,"UTF-16 truncation splits astral Unicode and rejects valid subject, Reader and audit writes"
+A-032,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/read.ts,79,MCP session and checkpoint summaries present corrected and voided observations as active
+A-033,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/notification-read.ts,31,Notification search emits Unicode continuation cursors it cannot read
+A-034,High,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218020200_money_37_level_stock.sql,136,"Supply cutoff hides successful items, skips estimates and wrongly rejects stocked recipes"
+A-035,High,Confirmed,Mymayankyadav/lemma,supabase/functions/push/index.ts,50,A stale notification completion clears a newer lease and permits a duplicate attempt
+A-036,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/control.ts,194,A completed or abandoned review run permanently blocks removing an obsolete reverse face
+A-037,High,Confirmed,Mymayankyadav/lemma,supabase/functions/push/handler.ts,51,A timer stop accepted by one device suppresses retry for a second failed device
+A-038,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/push/handler.ts,39,An older timer command exhausts the retry budget of a newly queued stop
+A-039,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/account-delete/index.ts,30,Large account Storage deletion makes no progress and fails identically on every retry
+A-040,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/write.ts,78,Card proposals cite the earliest unrelated book instead of their checkpoint source
+A-041,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/write.ts,83,Case-insensitive checkpoint validation creates an unapprovable card proposal
+A-042,High,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218006900_money_20_insights.sql,157,Snoozed Money insights stay stale and hidden after their due day arrives
+A-043,Low,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/server.ts,72,Directly approved card proposals return an instruction that approval is still pending
+A-044,High,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218005800_money_09_app_snapshot.sql,255,Money overview keeps obsolete warnings after the underlying entry is reversed
+A-045,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/calendar-read.ts,43,MCP overlap checks omit later occurrences of recurring calendar events
+A-046,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/adaptive.ts,28,MCP adaptive queue schedules mature cards that are not due
+A-047,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/text.ts,10,MCP session dates ignore the owner time zone in detail and resume
+A-048,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/money-sync/kite.ts,75,Successful broker sync drops current holdings when the owner civil day trails India
+A-049,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/read.ts,243,MCP multi-book page ranges repeat early pages and silently omit the rest of the requested range
+A-051,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/money-engine/insights.ts,97,An existing income series suppresses detection of a recurring expense with the same merchant label
+A-052,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/read.ts,393,MCP source-page search returns an unrelated snippet for quoted or inflected queries
+A-053,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/life-sync/providers.ts,626,A transient Gmail page failure discards the saved sync continuation and restarts page one
+A-054,Medium,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218023301_life_mcp_profile.sql,437,Life memory search applies date filters after bounded ranking and omits the only matching memory
+A-055,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/reader-import/markdown.ts,40,Long Markdown imports split fenced blocks and change the meaning of stored Reader sections
+A-056,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/transcribe.ts,25,MCP transcription preassigns a stale source short and fails despite available unique references
+A-057,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/reader-pdf.ts,143,MCP physical PDF page images silently omit visible study annotations
+A-058,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/money-engine/insights.ts,128,Recurring payment price alerts use UUID order instead of recorded payment times
+A-059,Low,Confirmed,Mymayankyadav/lemma,supabase/functions/money-engine/insights.ts,189,Duplicate-payment review claims equal dates for payments on different civil days
+A-060,High,Confirmed,Mymayankyadav/lemma,supabase/functions/mcp/tools/settings-edit.ts,144,Concurrent disjoint partial planning edits overwrite an acknowledged setting
+A-061,Medium,Confirmed,Mymayankyadav/lemma,supabase/migrations/20261218020200_money_37_level_stock.sql,65,Backdated stock observation makes a current estimate disappear when its source is outside the retained input window
+A-062,Medium,Confirmed,Mymayankyadav/lemma,supabase/functions/reader-import/markdown.ts,77,Short Markdown imports lose or misdirect reference links across headings

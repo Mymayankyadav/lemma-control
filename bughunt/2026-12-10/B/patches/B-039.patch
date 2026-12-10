@@ -1,0 +1,35 @@
+diff --git a/src/features/insights/v7/ProgressV7.tsx b/src/features/insights/v7/ProgressV7.tsx
+index b452ded..f342eee 100644
+--- a/src/features/insights/v7/ProgressV7.tsx
++++ b/src/features/insights/v7/ProgressV7.tsx
+@@ -25,7 +25,7 @@ import {Chart,Heatmap,HorizontalBars} from '../../../ui/v7/Chart';
+ import {StatusBadge} from '../../../ui/v7/Status';
+ import {kitSubject,subjectToken} from '../../atlas/v7/model';
+ import {civilDay,effortSummary} from '../../progress-v6/model';
+-import {goalSavedMinutes} from '../../progress-v6/goal-model';
++import {goalSavedMinutes,goalWindow} from '../../progress-v6/goal-model';
+ import {almanacPeriod,asRange,changeChip,coveringSpan,currentPeriod,goalView,groupDays,insightDays,insightSentences,previousPeriod,ranges,stackColumns,type ProgressRange} from './progressModel';
+ import {CalendarDays,ChartColumn,ChevronRight,Plus,Share2} from 'lucide-react';
+ import {useToast} from '../../../ui/Toast';
+@@ -73,7 +73,20 @@ function progressStudyQuery(identity:string,span:StudyRange){
+    const [entries,page]=await Promise.all([
+     getStudyApi().listStudyEntries(span),getGoalApi().listGoals({limit:10}).catch(()=>({items:[] as GoalRecord[]})),
+    ]);
+-   return {entries,goals:page.items};
++   // The chart already covers the present and future saved effort is never counted.
++   // Read only portions of displayed goal windows that predate the chart/almanac.
++   const earlier:StudyRange[]=[];
++   for(const window of page.items.map(goalWindow).filter(window=>window.start<span.start)
++    .sort((a,b)=>a.start.localeCompare(b.start))){
++    const end=window.end<span.start?window.end:span.start,last=earlier.at(-1);
++    if(last&&window.start<=last.end){if(end>last.end)last.end=end;}
++    else earlier.push({start:window.start,end});
++   }
++   if(!earlier.length)return {entries,goals:page.items};
++   const history=await Promise.all(earlier.map(range=>getStudyApi().listStudyEntries(range)));
++   const unique=new Map(history.flat().map(entry=>[entry.id,entry]));
++   for(const entry of entries)unique.set(entry.id,entry);
++   return {entries:[...unique.values()],goals:page.items};
+   },
+  });
+ }

@@ -1,0 +1,31 @@
+diff --git a/supabase/functions/mcp/tools/write.ts b/supabase/functions/mcp/tools/write.ts
+index 44ee9ee9..196dae0a 100644
+--- a/supabase/functions/mcp/tools/write.ts
++++ b/supabase/functions/mcp/tools/write.ts
+@@ -74,8 +74,24 @@ export async function endSession(c:Context,a:any):Promise<string>{
+ }
+ export async function proposeCards(c:Context,a:any):Promise<string>{
+   const p=await project(c,a.project),s=a.session?await session(c,p,a.session):null;
+-  const notes=(await scoped(c,'notes','front').eq('project_id',p.id).eq('status','active').limit(1000)).data||[];
+-  const existing=new Set(notes.map((x:any)=>normalizedFront(x.front)));
++  const requested=new Set<string>(a.cards.map((card:{front:string})=>normalizedFront(card.front)));
++  const existing=new Set<string>();
++  let after:string|undefined;
++  while(existing.size<requested.size){
++    let query=scoped(c,'notes','id,front').eq('project_id',p.id).eq('status','active');
++    if(after!==undefined)query=query.gt('id',after);
++    const {data,error}=await query.order('id').limit(500);
++    if(error)throw new Error(error.message);
++    const page=data??[];
++    for(const note of page){
++      const front=normalizedFront(note.front);
++      if(requested.has(front))existing.add(front);
++    }
++    if(page.length<500)break;
++    const last=page[page.length-1].id;
++    if(typeof last!=='string'||last===after)throw Error('The active-note read did not advance');
++    after=last;
++  }
+   const cps=await checkpoints(c,p);let added=0,skipped=0;
+   const {data:sources,error:sourceError}=await scoped(c,'sources','short').eq('project_id',p.id).order('created_at').limit(1);
+   if(sourceError)throw new Error(sourceError.message);

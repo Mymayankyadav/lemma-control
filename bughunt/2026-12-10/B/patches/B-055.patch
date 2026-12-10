@@ -1,0 +1,71 @@
+diff --git a/src/data/demo/adapter.ts b/src/data/demo/adapter.ts
+index 445b46e..b975408 100644
+--- a/src/data/demo/adapter.ts
++++ b/src/data/demo/adapter.ts
+@@ -864,6 +864,7 @@ export class DemoAdapter implements LemmaApi {
+     return {
+       id: cp.id,
+       planState:cp.planState,deferredAt:cp.deferredAt,deferredReason:cp.deferredReason,stepMeta:cp.stepMeta,
++      prereqs:[...cp.prereqs],
+       code: cp.code,
+       title: cp.title,
+       position: cp.position,
+diff --git a/src/data/live/helpers.ts b/src/data/live/helpers.ts
+index 0f4d84f..7fe3fa5 100644
+--- a/src/data/live/helpers.ts
++++ b/src/data/live/helpers.ts
+@@ -92,7 +92,7 @@ export function sessionRow(r: Row, projectSlug: string, checkpointCode: string |
+     startedAt:r.started_at,lastActivityAt:r.last_activity_at,minutes:r.minutes}
+ }
+ export function checkpointRow(r: Row, prereqs: readonly CheckpointView[] = [], today?: string): CheckpointView {
+-  return {id:r.id,code:r.code,title:r.title,position:r.position,
++  return {id:r.id,code:r.code,title:r.title,position:r.position,prereqs:prereqs.map(parent=>parent.code),
+     planState:r.plan_state??'active',deferredReason:r.deferred_reason,deferredAt:r.deferred_at,stepMeta:r.step_meta??[],
+     ui:checkpointUi({status:r.status,needsRevisit:r.needs_revisit,recheckDue:r.recheck_due},prereqs.map(p=>p.ui),today),
+     currentStep:r.current_step,stepsTotal:(r.steps as string[]).length,
+diff --git a/src/data/types.ts b/src/data/types.ts
+index b73c4b3..cca4c76 100644
+--- a/src/data/types.ts
++++ b/src/data/types.ts
+@@ -134,6 +134,8 @@ export interface Project {
+  id: string; slug: string; title: string; goal: string; style: string; status: ProjectStatus; subjectId: string; createdAt: IsoDate
+ }
+ export interface CheckpointView {
++ /** Declared prerequisite checkpoint codes. Older saved summaries may omit them. */
++ prereqs?: string[];
+  planState?: 'active' | 'deferred' | 'skipped';
+  deferredReason?: string | null;
+  deferredAt?: IsoDate | null;
+diff --git a/src/features/project/v7/pathModel.ts b/src/features/project/v7/pathModel.ts
+index 6f153a8..1230528 100644
+--- a/src/features/project/v7/pathModel.ts
++++ b/src/features/project/v7/pathModel.ts
+@@ -17,10 +17,12 @@ export function shortDate(iso:string|null|undefined):string{
+  if(!Number.isFinite(at.getTime()))return '';
+  return plain?at.getUTCDate()+' '+months[at.getUTCMonth()]:at.getDate()+' '+months[at.getMonth()];
+ }
+-/** The nearest earlier checkpoint that is not yet demonstrated: what a locked node is waiting for. */
++/** A positional neighbor can belong to a different branch of the path. */
+ export function waitingFor(checkpoints:readonly CheckpointView[],index:number):string|null{
+- for(let at=index-1;at>=0;at--)if(!isDemonstrated(checkpoints[at].ui))return checkpoints[at].title;
+- return null;
++ const required=checkpoints[index]?.prereqs;
++ if(!required?.length)return null;
++ const pending=checkpoints.filter(parent=>required.includes(parent.code)&&!isDemonstrated(parent.ui));
++ return pending.map(parent=>parent.title).join(', ')||null;
+ }
+ export interface NodeText{state:NodeState;label:string;detail:string}
+ /** The text beside each node. The label always carries the state in words, never the mark alone. */
+diff --git a/tests/unit/v7/calendar-path.test.ts b/tests/unit/v7/calendar-path.test.ts
+index 67f24b6..354acc0 100644
+--- a/tests/unit/v7/calendar-path.test.ts
++++ b/tests/unit/v7/calendar-path.test.ts
+@@ -57,7 +57,7 @@ describe('v7 Calendar Day model',()=>{
+ });
+ 
+ describe('v7 Path map model',()=>{
+- const cps=[cp('CP1','done',{demonstratedAt:'2026-11-02'}),cp('CP2','done'),cp('CP3','now',{currentStep:2,stepsTotal:4,dueCards:4}),cp('CP4','proposed'),cp('CP5','next',{dueCards:2}),cp('CP6','locked')];
++ const cps=[cp('CP1','done',{demonstratedAt:'2026-11-02'}),cp('CP2','done'),cp('CP3','now',{currentStep:2,stepsTotal:4,dueCards:4}),cp('CP4','proposed'),cp('CP5','next',{dueCards:2}),cp('CP6','locked',{prereqs:['CP5']})];
+  it('maps every checkpoint state to one of the five nodes, with a size each',()=>{
+   expect(cps.map(item=>nodeStateOf(item.ui))).toEqual(['demonstrated','demonstrated','current','proposed','up_next','locked']);
+   expect(nodeStateOf('revisit')).toBe('demonstrated');

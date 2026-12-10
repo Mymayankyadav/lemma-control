@@ -1,0 +1,63 @@
+diff --git a/src/features/time-log/interval-editor.ts b/src/features/time-log/interval-editor.ts
+index 3e183af..8db4617 100644
+--- a/src/features/time-log/interval-editor.ts
++++ b/src/features/time-log/interval-editor.ts
+@@ -7,6 +7,8 @@ export interface LocalIntervalRow {
+   startTime:string;
+   endDay:string;
+   endTime:string;
++  originalStart?:string;
++  originalEnd?:string;
+ }
+ 
+ /** Convert persisted instants into editable owner-local wall-clock rows. */
+@@ -16,10 +18,22 @@ export function intervalRows(
+   return intervals.map(interval=>{
+     const start=localWallParts(interval.start,zone);
+     const end=localWallParts(interval.end,zone);
+-    return {kind:interval.kind,startDay:start.day,startTime:start.clock,endDay:end.day,endTime:end.clock};
++    const row:LocalIntervalRow={kind:interval.kind,startDay:start.day,startTime:start.clock,endDay:end.day,endTime:end.clock};
++    // Keep the later occurrence only where the wall-clock fields alone cannot identify it.
++    if(Date.parse(localClockInstant(start.day,start.clock,zone)!)!==Date.parse(interval.start))row.originalStart=interval.start;
++    if(Date.parse(localClockInstant(end.day,end.clock,zone)!)!==Date.parse(interval.end))row.originalEnd=interval.end;
++    return row;
+   });
+ }
+ 
++function resolveEndpoint(day:string,time:string,zone:string,original?:string):string|null{
++  if(original){
++    const wall=localWallParts(original,zone);
++    if(wall.day===day&&wall.clock===time)return original;
++  }
++  return localClockInstant(day,time,zone);
++}
++
+ /** Validate rows independently so the UI can attach an error to its row. */
+ export function intervalsFromRows(
+   rows:LocalIntervalRow[],zone:string,
+@@ -27,8 +41,8 @@ export function intervalsFromRows(
+   const errors:(string|null)[]=rows.map(()=>null);
+   const intervals:ClosedStudyIntervalInput[]=[];
+   rows.forEach((row,index)=>{
+-    const start=localClockInstant(row.startDay,row.startTime,zone);
+-    const end=localClockInstant(row.endDay,row.endTime,zone);
++    const start=resolveEndpoint(row.startDay,row.startTime,zone,row.originalStart);
++    const end=resolveEndpoint(row.endDay,row.endTime,zone,row.originalEnd);
+     if(!start||!end){errors[index]='Choose valid local start and end times.';return;}
+     if(Date.parse(end)<=Date.parse(start)){
+       errors[index]='End must follow start.';return;
+diff --git a/src/features/time-log/v7/EntrySheetV7.tsx b/src/features/time-log/v7/EntrySheetV7.tsx
+index dc3d966..9d83cd1 100644
+--- a/src/features/time-log/v7/EntrySheetV7.tsx
++++ b/src/features/time-log/v7/EntrySheetV7.tsx
+@@ -55,7 +55,9 @@ export function EntrySheetV7({entry,onChange,onClose,busy}:{entry:StudyEntryReco
+  }
+  const update=(index:number,next:Partial<{kind:LocalIntervalRow['kind'];day:string;start:string;end:string}>)=>setRows(rows.map((row,i)=>{
+   if(i!==index)return row;
+-  return rowFromParts(next.kind??row.kind,next.day??row.startDay,next.start??row.startTime,next.end??row.endTime);
++  const day=next.day??row.startDay,start=next.start??row.startTime,end=next.end??row.endTime;
++  if(day===row.startDay&&start===row.startTime&&end===row.endTime)return {...row,kind:next.kind??row.kind};
++  return {...row,...rowFromParts(next.kind??row.kind,day,start,end)};
+  }));
+  if(entry.voidedAt)return <Sheet open onClose={onClose} eyebrow="Time log" title="Restore this entry?"
+   footer={<><Button variant="ghost" disabled={disabled} onClick={onClose}>Keep voided</Button><Button variant="primary" loading={submitting} onClick={()=>{void commit(()=>api.restoreStudyEntry(entry.id,entry.version));}}>Restore entry</Button></>}>

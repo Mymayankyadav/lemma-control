@@ -1,0 +1,23 @@
+diff --git a/foreman/collect.py b/foreman/collect.py
+index b3409ba..5e67a7b 100644
+--- a/foreman/collect.py
++++ b/foreman/collect.py
+@@ -222,14 +222,10 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
+     for short, full in settings.get("repos", {}).items():
+         if short == "lemma-private":
+             continue  # private: Control-lane tasks only; state comes from tasks.yaml
+-        try:
+-            open_prs = gh.get_cached(f"repos/{full}/pulls", {"state": "open", "per_page": 100}, slim=slim_prs)
+-            closed = gh.get_cached(f"repos/{full}/pulls",
+-                                   {"state": "closed", "sort": "updated", "direction": "desc", "per_page": 100},
+-                                   slim=slim_prs)
+-        except GitHubError as e:
+-            notes.append(f"{short}: could not list PRs ({e})")
+-            continue
++        open_prs = gh.get_cached(f"repos/{full}/pulls", {"state": "open", "per_page": 100}, slim=slim_prs)
++        closed = gh.get_cached(f"repos/{full}/pulls",
++                               {"state": "closed", "sort": "updated", "direction": "desc", "per_page": 100},
++                               slim=slim_prs)
+         open_counts[short] = sum(1 for p in open_prs if (parse.line1_agent(p["body"]) or "").lower() != "ci")
+         merged = [p for p in closed if p.get("merged_at") and parse.ts(p["merged_at"]) >= cutoff]
+         for p in merged:

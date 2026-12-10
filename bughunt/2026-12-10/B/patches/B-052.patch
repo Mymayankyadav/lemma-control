@@ -1,0 +1,96 @@
+diff --git a/src/features/practice/Page.tsx b/src/features/practice/Page.tsx
+index 2531be3..31dbb31 100644
+--- a/src/features/practice/Page.tsx
++++ b/src/features/practice/Page.tsx
+@@ -124,17 +124,18 @@ function LegacyPracticePage(){
+    [String(topic.cadence.days),'1','3','7','14']:
+    ['7',...topic.cadence.daysByRating.map(String)]);
+  };
+- const run=async(fn:()=>Promise<unknown>,message:string)=>{
++ const run=async(fn:()=>Promise<{record:PracticeTopicRecord|{topic:PracticeTopicRecord;event:PracticeEventRecord}}>,message:string)=>{
+   if(busy)return;
+   setBusy(true);setError('');setNotice('');
+   try{
+-   await fn();
+-   // Always reload the authoritative optimistic versions; never infer a
+-   // successful command from local state or from a stale due projection.
+-   const rows=await loadAllPracticeTopics();
+-   setItems(rows);
+-   if(selected)setEvents(await loadAllPracticeEvents(selected));
++   const {record}=await fn();
++   const topic='topic' in record?record.topic:record;
++   setItems(rows=>rows.map(row=>row.id===topic.id?topic:row));
++   if('event' in record&&record.event.topicId===selected){
++    setEvents(rows=>[record.event,...rows.filter(row=>row.id!==record.event.id)]);
++   }
+    setNotice(message);
++   setReloadSignal(value=>value+1);
+   }catch(e){setError(e instanceof Error?e.message:'Practice operation failed')}
+   finally{setBusy(false)}
+  };
+@@ -147,10 +148,10 @@ function LegacyPracticePage(){
+    minutesValue=minutes.trim()?validNumber(minutes,0,1440,'Minutes'):null;
+   }catch(e){setError(e instanceof Error?e.message:'Invalid practice entry');return}
+   void run(async()=>{
+-   await getPracticeTopicApi().recordPractice(current.id,current.version,{
++   const receipt=await getPracticeTopicApi().recordPractice(current.id,current.version,{
+     rating:ratingValue,response:response.trim()||null,minutes:minutesValue,
+    });
+-   setResponse('');setMinutes('');
++   setResponse('');setMinutes('');return receipt;
+   },'Practice recorded — due date updated');
+  };
+  const saveCadence=(event:FormEvent)=>{
+diff --git a/src/features/practice/v7/PracticeV7.tsx b/src/features/practice/v7/PracticeV7.tsx
+index 79d240d..caa723a 100644
+--- a/src/features/practice/v7/PracticeV7.tsx
++++ b/src/features/practice/v7/PracticeV7.tsx
+@@ -51,10 +51,18 @@ export default function PracticeV7(){
+  },[reload]);
+  const active=items.filter(item=>item.archivedAt===null),archived=items.filter(item=>item.archivedAt!==null);
+  const mostOverdue=active.filter(item=>item.nextDueDate!==null&&item.nextDueDate<today).sort((a,b)=>a.nextDueDate!.localeCompare(b.nextDueDate!))[0]?.id??null;
+- const change=useCallback(async(work:()=>Promise<unknown>,message:string)=>{
++ const change=useCallback(async(work:()=>Promise<{record:PracticeTopicRecord|{topic:PracticeTopicRecord;event:PracticeEventRecord}}>,message:string)=>{
+   if(busy)return false;
+   setBusy(true);setError('');
+-  try{await work();setItems(await loadAllPracticeTopics());notify(message,{tone:'success'});return true;}
++  try{
++   const {record}=await work();
++   const topic='topic' in record?record.topic:record;
++   setItems(rows=>rows.map(row=>row.id===topic.id?topic:row));
++   setManaging(previous=>previous?.id===topic.id?topic:previous);
++   notify(message,{tone:'success'});
++   setReload(value=>value+1);
++   return true;
++  }
+   catch(failure){setError(failure instanceof Error?failure.message:'Practice operation failed');return false;}
+   finally{setBusy(false);}
+  },[busy,notify]);
+@@ -92,6 +100,7 @@ export default function PracticeV7(){
+   {recording&&<RecordSheet key={recording.id} topic={recording} busy={busy} onClose={()=>setRecording(null)}
+    onSave={async input=>{const ok=await change(()=>getPracticeTopicApi().recordPractice(recording.id,recording.version,input),'Practice recorded');if(ok)setRecording(null);}}/>}
+   {managing&&<ManageSheet key={managing.id} topic={managing} busy={busy} onClose={()=>setManaging(null)}
++   onVoid={event=>change(()=>getPracticeTopicApi().voidPracticeEvent(event.id,event.version),'Practice event voided')}
+    onCadence={async cadence=>{const ok=await change(()=>getPracticeTopicApi().updateTopic(managing.id,managing.version,{cadence}),'Cadence saved');if(ok)setManaging(null);}}
+    onArchive={async()=>{const ok=await change(()=>getPracticeTopicApi().archiveTopic(managing.id,managing.version),'Topic archived');if(ok)setManaging(null);}}/>}
+  </main>;
+@@ -137,8 +146,8 @@ function RecordSheet({topic,busy,onClose,onSave}:{topic:PracticeTopicRecord;busy
+  </Sheet>;
+ }
+ 
+-function ManageSheet({topic,busy,onClose,onCadence,onArchive}:{topic:PracticeTopicRecord;busy:boolean;onClose:()=>void;
+- onCadence:(cadence:PracticeCadence)=>Promise<void>;onArchive:()=>Promise<void>}){
++function ManageSheet({topic,busy,onClose,onVoid,onCadence,onArchive}:{topic:PracticeTopicRecord;busy:boolean;onClose:()=>void;
++ onVoid:(event:PracticeEventRecord)=>Promise<boolean>;onCadence:(cadence:PracticeCadence)=>Promise<void>;onArchive:()=>Promise<void>}){
+  const [kind,setKind]=useState<typeof kinds[number]>(topic.cadence.kind==='fixed_days'?kinds[0]:kinds[1]);
+  const [days,setDays]=useState(topic.cadence.kind==='fixed_days'?[String(topic.cadence.days),'1','3','7','14']:['7',...topic.cadence.daysByRating.map(String)]);
+  const [events,setEvents]=useState<PracticeEventRecord[]|null>(null),[problem,setProblem]=useState('');
+@@ -168,7 +177,7 @@ function ManageSheet({topic,busy,onClose,onCadence,onArchive}:{topic:PracticeTop
+      <span>{formatDay(event.occurredAt)} · {ratingNames[event.rating]}{event.minutes!==null?' · '+event.minutes+' min':''}{event.voidedAt?' · Voided':''}</span>
+      {event.response&&<small>{event.response}</small>}
+      {!event.voidedAt&&<Button variant="ghost" small aria-label={'Void practice from '+formatDay(event.occurredAt)} disabled={busy}
+-      onClick={()=>{void getPracticeTopicApi().voidPracticeEvent(event.id,event.version).then(()=>setReload(value=>value+1)).catch(()=>setProblem('Could not void that entry.'));}}>Void</Button>}
++      onClick={()=>{void onVoid(event).then(saved=>{if(saved)setReload(value=>value+1);else setProblem('Could not void that entry.');});}}>Void</Button>}
+     </li>)}</ul>}
+    <Button variant="ghost" destructive loading={busy} onClick={()=>{void onArchive();}}>Archive topic</Button>
+   </div>

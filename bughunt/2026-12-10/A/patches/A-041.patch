@@ -1,0 +1,16 @@
+diff --git a/supabase/functions/mcp/tools/write.ts b/supabase/functions/mcp/tools/write.ts
+index 44ee9ee9..3da6576a 100644
+--- a/supabase/functions/mcp/tools/write.ts
++++ b/supabase/functions/mcp/tools/write.ts
+@@ -84,8 +84,9 @@ export async function proposeCards(c:Context,a:any):Promise<string>{
+     const front=normalizedFront(card.front);
+     if(existing.has(front)){skipped++;continue}
+     existing.add(front);
+-    if(card.checkpoint&&!cps.some((x:any)=>x.code.toLowerCase()===card.checkpoint.toLowerCase()))throw new Error('Unknown checkpoint '+card.checkpoint);
+-    const payload={front:card.front,back:card.back||'',type:card.type||'basic',kind:card.kind||'other',checkpoint:card.checkpoint,concept:card.concept,page:card.page,...(card.page&&book?{source:book}:{}),direct:!!a.direct};
++    const canonical=card.checkpoint?cps.find((x:any)=>x.code.toLowerCase()===card.checkpoint.toLowerCase()):undefined;
++    if(card.checkpoint&&!canonical)throw new Error('Unknown checkpoint '+card.checkpoint);
++    const payload={front:card.front,back:card.back||'',type:card.type||'basic',kind:card.kind||'other',checkpoint:canonical?.code,concept:card.concept,page:card.page,...(card.page&&book?{source:book}:{}),direct:!!a.direct};
+     const row=await addProposal(c,p,'card',payload,card.reason,s);
+     if(a.direct)await rpc(c,'approve_proposal',{p_id:row.id});
+     added++;

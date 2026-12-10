@@ -1,0 +1,303 @@
+diff --git a/src/features/calendar/useOwnerDay.ts b/src/features/calendar/useOwnerDay.ts
+new file mode 100644
+index 0000000..aa2e57d
+--- /dev/null
++++ b/src/features/calendar/useOwnerDay.ts
+@@ -0,0 +1,14 @@
++import {useEffect,useState} from 'react';
++import {calendarRange,dayKey} from './model';
++
++/** Read the owner's current civil date and refresh the badges at the next local midnight. */
++export function useOwnerDay(zone:string):string{
++ const [,refresh]=useState(0);
++ const today=dayKey(new Date(),zone);
++ useEffect(()=>{
++  const midnight=Date.parse(calendarRange(today,zone).end);
++  const timer=window.setTimeout(()=>refresh(n=>n+1),Math.max(1,midnight-Date.now()));
++  return()=>window.clearTimeout(timer);
++ },[today,zone]);
++ return today;
++}
+diff --git a/src/features/calendar/v7/OverdueSheetV7.tsx b/src/features/calendar/v7/OverdueSheetV7.tsx
+index b9562b6..e6f83d7 100644
+--- a/src/features/calendar/v7/OverdueSheetV7.tsx
++++ b/src/features/calendar/v7/OverdueSheetV7.tsx
+@@ -20,8 +20,9 @@ export default function OverdueSheetV7({open,dues,zone,onClose,onRefresh}:{open:
+  const notify=useToast(),{today,deadlines,topics}=overdueItems(dues,zone);
+  const [moving,setMoving]=useState<string|null>(null),[date,setDate]=useState(shiftDay(today,1)),[busy,setBusy]=useState(false);
+  // B3: the sheet lists tasks too, so its count is the shared overdue count.
+- const [tasks,setTasks]=useState<TaskRecord[]>([]),[version,setVersion]=useState(0);
+- useEffect(()=>{if(!open)return;let live=true;void readTasks().then(rows=>{if(live)setTasks(rows.filter(task=>isOverdue(task,new Date(),zone)));}).catch(()=>{});return()=>{live=false;};},[open,zone,version]);
++ const [rows,setTasks]=useState<TaskRecord[]>([]),[version,setVersion]=useState(0);
++ useEffect(()=>{if(!open)return;let live=true;void readTasks().then(rows=>{if(live)setTasks(rows);}).catch(()=>{});return()=>{live=false;};},[open,zone,version]);
++ const tasks=rows.filter(task=>isOverdue(task,new Date(),zone));
+  async function completeTask(task:TaskRecord){
+   if(busy)return;setBusy(true);
+   try{
+diff --git a/src/features/calendar/v7/V7CalendarDay.tsx b/src/features/calendar/v7/V7CalendarDay.tsx
+index 2dd5868..e0e5a92 100644
+--- a/src/features/calendar/v7/V7CalendarDay.tsx
++++ b/src/features/calendar/v7/V7CalendarDay.tsx
+@@ -173,7 +173,7 @@ export default function V7CalendarDay(){
+  const dayRange=useMemo(()=>calendarRange(shownDay,zone),[shownDay,zone]);
+  const dayBlocks=useMemo(()=>blocks.filter(block=>block.status!=='cancelled'&&Date.parse(block.endsAt)>Date.parse(dayRange.start)&&Date.parse(block.startsAt)<Date.parse(dayRange.end)),[blocks,dayRange]);
+  // B3: one shared overdue count — tasks, deadlines and practice topics together, the same number Today and Tasks show.
+- const overdueCount=useMemo(()=>overdueSummary({tasks:overdueTasks.data??[],dues},zone).total,[overdueTasks.data,dues,zone]);
++ const overdueCount=useMemo(()=>overdueSummary({tasks:overdueTasks.data??[],dues},zone,new Date(now)).total,[overdueTasks.data,dues,zone,now]);
+  const dueToday=useMemo(()=>dueForDay(date,date,zone,dues),[date,zone,dues]);
+  const displayedDues=useMemo(()=>shownDay===date?dueToday:dueForDay(shownDay,date,zone,dues),[shownDay,date,zone,dues,dueToday]);
+  const currentPage=useRef({date,view,params});currentPage.current={date,view,params};
+diff --git a/src/features/calendar/v7/overdue.ts b/src/features/calendar/v7/overdue.ts
+index a740a14..65628c9 100644
+--- a/src/features/calendar/v7/overdue.ts
++++ b/src/features/calendar/v7/overdue.ts
+@@ -1,4 +1,4 @@
+-import {useEffect,useState} from 'react';
++import {useEffect,useMemo,useState} from 'react';
+ import type {TaskRecord} from '../../../data/tasks/contract';
+ import {readTasks} from '../../planner/readTasks';
+ import {deadlineDay,type CalendarDues} from '../deadlines/DueDayItems';
+@@ -17,12 +17,19 @@ export function overdueSummary(input:{tasks:readonly Pick<TaskRecord,'status'|'d
+  const topics=input.dues.topics.filter(row=>row.archivedAt===null&&row.nextDueDate!==null&&row.nextDueDate<today).length;
+  return {tasks,deadlines,topics,total:tasks+deadlines+topics};
+ }
+-export async function loadOverdueSummary(zone:string,now:Date=new Date()):Promise<OverdueSummary>{
++async function readOverdueInputs(){
+  const [dues,tasks]=await Promise.all([loadCalendarDues(),readTasks()]);
+- return overdueSummary({tasks,dues},zone,now);
++ return {tasks,dues};
++}
++export async function loadOverdueSummary(zone:string,now:Date=new Date()):Promise<OverdueSummary>{
++ return overdueSummary(await readOverdueInputs(),zone,now);
+ }
+-export function useOverdueSummary(zone:string,version:unknown=0):OverdueSummary{
+- const [value,setValue]=useState(noOverdue);
+- useEffect(()=>{let live=true;void loadOverdueSummary(zone).then(next=>{if(live)setValue(next);}).catch(()=>{});return()=>{live=false;};},[zone,version]);
+- return value;
++export function useOverdueSummary(zone:string,version:unknown=0,now:Date=new Date()):OverdueSummary{
++ const [inputs,setInputs]=useState<Awaited<ReturnType<typeof readOverdueInputs>>|null>(null);
++ useEffect(()=>{
++  let live=true;
++  void readOverdueInputs().then(next=>{if(live)setInputs(next);}).catch(()=>{});
++  return()=>{live=false;};
++ },[zone,version]);
++ return useMemo(()=>inputs?overdueSummary(inputs,zone,now):noOverdue,[inputs,zone,now]);
+ }
+diff --git a/src/features/card/v7/CardV7.tsx b/src/features/card/v7/CardV7.tsx
+index 40c4c3a..7d15370 100644
+--- a/src/features/card/v7/CardV7.tsx
++++ b/src/features/card/v7/CardV7.tsx
+@@ -1,3 +1,4 @@
++import {useNow} from '../../../app/v7/focus';
+ import {LemmaError} from '../../../data/api';
+ import {authGeneration,authOwner} from '../../../data/authBoundary';
+ import {getApi} from '../../../data';
+@@ -47,7 +48,8 @@ export default function CardV7({selectedNo}:{selectedNo?:number}={}){
+  const update=useUpdateNote(),status=useSetNoteStatus(),add=useAddComment(),dismiss=useDismissComment();
+  const [editing,setEditing]=useState(false),[more,setMore]=useState(false),[deleting,setDeleting]=useState(false),[message,setMessage]=useState('');
+  const starting=useRef(false),[reviewing,setReviewing]=useState(false);
+- const zone=ownerZone(settings.data),now=useMemo(()=>Date.now(),[]);
++ const zone=ownerZone(settings.data),clock=useNow(30_000);
++ const now=Math.max(clock,query.dataUpdatedAt??0);
+  const detail=query.data,note=detail?.note,first=detail?.cards[0],card=first?.state;
+  const series=useMemo(()=>detail?recallSeries(detail.history,settings.data,now):null,[detail,settings.data,now]);
+  const project=projects.data?.find(row=>row.slug===note?.projectSlug),subject=kitSubject(project?.subject.name??'');
+diff --git a/src/features/insights/v7/ProgressV7.tsx b/src/features/insights/v7/ProgressV7.tsx
+index b452ded..25d5d48 100644
+--- a/src/features/insights/v7/ProgressV7.tsx
++++ b/src/features/insights/v7/ProgressV7.tsx
+@@ -1,3 +1,5 @@
++import {useOwnerDay} from '../../calendar/useOwnerDay';
++import {dayBounds} from '../../../lib/effort';
+ import {useOsNavigation} from '../../../app/v7/osNavPreference';
+ import {Disclosure} from '../../../ui/v7/Disclosure';
+ import {MoreActions} from '../../../ui/v7/ActionSheet';
+@@ -96,14 +98,17 @@ export default function ProgressV7(){
+  const [params,setParams]=useSearchParams(),settings=useSettings(),subjects=useSubjects(),notify=useToast();
+  const tab:Tab=params.get('tab')==='learning'?'learning':'overview';
+  const range:ProgressRange=asRange(params.get('range'));
+- const zone=ownerZone(settings.data),now=useMemo(()=>new Date(),[]);
+- const {period,previous,almanac,span}=useMemo(()=>progressPeriods(range,now,zone),[range,now,zone]);
++ const zone=ownerZone(settings.data),today=useOwnerDay(zone);
++ const dayStart=Date.parse(dayBounds(today,zone).start);
++ const {period,previous,almanac,span}=useMemo(()=>progressPeriods(range,new Date(dayStart),zone),[range,dayStart,zone]);
+  const identity=useCalendarIdentity();
+  const study=useQuery(progressStudyQuery(identity,span));
+  const status=study.data?'ready':study.isError?'error':'loading';
+  const entries=study.data?.entries??noEntries,goals=study.data?.goals??noGoals;
+  const [editing,setEditing]=useState<GoalRecord|null|undefined>(undefined),[details,setDetails]=useState(false);
+  const insight=useInsightData(insightDays(range));
++ // A refetch can return study saved after this route opened on the same civil day.
++ const now=useMemo(()=>new Date(Math.max(dayStart,study.dataUpdatedAt)),[dayStart,study.dataUpdatedAt]);
+  const stamp=now.toISOString();
+  const summary=useMemo(()=>status==='ready'?effortSummary(entries,period,zone,stamp):null,[status,entries,period,zone,stamp]);
+  const before=useMemo(()=>status==='ready'?effortSummary(entries,previous,zone,stamp):null,[status,entries,previous,zone,stamp]);
+diff --git a/src/features/practice/Page.tsx b/src/features/practice/Page.tsx
+index 2531be3..5cb5d55 100644
+--- a/src/features/practice/Page.tsx
++++ b/src/features/practice/Page.tsx
+@@ -1,7 +1,9 @@
++import {useSettings} from '../../data/hooks';
++import {useOwnerDay} from '../calendar/useOwnerDay';
+ import {retryLazy} from '../../app/lazyModule';
+ import {useStudyUi} from '../../data/StudyUiRelease';
+ // N78: v6-only practice topic management. Practice records are distinct from card reviews.
+-import {formatDay,formatInterval} from '../../lib/format';
++import {formatDay,formatInterval,ownerZone} from '../../lib/format';
+ import {practiceRatingText} from '../../lib/labels';
+ import {Suspense,useEffect,useState,type FormEvent} from 'react';
+ import {v7Screen} from '../../app/v7Kit';
+@@ -79,6 +81,7 @@ export default function PracticePage(){
+  return v7Screen()==='practice'?<Suspense fallback={<div role="status" aria-label="Practice loading" className="min-h-dvh"/>}><PracticeV7/></Suspense>:<LegacyPracticePage/>;
+ }
+ function LegacyPracticePage(){
++ const settings=useSettings(),zone=ownerZone(settings.data),today=useOwnerDay(zone);
+  const studyRepair=useStudyUi();
+  const [items,setItems]=useState<PracticeTopicRecord[]>([]);
+  const [selected,setSelected]=useState<string|null>(null);
+@@ -164,10 +167,9 @@ function LegacyPracticePage(){
+    'Practice cadence saved');
+  };
+  // N121 F11: today is the owner's civil day (not the UTC date), and labels say which day.
+- const today=new Intl.DateTimeFormat('en-CA',{timeZone:Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC'}).format(new Date());
+  const due=(topic:PracticeTopicRecord)=>!topic.nextDueDate?'Not scheduled':
+-  topic.nextDueDate<today?(formatDay(topic.nextDueDate)==='Yesterday'?'Due yesterday':'Overdue · '+formatDay(topic.nextDueDate)):
+-  topic.nextDueDate===today?'Due today':'Due '+formatDay(topic.nextDueDate);
++  topic.nextDueDate<today?(formatDay(topic.nextDueDate,{zone})==='Yesterday'?'Due yesterday':'Overdue · '+formatDay(topic.nextDueDate,{zone})):
++  topic.nextDueDate===today?'Due today':'Due '+formatDay(topic.nextDueDate,{zone});
+  return <Screen title="Practice" back="/" className="pb-8">
+   <section aria-label="Practice topics" className="space-y-4">
+    <div>
+@@ -241,12 +243,12 @@ function LegacyPracticePage(){
+       <h3 className="text-label font-semibold">Practice history</h3>
+       {!events.length?<p className="text-label">No practice events yet.</p>:null}
+       {events.map(history=><div key={history.id} className="rounded-ctl bg-fill-1 p-3 text-label">
+-       <p>{formatDay(history.occurredAt)} · {practiceRatingText(history.rating)}
++       <p>{formatDay(history.occurredAt,{zone})} · {practiceRatingText(history.rating)}
+         {history.minutes!==null?' · '+history.minutes+' min':''}
+         {history.voidedAt?' · Voided':''}</p>
+        {history.response?<p className="break-words">{history.response}</p>:null}
+        {!history.voidedAt&&<button className={action+' mt-2'} type="button"
+-        disabled={busy} aria-label={'Void practice from '+formatDay(history.occurredAt)}
++        disabled={busy} aria-label={'Void practice from '+formatDay(history.occurredAt,{zone})}
+         onClick={()=>void run(()=>getPracticeTopicApi().voidPracticeEvent(
+          history.id,history.version),'Practice event voided; due date restored')}>
+         Void event
+diff --git a/src/features/practice/v7/PracticeV7.tsx b/src/features/practice/v7/PracticeV7.tsx
+index 79d240d..b96d44c 100644
+--- a/src/features/practice/v7/PracticeV7.tsx
++++ b/src/features/practice/v7/PracticeV7.tsx
+@@ -1,3 +1,4 @@
++import {useOwnerDay} from '../../calendar/useOwnerDay';
+ import {StudyTabs} from '../../../app/v7/StudyTabs';
+ import {useOsNavigation} from '../../../app/v7/osNavPreference';
+ import {RadioGroup} from '../../../ui/v7/RadioGroup';
+@@ -7,7 +8,7 @@ import '../../exam/exam.css';
+ import {AdaptivePractice} from '../../adaptive/panels/LearningDetails';
+ import {Disclosure} from '../../../ui/v7/Disclosure';
+ import {useStudyUi} from '../../../data/StudyUiRelease';
+-import {useCallback,useEffect,useMemo,useState} from 'react';
++import {useCallback,useEffect,useState} from 'react';
+ import {Link} from 'react-router';
+ import {useHome,useSettings} from '../../../data/hooks';
+ import {getPracticeTopicApi} from '../../../data/practice-topics';
+@@ -38,7 +39,7 @@ export default function PracticeV7(){
+  // PR4/KC2: a topic shows its subject as a Tag (glyph plus name).
+  const subjectName=(id:string|null)=>id?home.data?.projects.find(project=>project.subject.id===id)?.subject.name??null:null;
+  const zone=ownerZone(settings.data);
+- const today=useMemo(()=>new Intl.DateTimeFormat('en-CA',{timeZone:zone}).format(new Date()),[zone]);
++ const today=useOwnerDay(zone);
+  const [items,setItems]=useState<PracticeTopicRecord[]>([]),[loading,setLoading]=useState(true),[error,setError]=useState('');
+  const [reload,setReload]=useState(0),[busy,setBusy]=useState(false);
+  const [recording,setRecording]=useState<PracticeTopicRecord|null>(null),[managing,setManaging]=useState<PracticeTopicRecord|null>(null);
+@@ -79,7 +80,7 @@ export default function PracticeV7(){
+     <h2 className="v7-headline">{topic.title}</h2>
+     <p className="v7-pr-badges">{subject&&<Tag subject={kitSubject(subject)}/>}
+      <StatusBadge tone={chip.tone==='overdue'?'warning':'info'}>{chip.label}</StatusBadge></p>
+-    <p className="v7-pr-meta">{cadenceText(topic.cadence)} · {lastText(topic.lastPracticedAt,today)}</p>
++    <p className="v7-pr-meta">{cadenceText(topic.cadence)} · {lastText(topic.lastPracticedAt,today,zone)}</p>
+     <div className="v7-pr-actions">
+      <Button variant={topic.id===mostOverdue?'primary':'secondary'} small aria-label={'Practice '+topic.title} disabled={busy} onClick={()=>setRecording(topic)}>Practice</Button>
+      <Button variant="ghost" small aria-label={'Manage '+topic.title} onClick={()=>setManaging(topic)}>Manage</Button>
+diff --git a/src/features/practice/v7/practiceModel.ts b/src/features/practice/v7/practiceModel.ts
+index 002dadd..b07c306 100644
+--- a/src/features/practice/v7/practiceModel.ts
++++ b/src/features/practice/v7/practiceModel.ts
+@@ -1,3 +1,4 @@
++import {dayKey} from '../../calendar/model';
+ import type {PracticeCadence} from '../../../data/practice-topics/contract';
+ import {formatInterval} from '../../../lib/format';
+ 
+@@ -16,9 +17,12 @@ export function cadenceText(cadence:PracticeCadence):string{
+  return cadence.kind==='fixed_days'?'Every '+formatInterval(cadence.days):'Adapts to your rating';
+ }
+ /** "Last practised today / yesterday / N days ago", never a raw timestamp. */
+-export function lastText(last:string|null,today:string):string{
++export function lastText(last:string|null,today:string,zone='UTC'):string{
+  if(!last)return 'Not practised yet';
+- const days=Math.round(ordinal(today)-ordinal(last));
++ const at=new Date(last);
++ if(!Number.isFinite(at.getTime()))return 'Not practised yet';
++ const lastDay=last.length===10?last:dayKey(at,zone);
++ const days=Math.round(ordinal(today)-ordinal(lastDay));
+  if(Number.isNaN(days))return 'Not practised yet';
+  if(days<=0)return 'Last practised today';
+  if(days===1)return 'Last practised yesterday';
+diff --git a/src/features/tasks/v7/TasksV7.tsx b/src/features/tasks/v7/TasksV7.tsx
+index 16a8820..1e8b042 100644
+--- a/src/features/tasks/v7/TasksV7.tsx
++++ b/src/features/tasks/v7/TasksV7.tsx
+@@ -58,7 +58,7 @@ export default function TasksV7(){
+  const [phase,setPhase]=useState<'loading'|'ready'|'error'>('loading'),[message,setMessage]=useState(''),[reload,setReload]=useState(0),[busy,setBusy]=useState(false);
+  const [segment,setSegment]=useState<Segment>('To do'),[filter,setFilter]=useState<TaskFilter>(noFilter),[picker,setPicker]=useState(false);
+  const [editing,setEditing]=useState<TaskRecord|null>(null),[now,setNow]=useState(()=>new Date());
+- const overdue=useOverdueSummary(zone,rows);
++ const overdue=useOverdueSummary(zone,rows,now);
+  const epoch=useRef(0),pageReady=useRef(false);
+  useEffect(()=>{const timer=window.setInterval(()=>setNow(new Date()),60_000);return()=>window.clearInterval(timer);},[]);
+  useEffect(()=>{
+diff --git a/src/features/week/v7/WeekV7.tsx b/src/features/week/v7/WeekV7.tsx
+index 6545537..9f20104 100644
+--- a/src/features/week/v7/WeekV7.tsx
++++ b/src/features/week/v7/WeekV7.tsx
+@@ -1,3 +1,5 @@
++import {useOwnerDay} from '../../calendar/useOwnerDay';
++import {dayBounds} from '../../../lib/effort';
+ import {Chart} from '../../../ui/v7/Chart';
+ import {EmptyMoment} from '../../../ui/v7/EmptyMoment';
+ import {useEffect, useMemo, useState} from 'react';
+@@ -26,16 +28,17 @@ export function weekStars(minutes: readonly number[]) {
+  * cards and checkpoints. It is the Sunday notification's destination once the flag is on.
+  */
+ export default function WeekV7() {
+-  const settings = useSettings(), zone = ownerZone(settings.data), now = useMemo(() => new Date(), []);
+-  const period = useMemo(() => currentPeriod('7', now, zone), [now, zone]);
+-  const [entries, setEntries] = useState<StudyEntryRecord[] | null>(null), [failed, setFailed] = useState(false), [reload, setReload] = useState(0);
++  const settings = useSettings(), zone = ownerZone(settings.data), today = useOwnerDay(zone);
++  const dayStart = Date.parse(dayBounds(today, zone).start);
++  const period = useMemo(() => currentPeriod('7', new Date(dayStart), zone), [dayStart, zone]);
++  const [saved, setSaved] = useState<{rows: StudyEntryRecord[]; start: string; end: string; at: string} | null>(null), [failed, setFailed] = useState(false), [reload, setReload] = useState(0);
+   const insight = useInsightData(7);
+   useEffect(() => {
+     let alive = true; setFailed(false);
+-    getStudyApi().listStudyEntries(period.span).then(rows => {if (alive) setEntries(rows);}).catch(() => {if (alive) setFailed(true);});
++    getStudyApi().listStudyEntries(period.span).then(rows => {if (alive) setSaved({rows, ...period.span, at: new Date().toISOString()});}).catch(() => {if (alive) setFailed(true);});
+     return () => {alive = false;};
+   }, [period, reload]);
+-  const summary = useMemo(() => entries ? effortSummary(entries, period, zone, now.toISOString()) : null, [entries, period, zone, now]);
++  const summary = useMemo(() => saved && saved.start === period.span.start && saved.end === period.span.end ? effortSummary(saved.rows, period, zone, saved.at) : null, [saved, period, zone]);
+   const learn = useMemo(() => insight.data ? buildInsights(insight.data, 7, {timeZone: zone, rolloverHour: settings.data?.rolloverHour ?? 4}) : null, [insight.data, zone, settings.data?.rolloverHour]);
+   const checkpoints = (insight.data?.checkpointEvents ?? []).filter(event => event.kind === 'demonstrated' && Date.parse(event.at) >= Date.parse(period.span.start) && Date.parse(event.at) < Date.parse(period.span.end)).length;
+   if (!isFlagOn('v7Week')) return <Navigate to="/insights" replace/>;
+diff --git a/tests/unit/practice-ui/practice.test.tsx b/tests/unit/practice-ui/practice.test.tsx
+index e1804ae..3f0cb9d 100644
+--- a/tests/unit/practice-ui/practice.test.tsx
++++ b/tests/unit/practice-ui/practice.test.tsx
+@@ -8,6 +8,7 @@ import PracticePage,{loadAllPracticeTopics,loadAllPracticeEvents,
+ import {getPracticeTopicApi} from '../../../src/data/practice-topics';
+ import type {PracticeTopicApi,PracticeTopicRecord,PracticeEventRecord} from
+  '../../../src/data/practice-topics/contract';
++vi.mock('../../../src/data/hooks',()=>({useSettings:()=>({data:{timeZone:Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC'}})}));
+ vi.mock('../../../src/data/practice-topics',()=>({getPracticeTopicApi:vi.fn()}));
+ vi.mock('../../../src/ui/Screen',async()=>{
+  const React=await import('react');

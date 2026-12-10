@@ -1,0 +1,18 @@
+diff --git a/foreman/orders.py b/foreman/orders.py
+index 33644ef..40e277a 100644
+--- a/foreman/orders.py
++++ b/foreman/orders.py
+@@ -590,10 +590,10 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
+     def wants_chat(v: TaskView) -> bool:
+         if v.id in covered or v.capped or v.chat_claim or claude_crew(v.task) or chat_crew(v.task):
+             return False
+-        if v.state == "ready":
++        if v.state == "ready" or (chats_only and v.state == "early"):
+             return v.repo not in full
+-        if v.stack:  # a stacked PR waits for its base; a stacked start goes to a chat only when Codex builds nothing
+-            return chats_only and v.state == "early"
++        if v.stack:
++            return chats_only and v.state in ("rework", "stalled", "red")
+         return v.state == "stalled" or (chats_only and (v.needs_ready or v.rebase_due or v.state in ("rework", "red")))
+ 
+     # Closest to merging first: Ready on an approved head, then fixes, then stalled PRs, then new tasks.

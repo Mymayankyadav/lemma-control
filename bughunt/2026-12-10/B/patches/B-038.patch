@@ -1,0 +1,107 @@
+diff --git a/src/data/api.ts b/src/data/api.ts
+index 60ff26f..d378cd9 100644
+--- a/src/data/api.ts
++++ b/src/data/api.ts
+@@ -225,6 +225,8 @@ export interface LemmaApi {
+  mergeConcept(id:string,expectedVersion:number,keepId:string,keepVersion:number):Promise<AtlasMutationResult>
+  /** Read non-undone reviews for the FSRS optimizer. */
+  getReviewLog(): Promise<ReviewLogEntry[]>
++ /** Only the live, non-undone grade receipts linked to a durable run. */
++ getRunReviewGrades(ids: readonly number[]): Promise<Pick<InsightData['reviews'][number], 'rating' | 'durationMs'>[]>
+  /** Read raw insight rows for the selected period. */
+  getInsightData(days: InsightDays): Promise<InsightData>
+  /** Export every owner record from registered undo tables, with a count and schema manifest.
+diff --git a/src/data/demo/adapter.ts b/src/data/demo/adapter.ts
+index 445b46e..bea6f78 100644
+--- a/src/data/demo/adapter.ts
++++ b/src/data/demo/adapter.ts
+@@ -2839,6 +2839,11 @@ export class DemoAdapter implements LemmaApi {
+     c.pinX = x;
+     c.pinY = y;
+   }
++  async getRunReviewGrades(ids: readonly number[]) {
++    const selected = new Set(ids);
++    return this.store.reviews.filter(row => selected.has(row.id) && !row.undoneAt)
++      .map(({ rating, durationMs }) => ({ rating, durationMs }));
++  }
+   async getReviewLog(): Promise<ReviewLogEntry[]> {
+     return this.store.reviews
+       .filter((r) => !r.undoneAt)
+diff --git a/src/data/live/adapter.ts b/src/data/live/adapter.ts
+index 6716565..0163ebf 100644
+--- a/src/data/live/adapter.ts
++++ b/src/data/live/adapter.ts
+@@ -1243,6 +1243,18 @@ export class LiveAdapter implements LemmaApi {
+     throw new LemmaError('invalid','Invalid Atlas coordinates')
+   checked(await db.from('concepts').update({pin_x:x,pin_y:y}).eq('id',id).eq('user_id',uid).select('id').single())
+  }
++ async getRunReviewGrades(ids: readonly number[]): ReturnType<LemmaApi['getRunReviewGrades']> {
++  const unique=[...new Set(ids)]
++  if (!unique.length) return []
++  const db=liveClient(),uid=await owner(db)
++  const grades: Awaited<ReturnType<LemmaApi['getRunReviewGrades']>>=[]
++  for (let i=0;i<unique.length;i+=50) {
++   const result=checked(await db.from('reviews').select('rating,duration_ms')
++    .eq('user_id',uid).in('id',unique.slice(i,i+50)).is('undone_at',null)) as Row[]
++   grades.push(...result.map(r=>({rating:r.rating,durationMs:r.duration_ms})))
++  }
++  return grades
++ }
+  async getReviewLog(...args: Parameters<LemmaApi['getReviewLog']>): ReturnType<LemmaApi['getReviewLog']> {
+   const db=liveClient(),uid=await owner(db)
+   return (await rows(db,'reviews',uid)).filter(r=>!r.undone_at)
+diff --git a/src/features/review-done/v7/RoundCompleteV7.tsx b/src/features/review-done/v7/RoundCompleteV7.tsx
+index 9a29c04..1afc7d0 100644
+--- a/src/features/review-done/v7/RoundCompleteV7.tsx
++++ b/src/features/review-done/v7/RoundCompleteV7.tsx
+@@ -11,7 +11,7 @@ import {Button} from '../../../ui/v7/components';
+ import {getRun,type DurableRun} from '../../review-run/v6/adapter';
+ import {offerNotificationsOnce} from '../../../platform/permissions';
+ import {defaultSelection,reviewBatch} from '../../review/v6/selection';
+-import {clock,roundSummary,type GradeSplit} from '../../review/v7/reviewModel';
++import {clock,recordedRoundSummary,type GradeSplit} from '../../review/v7/reviewModel';
+ import {useStartRound} from '../../review/v7/useStartRound';
+ import '../../review/v7/review-hub.css';
+ import {Loader} from '../../../ui/v7/Loader';
+@@ -42,11 +42,13 @@ export default function RoundCompleteV7(){
+    .catch(failure=>{if(live)setError(failure instanceof Error?failure.message:'Could not restore results');});
+   return()=>{live=false;};
+  },[id]);
+- const insights=useQuery({queryKey:['insights','round',id],queryFn:()=>getApi().getInsightData(7),enabled:!!run,staleTime:0});
++ const gradesQuery=useQuery({queryKey:['round-review-grades',id,run?.version],enabled:!!run&&run.id===id,
++  queryFn:()=>getApi().getRunReviewGrades(run!.items.flatMap(item=>item.state==='graded'&&item.reviewId!=null?[item.reviewId]:[])),staleTime:0});
+  const forecast=useQuery({queryKey:['review-forecast'],queryFn:()=>getApi().getReviewForecast(),staleTime:0});
+  const decks=useDeckTree(),cards=useReviewItems(allFilter);
+  const {start,busy,issue}=useStartRound();
+- const summary=useMemo(()=>run?roundSummary(insights.data?.reviews??[],{startedAt:run.startedAt,endedAt:run.endedAt,graded:run.progress.graded}):null,[run,insights.data]);
++ const summary=useMemo(()=>run&&run.id===id&&gradesQuery.data
++  ?recordedRoundSummary(gradesQuery.data,{startedAt:run.startedAt,endedAt:run.endedAt,graded:run.progress.graded}):null,[run,id,gradesQuery.data]);
+  const nodes=useMemo(()=>(decks.data??[]).filter(node=>node.due>0||node.children.some(child=>child.due>0)),[decks.data]);
+  const more=useMemo(()=>{
+   const selected=defaultSelection(nodes);
+@@ -60,7 +62,8 @@ export default function RoundCompleteV7(){
+    :<span className="v7-rc-proof" aria-hidden="true"><Check/></span>}
+   <h1 className="v7-rc-title">{run&&!run.progress.done?'Round paused':id?'Round complete':'Review results'}</h1>
+   {error&&<p role="alert" className="v7-rv-note">{error}</p>}
+-  {id&&!run&&!error&&<Loader className="v7-rv-note" label="Loading saved review results…"/>}
++  {gradesQuery.isError&&<p role="alert" className="v7-rv-note">Could not load the saved grades for this round.</p>}
++  {id&&(!run||gradesQuery.isPending)&&!error&&<Loader className="v7-rv-note" label="Loading saved review results…"/>}
+   {!id&&<p className="v7-rv-note">Finish a review round to see your results.</p>}
+   {run&&summary&&<>
+    {run.progress.skipped>0&&<p className="v7-rv-note">{run.progress.skipped} {run.progress.skipped===1?'card was':'cards were'} skipped because {run.progress.skipped===1?'it':'they'} changed since you started.</p>}
+diff --git a/src/features/review/v7/reviewModel.ts b/src/features/review/v7/reviewModel.ts
+index 7a8b41c..3fd3500 100644
+--- a/src/features/review/v7/reviewModel.ts
++++ b/src/features/review/v7/reviewModel.ts
+@@ -97,6 +97,11 @@ const names:Record<Rating,keyof GradeSplit>={1:'again',2:'hard',3:'good',4:'easy
+ export function roundSummary(reviews:InsightData['reviews'],run:{startedAt:string;endedAt:string|null;graded:number}):RoundSummary{
+  const from=Date.parse(run.startedAt),to=run.endedAt?Date.parse(run.endedAt):Infinity;
+  const inside=reviews.filter(review=>{const at=Date.parse(review.reviewedAt);return at>=from&&at<=to;});
++ return recordedRoundSummary(inside,run);
++}
++
++export function recordedRoundSummary(inside:readonly Pick<InsightData['reviews'][number],'rating'|'durationMs'>[],
++ run:{startedAt:string;endedAt:string|null;graded:number}):RoundSummary{
+  const grades:GradeSplit={again:0,hard:0,good:0,easy:0};
+  for(const review of inside)grades[names[review.rating]]+=1;
+  const timed=inside.reduce((sum,review)=>sum+Math.max(0,review.durationMs),0);

@@ -1,0 +1,76 @@
+diff --git a/supabase/functions/push/index.ts b/supabase/functions/push/index.ts
+index 7be788c6..a5611846 100644
+--- a/supabase/functions/push/index.ts
++++ b/supabase/functions/push/index.ts
+@@ -37,6 +37,7 @@ function noticeDatabase(): NoticeDb {
+   const ok = <T>(result: {data: T | null; error: {message: string} | null}): T | null => {if (result.error) throw new Error(result.error.message); return result.data;};
+   return {
+     owners: async limit => (ok(await admin.rpc('notify_enabled_owners', {p_limit: limit})) ?? []) as string[],
++    markStarted: async userId => {ok(await admin.rpc('notify_mark_owner_started', {p_user: userId}));},
+     facts: async (userId, nowIso) => {
+       const factsRpc = async () => {
+         const result = await admin.rpc('money_notice_facts', {p_user:userId,p_now:nowIso});
+diff --git a/supabase/functions/push/tick.ts b/supabase/functions/push/tick.ts
+index 2a243eeb..d07c77d5 100644
+--- a/supabase/functions/push/tick.ts
++++ b/supabase/functions/push/tick.ts
+@@ -15,6 +15,7 @@ export interface NoticeRow {id: number; kind: string; title: string; body: strin
+ export interface WebDevice {id: string; subscription: {endpoint: string; keys: {p256dh: string; auth: string}}; failures: number}
+ export interface NoticeDb {
+   owners(limit: number): Promise<string[]>;
++  markStarted?(userId: string): Promise<void>;
+   facts(userId: string, nowIso: string): Promise<NoticeFacts>;
+   prefs(userId: string): Promise<NoticePrefs>;
+   queue(userId: string, rows: {kind: string; key: string; title: string; body: string; url: string; facts: {actions: ActionSpec[]}}[]): Promise<number>;
+@@ -84,7 +85,9 @@ export function createNoticeAdapters(db: NoticeDb, sender: Sender, options: Noti
+   return {
+     listEnabledOwners: () => db.owners(200),
+     async load(userId, now) {
+-      const [facts, prefs] = await Promise.all([db.facts(userId, new Date(now).toISOString()), db.prefs(userId)]);
++      const [facts, prefs] = await Promise.all([
++        db.facts(userId, new Date(now).toISOString()), db.prefs(userId), db.markStarted?.(userId),
++      ]);
+       const plan = noticePlan(facts, prefs, now);
+       display.set(userId, plan.display);
+       return {candidates: plan.candidates, context: plan.context};
+diff --git a/supabase/migrations/20261224000002_notify_owner_rotation.sql b/supabase/migrations/20261224000002_notify_owner_rotation.sql
+new file mode 100644
+index 00000000..d5fe2935
+--- /dev/null
++++ b/supabase/migrations/20261224000002_notify_owner_rotation.sql
+@@ -0,0 +1,35 @@
++-- Record attempts separately from notification history. A quiet owner needs a
++-- turn too, and an owner left at the end of a timed-out batch is still unvisited.
++create schema if not exists lemma_notify_private;
++create table lemma_notify_private.owner_tick_starts (
++  user_id uuid primary key references auth.users(id) on delete cascade,
++  started_at timestamptz not null
++);
++revoke insert,update,delete,truncate on lemma_notify_private.owner_tick_starts from anon,authenticated;
++
++create function public.notify_mark_owner_started(p_user uuid) returns void
++language plpgsql security definer set search_path = '' as $$
++begin
++  if current_setting('role',true) is distinct from 'service_role' then raise exception 'Service role required'; end if;
++  insert into lemma_notify_private.owner_tick_starts as starts(user_id,started_at)
++    values(p_user,clock_timestamp())
++    on conflict(user_id) do update set started_at = greatest(starts.started_at,excluded.started_at);
++end
++$$;
++revoke all on function public.notify_mark_owner_started(uuid) from public,anon,authenticated;
++grant execute on function public.notify_mark_owner_started(uuid) to service_role;
++
++create or replace function public.notify_enabled_owners(p_limit integer default 200) returns setof uuid
++language plpgsql stable security definer set search_path = '' as $$
++begin
++  if current_setting('role',true) is distinct from 'service_role' then raise exception 'Service role required'; end if;
++  return query
++    select s.user_id from public.settings s
++    left join lemma_notify_private.owner_tick_starts seen on seen.user_id = s.user_id
++    where s.notify->>'enabled' = 'true'
++      and (exists (select 1 from public.device_push_tokens t where t.user_id = s.user_id)
++        or exists (select 1 from public.push_devices d where d.user_id = s.user_id and d.disabled_at is null))
++    order by seen.started_at nulls first,s.user_id
++    limit least(greatest(p_limit,1),500);
++end
++$$;

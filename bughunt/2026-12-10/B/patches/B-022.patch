@@ -1,0 +1,210 @@
+diff --git a/src/features/calendar/block-sheet/BlockSheet.tsx b/src/features/calendar/block-sheet/BlockSheet.tsx
+index 7f5ecab..7f35059 100644
+--- a/src/features/calendar/block-sheet/BlockSheet.tsx
++++ b/src/features/calendar/block-sheet/BlockSheet.tsx
+@@ -280,11 +280,9 @@ const day=start.slice(0,10);
+   const pathLabel=(id:string)=>id?projects.find(p=>p.id===id)?.title??'Previously linked path':'No path';
+   const cpLabel=(id:string)=>id?checkpoints.find(c=>c.id===id)?.title??'Previously linked checkpoint':'No checkpoint';
+   const taskLabel=(id:string)=>id?tasks.find(t=>t.id===id)?.title??'Previously linked task':'No task';
+-  const pick=<T extends {id:string}>(rows:readonly T[],label:(id:string)=>string,value:string,none:string)=>{
+-   const ids=['',...(value&&!rows.some(r=>r.id===value)?[value]:[]),...rows.map(r=>r.id)];
+-   return {options:ids.map(id=>label(id)),idOf:(text:string)=>ids.find(id=>label(id)===text)??'',none};
+-  };
+-  const paths=pick(projects,pathLabel,projectId,'No path'),cps=pick(checkpoints,cpLabel,checkpointId,'No checkpoint'),tks=pick(tasks,taskLabel,taskId,'No task');
++  const choices=<T extends {id:string}>(rows:readonly T[],value:string)=>[
++   '',...(value&&!rows.some(row=>row.id===value)?[value]:[]),...rows.map(row=>row.id),
++  ];
+   const statuses:Record<string,CalendarBlockStatus>={Planned:'planned',Done:'done',Cancelled:'cancelled'};
+   const blockLength=Math.round((Date.parse(instantInZone(end,zone)??'')-Date.parse(instantInZone(start,zone)??''))/60000)||0;
+   // N125 (kit rule R1 · F17/F39): the footer holds Cancel and the primary action on one row; Delete is the body's last item.
+@@ -319,10 +317,10 @@ const day=start.slice(0,10);
+      }}>{formatDuration(minutes)}</Chip>)}
+      {blockLength>0&&!BLOCK_LENGTHS.includes(blockLength)&&<span className="v7-meta" aria-live="polite">{formatDuration(blockLength)}</span>}
+     </div>
+-    <Picker optional label="Path" value={pathLabel(projectId)} options={paths.options} disabled={saving} onChange={text=>{setProjectId(paths.idOf(text));setCheckpointId('');}}/>
++    <Picker optional label="Path" value={projectId} options={choices(projects,projectId)} optionLabel={pathLabel} disabled={saving} onChange={id=>{setProjectId(id);setCheckpointId('');}}/>
+     <Disclosure label="More">
+-    {projectId&&<Picker optional label="Checkpoint" value={cpLabel(checkpointId)} options={cps.options} disabled={saving} onChange={text=>setCheckpointId(cps.idOf(text))}/>}
+-    <Picker optional label="Task" value={taskLabel(taskId)} options={tks.options} disabled={saving} onChange={text=>setTaskId(tks.idOf(text))}/>
++    {projectId&&<Picker optional label="Checkpoint" value={checkpointId} options={choices(checkpoints,checkpointId)} optionLabel={cpLabel} disabled={saving} onChange={setCheckpointId}/>}
++    <Picker optional label="Task" value={taskId} options={choices(tasks,taskId)} optionLabel={taskLabel} disabled={saving} onChange={setTaskId}/>
+     {linksError&&<p role="status" className="v7-meta">{linksError}</p>}
+     {current&&<Picker label="Status" value={Object.keys(statuses).find(key=>statuses[key]===status)??'Planned'} options={Object.keys(statuses)} onChange={text=>setStatus(statuses[text]??'planned')}/>}
+     </Disclosure>
+diff --git a/src/features/cards/v7/CardEditorSheet.tsx b/src/features/cards/v7/CardEditorSheet.tsx
+index 6ec63d3..3d819ee 100644
+--- a/src/features/cards/v7/CardEditorSheet.tsx
++++ b/src/features/cards/v7/CardEditorSheet.tsx
+@@ -1,3 +1,4 @@
++import {projectPickerLabels} from '../../../lib/projectPickerLabels';
+ import {useSurfaceBeta} from '../../../app/surfaceBeta';
+ import {isFlagOn} from '../../../flags';
+ import {useLayoutEffect,useMemo,useRef,useState,type ComponentType} from 'react';
+@@ -42,6 +43,7 @@ export function CardEditorSheet({open,onClose,initial,draft,busy,onSubmit,submit
+  const [error,setError]=useState('');
+  const target=useRef<'front'|'back'>('front'),frontRef=useRef<HTMLTextAreaElement>(null),backRef=useRef<HTMLTextAreaElement>(null);
+  const paths=useMemo(()=>(projects.data??[]).filter(row=>!row.system&&row.status!=='archived'),[projects.data]);
++ const pathLabels=useMemo(()=>projectPickerLabels(paths,'slug','Choose a path'),[paths]);
+  const keys=useMemo(()=>editorKeys(settings.data?.macros??''),[settings.data?.macros]);
+  const keyRow=useRef<HTMLDivElement>(null),scrollCue=uiBeta;
+  useLayoutEffect(()=>{
+@@ -89,8 +91,8 @@ export function CardEditorSheet({open,onClose,initial,draft,busy,onSubmit,submit
+   <div className="v7-editor">
+    {wide?<div className="v7-editor-split">{write}{preview}</div>:<>{write}{preview}</>}
+    <div className="v7-editor-pickers">
+-    {creating?<Picker label="Path" value={pathTitle||'Choose a path'} options={paths.map(row=>row.title)}
+-     onChange={title=>{const row=paths.find(item=>item.title===title);setSlug(row?.slug??'');setCheckpoint('');}}/>
++    {creating?<Picker label="Path" value={slug} options={[...pathLabels.keys()]} optionLabel={value=>pathLabels.get(value)??'Choose a path'}
++     onChange={value=>{setSlug(value);setCheckpoint('');}}/>
+      :<p className="v7-meta">{'Path · '+(pathTitle||initial?.projectSlug)}</p>}
+     {creating&&slug&&<CheckpointPicker key={slug} slug={slug} value={checkpoint} onChange={setCheckpoint}/>}
+     <Picker label="Type" value={cardTypeText(type)} options={types.map(cardTypeText)} onChange={label=>setType(types.find(item=>cardTypeText(item)===label)??'basic')}/>
+diff --git a/src/features/cards/v7/FirstCardPanel.tsx b/src/features/cards/v7/FirstCardPanel.tsx
+index 3761b05..0101c35 100644
+--- a/src/features/cards/v7/FirstCardPanel.tsx
++++ b/src/features/cards/v7/FirstCardPanel.tsx
+@@ -1,3 +1,4 @@
++import {projectPickerLabels} from '../../../lib/projectPickerLabels';
+ import {Picker} from '../../../ui/v7/components';
+ import {useStudyUi} from '../../../data/StudyUiRelease';
+ import {useEffect,useId,useRef,useState,useSyncExternalStore,type FormEvent,type ReactNode} from 'react';
+@@ -51,6 +52,8 @@ function CardPanel({fallback=null,initial,onCancel,onSaved,stayOnSave,reviewEmpt
+  useEffect(()=>{live.current=true;return()=>{live.current=false;};},[]);
+  useEffect(()=>{if(open&&!pending)first.current?.focus();},[open,pending]);
+  const paths=(projects.data??[]).filter(path=>!path.system&&path.status!=='archived');
++ const pathKey=ownerId?'id':'slug';
++ const pathLabels=projectPickerLabels(paths,pathKey,'Create a new path');
+  const available=chosenPath===null?paths[0]:paths.find(row=>row.id===chosenPath||row.slug===chosenPath);
+  const slug=available?.slug??'';
+  const path:Path=available?{kind:'existing',slug,...(ownerId?{id:available.id}:{})}:{kind:'new',title:title.trim()};
+@@ -150,10 +153,8 @@ function CardPanel({fallback=null,initial,onCancel,onSaved,stayOnSave,reviewEmpt
+   {!open&&!pending?<button ref={trigger} type="button" className="v7-button v7-primary" onClick={()=>setOpen(true)}><span>{callToAction}</span></button>
+   :<form onSubmit={save} className="v7-form-stack v7-first-card-form">
+    {pending?<p role="status">Your draft is saved in this tab. Retry to open the exact saved card.</p>:<>
+-    {paths.length>0&&<Picker label="Path" value={available?.title??paths.find(row=>row.slug===slug)?.title??'Create a new path'}
+-      options={[...paths.map(row=>row.title),'Create a new path']} onChange={title=>{
+-       const row=paths.find(path=>path.title===title);setChosenPath((ownerId?row?.id:row?.slug)??'');
+-      }}/>}
++    {paths.length>0&&<Picker label="Path" value={available?.[pathKey]??''}
++      options={[...pathLabels.keys(),'']} optionLabel={value=>pathLabels.get(value)??'Create a new path'} onChange={setChosenPath}/>}
+     {!slug&&<label className="v7-field-group">Path name<input className="v7-field" value={title}
+      required minLength={2} maxLength={80} onChange={event=>setTitle(event.target.value)}/></label>}
+     <div className="v7-field-group">
+diff --git a/src/features/insights/v7/GoalEditor.tsx b/src/features/insights/v7/GoalEditor.tsx
+index b991ad4..811fba7 100644
+--- a/src/features/insights/v7/GoalEditor.tsx
++++ b/src/features/insights/v7/GoalEditor.tsx
+@@ -67,8 +67,8 @@ export function GoalEditor({goal,onClose,onSaved}: {goal:GoalRecord|null;onClose
+       </>}
+       <RulerSlider label="Focus target" min={5} max={Math.max(2400,minutes)} step={5} value={minutes}
+         format={formatDuration} tickFormat={value=>Math.round(value/60)+' h'} onChange={setMinutes}/>
+-      {!goal?.projectId&&<Picker label="Subject" value={subjectRows.find(row=>row.id===subjectId)?.name??'All subjects'}
+-        options={['All subjects',...subjectRows.map(row=>row.name)]} onChange={label=>setSubject(subjectRows.find(row=>row.name===label)?.id??'')}/>}
++      {!goal?.projectId&&<Picker label="Subject" value={subjectId} optionLabel={id=>subjectRows.find(row=>row.id===id)?.name??'All subjects'}
++        options={['',...subjectRows.map(row=>row.id)]} onChange={setSubject}/>}
+       {error&&<p role="alert">{error}</p>}
+     </div>
+   </Sheet>;
+diff --git a/src/features/ritual/v7/CloseDayV7.tsx b/src/features/ritual/v7/CloseDayV7.tsx
+index 42b4406..034194b 100644
+--- a/src/features/ritual/v7/CloseDayV7.tsx
++++ b/src/features/ritual/v7/CloseDayV7.tsx
+@@ -193,8 +193,8 @@ export default function CloseDayV7(){
+      <p className="v7-meta">{formatClock(data.tomorrow.startsAt,{zone:tz})}–{formatClock(data.tomorrow.endsAt,{zone:tz})}</p></>:
+      <><p className="v7-cd-title">Nothing planned yet</p><Link className="v7-button v7-secondary v7-small" to={'/calendar?view=day&date='+tomorrowDate}><span>Start a plan for tomorrow</span></Link></>}</div>
+    <label className="v7-cd-field">Aim for tomorrow<input maxLength={200} placeholder="What will you understand?" value={aim} onChange={event=>setAim(event.target.value)}/></label>
+-   {data.tasks.length>0&&<Picker label="First task tomorrow" value={data.tasks.find(task=>task.id===first)?.title??'Not chosen yet'}
+-    options={['Not chosen yet',...data.tasks.map(task=>task.title)]} onChange={title=>setFirst(data.tasks.find(task=>task.title===title)?.id??'')}/>}
++   {data.tasks.length>0&&<Picker label="First task tomorrow" value={first}
++    options={['',...data.tasks.map(task=>task.id)]} optionLabel={id=>data.tasks.find(task=>task.id===id)?.title??'Not chosen yet'} onChange={setFirst}/>}
+    {already&&<p className="v7-meta" role="status"><Check aria-hidden="true"/> This day is closed.</p>}
+   </section>}
+   {data&&page&&<Dock inset="edge" className="v7-cd-footer v7-cd-footer-page">
+diff --git a/src/features/tasks/v7/TaskSheetV7.tsx b/src/features/tasks/v7/TaskSheetV7.tsx
+index cd6a11e..d3d3a08 100644
+--- a/src/features/tasks/v7/TaskSheetV7.tsx
++++ b/src/features/tasks/v7/TaskSheetV7.tsx
+@@ -1,3 +1,4 @@
++import {projectPickerLabels} from '../../../lib/projectPickerLabels';
+ import {Disclosure} from '../../../ui/v7/Disclosure';
+ import {RulerTime} from '../../../ui/v7/RulerTime';
+ import {RulerSlider} from '../../../ui/v7/RulerSlider';
+@@ -57,8 +58,7 @@ export default function TaskSheetV7({onDismiss,task,initialDraft,initialTitle,on
+  const [subjectId,setSubjectId]=useState(task?.subjectId??draft?.subjectId??'');
+  const [projectId,setProjectId]=useState(task?.projectId??draft?.projectId??'');
+  const subjectRows=subjects.data??[],projectRows=useMemo(()=>(projects.data??[]).filter(p=>p.status!=='archived'),[projects.data]);
+- const subjectNames=['Unassigned',...subjectRows.map(s=>s.name)];
+- const projectNames=['No path',...projectRows.map(p=>projectRows.filter(q=>q.title===p.title).length>1?p.title+' · '+p.subject.name:p.title)];
++ const pathLabels=useMemo(()=>projectPickerLabels(projectRows,'id','No path'),[projectRows]);
+  async function save(){
+   if(busy.current)return;
+   if(dueKind!=='none'&&!datesReady){
+@@ -97,9 +97,9 @@ export default function TaskSheetV7({onDismiss,task,initialDraft,initialTitle,on
+     <Picker label="Due" value={label(DUE,dueKind)} options={Object.keys(DUE)} onChange={value=>setDueKind(DUE[value])}/>
+     {dueKind!=='none'&&datesReady&&<DatePicker compact label="Due date" today={localWallParts(new Date().toISOString(),zone).day}
+       value={dueDate} onChange={value=>{dueEdited.current=true;setDueDate(value);}}/>}
+-    <Picker label="Path" optional value={projectNames[projectRows.findIndex(p=>p.id===projectId)+1]??'No path'}
+-      options={projectNames} onChange={name=>{
+-       const path=projectRows[projectNames.indexOf(name)-1];setProjectId(path?.id??'');if(path)setSubjectId(path.subject.id);
++    <Picker label="Path" optional value={projectId} optionLabel={id=>pathLabels.get(id)??'No path'}
++      options={['',...pathLabels.keys()]} onChange={id=>{
++       const path=projectRows.find(row=>row.id===id);setProjectId(path?.id??'');if(path)setSubjectId(path.subject.id);
+       }}/>
+    </div>
+    {dueKind!=='none'&&!datesReady&&<p role="status">Loading your time zone…</p>}
+@@ -112,8 +112,8 @@ export default function TaskSheetV7({onDismiss,task,initialDraft,initialTitle,on
+       onChange={event=>setEstimate(event.target.value.replace(/[^\d]/g,''))}/>
+     </Disclosure>
+     <Picker label="Priority" value={label(PRIORITY,priority)} options={Object.keys(PRIORITY)} onChange={value=>setPriority(PRIORITY[value])}/>
+-    <Picker label="Subject" optional value={subjectRows.find(s=>s.id===subjectId)?.name??'Unassigned'}
+-     options={subjectNames} onChange={name=>setSubjectId(subjectRows.find(s=>s.name===name)?.id??'')}/>
++    <Picker label="Subject" optional value={subjectId} optionLabel={id=>subjectRows.find(s=>s.id===id)?.name??'Unassigned'}
++     options={['',...subjectRows.map(row=>row.id)]} onChange={setSubjectId}/>
+    </Disclosure>
+    {error&&!titleError&&<p className="v7-error" role="alert"><CircleX aria-hidden="true"/>{error}</p>}
+    <button type="submit" hidden/>
+diff --git a/src/features/time-log/v7/EntrySheetV7.tsx b/src/features/time-log/v7/EntrySheetV7.tsx
+index dc3d966..5936bab 100644
+--- a/src/features/time-log/v7/EntrySheetV7.tsx
++++ b/src/features/time-log/v7/EntrySheetV7.tsx
+@@ -1,3 +1,4 @@
++import {projectPickerLabels} from '../../../lib/projectPickerLabels';
+ import {useMemo,useState} from 'react';
+ import {CircleX,Plus,Trash2} from 'lucide-react';
+ import {getStudyApi} from '../../../data/study';
+@@ -38,7 +39,7 @@ export function EntrySheetV7({entry,onChange,onClose,busy}:{entry:StudyEntryReco
+  const [splitOpen,setSplitOpen]=useState(false),[splitDay,setSplitDay]=useState(()=>rows[0]?.startDay??localWallParts(new Date().toISOString(),zone).day),[splitTime,setSplitTime]=useState('');
+  const [submitting,setSubmitting]=useState(false),[error,setError]=useState('');
+  const validation=intervalsFromRows(rows,zone),disabled=busy||submitting;
+- const projectNames=['No path',...projectRows.map(p=>p.title)];
++ const pathLabels=useMemo(()=>projectPickerLabels(projectRows,'id','No path'),[projectRows]);
+  async function commit(work:()=>Promise<unknown>){
+   if(disabled)return;setSubmitting(true);setError('');
+   try{await work();await onChange();}
+@@ -69,8 +70,8 @@ export function EntrySheetV7({entry,onChange,onClose,busy}:{entry:StudyEntryReco
+    <Picker label="How focused" value={ratingText(rating)} options={['Not rated',...studyRatings.map(n=>ratingText(n))]} onChange={text=>setRating(studyRatings.find(n=>ratingText(n)===text)??null)}/>
+    <div className="v7-field-group"><label htmlFor={'reflection-'+entry.id}>Reflection <span className="v7-field-optional">· Optional</span></label>
+     <textarea id={'reflection-'+entry.id} className="v7-field v7-textarea" rows={3} value={reflection} onChange={event=>setReflection(event.target.value)} placeholder="What did you learn?"/></div>
+-   <Picker label="Path" optional value={projectRows.find(p=>p.id===relations.projectId)?.title??'No path'} options={projectNames}
+-    onChange={name=>{const project=projectRows.find(p=>p.title===name);setRelations(changeStudyProject(relations,project?{id:project.id,subjectId:project.subject.id}:null));}}/>
++   <Picker label="Path" optional value={relations.projectId} options={['',...pathLabels.keys()]} optionLabel={id=>pathLabels.get(id)??'No path'}
++    onChange={id=>{const project=projectRows.find(p=>p.id===id);setRelations(changeStudyProject(relations,project?{id:project.id,subjectId:project.subject.id}:null));}}/>
+    <fieldset className="v7-interval-list"><legend className="v7-subhead">Study intervals</legend>
+     {rows.map((row,index)=><div key={index} className="v7-interval-row" role="group" aria-label={'Interval '+(index+1)}>
+      <div className="v7-interval-head"><Segmented label={'Interval '+(index+1)+' type'} options={['Focus','Break']} value={row.kind==='focus'?'Focus':'Break'} onChange={value=>update(index,{kind:value==='Focus'?'focus':'break'})}/>
+diff --git a/src/lib/projectPickerLabels.ts b/src/lib/projectPickerLabels.ts
+new file mode 100644
+index 0000000..c44269a
+--- /dev/null
++++ b/src/lib/projectPickerLabels.ts
+@@ -0,0 +1,10 @@
++import type {ProjectSummary} from '../data/types';
++
++/** Distinct project slugs disambiguate equal titles and titles matching the empty choice. */
++export function projectPickerLabels(projects: readonly Pick<ProjectSummary,'id'|'slug'|'title'>[], key: 'id'|'slug', emptyLabel: string) {
++  const counts = new Map<string,number>();
++  for (const project of projects) counts.set(project.title,(counts.get(project.title)??0)+1);
++  return new Map(projects.map(project => [
++    project[key], counts.get(project.title)! > 1 || project.title === emptyLabel ? project.title + ' · ' + project.slug : project.title,
++  ]));
++}

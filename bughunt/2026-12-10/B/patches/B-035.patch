@@ -1,0 +1,124 @@
+diff --git a/foreman/cli.py b/foreman/cli.py
+index 2f79b2a..3c17bc1 100644
+--- a/foreman/cli.py
++++ b/foreman/cli.py
+@@ -96,7 +96,7 @@ def digest_posts(views, world: World, state: dict, escalations, picks, oq_keys:
+                                            urgent=f"{text}. Revert or incident fix needed."))
+                 urgent[repo] = k
+     for repo in list(urgent):
+-        if not world.main_red.get(repo):
++        if world.main_red.get(repo) is False or repo not in world.main_red:
+             del urgent[repo]
+     slot = digest_slot(world.now, world.settings["digest"]["times_ist"])
+     if slot and d.get("last_slot") != slot.isoformat():
+diff --git a/foreman/collect.py b/foreman/collect.py
+index b3409ba..c35ea4e 100644
+--- a/foreman/collect.py
++++ b/foreman/collect.py
+@@ -166,15 +166,38 @@ def reverted_numbers(title: str) -> list[int]:
+ def main_is_red(gh: GitHub, full: str, workflows: list[str] | None) -> bool:
+     # Any event on main: core's full suite (CI) runs on main by workflow_dispatch after each merge, not on push
+     # (incident #2012, 6 Dec 2026, went unseen while this asked for push runs only).
+-    data = gh.get(f"repos/{full}/actions/runs", {"branch": "main", "per_page": 100}) or {}
++    if workflows == ["none"]:
++        return False
++    endpoint = f"repos/{full}/actions"
++    data = gh.get(f"{endpoint}/runs", {"branch": "main", "per_page": 100}) or {}
++    runs = data.get("workflow_runs", [])
+     latest: dict[str, dict] = {}
+-    for run in data.get("workflow_runs", []):  # newest first
+-        if run.get("status") != "completed":
+-            continue
+-        if workflows and run["name"] not in workflows:
+-            continue
+-        latest.setdefault(run["name"], run)
+-    return any(r.get("conclusion") in FAILED for r in latest.values())
++    for run in runs:  # newest first
++        if run.get("status") == "completed" and (not workflows or run["name"] in workflows):
++            latest.setdefault(run["name"], run)
++    if any(run.get("conclusion") in FAILED for run in latest.values()):
++        return True
++    if len(runs) < 100 or workflows and all(name in latest for name in workflows):
++        return False
++
++    # Busy repositories can have over 1,000 unrelated main runs between deployments. Look up only the
++    # workflows absent from the recent feed, then ask for each one's latest completed main run directly.
++    page = 1
++    while True:
++        listed = gh.get(f"{endpoint}/workflows", {"per_page": 100, "page": page}) or {}
++        entries = listed.get("workflows", [])
++        for workflow in entries:
++            name = workflow["name"]
++            if name in latest or workflows and name not in workflows:
++                continue
++            result = gh.get(f"{endpoint}/workflows/{workflow['id']}/runs",
++                            {"branch": "main", "status": "completed", "per_page": 1}) or {}
++            completed = result.get("workflow_runs", [])
++            if completed and completed[0].get("conclusion") in FAILED:
++                return True
++        if len(entries) < 100:
++            return False
++        page += 1
+ 
+ 
+ def collect_orders(gh: GitHub, control: str, crew: str, owner: str = "") -> list[Order]:
+@@ -211,7 +234,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
+     cache = cache_store.setdefault("prs", {})
+     seen_keys: set[str] = set()
+     prs: dict[str, list[PR]] = defaultdict(list)
+-    main_red: dict[str, bool] = {}
++    main_red: dict[str, bool | None] = {}
+     notes: list[str] = []
+     reverted: set[tuple[str, int]] = set()
+     open_counts: dict[str, int] = {}
+@@ -263,7 +286,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
+             main_red[short] = main_is_red(gh, full, settings.get("main_workflows", {}).get(short))
+         except GitHubError as e:
+             notes.append(f"{short}: could not read main status ({e})")
+-            main_red[short] = False
++            main_red[short] = None
+     for key in list(cache):
+         if key not in seen_keys:
+             del cache[key]
+diff --git a/foreman/engine.py b/foreman/engine.py
+index 6aad46c..3355e44 100644
+--- a/foreman/engine.py
++++ b/foreman/engine.py
+@@ -313,7 +313,7 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
+             since = parse.ts(red_since[repo])
+             if now - since > timedelta(minutes=timing["main_red_alert_minutes"]):
+                 escalations.append((f"main:{repo}:{red_since[repo]}", f"{repo}: `main` red since {red_since[repo][:16]}Z"))
+-        else:
++        elif red is False:
+             red_since.pop(repo, None)
+ 
+     return views, escalations
+diff --git a/foreman/model.py b/foreman/model.py
+index 3935251..ee2b10d 100644
+--- a/foreman/model.py
++++ b/foreman/model.py
+@@ -72,7 +72,7 @@ class World:
+     tasks: dict[str, dict]  # id -> task dict from tasks.yaml, in file order
+     settings: dict
+     prs: dict[str, list[PR]]  # task id -> PRs (open, and merged in the last 7 days)
+-    main_red: dict[str, bool]  # repo short name -> True if main is red now
++    main_red: dict[str, bool | None]  # None when the status read is unavailable
+     orders: list[Order]
+     spec_changed: dict[str, datetime] = field(default_factory=dict)  # task -> last commit to specs/<id>.md
+     notes: list[str] = field(default_factory=list)  # collection warnings, shown on the board
+diff --git a/foreman/render.py b/foreman/render.py
+index 9faf7f6..50c603a 100644
+--- a/foreman/render.py
++++ b/foreman/render.py
+@@ -175,9 +175,9 @@ def board(views: dict[str, TaskView], world: World, open_orders: list[Order], es
+                   "The gate cannot read these phrases, so it reports out-of-scope paths to the reviewer instead of "
+                   "failing for these tasks.", ""]
+         lines += [f"- {x}" for x in scope_todo]
+-    red = [r for r, is_red in world.main_red.items() if is_red]
++    health = {True: "**red**", False: "green", None: "unavailable"}
+     lines += ["", "## `main` health", ""]
+-    lines += [f"- {r}: " + ("**red**" if r in red else "green") for r in sorted(world.main_red)]
++    lines += [f"- {r}: {health[world.main_red[r]]}" for r in sorted(world.main_red)]
+     if planned is not None and world.settings["mode"] != "live":
+         lines += ["", "## Shadow mode: orders live mode would file now", ""]
+         files = [a for a in planned if a.op == "file"]

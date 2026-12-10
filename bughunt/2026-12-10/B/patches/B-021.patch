@@ -1,0 +1,117 @@
+diff --git a/src/features/ritual/Page.tsx b/src/features/ritual/Page.tsx
+index 5669d96..e773293 100644
+--- a/src/features/ritual/Page.tsx
++++ b/src/features/ritual/Page.tsx
+@@ -1,6 +1,7 @@
+ // N69 v6 ritual uses existing owner-only APIs; it cannot close future dates.
+ import {retryLazy} from '../../app/lazyModule';
+ import {Suspense,useEffect,useState} from 'react';
++import {authGeneration} from '../../data/authBoundary';
+ import {v7Screen} from '../../app/v7Kit';
+ import {Link,useSearchParams} from 'react-router';
+ import type {CalendarBlockRecord} from '../../data/study/contract';
+@@ -36,8 +37,17 @@ function LegacyRitualPage(){
+  const [tasks,setTasks]=useState<TaskRecord[]>([]);
+  const [thoughts,setThoughts]=useState<ParkedThought[]>([]);
+  const [saved,setSaved]=useState<StudyEntryRecord[]>([]);
+- const [carry,setCarry]=useState<Set<string>>(new Set());
+- const [first,setFirst]=useState('');
++ const draftKey=JSON.stringify([authGeneration(),date,zone]);
++ const [draft,setDraft]=useState<{key:string;carry?:Set<string>;first?:string}>();
++ const currentDraft=draft?.key===draftKey?draft:undefined;
++ const ritual=plan?.ritual??{};
++ const savedCarry=Array.isArray(ritual.carryOverTaskIds)
++  ?ritual.carryOverTaskIds.filter((id):id is string=>typeof id==='string'):[];
++ const carry=currentDraft?.carry??new Set(savedCarry);
++ const first=currentDraft?.first??(typeof ritual.tomorrowFirstTaskId==='string'?ritual.tomorrowFirstTaskId:plan?.tomorrowFirstTaskId??'');
++ function changeDraft(change:{carry?:Set<string>;first?:string}){
++  setDraft(previous=>({...(previous?.key===draftKey?previous:undefined),key:draftKey,...change}));
++ }
+  const [tomorrowBlock,setTomorrowBlock]=useState<CalendarBlockRecord|null>(null);
+  const [error,setError]=useState<string|null>(null);
+  const [loading,setLoading]=useState(true),[busy,setBusy]=useState(false);
+@@ -102,12 +112,6 @@ function LegacyRitualPage(){
+    if(!active)return;
+    setTomorrowBlock(nextBlock);
+    setPlan(p);setTasks(tasksOut);setThoughts(thoughtOut);setSaved(todayEntries);
+-   const ritual=p?.ritual??{};
+-   const remembered=Array.isArray(ritual.carryOverTaskIds)
+-    ?ritual.carryOverTaskIds.filter((id):id is string=>typeof id==='string'):[];
+-   setCarry(new Set(remembered));
+-   setFirst(typeof ritual.tomorrowFirstTaskId==='string'?
+-    ritual.tomorrowFirstTaskId:p?.tomorrowFirstTaskId??'');
+   })().catch(e=>{if(active)setError(e instanceof Error?e.message:'Could not load the day')})
+    .finally(()=>{if(active)setLoading(false)});
+   return()=>{active=false};
+@@ -181,16 +185,16 @@ function LegacyRitualPage(){
+      {tasks.map(task=><li key={task.id}>
+       <label className="flex min-h-11 items-center gap-2">
+        <input type="checkbox" checked={carry.has(task.id)}
+-        onChange={e=>setCarry(previous=>{
+-         const next=new Set(previous);if(e.target.checked)next.add(task.id);else next.delete(task.id);
+-         return next;
+-        })}/>
++        onChange={e=>{
++         const next=new Set(carry);if(e.target.checked)next.add(task.id);else next.delete(task.id);
++         changeDraft({carry:next});
++        }}/>
+        <span className="break-words text-label">{task.title}</span>
+       </label>
+      </li>)}
+     </ul>}
+     <label className="mt-2 flex flex-col gap-1 text-label">Tomorrow's first task
+-     <select className={control} value={first} onChange={e=>setFirst(e.target.value)}>
++     <select className={control} value={first} onChange={e=>changeDraft({first:e.target.value})}>
+       <option value="">Not chosen yet</option>
+       {tasks.map(task=><option key={task.id} value={task.id}>{task.title}</option>)}
+      </select>
+diff --git a/src/features/ritual/v7/CloseDayV7.tsx b/src/features/ritual/v7/CloseDayV7.tsx
+index 42b4406..1e0e3f7 100644
+--- a/src/features/ritual/v7/CloseDayV7.tsx
++++ b/src/features/ritual/v7/CloseDayV7.tsx
+@@ -1,4 +1,5 @@
+ import {Dock} from '../../../ui/v7/Dock';
++import {authGeneration} from '../../../data/authBoundary';
+ import {useStudyUi} from '../../../data/StudyUiRelease';
+ import {isFlagOn} from '../../../flags';
+ import {useCallback,useEffect,useMemo,useRef,useState} from 'react';
+@@ -64,7 +65,16 @@ export default function CloseDayV7(){
+  // The day closing lands with the completion haptic (it used to ride on the day-closed animation).
+  useEffect(()=>{haptic('complete');},[]);
+  const [step,setStep]=useState<CloseStep>(0),[data,setData]=useState<DayData|null>(null),[error,setError]=useState(''),[reload,setReload]=useState(0);
+- const [busy,setBusy]=useState(false),[closed,setClosed]=useState(false),[aim,setAim]=useState(''),[first,setFirst]=useState('');
++ const [busy,setBusy]=useState(false),[closed,setClosed]=useState(false);
++ const [draft,setDraft]=useState<{key:string;aim?:string;first?:string}>();
++ const draftKey=JSON.stringify([authGeneration(),date,zone]);
++ const edits=draft?.key===draftKey?draft:undefined;
++ const ritual=data?.plan?.ritual;
++ const aim=edits?.aim??(typeof ritual?.tomorrowAim==='string'?ritual.tomorrowAim:'');
++ const first=edits?.first??(typeof ritual?.tomorrowFirstTaskId==='string'?ritual.tomorrowFirstTaskId:data?.plan?.tomorrowFirstTaskId??'');
++ function updateDraft(patch:{aim?:string;first?:string}){
++  setDraft(current=>({...(current?.key===draftKey?current:undefined),key:draftKey,...patch}));
++ }
+  const timer=useRef<number|null>(null);
+  useEffect(()=>()=>{if(timer.current)window.clearTimeout(timer.current);},[]);
+  // LT7: Day closed is one tap away on this page: fetch its player in idle time.
+@@ -89,9 +99,6 @@ export default function CloseDayV7(){
+    // V03: the same definition as Today's Practice target.
+    const practice=await loadAllPracticeTopics('active').then(topics=>practiceProgress(topics,date,tz)).catch(()=>null);
+    if(!live)return;
+-   const ritual=plan?.ritual??{};
+-   setFirst(typeof ritual.tomorrowFirstTaskId==='string'?ritual.tomorrowFirstTaskId:plan?.tomorrowFirstTaskId??'');
+-   setAim(typeof ritual.tomorrowAim==='string'?ritual.tomorrowAim:'');
+    setData({plan,tasks,thoughts,saved:entries.filter(entry=>savedFocusTouchesOwnerDay(entry,date,tz)),blocks,tomorrow,reviewsDone,practice});
+    setError('');
+   })().catch(failure=>{if(live)setError(failure instanceof Error?failure.message:'Erratum: the day didn’t load. Try again.');});
+@@ -192,9 +199,9 @@ export default function CloseDayV7(){
+    <div className="v7-cd-hero">{data.tomorrow?<><p className="v7-eyebrow">{data.tomorrow.suggested?'Suggested first block':'First block'}</p><p className="v7-cd-title">{data.tomorrow.title}</p>
+      <p className="v7-meta">{formatClock(data.tomorrow.startsAt,{zone:tz})}–{formatClock(data.tomorrow.endsAt,{zone:tz})}</p></>:
+      <><p className="v7-cd-title">Nothing planned yet</p><Link className="v7-button v7-secondary v7-small" to={'/calendar?view=day&date='+tomorrowDate}><span>Start a plan for tomorrow</span></Link></>}</div>
+-   <label className="v7-cd-field">Aim for tomorrow<input maxLength={200} placeholder="What will you understand?" value={aim} onChange={event=>setAim(event.target.value)}/></label>
++   <label className="v7-cd-field">Aim for tomorrow<input maxLength={200} placeholder="What will you understand?" value={aim} onChange={event=>updateDraft({aim:event.target.value})}/></label>
+    {data.tasks.length>0&&<Picker label="First task tomorrow" value={data.tasks.find(task=>task.id===first)?.title??'Not chosen yet'}
+-    options={['Not chosen yet',...data.tasks.map(task=>task.title)]} onChange={title=>setFirst(data.tasks.find(task=>task.title===title)?.id??'')}/>}
++    options={['Not chosen yet',...data.tasks.map(task=>task.title)]} onChange={title=>updateDraft({first:data.tasks.find(task=>task.title===title)?.id??''})}/>}
+    {already&&<p className="v7-meta" role="status"><Check aria-hidden="true"/> This day is closed.</p>}
+   </section>}
+   {data&&page&&<Dock inset="edge" className="v7-cd-footer v7-cd-footer-page">

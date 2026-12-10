@@ -1,0 +1,13 @@
+diff --git a/supabase/functions/push/handler.ts b/supabase/functions/push/handler.ts
+index d795e6a9..664d9978 100644
+--- a/supabase/functions/push/handler.ts
++++ b/supabase/functions/push/handler.ts
+@@ -62,7 +62,7 @@ export async function handlePush(request: {method: string; secret: string | null
+       data.ownerId=userId;data.revision=String(Math.max(...ids));
+       const results = await Promise.all(tokens.map(async token => ({token, result: await deps.sender.send(token.token, data, {collapseKey: 'timer', ttlSeconds: 60})})));
+       for (const {token, result} of results) if (result === 'gone') await deps.db.deleteToken(token.id);
+-      if (results.some(item => item.result === 'sent')) {await deps.db.finish(ids, 'sent'); counts.sent += ids.length;}
++      if (results.some(item => item.result === 'sent') && !results.some(item => item.result === 'retry')) {await deps.db.finish(ids, 'sent'); counts.sent += ids.length;}
+       else if (results.some(item => item.result === 'retry') && Math.max(...group.map(row => row.attempts)) < MAX_ATTEMPTS) counts.retry += ids.length;
+       else {await deps.db.finish(ids, 'failed'); counts.failed += ids.length;}
+     } catch {

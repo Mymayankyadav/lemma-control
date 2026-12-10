@@ -1,0 +1,2121 @@
+{
+  "baseline": "92641b5c3a0bdf8a592fa05d369b86c34cb6f99c",
+  "generatedAt": "2026-12-10T08:47:19.940235+00:00",
+  "dependencySetup": {
+    "versioned": [
+      "Node 24.22.3",
+      "Deno 2.9.9",
+      "PostgreSQL 17.12",
+      "pg 8.16.3",
+      "tsx 4.23.15",
+      "ajv 8.17.1",
+      "@modelcontextprotocol/server 2.4.0",
+      "@supabase/supabase-js 2.118.0",
+      "zod 4.3.6"
+    ],
+    "install": "npm ci; npm install --no-save --package-lock=false pg@8.16.3 tsx@4.23.15 ajv@8.17.1 @modelcontextprotocol/server@2.4.0 @supabase/supabase-js@2.118.0 zod@4.3.6",
+    "testSupport": [
+      "tests/support/node-edge-imports.mjs",
+      "tests/support/deno-native-imports.json"
+    ],
+    "localOnly": "Run commands from a disposable copy of the full pinned repository after overlaying the relevant regression and test support paths. All DB fixture URLs must be loopback. The local test wrapper provisioned native PostgreSQL when Docker was unavailable."
+  },
+  "entries": [
+    {
+      "id": "A-001",
+      "regression": "tests/mcp/sql/reader-markdown-quota-replay.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/reader-markdown-quota-replay.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/reader-markdown-quota-replay.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-001-baseline.log",
+      "patchedLog": "evidence/fix/A-001-patched.log",
+      "unappliedPatch": "patches/A-001.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/reader-import/handler.ts:57\u201362",
+      "baselineLocations": [
+        "supabase/functions/reader-import/handler.ts:57\u201362",
+        "supabase/migrations/20261222061805_research_02_reader.sql:94\u2013118"
+      ],
+      "scopeNotes": "Atomic receipt replay and the shared hourly Markdown/arXiv quota. Already successfully indexed in native two-session races by Verify.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/reader-markdown-quota-replay.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/reader-markdown-quota-replay.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-002",
+      "regression": "tests/mcp/sql/notify-owner-rotation.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-owner-rotation.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/notify-owner-rotation.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-002-baseline.log",
+      "patchedLog": "evidence/fix/A-002-patched.log",
+      "unappliedPatch": "patches/A-002.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/tick.ts:85",
+      "baselineLocations": [
+        "supabase/functions/push/tick.ts:85",
+        "supabase/functions/push/index.ts:39",
+        "supabase/migrations/20261214200000_n164_notify_delivery.sql:8\u201316"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/notify-owner-rotation.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-owner-rotation.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-003",
+      "regression": "tests/edge/notify-rhythm-cooldown.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/notify-rhythm-cooldown.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/notify-rhythm-cooldown.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-003-baseline.log",
+      "patchedLog": "evidence/fix/A-003-patched.log",
+      "unappliedPatch": "patches/A-003.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/notice.ts:211\u2013213",
+      "baselineLocations": [
+        "supabase/functions/push/notice.ts:211\u2013213",
+        "supabase/functions/notify/rules.ts:154\u2013155"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/notify-rhythm-cooldown.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/notify-rhythm-cooldown.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-004",
+      "regression": "tests/edge/notify-behind-repeat.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/notify-behind-repeat.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/notify-behind-repeat.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-004-baseline.log",
+      "patchedLog": "evidence/fix/A-004-patched.log",
+      "unappliedPatch": "patches/A-004.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/notice.ts:136\u2013143",
+      "baselineLocations": [
+        "supabase/functions/push/notice.ts:136\u2013143",
+        "supabase/migrations/20261214200000_n164_notify_delivery.sql:24\u201336"
+      ],
+      "additionalRegression": "tests/mcp/sql/notify-overdue-history-window.mjs",
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/notify-overdue-history-window.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-overdue-history-window.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-004"
+          ],
+          "baselineLog": "evidence/fix/A-004-window-baseline.log",
+          "patchedLog": "evidence/fix/A-004-window-patched.log"
+        }
+      ],
+      "scopeNotes": "The second native test exercises the point where 50 unrelated newer reminder keys evict a 12-day overdue history entry.",
+      "coveredScenarios": [
+        "weekly recurrence and retained cooldown after 50 unrelated keys"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/notify-behind-repeat.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/notify-behind-repeat.test.ts",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/notify-overdue-history-window.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-overdue-history-window.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-004"
+          ],
+          "baselineLog": "evidence/fix/A-004-window-baseline.log",
+          "patchedLog": "evidence/fix/A-004-window-patched.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-005",
+      "regression": "tests/edge/mcp-note-due.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-note-due.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-note-due.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-005-baseline.log",
+      "patchedLog": "evidence/fix/A-005-patched.log",
+      "unappliedPatch": "patches/A-005.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:198",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:198",
+        "supabase/functions/mcp/db.ts:27\u201330"
+      ],
+      "scopeNotes": "A-005 and A-018 have the same production diff. Apply that diff once to exercise both tests together.",
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-note-due.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-note-due.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-006",
+      "regression": "tests/edge/mcp-propose-existing-card.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-propose-existing-card.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-propose-existing-card.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-006-baseline.log",
+      "patchedLog": "evidence/fix/A-006-patched.log",
+      "unappliedPatch": "patches/A-006.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/write.ts:77\u201391",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/write.ts:77\u201391"
+      ],
+      "remainingRegression": {
+        "path": "tests/mcp/sql/mcp-overlapping-card-proposals.mjs",
+        "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-overlapping-card-proposals.mjs",
+        "role": "known residual",
+        "expectedOnBaseline": "fails with two active copies",
+        "expectedOnProposedPatch": "still fails with two active copies",
+        "prerequisites": [
+          "same disposable PostgreSQL 17 and test dependencies"
+        ],
+        "baselineLog": "evidence/fix/A-006-residual-baseline.log",
+        "patchedLog": "evidence/fix/A-006-residual-patched.log"
+      },
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-propose-existing-card.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-propose-existing-card.test.ts",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-overlapping-card-proposals.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-overlapping-card-proposals.mjs",
+          "role": "known residual",
+          "expectedOnBaseline": "fails with two active copies",
+          "expectedOnProposedPatch": "still fails with two active copies",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependencies"
+          ],
+          "baselineLog": "evidence/fix/A-006-residual-baseline.log",
+          "patchedLog": "evidence/fix/A-006-residual-patched.log"
+        }
+      ],
+      "scopeNotes": "Covers paginated discovery and errors while reading active notes. Overlapping direct proposals can still observe the same empty snapshot before both approve. The standalone proposal does not add transactional duplicate enforcement."
+    },
+    {
+      "id": "A-007",
+      "regression": "tests/edge/mcp-review-sibling-ready.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-review-sibling-ready.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-review-sibling-ready.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-007-baseline.log",
+      "patchedLog": "evidence/fix/A-007-patched.log",
+      "unappliedPatch": "patches/A-007.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:294\u2013300",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:294\u2013300",
+        "supabase/migrations/20261218002000_n195_study_review_targets.sql:68\u201370"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-review-sibling-ready.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-review-sibling-ready.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-008",
+      "regression": "tests/edge/mcp-old-project-history.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-old-project-history.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-old-project-history.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-008-baseline.log",
+      "patchedLog": "evidence/fix/A-008-patched.log",
+      "unappliedPatch": "patches/A-008.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:88\u2013110",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:88\u2013110"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-old-project-history.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-old-project-history.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-009",
+      "regression": "tests/mcp/sql/kite-missing-holding.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-missing-holding.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/kite-missing-holding.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-009-baseline.log",
+      "patchedLog": "evidence/fix/A-009-patched.log",
+      "unappliedPatch": "patches/A-009.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218007100_money_22_kite_holdings.sql:22\u201365",
+      "baselineLocations": [
+        "supabase/migrations/20261218007100_money_22_kite_holdings.sql:22\u201365",
+        "supabase/functions/money-sync/kite.ts:81"
+      ],
+      "scopeNotes": "A missing normalized holding is marked for reconciliation because absence alone does not establish that a position was sold. Broker history and lot evidence are retained.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/kite-missing-holding.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-missing-holding.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-010",
+      "regression": "tests/mcp/sql/kite-snapshot-order.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-snapshot-order.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/kite-snapshot-order.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-010-baseline.log",
+      "patchedLog": "evidence/fix/A-010-patched.log",
+      "unappliedPatch": "patches/A-010.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218007100_money_22_kite_holdings.sql:38\u201362",
+      "baselineLocations": [
+        "supabase/migrations/20261218007100_money_22_kite_holdings.sql:38\u201362",
+        "supabase/migrations/20261218005600_money_07_engine_runtime.sql:254\u2013331"
+      ],
+      "scopeNotes": "The revision orders admitted refresh requests. No upstream timestamp establishes provider observation order. The pinned claim RPC rejects both expired and unexpired running jobs.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/kite-snapshot-order.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-snapshot-order.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-011",
+      "regression": "tests/mcp/sql/capture-discard-replay.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/capture-discard-replay.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/capture-discard-replay.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-011-baseline.log",
+      "patchedLog": "evidence/fix/A-011-patched.log",
+      "unappliedPatch": "patches/A-011.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261222062001_bug2097_capture_text_replay.sql:57\u201384",
+      "baselineLocations": [
+        "supabase/migrations/20261222062001_bug2097_capture_text_replay.sql:57\u201384",
+        "supabase/migrations/20261218023000_life_05_capture.sql:297\u2013304",
+        "supabase/migrations/20261218022400_n303_quick_captures.sql:109\u2013113,152\u2013154,192"
+      ],
+      "scopeNotes": "Prior deleted capture IDs cannot be reconstructed. The receipt protects current and future lifecycle transitions from installation onward.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/capture-discard-replay.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/capture-discard-replay.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-012",
+      "regression": "tests/edge/mcp-placeholder-page-count.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-placeholder-page-count.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-placeholder-page-count.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-012-baseline.log",
+      "patchedLog": "evidence/fix/A-012-patched.log",
+      "unappliedPatch": "patches/A-012.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:251",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:251",
+        "supabase/functions/mcp/tools/write.ts:193\u2013197",
+        "supabase/functions/mcp/tools/transcribe.ts:19\u201322"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-placeholder-page-count.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-placeholder-page-count.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-013",
+      "regression": "tests/mcp/sql/mcp-disjoint-page-extent.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-disjoint-page-extent.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-disjoint-page-extent.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-013-baseline.log",
+      "patchedLog": "evidence/fix/A-013-patched.log",
+      "unappliedPatch": "patches/A-013.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/transcribe.ts:19\u201322,62\u201370",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/transcribe.ts:19\u201322,62\u201370"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-disjoint-page-extent.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-disjoint-page-extent.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-014",
+      "regression": "tests/edge/mcp-atlas-recent-attempt.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-atlas-recent-attempt.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-atlas-recent-attempt.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-014-baseline.log",
+      "patchedLog": "evidence/fix/A-014-patched.log",
+      "unappliedPatch": "patches/A-014.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/atlas.ts:21\u201324",
+      "baselineLocations": [
+        "supabase/functions/mcp/atlas.ts:21\u201324",
+        "supabase/functions/mcp/adaptive.ts:50\u201352"
+      ],
+      "scopeNotes": "The primary Deno file executes separate tests for recent Atlas attempts and adaptive evidence after 5,000 earlier rows.",
+      "coveredScenarios": [
+        "Atlas recent attempt after 5,000 rows",
+        "adaptive learner evidence after 5,000 rows"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-atlas-recent-attempt.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-atlas-recent-attempt.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-015",
+      "regression": "tests/mcp/sql/mcp-session-close-conflict.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-session-close-conflict.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-session-close-conflict.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-015-baseline.log",
+      "patchedLog": "evidence/fix/A-015-patched.log",
+      "unappliedPatch": "patches/A-015.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/write.ts:24\u201331,62\u201366",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/write.ts:24\u201331,62\u201366"
+      ],
+      "scopeNotes": "Stale automatic closure and stale explicit end_session both use a conditional update in the same transaction.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-session-close-conflict.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-session-close-conflict.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-016",
+      "regression": "tests/mcp/sql/money-daily-forecast-continuation.mjs",
+      "runtime": "Deno 2.9.9 + native PostgreSQL 17.12",
+      "commandFromRepository": "deno run --no-config --no-check --node-modules-dir=manual --allow-read --allow-env --allow-net=127.0.0.1 --allow-sys --import-map=tests/support/deno-native-imports.json tests/mcp/sql/money-daily-forecast-continuation.mjs",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache node ../../tools/with-postgres.mjs ../runtime/deno run --no-config --no-check --node-modules-dir=manual --cached-only --allow-read --allow-env --allow-net=127.0.0.1 --allow-sys --import-map=../runtime/native-test-map.json tests/mcp/sql/money-daily-forecast-continuation.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-016-baseline.log",
+      "patchedLog": "evidence/fix/A-016-patched.log",
+      "unappliedPatch": "patches/A-016.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218022300_money_58_skip_deleting_owners.sql:3\u201329",
+      "baselineLocations": [
+        "supabase/migrations/20261218022300_money_58_skip_deleting_owners.sql:3\u201329",
+        "supabase/migrations/20261218007200_money_23_worker_schedule.sql:51\u201352",
+        "supabase/migrations/20261218022300_money_58_skip_deleting_owners.sql:33\u201358",
+        "supabase/functions/money-engine/handler.ts:121\u2013125"
+      ],
+      "scopeNotes": "Invokes the real Deno worker with a synthetic local PostgREST transport and actual PostgreSQL RPCs. No external dispatch is contacted. Regenerate the component fingerprint for composed money-engine changes.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-daily-forecast-continuation.mjs",
+          "commandFromRepository": "deno run --no-config --no-check --node-modules-dir=manual --allow-read --allow-env --allow-net=127.0.0.1 --allow-sys --import-map=tests/support/deno-native-imports.json tests/mcp/sql/money-daily-forecast-continuation.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-017",
+      "regression": "tests/mcp/sql/kite-review-dedup.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-review-dedup.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/kite-review-dedup.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-017-baseline.log",
+      "patchedLog": "evidence/fix/A-017-patched.log",
+      "unappliedPatch": "patches/A-017.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218007100_money_22_kite_holdings.sql:50\u201355",
+      "baselineLocations": [
+        "supabase/migrations/20261218007100_money_22_kite_holdings.sql:50\u201355"
+      ],
+      "scopeNotes": "Existing null-origin historical discrepancies are preserved. Equal future discrepancies deduplicate; changed broker quantities can create a new review.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/kite-review-dedup.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-review-dedup.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-018",
+      "regression": "tests/mcp/sql/mcp-compound-card-reschedule.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-compound-card-reschedule.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-compound-card-reschedule.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-018-baseline.log",
+      "patchedLog": "evidence/fix/A-018-patched.log",
+      "unappliedPatch": "patches/A-018.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:194\u2013198",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:194\u2013198",
+        "supabase/migrations/20261029164341_lemma_functions.sql:72\u201383"
+      ],
+      "scopeNotes": "The production diff is identical to A-005. The regression requires both type transitions, each with a simultaneous due edit.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-compound-card-reschedule.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-compound-card-reschedule.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-019",
+      "regression": "tests/contracts/life-current-read-inputs.mjs",
+      "runtime": "Node 24.22.3",
+      "commandFromRepository": "node --experimental-transform-types tests/contracts/life-current-read-inputs.mjs",
+      "localRepeatCommandFromFixRepo": "node --experimental-transform-types tests/contracts/life-current-read-inputs.mjs",
+      "prerequisites": [
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-019-baseline.log",
+      "patchedLog": "evidence/fix/A-019-patched.log",
+      "unappliedPatch": "patches/A-019.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "contracts/manifest.json:29\u201340",
+      "baselineLocations": [
+        "contracts/manifest.json:29\u201340",
+        "contracts/v1/life-get.schema.json:7\u201317",
+        "contracts/v1/life-context.schema.json:7\u201317",
+        "supabase/functions/mcp/life-inputs.ts:6\u201321,78\u201393",
+        "contracts/v1/propose.schema.json:6\u201325",
+        "contracts/v1/access.schema.json:7\u201326",
+        "contracts/v1/lookup.schema.json:6\u201322",
+        "supabase/functions/mcp/life-inputs.ts:99\u2013165",
+        "contracts/v1/life-get.schema.json:19\u201343",
+        "contracts/v1/life-context.schema.json:25\u201363"
+      ],
+      "scopeNotes": "Adds v2 admission schemas for five tools and success-result envelopes for get and context, preserving v1. Context section contents stay JSON values keyed by an admitted section name. On integration run npm run contracts:gen to refresh tracked TypeScript outside contracts/** and produce Kotlin, then node contracts/generate.mjs --check. Browser-tool siblings and the other three tools\u2019 results are outside this patch.",
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/life-published-response-types.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/life-published-response-types.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-019"
+          ],
+          "baselineLog": "evidence/fix/A-019-results-baseline.log",
+          "patchedLog": "evidence/fix/A-019-results-patched.log"
+        }
+      ],
+      "coveredScenarios": [
+        "all five tool request schemas vs actual admission",
+        "retained v1 fixtures",
+        "current get body and context native success response"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/contracts/life-current-read-inputs.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/contracts/life-current-read-inputs.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/life-published-response-types.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/life-published-response-types.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-019"
+          ],
+          "baselineLog": "evidence/fix/A-019-results-baseline.log",
+          "patchedLog": "evidence/fix/A-019-results-patched.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-020",
+      "regression": "tests/mcp/sql/kite-forecast-current-job.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-forecast-current-job.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/kite-forecast-current-job.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-020-baseline.log",
+      "patchedLog": "evidence/fix/A-020-patched.log",
+      "unappliedPatch": "patches/A-020.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218005900_money_10_domain_commands.sql:163\u2013167",
+      "baselineLocations": [
+        "supabase/migrations/20261218005900_money_10_domain_commands.sql:163\u2013167",
+        "supabase/migrations/20261218022300_money_58_skip_deleting_owners.sql:89\u201392",
+        "supabase/migrations/20261218007100_money_22_kite_holdings.sql:66\u201367"
+      ],
+      "scopeNotes": "Legacy forecast keys carrying an actual released SHA256 watermark remain comparable; obsolete old jobs are superseded.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/kite-forecast-current-job.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-forecast-current-job.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-021",
+      "regression": "tests/mcp/sql/notify-not-today-study-default.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-not-today-study-default.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/notify-not-today-study-default.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-021-baseline.log",
+      "patchedLog": "evidence/fix/A-021-patched.log",
+      "unappliedPatch": "patches/A-021.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/notice.ts:74\u201388",
+      "baselineLocations": [
+        "supabase/functions/push/notice.ts:74\u201388",
+        "supabase/migrations/20261101123000_notify_actions.sql:131\u2013141"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/notify-not-today-study-default.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-not-today-study-default.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-022",
+      "regression": "tests/mcp/sql/notify-due-later-resend.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-due-later-resend.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/notify-due-later-resend.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-022-baseline.log",
+      "patchedLog": "evidence/fix/A-022-patched.log",
+      "unappliedPatch": "patches/A-022.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/notice.ts:117\u2013124",
+      "baselineLocations": [
+        "supabase/functions/push/notice.ts:117\u2013124",
+        "supabase/functions/notify/rules.ts:96\u2013104",
+        "supabase/migrations/20261214200000_n164_notify_delivery.sql:24\u201336"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/notify-due-later-resend.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-due-later-resend.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-023",
+      "regression": "tests/edge/reader-literal-headings.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/reader-literal-headings.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/reader-literal-headings.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-023-baseline.log",
+      "patchedLog": "evidence/fix/A-023-patched.log",
+      "unappliedPatch": "patches/A-023.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/reader-import/markdown.ts:66\u2013114",
+      "baselineLocations": [
+        "supabase/functions/reader-import/markdown.ts:66\u2013114",
+        "supabase/migrations/20261222061805_research_02_reader.sql:94\u2013118"
+      ],
+      "scopeNotes": "CommonMark block preservation has ten direct pinned Marked 18.1.2 comparisons in addition to the main Deno regression.",
+      "allTestCommands": [
+        {
+          "path": "tests/edge/reader-literal-headings.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/reader-literal-headings.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-024",
+      "regression": "tests/mcp/sql/mcp-checkpoint-front-zero.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-checkpoint-front-zero.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-checkpoint-front-zero.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-024-baseline.log",
+      "patchedLog": "evidence/fix/A-024-patched.log",
+      "unappliedPatch": "patches/A-024.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:199",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:199"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-checkpoint-front-zero.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-checkpoint-front-zero.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-025",
+      "regression": "tests/edge/mcp-cloze-review-faces.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-cloze-review-faces.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-cloze-review-faces.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-025-baseline.log",
+      "patchedLog": "evidence/fix/A-025-patched.log",
+      "unappliedPatch": "patches/A-025.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:304",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:304",
+        "supabase/functions/mcp/server.ts:90"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-cloze-review-faces.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-cloze-review-faces.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-026",
+      "regression": "tests/mcp/sql/mcp-future-new-review.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-future-new-review.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-future-new-review.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-026-baseline.log",
+      "patchedLog": "evidence/fix/A-026-patched.log",
+      "unappliedPatch": "patches/A-026.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:277\u2013282",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:277\u2013282",
+        "supabase/migrations/20261218002000_n195_study_review_targets.sql:39\u201351",
+        "supabase/migrations/20261120010000_card_schedule_command.sql:73\u201379"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-future-new-review.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-future-new-review.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-027",
+      "regression": "tests/mcp/sql/mcp-repeated-checkpoint-midpoints.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-repeated-checkpoint-midpoints.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-repeated-checkpoint-midpoints.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-027-baseline.log",
+      "patchedLog": "evidence/fix/A-027-patched.log",
+      "unappliedPatch": "patches/A-027.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:199",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:199",
+        "supabase/migrations/20261029164215_lemma_tables.sql:85\u201386"
+      ],
+      "scopeNotes": "The A-030 second test exercises one named reorder and prerequisite edit in a single transaction with both patches.",
+      "coveredScenarios": [
+        "named move after precision exhaustion",
+        "reorder and prerequisite replacement through one transaction"
+      ],
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "requiresPatches": [
+            "A-027",
+            "A-030"
+          ],
+          "baselineLog": null,
+          "patchedLog": "evidence/fix/A-027-A-030-combined.log"
+        }
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-repeated-checkpoint-midpoints.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-repeated-checkpoint-midpoints.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "requiresPatches": [
+            "A-027",
+            "A-030"
+          ],
+          "baselineLog": null,
+          "patchedLog": "evidence/fix/A-027-A-030-combined.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-028",
+      "regression": "tests/mcp/sql/mcp-generated-identifier-constraints.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-generated-identifier-constraints.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-generated-identifier-constraints.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-028-baseline.log",
+      "patchedLog": "evidence/fix/A-028-patched.log",
+      "unappliedPatch": "patches/A-028.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/text.ts:14\u201315",
+      "baselineLocations": [
+        "supabase/functions/mcp/text.ts:14\u201315",
+        "supabase/functions/mcp/tools/write.ts:190\u2013194",
+        "supabase/functions/mcp/tools/control.ts:50\u201356",
+        "supabase/functions/mcp/server.ts:221\u2013225,236",
+        "supabase/migrations/20261029164215_lemma_tables.sql:49,73"
+      ],
+      "scopeNotes": "The regression covers trailing-hyphen truncation, distinct CJK titles, and C#/C++ normalizing to the same ASCII slug.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-generated-identifier-constraints.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-generated-identifier-constraints.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-030",
+      "regression": "tests/mcp/sql/mcp-relation-set-replacement.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-relation-set-replacement.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-relation-set-replacement.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-030-baseline.log",
+      "patchedLog": "evidence/fix/A-030-patched.log",
+      "unappliedPatch": "patches/A-030.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:199\u2013200,58\u201379",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:199\u2013200,58\u201379",
+        "supabase/functions/mcp/db.ts:27\u201330"
+      ],
+      "additionalRegression": "tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-027",
+            "A-030"
+          ],
+          "baselineLog": null,
+          "patchedLog": "evidence/fix/A-027-A-030-combined.log"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-checkpoint-edge-prefix.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-checkpoint-edge-prefix.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-030"
+          ],
+          "baselineLog": "evidence/fix/A-030-prefix-baseline.log",
+          "patchedLog": "evidence/fix/A-030-prefix-patched.log"
+        }
+      ],
+      "scopeNotes": "The compound checkpoint edit additionally requires A-027. The primary independent test covers checkpoint prerequisites, checkpoint ideas and Atlas relationships.",
+      "coveredScenarios": [
+        "checkpoint absolute prerequisites",
+        "absolute checkpoint ideas and Atlas links",
+        "named reorder plus relationship change",
+        "clearing a required edge after 1,000 unrelated edges"
+      ],
+      "remainingRegression": {
+        "path": "tests/mcp/mcp-prerequisite-read-prefix.mjs",
+        "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/mcp-prerequisite-read-prefix.mjs",
+        "role": "known residual",
+        "expectedOnBaseline": "fails after 1,000 unrelated prerequisite rows",
+        "expectedOnProposedPatch": "still fails on read-side projection",
+        "baselineLog": "evidence/fix/A-030-residual-baseline.log",
+        "patchedLog": "evidence/fix/A-030-residual-patched.log"
+      },
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-relation-set-replacement.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-relation-set-replacement.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-compound-checkpoint-edit.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-027",
+            "A-030"
+          ],
+          "baselineLog": null,
+          "patchedLog": "evidence/fix/A-027-A-030-combined.log",
+          "role": "supplemental"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-checkpoint-edge-prefix.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-checkpoint-edge-prefix.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-030"
+          ],
+          "baselineLog": "evidence/fix/A-030-prefix-baseline.log",
+          "patchedLog": "evidence/fix/A-030-prefix-patched.log",
+          "role": "supplemental"
+        },
+        {
+          "path": "tests/mcp/mcp-prerequisite-read-prefix.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/mcp-prerequisite-read-prefix.mjs",
+          "role": "known residual",
+          "expectedOnBaseline": "fails after 1,000 unrelated prerequisite rows",
+          "expectedOnProposedPatch": "still fails on read-side projection",
+          "baselineLog": "evidence/fix/A-030-residual-baseline.log",
+          "patchedLog": "evidence/fix/A-030-residual-patched.log"
+        }
+      ]
+    },
+    {
+      "id": "A-031",
+      "regression": "tests/mcp/sql/mcp-supplementary-subject-glyph.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-supplementary-subject-glyph.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-supplementary-subject-glyph.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-031-baseline.log",
+      "patchedLog": "evidence/fix/A-031-patched.log",
+      "unappliedPatch": "patches/A-031.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:185\u2013186,245",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:185\u2013186,245",
+        "supabase/functions/mcp/tools/write.ts:188\u2013189",
+        "supabase/migrations/20261029164215_lemma_tables.sql:42\u201346",
+        "supabase/functions/reader-import/source.ts:82\u201389",
+        "supabase/functions/mcp/db.ts:69\u201377"
+      ],
+      "additionalRegression": "tests/mcp/sql/reader-supplementary-source-title.mjs",
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/reader-supplementary-source-title.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-supplementary-source-title.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-031"
+          ],
+          "baselineLog": "evidence/fix/A-031-reader-baseline.log",
+          "patchedLog": "evidence/fix/A-031-reader-patched.log"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-unicode-action-summary.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-unicode-action-summary.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-031"
+          ],
+          "baselineLog": "evidence/fix/A-031-summary-baseline.log",
+          "patchedLog": "evidence/fix/A-031-summary-patched.log"
+        }
+      ],
+      "coveredScenarios": [
+        "Unicode default subject glyph on create/edit/add",
+        "Reader original title astral character at truncation",
+        "commitBatch summary boundary through native JSONB"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-supplementary-subject-glyph.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-supplementary-subject-glyph.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/reader-supplementary-source-title.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-supplementary-source-title.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-031"
+          ],
+          "baselineLog": "evidence/fix/A-031-reader-baseline.log",
+          "patchedLog": "evidence/fix/A-031-reader-patched.log",
+          "role": "supplemental"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-unicode-action-summary.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-unicode-action-summary.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-031"
+          ],
+          "baselineLog": "evidence/fix/A-031-summary-baseline.log",
+          "patchedLog": "evidence/fix/A-031-summary-patched.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-032",
+      "regression": "tests/mcp/sql/mcp-live-session-evidence.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-live-session-evidence.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-live-session-evidence.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-032-baseline.log",
+      "patchedLog": "evidence/fix/A-032-patched.log",
+      "unappliedPatch": "patches/A-032.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/read.ts:79,94,100\u2013102",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/read.ts:79,94,100\u2013102",
+        "supabase/migrations/20261218004600_n246_exam_evidence.sql:310\u2013328"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-live-session-evidence.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-live-session-evidence.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-033",
+      "regression": "tests/mcp/sql/mcp-unicode-notification-cursor.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-unicode-notification-cursor.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-unicode-notification-cursor.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-033-baseline.log",
+      "patchedLog": "evidence/fix/A-033-patched.log",
+      "unappliedPatch": "patches/A-033.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/notification-read.ts:31\u201349,79\u201383,99\u2013102",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/notification-read.ts:31\u201349,79\u201383,99\u2013102",
+        "supabase/functions/mcp/server.ts:151\u2013154",
+        "supabase/migrations/20261208110100_n89_notify_command.sql:169\u2013179"
+      ],
+      "additionalRegression": "tests/mcp/sql/mcp-notification-cursor-deep-page.mjs",
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/mcp-notification-cursor-deep-page.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/mcp-notification-cursor-deep-page.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-033"
+          ],
+          "baselineLog": "evidence/fix/A-033-deep-baseline.log",
+          "patchedLog": "evidence/fix/A-033-deep-patched.log"
+        }
+      ],
+      "coveredScenarios": [
+        "multibyte query cursor continuation",
+        "201 real continuations across 10,052 matching rows"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-unicode-notification-cursor.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-unicode-notification-cursor.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/mcp-notification-cursor-deep-page.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/mcp-notification-cursor-deep-page.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-033"
+          ],
+          "baselineLog": "evidence/fix/A-033-deep-baseline.log",
+          "patchedLog": "evidence/fix/A-033-deep-patched.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-034",
+      "regression": "tests/mcp/sql/money-supply-inventory-pages.mjs",
+      "runtime": "Deno 2.9.9 + native PostgreSQL 17.12",
+      "commandFromRepository": "deno run --no-config --no-check --node-modules-dir=manual --allow-read --allow-env --allow-net=127.0.0.1 --allow-sys --import-map=tests/support/deno-native-imports.json tests/mcp/sql/money-supply-inventory-pages.mjs",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache node ../../tools/with-postgres.mjs ../runtime/deno run --no-config --no-check --node-modules-dir=manual --cached-only --allow-read --allow-env --allow-net=127.0.0.1 --allow-sys --import-map=../runtime/native-test-map.json tests/mcp/sql/money-supply-inventory-pages.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-034-baseline.log",
+      "patchedLog": "evidence/fix/A-034-patched.log",
+      "unappliedPatch": "patches/A-034.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218020200_money_37_level_stock.sql:136\u2013178",
+      "baselineLocations": [
+        "supabase/migrations/20261218020200_money_37_level_stock.sql:136\u2013178",
+        "supabase/migrations/20261218020200_money_37_level_stock.sql:65\u201385",
+        "supabase/migrations/20261218020200_money_37_level_stock.sql:69\u201384,160",
+        "supabase/migrations/20261218021100_money_46_travel_outcomes.sql:220\u2013223",
+        "supabase/migrations/20261218020900_money_44_evaluate_saved_options.sql:19\u201337"
+      ],
+      "scopeNotes": "Keeps per-worker RPC results at 50, and pages by UUID over eligible inputs. The existing complete snapshot API necessarily scales with owner inventory size.",
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/money-saved-recipe-complete-inventory.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-saved-recipe-complete-inventory.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-034"
+          ],
+          "baselineLog": "evidence/fix/A-034-recipe-baseline.log",
+          "patchedLog": "evidence/fix/A-034-recipe-patched.log"
+        }
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-supply-inventory-pages.mjs",
+          "commandFromRepository": "deno run --no-config --no-check --node-modules-dir=manual --allow-read --allow-env --allow-net=127.0.0.1 --allow-sys --import-map=tests/support/deno-native-imports.json tests/mcp/sql/money-supply-inventory-pages.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/money-saved-recipe-complete-inventory.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-saved-recipe-complete-inventory.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-034"
+          ],
+          "baselineLog": "evidence/fix/A-034-recipe-baseline.log",
+          "patchedLog": "evidence/fix/A-034-recipe-patched.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-035",
+      "regression": "tests/mcp/sql/notify-lease-stale-result.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-lease-stale-result.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/notify-lease-stale-result.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-035-baseline.log",
+      "patchedLog": "evidence/fix/A-035-patched.log",
+      "unappliedPatch": "patches/A-035.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/index.ts:50\u201355",
+      "baselineLocations": [
+        "supabase/functions/push/index.ts:50\u201355",
+        "supabase/functions/push/tick.ts:102\u2013109",
+        "supabase/migrations/20261215090020_n165_notify_record.sql:8\u201313",
+        "supabase/migrations/20261215090022_n165_review_deadline_lifecycle.sql:46\u201362"
+      ],
+      "scopeNotes": "A stale worker cannot replace a newer tokenized attempt. During staggered rollout two entirely legacy claims retain old semantics.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/notify-lease-stale-result.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/notify-lease-stale-result.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-036",
+      "regression": "tests/mcp/sql/mcp-retire-used-review-variant.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-retire-used-review-variant.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-retire-used-review-variant.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-036-baseline.log",
+      "patchedLog": "evidence/fix/A-036-patched.log",
+      "unappliedPatch": "patches/A-036.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/control.ts:194\u2013198",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/control.ts:194\u2013198",
+        "supabase/migrations/20261029164341_lemma_functions.sql:76\u201384",
+        "supabase/migrations/20261107222000_review_runs_base.sql:93\u2013116",
+        "supabase/migrations/20261218001000_n189_exact_review_card.sql:195\u2013203"
+      ],
+      "scopeNotes": "A retired physical face stays on a deleted snapshot note referencing the original. The snapshot receives a distinct note number, while historical run, card and grade IDs stay stable. Active pending run items require finishing or abandoning the run. Normal Undo restores and re-edit is supported.",
+      "coveredScenarios": [
+        "abandoned and completed reverse review histories",
+        "active pending-item preservation",
+        "normal Undo and re-edit",
+        "hidden archived variant and stable historical IDs"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-retire-used-review-variant.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-retire-used-review-variant.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-037",
+      "regression": "tests/mcp/sql/timer-partial-recipient.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/timer-partial-recipient.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/timer-partial-recipient.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-037-baseline.log",
+      "patchedLog": "evidence/fix/A-037-patched.log",
+      "unappliedPatch": "patches/A-037.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/handler.ts:51\u201367",
+      "baselineLocations": [
+        "supabase/functions/push/handler.ts:51\u201367",
+        "supabase/functions/push/index.ts:25\u201329",
+        "supabase/migrations/20261214100000_n163_fcm_timer.sql:131\u2013141"
+      ],
+      "scopeNotes": "A transient partial delivery permits retry. Retransmission may reach a previously successful phone, where existing timer revision ordering retains the intended state.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/timer-partial-recipient.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/timer-partial-recipient.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-038",
+      "regression": "tests/mcp/sql/timer-group-retry-budgets.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/timer-group-retry-budgets.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/timer-group-retry-budgets.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-038-baseline.log",
+      "patchedLog": "evidence/fix/A-038-patched.log",
+      "unappliedPatch": "patches/A-038.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/push/handler.ts:39\u201347,61\u201370",
+      "baselineLocations": [
+        "supabase/functions/push/handler.ts:39\u201347,61\u201370",
+        "supabase/functions/push/index.ts:26\u201329",
+        "supabase/migrations/20261214100000_n163_fcm_timer.sql:131\u2013141"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/timer-group-retry-budgets.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/timer-group-retry-budgets.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-039",
+      "regression": "tests/edge/account-storage-resumable.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual --allow-read=supabase/functions/account-delete/index.ts tests/edge/account-storage-resumable.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only --allow-read=supabase/functions/account-delete/index.ts tests/edge/account-storage-resumable.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-039-baseline.log",
+      "patchedLog": "evidence/fix/A-039-patched.log",
+      "unappliedPatch": "patches/A-039.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/account-delete/index.ts:30\u201345,78\u201380,96\u201399",
+      "baselineLocations": [
+        "supabase/functions/account-delete/index.ts:30\u201345,78\u201380,96\u201399",
+        "supabase/functions/reader-import/source.ts:98\u201399"
+      ],
+      "coveredScenarios": [
+        "150,000-file flat owner prefix across retries",
+        "nested folders and retained other owner"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/account-storage-resumable.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual --allow-read=supabase/functions/account-delete/index.ts tests/edge/account-storage-resumable.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-040",
+      "regression": "tests/mcp/sql/mcp-card-source-citation.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-card-source-citation.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-card-source-citation.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-040-baseline.log",
+      "patchedLog": "evidence/fix/A-040-patched.log",
+      "unappliedPatch": "patches/A-040.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/write.ts:78\u201391",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/write.ts:78\u201391",
+        "supabase/functions/mcp/tools/read.ts:80\u201390",
+        "supabase/functions/mcp/server.ts:186\u2013195",
+        "supabase/migrations/20261215090007_n165_approve_proposal.sql:29\u201343"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-card-source-citation.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-card-source-citation.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-041",
+      "regression": "tests/mcp/sql/mcp-proposal-checkpoint-case.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-proposal-checkpoint-case.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-proposal-checkpoint-case.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-041-baseline.log",
+      "patchedLog": "evidence/fix/A-041-patched.log",
+      "unappliedPatch": "patches/A-041.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/write.ts:83\u201391",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/write.ts:83\u201391",
+        "supabase/functions/mcp/resolve.ts:32\u201342",
+        "supabase/functions/mcp/server.ts:186\u2013195",
+        "supabase/migrations/20261215090007_n165_approve_proposal.sql:29\u201334"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-proposal-checkpoint-case.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-proposal-checkpoint-case.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-042",
+      "regression": "tests/mcp/sql/money-snooze-current-review.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-snooze-current-review.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/money-snooze-current-review.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-042-baseline.log",
+      "patchedLog": "evidence/fix/A-042-patched.log",
+      "unappliedPatch": "patches/A-042.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218006900_money_20_insights.sql:157\u2013165,189\u2013193",
+      "baselineLocations": [
+        "supabase/migrations/20261218006900_money_20_insights.sql:157\u2013165,189\u2013193",
+        "supabase/migrations/20261218005500_money_06_read_models.sql:194\u2013203"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-snooze-current-review.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-snooze-current-review.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-043",
+      "regression": "tests/mcp/sql/mcp-proposal-wire-outcome.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-proposal-wire-outcome.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-proposal-wire-outcome.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-043-baseline.log",
+      "patchedLog": "evidence/fix/A-043-patched.log",
+      "unappliedPatch": "patches/A-043.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/server.ts:72\u201394",
+      "baselineLocations": [
+        "supabase/functions/mcp/server.ts:72\u201394",
+        "supabase/functions/mcp/tools/write.ts:88\u201393"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-proposal-wire-outcome.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-proposal-wire-outcome.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-044",
+      "regression": "tests/mcp/sql/money-overview-current-notices.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-overview-current-notices.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/money-overview-current-notices.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-044-baseline.log",
+      "patchedLog": "evidence/fix/A-044-patched.log",
+      "unappliedPatch": "patches/A-044.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218005800_money_09_app_snapshot.sql:255\u2013257",
+      "baselineLocations": [
+        "supabase/migrations/20261218005800_money_09_app_snapshot.sql:255\u2013257",
+        "supabase/migrations/20261218006900_money_20_insights.sql:189\u2013193"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-overview-current-notices.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-overview-current-notices.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-045",
+      "regression": "tests/mcp/sql/mcp-weekly-calendar-overlaps.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/mcp-weekly-calendar-overlaps.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/mcp-weekly-calendar-overlaps.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-045-baseline.log",
+      "patchedLog": "evidence/fix/A-045-patched.log",
+      "unappliedPatch": "patches/A-045.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/calendar-read.ts:43\u201353",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/calendar-read.ts:43\u201353",
+        "supabase/migrations/20261218001101_n191_calendar_sources.sql:282\u2013293",
+        "supabase/migrations/20261218001102_n191_calendar_snapshot.sql:36\u2013108"
+      ],
+      "scopeNotes": "Canonical SQL projection includes moved or cancelled weekly occurrences, including dates originally outside the read range.",
+      "coveredScenarios": [
+        "weekly second occurrence",
+        "cancellation",
+        "latest moved occurrence and a one-off control"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-weekly-calendar-overlaps.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/mcp-weekly-calendar-overlaps.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-046",
+      "regression": "tests/edge/mcp-adaptive-review-eligibility.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual --allow-env=LEMMA_ATLAS_SHADOW tests/edge/mcp-adaptive-review-eligibility.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only --allow-env=LEMMA_ATLAS_SHADOW tests/edge/mcp-adaptive-review-eligibility.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-046-baseline.log",
+      "patchedLog": "evidence/fix/A-046-patched.log",
+      "unappliedPatch": "patches/A-046.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/adaptive.ts:28\u201336",
+      "baselineLocations": [
+        "supabase/functions/mcp/adaptive.ts:28\u201336",
+        "supabase/functions/mcp/adaptive.ts:50\u201363",
+        "supabase/functions/mcp/adaptive.ts:178\u2013193",
+        "supabase/migrations/20261030102000_db4_v3_schema.sql:345\u2013351"
+      ],
+      "scopeNotes": "Reuses the existing review queue. In a combined patch, preserve A-007 and A-026 eligibility in the extracted helper, and A-025 cloze rendering in control.ts.",
+      "coveredScenarios": [
+        "future-only mature cards",
+        "daily review budget",
+        "sibling deduplication"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-adaptive-review-eligibility.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual --allow-env=LEMMA_ATLAS_SHADOW tests/edge/mcp-adaptive-review-eligibility.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-047",
+      "regression": "tests/edge/mcp-session-owner-date.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual --allow-env=LEMMA_ATLAS_SHADOW tests/edge/mcp-session-owner-date.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only --allow-env=LEMMA_ATLAS_SHADOW tests/edge/mcp-session-owner-date.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-047-baseline.log",
+      "patchedLog": "evidence/fix/A-047-patched.log",
+      "unappliedPatch": "patches/A-047.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/text.ts:10\u201312",
+      "baselineLocations": [
+        "supabase/functions/mcp/text.ts:10\u201312",
+        "supabase/functions/mcp/tools/read.ts:97\u2013103",
+        "supabase/functions/mcp/packet.ts:88",
+        "supabase/functions/mcp/packet.ts:140"
+      ],
+      "scopeNotes": "Only session instant labels use the owner timezone. Civil date labels retain their original interpretation.",
+      "coveredScenarios": [
+        "owner civil dates on both sides of midnight",
+        "UTC control",
+        "date-only fields"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-session-owner-date.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual --allow-env=LEMMA_ATLAS_SHADOW tests/edge/mcp-session-owner-date.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-048",
+      "regression": "tests/mcp/sql/kite-market-civil-date.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-market-civil-date.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/kite-market-civil-date.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-048-baseline.log",
+      "patchedLog": "evidence/fix/A-048-patched.log",
+      "unappliedPatch": "patches/A-048.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/money-sync/kite.ts:75\u201389",
+      "baselineLocations": [
+        "supabase/functions/money-sync/kite.ts:75\u201389",
+        "supabase/migrations/20261218007100_money_22_kite_holdings.sql:29,36,53\u201357"
+      ],
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/sql/kite-market-date-upgrade.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-market-date-upgrade.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-048"
+          ],
+          "baselineLog": null,
+          "patchedLog": "evidence/fix/A-048-upgrade-patched.log"
+        }
+      ],
+      "coveredScenarios": [
+        "market vs owner date and exact as_of",
+        "truly future quote",
+        "older quote",
+        "zone-only change",
+        "pre-upgrade UTC+14 date with retained evidence"
+      ],
+      "scopeNotes": "New holdings retain the exchange date directly. Existing positions recover the old nominal date from matching immutable observation evidence. Where no matching history remains, the latest plausible pre-install civil day conservatively blocks older observations.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/kite-market-civil-date.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-market-civil-date.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/sql/kite-market-date-upgrade.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/kite-market-date-upgrade.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-048"
+          ],
+          "baselineLog": null,
+          "patchedLog": "evidence/fix/A-048-upgrade-patched.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-049",
+      "regression": "tests/edge/mcp-range-number-coverage.test.ts",
+      "runtime": "Deno 2.9.9",
+      "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-range-number-coverage.test.ts",
+      "localRepeatCommandFromFixRepo": "DENO_DIR=../runtime/cache ../runtime/deno test --no-config --no-check --node-modules-dir=manual --cached-only tests/edge/mcp-range-number-coverage.test.ts",
+      "prerequisites": [
+        "Use Deno 2.9.9 with the pinned npm packages installed locally as described below. Audit runs used cached-only; the reviewer command does not depend on that audit cache."
+      ],
+      "baselineLog": "evidence/fix/A-049-baseline.log",
+      "patchedLog": "evidence/fix/A-049-patched.log",
+      "unappliedPatch": "patches/A-049.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/read.ts:243\u2013255",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/read.ts:243\u2013255",
+        "supabase/functions/mcp/tools/read.ts:332\u2013340",
+        "supabase/functions/mcp/tools/read.ts:355\u2013375",
+        "supabase/functions/mcp/text.ts:24\u201332"
+      ],
+      "coveredScenarios": [
+        "plain and padded printed labels",
+        "unqualified and qualified PDF requests",
+        "five requested numbers versus 45 books"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/edge/mcp-range-number-coverage.test.ts",
+          "commandFromRepository": "deno test --no-config --no-check --node-modules-dir=manual tests/edge/mcp-range-number-coverage.test.ts",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-051",
+      "regression": "tests/mcp/sql/money-recurring-opposite-kind.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-recurring-opposite-kind.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/money-recurring-opposite-kind.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-051-baseline.log",
+      "patchedLog": "evidence/fix/A-051-patched.log",
+      "unappliedPatch": "patches/A-051.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/money-engine/insights.ts:97\u2013116",
+      "baselineLocations": [
+        "supabase/functions/money-engine/insights.ts:97\u2013116",
+        "supabase/migrations/20261218006900_money_20_insights.sql:94\u201397,279\u2013284"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-recurring-opposite-kind.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-recurring-opposite-kind.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-052",
+      "regression": "tests/mcp/sql/mcp-page-search-lexeme-excerpts.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-page-search-lexeme-excerpts.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-page-search-lexeme-excerpts.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-052-baseline.log",
+      "patchedLog": "evidence/fix/A-052-patched.log",
+      "unappliedPatch": "patches/A-052.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/read.ts:393\u2013401",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/read.ts:393\u2013401",
+        "supabase/migrations/20261218040034_reader_search_01.sql:415\u2013420"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-page-search-lexeme-excerpts.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-page-search-lexeme-excerpts.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-053",
+      "regression": "tests/mcp/sql/life-gmail-quota-continuation.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/life-gmail-quota-continuation.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/life-gmail-quota-continuation.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-053-baseline.log",
+      "patchedLog": "evidence/fix/A-053-patched.log",
+      "unappliedPatch": "patches/A-053.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/life-sync/providers.ts:626\u2013632,648\u2013649",
+      "baselineLocations": [
+        "supabase/functions/life-sync/providers.ts:626\u2013632,648\u2013649",
+        "supabase/functions/life-sync/handler.ts:87\u201395,110\u2013115",
+        "supabase/migrations/20261218023500_life_sync.sql:248\u2013256,365\u2013376"
+      ],
+      "scopeNotes": "A 429, HTTP503 or thrown network failure at a continued page retries its token. A 400 response releases the invalid cursor, and a successful terminal page clears it normally.",
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/life-gmail-quota-continuation.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/life-gmail-quota-continuation.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-054",
+      "regression": "tests/mcp/sql/life-memory-date-before-ranking.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/life-memory-date-before-ranking.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/life-memory-date-before-ranking.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-054-baseline.log",
+      "patchedLog": "evidence/fix/A-054-patched.log",
+      "unappliedPatch": "patches/A-054.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218023301_life_mcp_profile.sql:437,469\u2013488",
+      "baselineLocations": [
+        "supabase/migrations/20261218023301_life_mcp_profile.sql:437,469\u2013488",
+        "supabase/migrations/20261218023200_life_07_embeddings.sql:153\u2013168",
+        "supabase/migrations/20261218023100_life_09_collections.sql:252\u2013267"
+      ],
+      "optionalRuntimeChecks": [
+        {
+          "commandFromRepository": "REQUIRE_PGVECTOR=1 node --experimental-transform-types tests/mcp/sql/life-memory-date-before-ranking.mjs",
+          "prerequisites": [
+            "native PostgreSQL 17 with pgvector 0.8.0 available to the migration chain"
+          ],
+          "patchedLog": "evidence/fix/A-054-vector-patched.log"
+        }
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/life-memory-date-before-ranking.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/life-memory-date-before-ranking.mjs",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "A-055",
+      "regression": "tests/mcp/sql/reader-long-markdown-fence.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-long-markdown-fence.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-long-markdown-fence.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-055-baseline.log",
+      "patchedLog": "evidence/fix/A-055-patched.log",
+      "unappliedPatch": "patches/A-055.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/reader-import/markdown.ts:40\u201353,123\u2013136",
+      "baselineLocations": [
+        "supabase/functions/reader-import/markdown.ts:40\u201353,123\u2013136",
+        "supabase/migrations/20261222061805_research_02_reader.sql:51\u201367"
+      ],
+      "scopeNotes": "Reopens fenced code in independently rendered continued sections and retains all original characters. Synthetic Markdown delimiters occupy a few bytes in those sections. A complete HTML or display-math block that fits is kept intact across a proposed cut. If a single opaque block exceeds 60,000 characters, the importer returns an explicit error before persistence. Overlong code delimiters are likewise refused. Tested pinned Marked 18.1.2; existing ordinary-text exact-concatenation behavior remains covered by its original unit suite.",
+      "additionalRegressions": [
+        {
+          "path": "tests/mcp/reader-continued-literal-context.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/reader-continued-literal-context.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-055"
+          ],
+          "baselineLog": "evidence/fix/A-055-literal-baseline.log",
+          "patchedLog": "evidence/fix/A-055-literal-patched.log"
+        }
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/reader-long-markdown-fence.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-long-markdown-fence.mjs",
+          "role": "primary"
+        },
+        {
+          "path": "tests/mcp/reader-continued-literal-context.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/reader-continued-literal-context.mjs",
+          "prerequisites": [
+            "same disposable PostgreSQL 17 and test dependency setup"
+          ],
+          "requiresPatches": [
+            "A-055"
+          ],
+          "baselineLog": "evidence/fix/A-055-literal-baseline.log",
+          "patchedLog": "evidence/fix/A-055-literal-patched.log",
+          "role": "supplemental"
+        }
+      ]
+    },
+    {
+      "id": "A-056",
+      "regression": "tests/mcp/sql/mcp-transcription-source-short.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-transcription-source-short.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-transcription-source-short.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-056-baseline.log",
+      "patchedLog": "evidence/fix/A-056-patched.log",
+      "unappliedPatch": "patches/A-056.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/transcribe.ts:25\u201335",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/transcribe.ts:25\u201335",
+        "supabase/functions/mcp/tools/control.ts:251",
+        "supabase/migrations/20261030102000_db4_v3_schema.sql:77\u2013106"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-transcription-source-short.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-transcription-source-short.mjs",
+          "role": "primary"
+        }
+      ],
+      "scopeNotes": "The same local regression checks two independently staged inserts, a collision after 1,000 preexisting shorts, automatic and explicit shorts for add(book), and the actual MCP wire receipt."
+    },
+    {
+      "id": "A-057",
+      "regression": "tests/mcp/pdf-printed-ink.mjs",
+      "runtime": "Node 24.22.3",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/pdf-printed-ink.mjs",
+      "localRepeatCommandFromFixRepo": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/pdf-printed-ink.mjs",
+      "prerequisites": [
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-057-baseline.log",
+      "patchedLog": "evidence/fix/A-057-patched.log",
+      "unappliedPatch": "patches/A-057.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/reader-pdf.ts:143\u2013154",
+      "baselineLocations": [
+        "supabase/functions/mcp/reader-pdf.ts:143\u2013154"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/pdf-printed-ink.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/pdf-printed-ink.mjs",
+          "role": "primary"
+        }
+      ],
+      "scopeNotes": "The synthetic PDF contains ordinary blue page content, printable and nonprinting visible Ink, hidden Ink, and printable Line, Square and Circle markup. The test decodes actual MCP PNG pixels. The patch uses the same display-mode page rendering as the Reader."
+    },
+    {
+      "id": "A-058",
+      "regression": "tests/mcp/sql/money-mandate-occurrence-order.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-mandate-occurrence-order.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/money-mandate-occurrence-order.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-058-baseline.log",
+      "patchedLog": "evidence/fix/A-058-patched.log",
+      "unappliedPatch": "patches/A-058.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/money-engine/insights.ts:128\u2013153,187\u2013191",
+      "baselineLocations": [
+        "supabase/functions/money-engine/insights.ts:128\u2013153,187\u2013191",
+        "supabase/migrations/20261218022300_money_58_skip_deleting_owners.sql:126\u2013135"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-mandate-occurrence-order.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-mandate-occurrence-order.mjs",
+          "role": "primary"
+        }
+      ],
+      "scopeNotes": "Two native ledger histories differ only in the UUID ordering of same-day mandate payments. Additional pure controls check permuted input order when occurrence instants tie or are absent. For partly dated histories, rows with an unknown instant precede timed rows on the same value date."
+    },
+    {
+      "id": "A-059",
+      "regression": "tests/mcp/sql/money-duplicate-review-date-reason.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-duplicate-review-date-reason.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/money-duplicate-review-date-reason.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-059-baseline.log",
+      "patchedLog": "evidence/fix/A-059-patched.log",
+      "unappliedPatch": "patches/A-059.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/money-engine/insights.ts:189\u2013198",
+      "baselineLocations": [
+        "supabase/functions/money-engine/insights.ts:189\u2013198"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-duplicate-review-date-reason.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-duplicate-review-date-reason.mjs",
+          "role": "primary"
+        }
+      ],
+      "scopeNotes": "The queue persists a factual 24-hour explanation for both a cross-date 23-hour pair and a same-date two-hour pair. A pair more than 24 hours apart stays excluded."
+    },
+    {
+      "id": "A-060",
+      "regression": "tests/mcp/sql/mcp-partial-settings-race.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-partial-settings-race.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-partial-settings-race.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-060-baseline.log",
+      "patchedLog": "evidence/fix/A-060-patched.log",
+      "unappliedPatch": "patches/A-060.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/mcp/tools/settings-edit.ts:144\u2013174",
+      "baselineLocations": [
+        "supabase/functions/mcp/tools/settings-edit.ts:144\u2013174",
+        "supabase/functions/mcp/tools/control.ts:125\u2013129",
+        "supabase/functions/mcp/server.ts:235\u2013235"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/mcp-partial-settings-race.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/mcp-partial-settings-race.mjs",
+          "role": "primary"
+        }
+      ],
+      "scopeNotes": "For a nested replacement without an explicit version, the transaction locks the owner row and compares each old merged section for exact JSON equality. Unrelated reads or other section changes remain compatible. A concurrent new key in the same section conflicts. Explicit owner-supplied versions retain their prior behavior."
+    },
+    {
+      "id": "A-061",
+      "regression": "tests/mcp/sql/money-stock-earlier-measurement.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-stock-earlier-measurement.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --experimental-transform-types tests/mcp/sql/money-stock-earlier-measurement.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-061-baseline.log",
+      "patchedLog": "evidence/fix/A-061-patched.log",
+      "unappliedPatch": "patches/A-061.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/migrations/20261218020200_money_37_level_stock.sql:65\u201385",
+      "baselineLocations": [
+        "supabase/migrations/20261218020200_money_37_level_stock.sql:65\u201385",
+        "supabase/functions/money-engine/stock.ts:65\u201376",
+        "supabase/migrations/20261218020200_money_37_level_stock.sql:118\u2013126",
+        "supabase/migrations/20261218020200_money_37_level_stock.sql:150\u2013158",
+        "supabase/migrations/20261218020200_money_37_level_stock.sql:168\u2013173"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/money-stock-earlier-measurement.mjs",
+          "commandFromRepository": "node --experimental-transform-types tests/mcp/sql/money-stock-earlier-measurement.mjs",
+          "role": "primary"
+        }
+      ],
+      "scopeNotes": "SQL supplies the effective date of the ingestion-latest freshness marker separately. The worker preserves all 80 chronological events and the single numeric anchor for a late qualitative backfill. The store still verifies the current marker ID."
+    },
+    {
+      "id": "A-062",
+      "regression": "tests/mcp/sql/reader-document-link-references.mjs",
+      "runtime": "Node 24.22.3 + native PostgreSQL 17.12",
+      "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-document-link-references.mjs",
+      "localRepeatCommandFromFixRepo": "node ../../tools/with-postgres.mjs node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-document-link-references.mjs",
+      "prerequisites": [
+        "Use brand-new disposable localhost PostgreSQL 17 with pgcrypto; database name lemma_test. Set NOTIF_TEST_DATABASE_URL and AUDIT_DATABASE_URL to the same loopback-only role with CREATEDB.",
+        "Use Node 24.22.3. Install the pinned npm test dependencies from the shared setup below."
+      ],
+      "baselineLog": "evidence/fix/A-062-baseline.log",
+      "patchedLog": "evidence/fix/A-062-patched.log",
+      "unappliedPatch": "patches/A-062.patch",
+      "currentState": "red/green recorded",
+      "sourceAnchor": "supabase/functions/reader-import/markdown.ts:77\u201385",
+      "baselineLocations": [
+        "supabase/functions/reader-import/markdown.ts:77\u201385",
+        "supabase/functions/reader-import/markdown.ts:115\u2013137",
+        "supabase/migrations/20261222061805_research_02_reader.sql:51\u201368"
+      ],
+      "allTestCommands": [
+        {
+          "path": "tests/mcp/sql/reader-document-link-references.mjs",
+          "commandFromRepository": "node --import ./tests/support/node-edge-imports.mjs tests/mcp/sql/reader-document-link-references.mjs",
+          "role": "primary"
+        }
+      ],
+      "scopeNotes": "Uses the Reader\u2019s pinned Marked 18.1.2 tokenizer to copy needed original definitions into each independently parsed section. Local and inline references remain valid; section storage stays at 60,000 characters. The reader-import and mcp Edge entry points receive scoped Deno import maps."
+    }
+  ]
+}

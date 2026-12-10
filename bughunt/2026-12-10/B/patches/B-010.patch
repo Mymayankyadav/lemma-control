@@ -1,0 +1,144 @@
+diff --git a/src/features/calendar/v7/V7CalendarDay.tsx b/src/features/calendar/v7/V7CalendarDay.tsx
+index 2dd5868..5b30ef3 100644
+--- a/src/features/calendar/v7/V7CalendarDay.tsx
++++ b/src/features/calendar/v7/V7CalendarDay.tsx
+@@ -437,7 +437,7 @@ export default function V7CalendarDay(){
+   {overdueOpen!==null&&<Suspense fallback={null}><OverdueSheetV7 open={overdueOpen} dues={dues} zone={zone} onClose={()=>setOverdueOpen(false)} onRefresh={refresh}/></Suspense>}
+   {loggedEntry&&<Suspense fallback={null}><LoggedSessionSheet key={loggedEntry.id+'-'+loggedEntry.version} entry={loggedEntry} look={lookOf({projectId:loggedEntry.projectId} as CalendarBlockRecord)} zone={zone} clock={clock}
+    onClose={closeEntry} onChanged={refresh} onEdit={entry=>{const next=new URLSearchParams(params);next.delete('logged');setParams(next,{replace:true});setEditingEntry(entry);}}/></Suspense>}
+-  {editingEntry&&<Suspense fallback={null}><EntrySheetV7 key={editingEntry.id+'-'+editingEntry.version} entry={editingEntry} busy={false} onClose={()=>{setEditingEntry(null);restoreFocus();}}
++  {editingEntry&&<Suspense fallback={null}><EntrySheetV7 key={editingEntry.id+'-'+editingEntry.version} entry={editingEntry} busy={false} zone={zone} onClose={()=>{setEditingEntry(null);restoreFocus();}}
+    onChange={async()=>{setEditingEntry(null);refresh();notify('Session updated',{tone:'success'});}}/></Suspense>}
+   <BlockSheetActions v7 deleteWithUndo={isFlagOn('v8Look')&&view!=='day'} showLaunchers={false} blocks={blocks} date={date} zone={zone} ready={ready&&(!handoff||reduced||handoffReady===location.key)} startingMinutes={blockMinutes} onRefresh={refresh} onClosed={restoreFocus}/>
+  </main>;
+diff --git a/src/features/time-log/Page.tsx b/src/features/time-log/Page.tsx
+index de37394..b2fe56b 100644
+--- a/src/features/time-log/Page.tsx
++++ b/src/features/time-log/Page.tsx
+@@ -3,6 +3,7 @@ import {Suspense,useEffect,useMemo,useState} from 'react';
+ import {v7Screen} from '../../app/v7Kit';
+ import {ChevronLeft,ChevronRight} from 'lucide-react';
+ import {getApi} from '../../data';
++import {useSettings} from '../../data/hooks';
+ import type {ProjectSummary} from '../../data/types';
+ import {ratingText,studyRatings} from '../../lib/labels';
+ import {Navigate} from 'react-router';
+@@ -77,13 +78,12 @@ export function intervalSummary(entry:StudyEntryRecord):string{
+ function focusMinutes(entry:StudyEntryRecord):number{
+  return entry.intervals.filter(i=>i.kind==='focus'&&i.end).reduce((sum,i)=>sum+(Date.parse(i.end!)-Date.parse(i.start))/60000,0);
+ }
+-export function EntryDialog({entry,onChange,onClose,busy}:{entry:StudyEntryRecord;onChange:()=>Promise<void>;onClose:()=>void;busy:boolean}){
++export function EntryDialog({entry,onChange,onClose,busy,zone}:{entry:StudyEntryRecord;zone:string;onChange:()=>Promise<void>;onClose:()=>void;busy:boolean}){
+  const api=getStudyApi();
+  const [intent,setIntent]=useState(entry.intent);
+  const [reflection,setReflection]=useState(entry.reflection??'');
+  const [score,setScore]=useState(entry.rating===null?'':String(entry.rating));
+  const [relations,setRelations]=useState({subjectId:entry.subjectId??'',projectId:entry.projectId??'',checkpointId:entry.checkpointId??'',sessionId:entry.sessionId??''});
+- const zone=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';
+  const [intervals,setIntervals]=useState(()=>intervalRows(entry.intervals.filter(i=>i.end!==null).map(i=>({
+   kind:i.kind,start:i.start,end:i.end as string
+  })),zone));
+@@ -165,11 +165,16 @@ const TimeLogV7=retryLazy(()=>import('./v7/TimeLogV7'));
+ export default function TimeLog(){
+  // v7 Time log (PLAN §6.13) behind v7Shell; the v6 log stays for rollback.
+  if(v7Screen()==='log')return <Suspense fallback={<div role="status" aria-label="Time log loading" className="min-h-dvh"/>}><TimeLogV7/></Suspense>;
+- return <TimeLogV6/>;
++ return isFlagOn('v6Shell')?<OwnerTimeLog/>:<Navigate to="/" replace/>;
+ }
+-function TimeLogV6(){
+- const enabled=isFlagOn('v6Shell');
+- const api=getStudyApi(),zone=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';
++function OwnerTimeLog(){
++ const settings=useSettings();
++ if(settings.isPending)return <p role="status">Loading your time zone…</p>;
++ if(!settings.data?.timeZone)return <p role="alert">Could not load your time zone. <button type="button" onClick={()=>{void settings.refetch();}}>Retry</button></p>;
++ return <TimeLogV6 key={settings.data.timeZone} zone={settings.data.timeZone}/>;
++}
++function TimeLogV6({zone}:{zone:string}){
++ const api=getStudyApi();
+  const [day,setDay]=useState(()=>weekStartDay(localDay(new Date().toISOString(),zone)));
+  const [rows,setRows]=useState<StudyEntryRecord[]>([]),[loading,setLoading]=useState(true);
+  const [error,setError]=useState(''),[busy,setBusy]=useState(false),[page,setPage]=useState(0);
+@@ -179,17 +184,15 @@ function TimeLogV6(){
+  const range=useMemo(()=>visibleLogRange(day,zone),[day,zone]);
+  const [projects,setProjects]=useState<ProjectSummary[]>([]);
+  useEffect(()=>{
+-  if(!enabled)return;
+   let alive=true;
+   try{void getApi().listProjects().then(list=>{if(alive)setProjects(list)}).catch(()=>{/* names are optional */});}catch{/* names are optional */}
+   return()=>{alive=false};
+- },[enabled]);
++ },[]);
+  async function refresh(){
+   const all=await api.listStudyEntries(range);
+   setRows(visibleLogRecords(all));
+  }
+  useEffect(()=>{
+-  if(!enabled)return;
+   let alive=true;setLoading(true);setError('');setPage(0);setSelected(null);
+   void api.listStudyEntries(range).then(all=>{
+    if(!alive)return;
+@@ -197,8 +200,7 @@ function TimeLogV6(){
+   }).catch(e=>{if(alive)setError(e instanceof Error?e.message:'Unable to load time log.');})
+    .finally(()=>{if(alive)setLoading(false);});
+   return ()=>{alive=false;};
+- },[api,enabled,range]);
+- if(!enabled)return <Navigate to="/" replace/>;
++ },[api,range]);
+  const totalPages=Math.max(1,Math.ceil(rows.length/PAGE));
+  const index=Math.min(page,totalPages-1),shown=rows.slice(index*PAGE,(index+1)*PAGE);
+  const grouped:Record<string,StudyEntryRecord[]>={};
+@@ -287,7 +289,7 @@ function TimeLogV6(){
+     </article>;
+    })}</div>
+   </section>)}
+-  {editing&&<EntryDialog key={editing.id+'-'+editing.version} entry={editing} busy={busy}
++  {editing&&<EntryDialog key={editing.id+'-'+editing.version} entry={editing} zone={zone} busy={busy}
+    onClose={()=>setSelected(null)} onChange={changed}/>}
+   {!loading&&!error&&rows.length===0&&<p className="text-label text-ink-2">No study time saved this week. Use Add time to record a session you studied without the timer.</p>}
+   {totalPages>1&&<nav aria-label="Time log pages" className="flex flex-wrap items-center gap-2">
+diff --git a/src/features/time-log/v7/EntrySheetV7.tsx b/src/features/time-log/v7/EntrySheetV7.tsx
+index dc3d966..d44f733 100644
+--- a/src/features/time-log/v7/EntrySheetV7.tsx
++++ b/src/features/time-log/v7/EntrySheetV7.tsx
+@@ -28,8 +28,10 @@ export function normaliseClock(value:string):string{
+  * the path, the intervals as day + 24-hour start and end, and Split. The app's own date picker; no native select,
+  * date or time control; ghost Cancel left and indigo Save right. Corrections use the existing study API unchanged.
+  */
+-export function EntrySheetV7({entry,onChange,onClose,busy}:{entry:StudyEntryRecord;onChange:()=>Promise<void>;onClose:()=>void;busy:boolean}){
+- const api=getStudyApi(),zone=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';
++export function EntrySheetV7({entry,onChange,onClose,busy,zone:displayZone}:{entry:StudyEntryRecord;zone?:string;onChange:()=>Promise<void>;onClose:()=>void;busy:boolean}){
++ const api=getStudyApi();
++ // Keep wall times bound to the zone where this editing session began.
++ const [zone]=useState(()=>displayZone??(Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC'));
+  const projects=useProjects(),projectRows=useMemo(()=>(projects.data??[]).filter(p=>p.status!=='archived'||p.id===entry.projectId),[projects.data,entry.projectId]);
+  const [intent,setIntent]=useState(entry.intent),[reflection,setReflection]=useState(entry.reflection??'');
+  const [rating,setRating]=useState<number|null>(entry.rating);
+diff --git a/src/features/time-log/v7/TimeLogV7.tsx b/src/features/time-log/v7/TimeLogV7.tsx
+index 84db928..211fe5a 100644
+--- a/src/features/time-log/v7/TimeLogV7.tsx
++++ b/src/features/time-log/v7/TimeLogV7.tsx
+@@ -152,7 +152,7 @@ export default function TimeLogV7(){
+     :<EmptyMoment title="No study time this week" action={v8?{label:'Add time',onClick:()=>setAdding(true)}:undefined}>
+      Focus sessions land here. Use Add time for study you did without the timer.
+     </EmptyMoment>)}
+-  {editing&&<EntrySheetV7 key={editing.id+'-'+editing.version} entry={editing} busy={busy} onClose={()=>setEditing(null)} onChange={async()=>{setEditing(null);refreshAfterWrite();}}/>}
++  {editing&&<EntrySheetV7 key={editing.id+'-'+editing.version} entry={editing} busy={busy} zone={zone} onClose={()=>setEditing(null)} onChange={async()=>{setEditing(null);refreshAfterWrite();}}/>}
+   <Sheet open={!!voiding} onClose={()=>setVoiding(null)} title={voiding?'Void “'+voiding.intent+'”?':'Void entry'}
+    footer={<><Button variant="ghost" onClick={()=>setVoiding(null)}>Keep entry</Button><Button variant="primary" destructive loading={busy} onClick={()=>{if(voiding)void changeVoidState(voiding);}}>Void entry</Button></>}>
+    <p>Its time stops counting. You can restore it from the log.</p>
+diff --git a/tests/unit/time-log/page.test.tsx b/tests/unit/time-log/page.test.tsx
+index 79761f4..e3cdf55 100644
+--- a/tests/unit/time-log/page.test.tsx
++++ b/tests/unit/time-log/page.test.tsx
+@@ -9,6 +9,10 @@ import {emptyStudyApi,type StudyEntryRecord,type StudyApi} from '../../../src/da
+ import {isFlagOn} from '../../../src/flags';
+ import {getMode} from '../../../src/data/mode';
+ vi.mock('../../../src/flags',()=>({isFlagOn:vi.fn(()=>true)}));
++vi.mock('../../../src/data/hooks',async importOriginal=>({
++ ...await importOriginal<typeof import('../../../src/data/hooks')>(),
++ useSettings:()=>({data:{timeZone:Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC'},isPending:false}),
++}));
+ const at='2026-11-06T09:00:00.000Z',end='2026-11-06T09:30:00.000Z';
+ function row(id='row-1',version=1):StudyEntryRecord{
+  return {id,intent:'Proof, "lemma"',status:'saved',source:'timer',reflection:null,

@@ -1,0 +1,1051 @@
+diff --git a/contracts/generate.mjs b/contracts/generate.mjs
+index 9ddbd7fd..37c2514f 100644
+--- a/contracts/generate.mjs
++++ b/contracts/generate.mjs
+@@ -7,7 +7,7 @@ const contractDir = dirname(fileURLToPath(import.meta.url))
+ const repoDir = resolve(contractDir, '..')
+ const draft = 'https://json-schema.org/draft/2020-12/schema'
+ const identifier = /^[A-Z][A-Za-z0-9]*$/
+-const wireField = /^[a-z][a-z0-9_]*$/
++const wireField = /^[a-z][a-zA-Z0-9_]*$/
+ const kotlinKeywords = new Set([
+   'as', 'break', 'class', 'continue', 'do', 'else', 'false', 'for', 'fun', 'if', 'in', 'interface', 'is',
+   'null', 'object', 'package', 'return', 'super', 'this', 'throw', 'true', 'try', 'typealias', 'typeof',
+@@ -59,9 +59,15 @@ function oneOfObjectVariants(schema) {
+   // require a key forbidden by the other variant's closed property list.
+   const requiresExcludedField = (variant, other) =>
+     (variant.required ?? []).some(field => !has(other.properties ?? {}, field))
++  // A mixed union can be disjoint by tags for one pair and by fields for another.
++  const distinctTags = (left, right) => (left.required ?? []).some(field => {
++    if (!right.required?.includes(field)) return false
++    const a = discriminator(left.properties, field), b = discriminator(right.properties, field)
++    return a?.length && b?.length && a.every(value => !b.includes(value))
++  })
+   const disjoint = variants.every((variant, index) =>
+     variant.additionalProperties === false && variants.slice(0, index).every(other =>
+-      requiresExcludedField(variant, other) || requiresExcludedField(other, variant)))
++      requiresExcludedField(variant, other) || requiresExcludedField(other, variant) || distinctTags(variant, other)))
+   if (!disjoint) fail('oneOf variants must have disjoint required string tags or disjoint closed object shapes')
+   return { variants, tagged: false }
+ }
+@@ -148,6 +154,16 @@ export function generateContracts(directory = contractDir) {
+       })
+       return { kind: 'union', variants: names }
+     }
++    if (schema.type === 'object' && has(schema, 'maxProperties') && !has(schema, 'properties')) {
++      checkKeys(schema, 'type', 'maxProperties', 'propertyNames')
++      if (schema.propertyNames !== undefined) {
++        checkKeys(schema.propertyNames, 'enum')
++        const keys = schema.propertyNames.enum
++        if (!Array.isArray(keys) || !keys.length || keys.some(key => typeof key !== 'string')) fail('Invalid dictionary key set')
++      }
++      if (!Number.isSafeInteger(schema.maxProperties) || schema.maxProperties < 0) fail('Invalid JSON object size')
++      return { kind: 'dictionary' }
++    }
+     if (schema.type === 'object') {
+       checkKeys(schema, 'type', 'properties', 'required', 'additionalProperties')
+       const properties = schema.properties ?? {}
+@@ -163,11 +179,17 @@ export function generateContracts(directory = contractDir) {
+       return { kind: 'object', fields }
+     }
+     if (schema.type === 'array') {
+-      checkKeys(schema, 'type', 'items', 'minItems', 'maxItems')
++      checkKeys(schema, 'type', 'items', 'minItems', 'maxItems', 'uniqueItems')
++      if (has(schema, 'uniqueItems') && typeof schema.uniqueItems !== 'boolean') fail('Invalid array uniqueness constraint')
+       return { kind: 'array', item: inspect(schema.items, id) }
+     }
+     if (has(schema, 'enum')) {
+       checkKeys(schema, 'type', 'enum')
++      if (schema.type === 'integer' && identifier.test(schema.title ?? '') && Array.isArray(schema.enum) &&
++          schema.enum.length && new Set(schema.enum).size === schema.enum.length &&
++          schema.enum.every(value => Number.isInteger(value) && value >= 0 && value <= 2147483647)) {
++        return { kind: 'enum', integers: true, symbols: schema.enum.map(value => 'N' + value), values: schema.enum }
++      }
+       if (schema.type !== 'string' || !identifier.test(schema.title ?? '') ||
+           !Array.isArray(schema.enum) || !schema.enum.length ||
+           schema.enum.some(value => typeof value !== 'string' || !/^[a-z][a-z0-9_.-]*$/.test(value))) {
+@@ -180,7 +202,7 @@ export function generateContracts(directory = contractDir) {
+     if (schema.type === 'string') {
+       checkKeys(schema, 'type', 'minLength', 'maxLength', 'pattern', 'format', 'not')
+       if (has(schema, 'not')) checkKeys(schema.not, 'pattern')
+-      if (has(schema, 'format') && schema.format !== 'date-time') fail('Unsupported string format')
++      if (has(schema, 'format') && !['date', 'date-time'].includes(schema.format)) fail('Unsupported string format')
+     } else if (schema.type === 'integer') {
+       checkKeys(schema, 'type', 'minimum', 'maximum')
+       if (!Number.isInteger(schema.minimum) || !Number.isInteger(schema.maximum) ||
+@@ -207,6 +229,7 @@ export function generateContracts(directory = contractDir) {
+   function rendered(type, language) {
+     const kotlin = language === 'kt'
+     switch (type.kind) {
++      case 'dictionary': return kotlin ? 'Map<String, WireJsonValue>' : 'Readonly<Record<string, WireJsonValue>>'
+       case 'ref': return type.target
+       case 'literal': return kotlin
+         ? ({ string: 'String', boolean: 'Boolean', number: 'Int' })[typeof type.value]
+@@ -234,6 +257,17 @@ export function generateContracts(directory = contractDir) {
+     '    data class Present<T>(val value: T) : WireField<T>',
+     '}',
+   ]
++  if ([...types.values()].some(type => type.fields?.some(field => field.type.kind === 'dictionary'))) {
++    ts.push('', 'export type WireJsonValue = null | boolean | number | string | ReadonlyArray<WireJsonValue> | {readonly [key: string]: WireJsonValue}')
++    kt.push('', 'sealed interface WireJsonValue {',
++      '    data object Null : WireJsonValue',
++      '    data class Bool(val value: Boolean) : WireJsonValue',
++      '    data class Number(val json: String) : WireJsonValue',
++      '    data class Text(val value: String) : WireJsonValue',
++      '    data class Sequence(val value: List<WireJsonValue>) : WireJsonValue',
++      '    data class Object(val value: Map<String, WireJsonValue>) : WireJsonValue',
++      '}')
++  }
+   for (const name of sorted) {
+     const type = types.get(name)
+     ts.push('')
+@@ -273,7 +307,7 @@ export function generateContracts(directory = contractDir) {
+       kt.push(`sealed interface ${name}`)
+     } else if (type.kind === 'enum') {
+       ts.push(`export type ${name} = ${type.values.map(quote).join(' | ')}`)
+-      kt.push(`enum class ${name}(val wireValue: String) {`)
++      kt.push(`enum class ${name}(val wireValue: ${type.integers ? 'Int' : 'String'}) {`)
+       type.values.forEach((value, index) => kt.push(`    ${type.symbols[index]}(${quote(value)}),`))
+       kt.push('}')
+     } else {
+diff --git a/contracts/manifest.json b/contracts/manifest.json
+index 87150bdc..e586a37c 100644
+--- a/contracts/manifest.json
++++ b/contracts/manifest.json
+@@ -134,6 +134,28 @@
+         {
+           "schema": "v2/research-run.schema.json",
+           "fixtures": "v2/research-run.fixtures.json"
++        },
++        {
++          "schema": "v2/life-get.schema.json",
++          "fixtures": "v2/life-get.fixtures.json",
++          "result": "#/$defs/Result"
++        },
++        {
++          "schema": "v2/life-context.schema.json",
++          "fixtures": "v2/life-context.fixtures.json",
++          "result": "#/$defs/Result"
++        },
++        {
++          "schema": "v2/access.schema.json",
++          "fixtures": "v2/access.fixtures.json"
++        },
++        {
++          "schema": "v2/lookup.schema.json",
++          "fixtures": "v2/lookup.fixtures.json"
++        },
++        {
++          "schema": "v2/propose.schema.json",
++          "fixtures": "v2/propose.fixtures.json"
+         }
+       ]
+     }
+diff --git a/contracts/v2/access.fixtures.json b/contracts/v2/access.fixtures.json
+new file mode 100644
+index 00000000..ec2ab776
+--- /dev/null
++++ b/contracts/v2/access.fixtures.json
+@@ -0,0 +1,68 @@
++{
++  "valid": [
++    {
++      "op": "status"
++    },
++    {
++      "op": "status",
++      "handle": "12345678-1234-1234-1234-123456789abc"
++    },
++    {
++      "op": "stop"
++    },
++    {
++      "op": "request",
++      "kind": "watch",
++      "task": "Read my timetable"
++    },
++    {
++      "op": "request",
++      "kind": "drive",
++      "task": "Open my calendar",
++      "minutes": 15
++    },
++    {
++      "op": "request",
++      "kind": "lookup",
++      "sources": [
++        "calendar"
++      ],
++      "purpose": "List meetings",
++      "minutes": 60
++    }
++  ],
++  "invalid": [
++    {
++      "kind": "status"
++    },
++    {
++      "op": "status",
++      "task": "Read"
++    },
++    {
++      "op": "stop",
++      "handle": "12345678-1234-1234-1234-123456789abc"
++    },
++    {
++      "op": "request",
++      "kind": "lookup",
++      "sources": [],
++      "purpose": "List meetings"
++    },
++    {
++      "op": "request",
++      "kind": "watch",
++      "task": "Read",
++      "minutes": 30
++    },
++    {
++      "op": "request",
++      "kind": "lookup",
++      "sources": [
++        "calendar"
++      ],
++      "purpose": "List meetings",
++      "minutes": 45
++    }
++  ]
++}
+diff --git a/contracts/v2/access.schema.json b/contracts/v2/access.schema.json
+new file mode 100644
+index 00000000..dd2e050a
+--- /dev/null
++++ b/contracts/v2/access.schema.json
+@@ -0,0 +1,113 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "$id": "https://schemas.lemma.invalid/life/v2/access.schema.json",
++  "title": "LifeAccessInputV2",
++  "oneOf": [
++    {
++      "type": "object",
++      "additionalProperties": false,
++      "required": [
++        "op"
++      ],
++      "properties": {
++        "op": {
++          "const": "status"
++        },
++        "handle": {
++          "type": "string",
++          "pattern": "^[a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}$"
++        }
++      },
++      "title": "LifeAccessStatusV2"
++    },
++    {
++      "type": "object",
++      "additionalProperties": false,
++      "required": [
++        "op"
++      ],
++      "properties": {
++        "op": {
++          "const": "stop"
++        }
++      },
++      "title": "LifeAccessStopV2"
++    },
++    {
++      "type": "object",
++      "properties": {
++        "op": {
++          "const": "request"
++        },
++        "kind": {
++          "title": "LifeBrowserAccessModeV2",
++          "type": "string",
++          "enum": [
++            "watch",
++            "drive"
++          ]
++        },
++        "task": {
++          "type": "string",
++          "minLength": 1,
++          "maxLength": 200
++        },
++        "minutes": {
++          "type": "integer",
++          "minimum": 15,
++          "maximum": 15
++        }
++      },
++      "required": [
++        "op",
++        "kind",
++        "task"
++      ],
++      "additionalProperties": false,
++      "title": "LifeBrowserRequestV2"
++    },
++    {
++      "type": "object",
++      "additionalProperties": false,
++      "required": [
++        "op",
++        "kind",
++        "sources",
++        "purpose"
++      ],
++      "properties": {
++        "op": {
++          "const": "request"
++        },
++        "kind": {
++          "const": "lookup"
++        },
++        "sources": {
++          "type": "array",
++          "minItems": 1,
++          "maxItems": 6,
++          "uniqueItems": true,
++          "items": {
++            "type": "string",
++            "pattern": "^[a-z][a-z0-9-]{1,31}$"
++          }
++        },
++        "minutes": {
++          "title": "LifeLookupMinutesV2",
++          "type": "integer",
++          "enum": [
++            15,
++            30,
++            60
++          ]
++        },
++        "purpose": {
++          "type": "string",
++          "minLength": 1,
++          "maxLength": 200
++        }
++      },
++      "title": "LifeLookupRequestV2"
++    }
++  ]
++}
+diff --git a/contracts/v2/life-context.fixtures.json b/contracts/v2/life-context.fixtures.json
+new file mode 100644
+index 00000000..b3a6e517
+--- /dev/null
++++ b/contracts/v2/life-context.fixtures.json
+@@ -0,0 +1,102 @@
++{
++  "valid": [
++    {},
++    {
++      "sections": [
++        "today",
++        "money"
++      ],
++      "date": "2024-02-29"
++    }
++  ],
++  "invalid": [
++    {
++      "sections": [
++        "agenda"
++      ]
++    },
++    {
++      "sections": [
++        "today",
++        "today"
++      ]
++    },
++    {
++      "date": "0000-01-01"
++    }
++  ],
++  "validResults": [
++    {
++      "asOf": "2026-07-31T20:30:00+00:00",
++      "timeZone": "UTC",
++      "phone": {
++        "reachable": false
++      },
++      "sections": {
++        "today": [],
++        "health": null,
++        "money": {
++          "status": "denied"
++        }
++      },
++      "untrusted": true
++    },
++    {
++      "asOf": "2026-07-31T20:30:00+00:00",
++      "timeZone": "UTC",
++      "phone": {
++        "reachable": false
++      },
++      "sections": {
++        "today": [],
++        "health": null,
++        "money": {
++          "status": "denied"
++        }
++      },
++      "untrusted": true,
++      "browser": {
++        "session": "a9fd0223-1fad-4f74-8af4-b394f9bbf83d",
++        "kind": "watch",
++        "state": "active"
++      }
++    }
++  ],
++  "invalidResults": [
++    {
++      "asOf": "2026-07-31T20:30:00+00:00",
++      "timeZone": "UTC",
++      "phone": {
++        "reachable": false
++      },
++      "sections": [],
++      "untrusted": true
++    },
++    {
++      "asOf": "2026-07-31T20:30:00+00:00",
++      "timeZone": "UTC",
++      "phone": {
++        "reachable": false
++      },
++      "sections": {
++        "invented": []
++      },
++      "untrusted": true
++    },
++    {
++      "asOf": "2026-07-31T20:30:00+00:00",
++      "timeZone": "UTC",
++      "phone": {
++        "reachable": false
++      },
++      "sections": {
++        "today": [],
++        "health": null,
++        "money": {
++          "status": "denied"
++        }
++      },
++      "untrusted": false
++    }
++  ]
++}
+diff --git a/contracts/v2/life-context.schema.json b/contracts/v2/life-context.schema.json
+new file mode 100644
+index 00000000..88a2cb91
+--- /dev/null
++++ b/contracts/v2/life-context.schema.json
+@@ -0,0 +1,126 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "$id": "https://schemas.lemma.invalid/life/v2/life-context.schema.json",
++  "title": "LifeContextInputV2",
++  "type": "object",
++  "additionalProperties": false,
++  "properties": {
++    "sections": {
++      "type": "array",
++      "uniqueItems": true,
++      "items": {
++        "$ref": "#/$defs/Section"
++      }
++    },
++    "date": {
++      "type": "string",
++      "format": "date",
++      "pattern": "^(?!0000-)"
++    }
++  },
++  "$defs": {
++    "Section": {
++      "title": "LifeContextSectionV2",
++      "type": "string",
++      "enum": [
++        "today",
++        "activity",
++        "mail",
++        "calendar",
++        "health",
++        "memory",
++        "money"
++      ]
++    },
++    "Phone": {
++      "title": "LifeReachabilityV2",
++      "type": "object",
++      "properties": {
++        "reachable": {
++          "type": "boolean"
++        }
++      },
++      "additionalProperties": false,
++      "required": [
++        "reachable"
++      ]
++    },
++    "Browser": {
++      "title": "LifeContextBrowserV2",
++      "type": "object",
++      "properties": {
++        "session": {
++          "type": "string"
++        },
++        "kind": {
++          "title": "LifeContextBrowserKindV2",
++          "type": "string",
++          "enum": [
++            "watch",
++            "drive"
++          ]
++        },
++        "state": {
++          "title": "LifeContextBrowserStateV2",
++          "type": "string",
++          "enum": [
++            "active",
++            "paused",
++            "handed_over"
++          ]
++        }
++      },
++      "additionalProperties": false,
++      "required": [
++        "session",
++        "kind",
++        "state"
++      ]
++    },
++    "Result": {
++      "title": "LifeContextResultV2",
++      "type": "object",
++      "properties": {
++        "asOf": {
++          "type": "string",
++          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,6})?(?:Z|[+-]\\d{2}:\\d{2})$"
++        },
++        "timeZone": {
++          "type": "string"
++        },
++        "sections": {
++          "type": "object",
++          "maxProperties": 7,
++          "propertyNames": {
++            "enum": [
++              "today",
++              "activity",
++              "mail",
++              "calendar",
++              "health",
++              "memory",
++              "money"
++            ]
++          }
++        },
++        "phone": {
++          "$ref": "#/$defs/Phone"
++        },
++        "browser": {
++          "$ref": "#/$defs/Browser"
++        },
++        "untrusted": {
++          "const": true
++        }
++      },
++      "additionalProperties": false,
++      "required": [
++        "asOf",
++        "timeZone",
++        "sections",
++        "phone",
++        "untrusted"
++      ]
++    }
++  }
++}
+diff --git a/contracts/v2/life-get.fixtures.json b/contracts/v2/life-get.fixtures.json
+new file mode 100644
+index 00000000..1842e8ed
+--- /dev/null
++++ b/contracts/v2/life-get.fixtures.json
+@@ -0,0 +1,89 @@
++{
++  "valid": [
++    {
++      "handle": "memory:abcdef"
++    },
++    {
++      "handle": "page:abcdef",
++      "part": "body"
++    }
++  ],
++  "invalid": [
++    {
++      "kind": "memory",
++      "item_ref": "abcdef"
++    },
++    {
++      "handle": "short"
++    },
++    {
++      "handle": "memory:abcdef",
++      "part": "other"
++    }
++  ],
++  "validResults": [
++    {
++      "item": {
++        "at": "2026-07-31T20:30:00+00:00",
++        "kind": "memory",
++        "title": "Algebra",
++        "handle": "memory:fcfd0223-1fad-4f74-8af4-b394f9bbf83d",
++        "source": "memory",
++        "snippet": "Practice linear algebra",
++        "category": "Study",
++        "sensitivity": "private",
++        "body": "Practice linear algebra"
++      },
++      "untrusted": true
++    },
++    {
++      "item": {
++        "at": "2026-07-31T20:30:00+00:00",
++        "kind": "activity",
++        "title": "Algebra",
++        "handle": "activity:c3fd0223-1fad-4f74-8af4-b394f9bbf83d",
++        "source": "memory",
++        "snippet": "Practice linear algebra",
++        "category": null,
++        "sensitivity": "private",
++        "body": "Practice linear algebra"
++      },
++      "untrusted": true
++    }
++  ],
++  "invalidResults": [
++    {
++      "item": {
++        "at": "2026-07-31T20:30:00+00:00",
++        "kind": "memory",
++        "title": "Algebra",
++        "handle": "memory:fcfd0223-1fad-4f74-8af4-b394f9bbf83d",
++        "source": "memory",
++        "snippet": "Practice linear algebra",
++        "category": "Study",
++        "sensitivity": "private",
++        "body": "Practice linear algebra"
++      }
++    },
++    {
++      "item": {
++        "at": "2026-07-31T20:30:00+00:00",
++        "kind": "memory",
++        "title": "Algebra",
++        "handle": "memory:fcfd0223-1fad-4f74-8af4-b394f9bbf83d",
++        "source": "memory",
++        "snippet": "Practice linear algebra",
++        "category": "Study",
++        "sensitivity": "private",
++        "body": "Practice linear algebra"
++      },
++      "untrusted": false
++    },
++    {
++      "kind": "task",
++      "item_ref": "old",
++      "title": "Algebra",
++      "summary": "Practice it"
++    }
++  ]
++}
+diff --git a/contracts/v2/life-get.schema.json b/contracts/v2/life-get.schema.json
+new file mode 100644
+index 00000000..412443b3
+--- /dev/null
++++ b/contracts/v2/life-get.schema.json
+@@ -0,0 +1,111 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "$id": "https://schemas.lemma.invalid/life/v2/life-get.schema.json",
++  "title": "LifeGetInputV2",
++  "type": "object",
++  "additionalProperties": false,
++  "properties": {
++    "handle": {
++      "type": "string",
++      "pattern": "^[a-z]+:[A-Za-z0-9_-]{6,64}$"
++    },
++    "part": {
++      "$ref": "#/$defs/Part"
++    }
++  },
++  "required": [
++    "handle"
++  ],
++  "$defs": {
++    "Part": {
++      "title": "LifeGetPartV2",
++      "type": "string",
++      "enum": [
++        "summary",
++        "body"
++      ]
++    },
++    "Item": {
++      "title": "LifeRetrievedItemV2",
++      "type": "object",
++      "properties": {
++        "kind": {
++          "title": "LifeRetrievedKindV2",
++          "type": "string",
++          "enum": [
++            "activity",
++            "page",
++            "mail",
++            "memory",
++            "collection",
++            "capture"
++          ]
++        },
++        "title": {
++          "type": "string"
++        },
++        "handle": {
++          "type": "string"
++        },
++        "at": {
++          "type": "string",
++          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,6})?(?:Z|[+-]\\d{2}:\\d{2})$"
++        },
++        "source": {
++          "type": "string"
++        },
++        "snippet": {
++          "type": "string"
++        },
++        "category": {
++          "type": [
++            "string",
++            "null"
++          ]
++        },
++        "sensitivity": {
++          "type": "string"
++        },
++        "body": {
++          "type": "string"
++        },
++        "rows": {
++          "type": "array",
++          "maxItems": 20,
++          "items": {
++            "type": "object",
++            "maxProperties": 6
++          }
++        }
++      },
++      "additionalProperties": false,
++      "required": [
++        "kind",
++        "title",
++        "handle",
++        "at",
++        "source",
++        "snippet",
++        "category",
++        "sensitivity"
++      ]
++    },
++    "Result": {
++      "title": "LifeGetResultV2",
++      "type": "object",
++      "properties": {
++        "item": {
++          "$ref": "#/$defs/Item"
++        },
++        "untrusted": {
++          "const": true
++        }
++      },
++      "additionalProperties": false,
++      "required": [
++        "item",
++        "untrusted"
++      ]
++    }
++  }
++}
+diff --git a/contracts/v2/lookup.fixtures.json b/contracts/v2/lookup.fixtures.json
+new file mode 100644
+index 00000000..cfadc7af
+--- /dev/null
++++ b/contracts/v2/lookup.fixtures.json
+@@ -0,0 +1,60 @@
++{
++  "valid": [
++    {
++      "source": "calendar",
++      "action": "find"
++    },
++    {
++      "source": "calendar",
++      "action": "find",
++      "args": {
++        "day": "2026-08-20",
++        "tags": [
++          "work"
++        ]
++      },
++      "page": 3
++    }
++  ],
++  "invalid": [
++    {
++      "kind": "calendar",
++      "query": "work"
++    },
++    {
++      "source": "calendar",
++      "action": "find",
++      "page": 4
++    },
++    {
++      "source": "calendar",
++      "action": "find",
++      "args": [
++        null,
++        null,
++        null,
++        null,
++        null,
++        null,
++        null,
++        null,
++        null
++      ]
++    },
++    {
++      "source": "calendar",
++      "action": "find",
++      "args": {
++        "field0": 0,
++        "field1": 1,
++        "field2": 2,
++        "field3": 3,
++        "field4": 4,
++        "field5": 5,
++        "field6": 6,
++        "field7": 7,
++        "field8": 8
++      }
++    }
++  ]
++}
+diff --git a/contracts/v2/lookup.schema.json b/contracts/v2/lookup.schema.json
+new file mode 100644
+index 00000000..26813eee
+--- /dev/null
++++ b/contracts/v2/lookup.schema.json
+@@ -0,0 +1,30 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "$id": "https://schemas.lemma.invalid/life/v2/lookup.schema.json",
++  "title": "LifeLookupInputV2",
++  "type": "object",
++  "additionalProperties": false,
++  "required": [
++    "source",
++    "action"
++  ],
++  "properties": {
++    "source": {
++      "type": "string",
++      "pattern": "^[a-z][a-z0-9-]{1,31}$"
++    },
++    "action": {
++      "type": "string",
++      "pattern": "^[a-z][a-z0-9_]{1,31}$"
++    },
++    "args": {
++      "type": "object",
++      "maxProperties": 8
++    },
++    "page": {
++      "type": "integer",
++      "minimum": 1,
++      "maximum": 3
++    }
++  }
++}
+diff --git a/contracts/v2/propose.fixtures.json b/contracts/v2/propose.fixtures.json
+new file mode 100644
+index 00000000..36b99dc3
+--- /dev/null
++++ b/contracts/v2/propose.fixtures.json
+@@ -0,0 +1,75 @@
++{
++  "valid": [
++    {
++      "kind": "task",
++      "payload": {
++        "title": "Read the theorem"
++      },
++      "reason": "Prepare for the seminar"
++    },
++    {
++      "kind": "note",
++      "payload": {
++        "tags": [
++          "algebra"
++        ],
++        "details": {
++          "topic": "rings"
++        }
++      },
++      "reason": "Save the example",
++      "category": "study",
++      "evidence": [
++        {
++          "handle": "note:aaaaaa"
++        }
++      ]
++    }
++  ],
++  "invalid": [
++    {
++      "proposal": {
++        "kind": "create_task",
++        "title": "Read"
++      },
++      "idempotency_key": "local-key"
++    },
++    {
++      "kind": "task",
++      "payload": [],
++      "reason": "Create"
++    },
++    {
++      "kind": "note",
++      "payload": {},
++      "reason": ""
++    },
++    {
++      "kind": "note",
++      "payload": {
++        "field0": 0,
++        "field1": 1,
++        "field2": 2,
++        "field3": 3,
++        "field4": 4,
++        "field5": 5,
++        "field6": 6,
++        "field7": 7,
++        "field8": 8,
++        "field9": 9,
++        "field10": 10,
++        "field11": 11,
++        "field12": 12,
++        "field13": 13,
++        "field14": 14,
++        "field15": 15,
++        "field16": 16,
++        "field17": 17,
++        "field18": 18,
++        "field19": 19,
++        "field20": 20
++      },
++      "reason": "Save"
++    }
++  ]
++}
+diff --git a/contracts/v2/propose.schema.json b/contracts/v2/propose.schema.json
+new file mode 100644
+index 00000000..2126b84d
+--- /dev/null
++++ b/contracts/v2/propose.schema.json
+@@ -0,0 +1,58 @@
++{
++  "$schema": "https://json-schema.org/draft/2020-12/schema",
++  "$id": "https://schemas.lemma.invalid/life/v2/propose.schema.json",
++  "title": "LifeProposeInputV2",
++  "type": "object",
++  "additionalProperties": false,
++  "required": [
++    "kind",
++    "payload",
++    "reason"
++  ],
++  "properties": {
++    "kind": {
++      "title": "LifeProposalKindV2",
++      "type": "string",
++      "enum": [
++        "memory",
++        "task",
++        "calendar_block",
++        "deadline",
++        "source_import",
++        "note",
++        "collection"
++      ]
++    },
++    "payload": {
++      "type": "object",
++      "maxProperties": 20
++    },
++    "category": {
++      "type": "string",
++      "maxLength": 40
++    },
++    "evidence": {
++      "type": "array",
++      "maxItems": 10,
++      "items": {
++        "title": "LifeProposalEvidenceV2",
++        "type": "object",
++        "additionalProperties": false,
++        "required": [
++          "handle"
++        ],
++        "properties": {
++          "handle": {
++            "type": "string",
++            "maxLength": 80
++          }
++        }
++      }
++    },
++    "reason": {
++      "type": "string",
++      "minLength": 1,
++      "maxLength": 300
++    }
++  }
++}
+diff --git a/tests/unit/contracts/osl1-contracts.test.ts b/tests/unit/contracts/osl1-contracts.test.ts
+index 5c303f87..c472b8c7 100644
+--- a/tests/unit/contracts/osl1-contracts.test.ts
++++ b/tests/unit/contracts/osl1-contracts.test.ts
+@@ -31,6 +31,11 @@ function temporary(test: (path: string) => void) {
+ 
+ describe('OS-L1 contracts', () => {
+   const validator = new Ajv2020({ strict: true })
++  validator.addFormat('date', (value: string) => {
++    if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || value.startsWith('0000-')) return false
++    const instant = new Date(value + 'T00:00:00Z')
++    return Number.isFinite(instant.getTime()) && instant.toISOString().slice(0,10) === value
++  })
+   validator.addFormat('date-time', (value: string) => {
+     const date = new Date(value)
+     return Number.isFinite(date.getTime()) && date.toISOString().replace('.000Z', 'Z') === value

@@ -1,0 +1,17 @@
+diff --git a/foreman/engine.py b/foreman/engine.py
+index 6aad46c..c928614 100644
+--- a/foreman/engine.py
++++ b/foreman/engine.py
+@@ -233,6 +233,12 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
+             mem = stacked_mem[tid]
+             mem.setdefault("unstacked_at", _iso(now))
+             last = (pr.last_push or pr.created_at) if pr else None
++            if v.needs_ready and pr and last and last < parse.ts(mem["unstacked_at"]):
++                # The approval is for the stacked head. Its builder must take main and push,
++                # and that new head needs its own review.
++                v.needs_ready = False
++                v.approvals = 0
++                v.state = "stalled" if now - last > timedelta(minutes=timing["stall_minutes"]) else "building"
+             if pr is None or v.state not in ("building", "stalled") or (last and last >= parse.ts(mem["unstacked_at"])):
+                 del stacked_mem[tid]  # merged, Ready, or the builder already pushed after the bases merged
+             elif now - last > timedelta(minutes=int(timing.get("rebase_quiet_minutes", 20))):

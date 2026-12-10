@@ -1,0 +1,111 @@
+diff --git a/src/features/progress-v6/model.ts b/src/features/progress-v6/model.ts
+index 305b952..80b59b5 100644
+--- a/src/features/progress-v6/model.ts
++++ b/src/features/progress-v6/model.ts
+@@ -30,7 +30,7 @@ export function periodFor(range: EffortRange, now: Date, zone: string): EffortPe
+   return { range, days, span: { start: dayBounds(first, zone).start, end: dayBounds(next, zone).start } };
+ }
+ 
+-function closedEntries(entries: StudyEntryRecord[]): EffortEntry[] {
++export function closedEffortEntries(entries: StudyEntryRecord[]): EffortEntry[] {
+   return entries.map(entry => ({
+     id: entry.id, status: entry.status, subjectId: entry.subjectId, excludedIntervals:entry.excludedIntervals,
+     intervals: entry.intervals.filter(interval => interval.end !== null)
+@@ -61,7 +61,7 @@ export function partitionWholeMinutes(parts: Record<string, number>, total: numb
+ }
+ 
+ export function effortSummary(entries: StudyEntryRecord[], period: EffortPeriod, zone: string, now: string) {
+-  const closed = closedEntries(entries);
++  const closed = closedEffortEntries(entries);
+   const total = loggedMinutes(closed, period.span, zone, now).minutes;
+   const daily = period.days.map(day => {
+     const span = dayBounds(day, zone);
+diff --git a/src/features/ritual/Page.tsx b/src/features/ritual/Page.tsx
+index 5669d96..17e91cf 100644
+--- a/src/features/ritual/Page.tsx
++++ b/src/features/ritual/Page.tsx
+@@ -4,6 +4,8 @@ import {Suspense,useEffect,useState} from 'react';
+ import {v7Screen} from '../../app/v7Kit';
+ import {Link,useSearchParams} from 'react-router';
+ import type {CalendarBlockRecord} from '../../data/study/contract';
++import {dayBounds,loggedMinutes} from '../../lib/effort';
++import {closedEffortEntries} from '../progress-v6/model';
+ import {formatDuration,formatTimeRange} from '../../lib/format';
+ import {ratingText} from '../../lib/labels';
+ import {civilDayLabel} from '../calendar/views/labels';
+@@ -123,15 +125,15 @@ function LegacyRitualPage(){
+   canCloseOwnerDay(date,new Date(),planZone)&&
+   plan?.status==='committed'&&thoughts.length===0;
+  const statusText=(status:string)=>({draft:'Draft',previewed:'Not confirmed yet',committed:'Planned',closed:'Closed'} as Record<string,string>)[status]??'Planned';
+- const minutesOf=(entry:StudyEntryRecord)=>entry.intervals.filter(i=>i.kind==='focus'&&i.end)
+-  .reduce((sum,i)=>sum+(Date.parse(i.end!)-Date.parse(i.start))/60000,0);
+- const savedTotal=saved.reduce((sum,entry)=>sum+minutesOf(entry),0);
++ const dayRange=dayBounds(date,planZone),asOf=new Date().toISOString();
++ const countedMinutes=(rows:StudyEntryRecord[])=>loggedMinutes(closedEffortEntries(rows),dayRange,planZone,asOf).minutes;
++ const savedTotal=countedMinutes(saved);
+  const dayName=invalidDate?'':civilDayLabel(date);
+  const savedSection=<section aria-label="Saved study today" className="rounded-[12px] border border-[var(--hair)] bg-[var(--paper)] p-3">
+   <h2 className="font-semibold">What you saved today</h2>
+   {saved.length?<><p className="text-label text-ink-2">{formatDuration(savedTotal)} of focus</p>
+    <ul className="mt-2 flex flex-col gap-1">{saved.map(entry=>
+-   <li key={entry.id} className="break-words text-label">{entry.intent||'Study session'} · {formatDuration(minutesOf(entry))} · {entry.rating===null?'Not rated':ratingText(entry.rating)}</li>)}
++   <li key={entry.id} className="break-words text-label">{entry.intent||'Study session'} · {formatDuration(countedMinutes([entry]))} · {entry.rating===null?'Not rated':ratingText(entry.rating)}</li>)}
+   </ul></>:<p className="text-label text-ink-2">No saved focus for this date.</p>}
+  </section>;
+  const thoughtSection=<section aria-label="Resolve parked thoughts" className="rounded-[12px] border border-[var(--hair)] bg-[var(--paper)] p-3">
+diff --git a/src/features/ritual/v7/CloseDayV7.tsx b/src/features/ritual/v7/CloseDayV7.tsx
+index 42b4406..b7893bb 100644
+--- a/src/features/ritual/v7/CloseDayV7.tsx
++++ b/src/features/ritual/v7/CloseDayV7.tsx
+@@ -19,12 +19,14 @@ import {loadSuggestions} from '../../calendar/v7/suggestions';
+ import {DEFAULT_PLANNING} from '../../planner/model';
+ import {formatClock,formatDuration,formatShortDate,ownerZone} from '../../../lib/format';
+ import {useToast} from '../../../ui/Toast';
++import {closedEffortEntries} from '../../progress-v6/model';
++import {dayBounds,loggedMinutes} from '../../../lib/effort';
+ import {calendarRange} from '../../calendar/model';
+ import {loadAllPracticeTopics} from '../../practice/Page';
+ import {practiceProgress} from '../../practice/progress';
+ import {ownerCivilDate,savedFocusTouchesOwnerDay} from '../model';
+ import {civilDay} from '../../tasks/v7/tasksModel';
+-import {STEPS,blockTomorrow,closeDayRecord,focusMinutes,looseEnds,meters,nextDay,type CloseStep,type LooseEnd} from './closeModel';
++import {STEPS,blockTomorrow,closeDayRecord,looseEnds,meters,nextDay,type CloseStep,type LooseEnd} from './closeModel';
+ import {Illustration} from '../../../ui/v7/Illustration';
+ import {haptic} from '../../../ui/v7/haptics';
+ import {playSound,soundsOn} from '../../../ui/v7/sounds';
+@@ -98,7 +100,12 @@ export default function CloseDayV7(){
+   return()=>{live=false;};
+  },[date,zone,invalid,settings.isPending,reload]);
+  const tz=data?.plan?.timeZone??zone;
+- const studied=useMemo(()=>(data?.saved??[]).reduce((sum,entry)=>sum+focusMinutes(entry),0),[data]);
++ const {studied,sessionMinutes}=useMemo(()=>{
++  const range=dayBounds(date,tz),now=new Date().toISOString();
++  const saved=closedEffortEntries(data?.saved??[]);
++  const sessionMinutes=new Map(saved.map(entry=>[entry.id,loggedMinutes([entry],range,tz,now).minutes]));
++  return {studied:loggedMinutes(saved,range,tz,now).minutes,sessionMinutes};
++ },[data,date,tz]);
+  const focusGoal=Math.max(0,Number((settings.data?.planning??DEFAULT_PLANNING).daily_minimum_minutes)||0);
+  const rows=useMemo(()=>meters({focus:studied,focusGoal,reviewsDone:data?.reviewsDone??null,reviewsDue:home.data?.due??0,practiceDone:data?.practice?.done??null,practiceDue:data?.practice?.due??0}),[studied,focusGoal,data,home.data]);
+  const ends=useMemo(()=>data?looseEnds({date,zone:tz,blocks:data.blocks,tasks:data.tasks,thoughts:data.thoughts}):[],[data,date,tz]);
+@@ -173,7 +180,7 @@ export default function CloseDayV7(){
+    <p className="v7-cd-figure" aria-label={lead.value+' '+lead.unit+' '+lead.line}>{lead.value}<small>{'\u00a0'+lead.unit}</small></p>
+    <p className="v7-meta">{lead.line}</p>
+    {rows.length>0&&<div className="v7-cd-meters">{rows.map(row=><MeterRow key={row.key} label={row.label} value={row.value} max={row.max}/>)}</div>}
+-   {data.saved.length>0&&<ul className="v7-cd-sessions" aria-label="Sessions">{data.saved.map(entry=><li key={entry.id}><span>{entry.intent||'Study session'}</span><span className="v7-meta">{formatDuration(focusMinutes(entry))}</span></li>)}</ul>}
++   {data.saved.length>0&&<ul className="v7-cd-sessions" aria-label="Sessions">{data.saved.map(entry=><li key={entry.id}><span>{entry.intent||'Study session'}</span><span className="v7-meta">{formatDuration(sessionMinutes.get(entry.id)??0)}</span></li>)}</ul>}
+   </section>}
+   {data&&(page||step===1)&&<section className="v7-cd-step" aria-label={page?'Left open':'Loose ends'}>
+    {page||v8?<h2 className="v7-subhead">{page?'Left open':'Loose ends'}</h2>:<h1 className="v7-hub-title">Loose ends</h1>}
+diff --git a/tests/unit/ritual/page.test.tsx b/tests/unit/ritual/page.test.tsx
+index 6edbf46..c19ea5b 100644
+--- a/tests/unit/ritual/page.test.tsx
++++ b/tests/unit/ritual/page.test.tsx
+@@ -117,7 +117,7 @@ describe('N121 C7 Close the day without a day plan',()=>{
+  it('shows saved time, thoughts and tomorrow instead of dead-ending, and never offers a close',async()=>{
+   mocks.listPlans.mockResolvedValue({items:[],total:0,nextCursor:null});
+   mocks.listStudyEntries.mockResolvedValue([{id:'entry-1',intent:'Compactness',status:'saved',rating:3,
+-   intervals:[{id:'i1',kind:'focus',start:'2026-11-07T22:00:00Z',end:'2026-11-07T22:50:00Z'}]}]);
++   intervals:[{id:'i1',kind:'focus',start:'2026-11-07T10:00:00Z',end:'2026-11-07T10:50:00Z'}]}]);
+   await render('2026-11-08');
+   expect(host.textContent).not.toContain('No day plan exists');
+   expect(host.textContent).toContain('Compactness · 50 min · 3 · Solid');

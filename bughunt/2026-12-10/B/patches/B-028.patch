@@ -1,0 +1,52 @@
+diff --git a/src/features/focus/TodayFocus.tsx b/src/features/focus/TodayFocus.tsx
+index ba24d3c..d3d469d 100644
+--- a/src/features/focus/TodayFocus.tsx
++++ b/src/features/focus/TodayFocus.tsx
+@@ -28,7 +28,7 @@ export function loggedToday(entries:StudyEntryRecord[],range:StudyRange,zone:str
+  const completed=entries.filter(entry=>entry.status==='saved').map(entry=>({
+   id:entry.id,
+   status:'saved' as const,
+-  subjectId:entry.subjectId,
++  subjectId:entry.subjectId,excludedIntervals:entry.excludedIntervals,
+   intervals:entry.intervals.flatMap(interval=>interval.end===null?[]:
+    [{start:interval.start,end:interval.end,kind:interval.kind}]),
+  }));
+diff --git a/src/features/home/v7/readLifeTodayDay.ts b/src/features/home/v7/readLifeTodayDay.ts
+index b4acbcc..6726f2a 100644
+--- a/src/features/home/v7/readLifeTodayDay.ts
++++ b/src/features/home/v7/readLifeTodayDay.ts
+@@ -26,7 +26,7 @@ function adaptDay(data: WireSnapshot, now: Date) {
+   const tasks = data.tasks.map(mapTask), topics = data.topics.map(mapTopic), entries = data.entries.map(mapStudy);
+   const range = dayBounds(day, ownerZone({timeZone:zone}));
+   const saved = entries.filter(item => item.status === 'saved').map(item => ({
+-    id: item.id, status: 'saved' as const, subjectId: item.subjectId,
++    id: item.id, status: 'saved' as const, subjectId: item.subjectId, excludedIntervals: item.excludedIntervals,
+     intervals: item.intervals.flatMap(interval => interval.end === null ? [] :
+       [{start: interval.start, end: interval.end, kind: interval.kind}]),
+   }));
+diff --git a/src/features/home/v7/useTodayDay.ts b/src/features/home/v7/useTodayDay.ts
+index e5b0535..a9094e0 100644
+--- a/src/features/home/v7/useTodayDay.ts
++++ b/src/features/home/v7/useTodayDay.ts
+@@ -29,7 +29,7 @@ export function useTodayDay(day:string,zone:string,canLoad:boolean){
+    const schedule=await readStudyDay(day,zone,range);
+    if(!currentScope())throw new LemmaError('auth','Reopen Today for this account.');
+    const {blocks,entries,closed,overdue,tasks,topics,answered}=schedule;
+-   const saved=entries.filter(item=>item.status==='saved').map(item=>({id:item.id,status:'saved' as const,subjectId:item.subjectId,
++   const saved=entries.filter(item=>item.status==='saved').map(item=>({id:item.id,status:'saved' as const,subjectId:item.subjectId,excludedIntervals:item.excludedIntervals,
+      intervals:item.intervals.filter(interval=>interval.end!==null).map(interval=>({start:interval.start,end:interval.end!,kind:interval.kind}))}));
+    return {
+     blocks:blocks.filter(block=>block.status!=='cancelled'),entries,
+diff --git a/src/features/progress-v6/goal-model.ts b/src/features/progress-v6/goal-model.ts
+index e2ff2ae..7cef406 100644
+--- a/src/features/progress-v6/goal-model.ts
++++ b/src/features/progress-v6/goal-model.ts
+@@ -22,7 +22,7 @@ export function goalSavedMinutes(entries:StudyEntryRecord[],goal:GoalRecord,now:
+   (goal.subjectId==null||entry.subjectId===goal.subjectId)&&
+   (goal.projectId==null||entry.projectId===goal.projectId))
+   .map((entry):EffortEntry=>({
+-   id:entry.id,status:entry.status,subjectId:entry.subjectId,
++   id:entry.id,status:entry.status,subjectId:entry.subjectId,excludedIntervals:entry.excludedIntervals,
+    intervals:entry.intervals.filter(i=>i.end!==null).map(i=>({
+     kind:i.kind,start:i.start,end:i.end!,
+    })),

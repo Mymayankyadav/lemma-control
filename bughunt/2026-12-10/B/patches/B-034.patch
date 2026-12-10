@@ -1,0 +1,94 @@
+diff --git a/src/features/reader/tools/markSurfaces.ts b/src/features/reader/tools/markSurfaces.ts
+index 14f4af6..6adef45 100644
+--- a/src/features/reader/tools/markSurfaces.ts
++++ b/src/features/reader/tools/markSurfaces.ts
+@@ -1,3 +1,4 @@
++import {normalizedGroups} from './normalizedGroups';
+ import type {ReaderLayer, ReaderQuoteAnchor} from '../../../data/reader';
+ import {maxQuoteLength, quoteAnchor} from './markAnchors';
+ 
+@@ -120,17 +121,6 @@ function surfaceAnchor(surface: MarkSurface, from: number, to: number) {
+     quoteAnchor(surface.text, from, to);
+ }
+ 
+-const graphemes = new Intl.Segmenter(undefined, {granularity: 'grapheme'});
+-
+-// Graphemes cover combining accents and composing Hangul Jamo. Walk lazily;
+-// unchanged text runs need no normalization mapping at all.
+-function* normalizedGroups(raw: string): Generator<{0: string; index: number}> {
+-  for (const chunk of raw.matchAll(/\s+|\S+/gu)) {
+-    if (/^\s/u.test(chunk[0])) {yield chunk; continue;}
+-    for (const part of graphemes.segment(chunk[0])) yield {0: part.segment, index: chunk.index + part.index};
+-  }
+-}
+-
+ function textPoint(run: TextRun, relative: number, edge: 'start' | 'end'): Point {
+   if (!run.textNode || run.raw === undefined) return edge === 'start' ? run.before : run.after;
+   const target = relative + run.leading;
+diff --git a/src/features/reader/tools/normalizedGroups.ts b/src/features/reader/tools/normalizedGroups.ts
+new file mode 100644
+index 0000000..8869c4b
+--- /dev/null
++++ b/src/features/reader/tools/normalizedGroups.ts
+@@ -0,0 +1,10 @@
++const graphemes = new Intl.Segmenter(undefined, {granularity: 'grapheme'});
++
++// Graphemes cover combining accents and composing Hangul Jamo. Walk lazily;
++// unchanged text runs need no normalization mapping at all.
++export function* normalizedGroups(raw: string): Generator<{0: string; index: number}> {
++  for (const chunk of raw.matchAll(/\s+|\S+/gu)) {
++    if (/^\s/u.test(chunk[0])) {yield chunk; continue;}
++    for (const part of graphemes.segment(chunk[0])) yield {0: part.segment, index: chunk.index + part.index};
++  }
++}
+diff --git a/src/features/reader/tools/search.ts b/src/features/reader/tools/search.ts
+index 1664867..e6fbb01 100644
+--- a/src/features/reader/tools/search.ts
++++ b/src/features/reader/tools/search.ts
+@@ -1,3 +1,4 @@
++import {normalizedGroups} from './normalizedGroups';
+ import type {SectionContent} from '../shared/readingContent';
+ import type {ReaderBook, ReadingLayer, ReadingTarget} from '../shared/readingModel';
+ import type {ReaderBlock} from '../../../reader/doc';
+@@ -202,6 +203,7 @@ export function groupSearchHits(hits: readonly ReaderSearchHit[]) {
+ 
+ export function searchSpans(value: string, query: string, quote?: string, tex = isSearchTex(query), limit = 1000): SearchSpan[] {
+   const boundaries = new Set<number>();
++  const canonical = tex ? value : value.normalize('NFC');
+   const normalized = tex ? value.replace(/[\s{}$]+/gu, (gap, offset: number) => {
+     // Keep a boundary between dollar-delimited formulas, including raw code.
+     if (gap.indexOf('$') !== gap.lastIndexOf('$')) {
+@@ -209,9 +211,9 @@ export function searchSpans(value: string, query: string, quote?: string, tex =
+       return '\0';
+     }
+     return '';
+-  }) : value.replace(/\s+/gu, ' ').toLowerCase();
++  }) : canonical.replace(/\s+/gu, ' ').toLowerCase();
+   for (const term of new Set([query, quote ?? ''])) {
+-    const needle = tex ? normalizeSearchTex(term) : term.trim().replace(/\s+/gu, ' ').toLowerCase();
++    const needle = tex ? normalizeSearchTex(term) : term.normalize('NFC').trim().replace(/\s+/gu, ' ').toLowerCase();
+     if (!needle) continue;
+     const matches: SearchSpan[] = [];
+     for (let start = normalized.indexOf(needle); start >= 0 && matches.length < limit; start = normalized.indexOf(needle, start + needle.length)) {
+@@ -222,14 +224,17 @@ export function searchSpans(value: string, query: string, quote?: string, tex =
+     // per-character source map, even when whitespace or braces are removed.
+     const mapped: SearchSpan[] = [];
+     let at = 0, index = 0, begin = -1;
+-    for (const group of value.matchAll(/\s+|[^\s]/gu)) {
++    const groups = canonical === value ? value.matchAll(/\s+|[^\s]/gu) : normalizedGroups(value);
++    for (const group of groups) {
+       const raw = group[0];
+-      const part = tex ? boundaries.has(group.index) ? '\0' : raw.replace(/[\s{}$]+/gu, '') : /^\s/u.test(raw) ? ' ' : raw.toLowerCase();
++      const canonicalGroup = canonical === value ? raw : raw.normalize('NFC');
++      const part = tex ? boundaries.has(group.index) ? '\0' : raw.replace(/[\s{}$]+/gu, '') : /^\s/u.test(raw) ? ' ' : canonicalGroup.toLowerCase();
++      const direct = !tex && canonicalGroup === raw && part.length === raw.length;
+       const after = at + part.length;
+       while (matches[index] && after > matches[index].start && part) {
+-        if (begin < 0) begin = group.index;
++        if (begin < 0) begin = group.index + (direct ? matches[index].start - at : 0);
+         if (after < matches[index].end) break;
+-        mapped.push({start: begin, end: group.index + raw.length});
++        mapped.push({start: begin, end: group.index + (direct ? matches[index].end - at : raw.length)});
+         begin = -1;
+         index++;
+       }

@@ -1,0 +1,12 @@
+diff --git a/supabase/functions/mcp/tools/write.ts b/supabase/functions/mcp/tools/write.ts
+index 44ee9ee9..3ebdf284 100644
+--- a/supabase/functions/mcp/tools/write.ts
++++ b/supabase/functions/mcp/tools/write.ts
+@@ -90,6 +90,7 @@ export async function proposeCards(c:Context,a:any):Promise<string>{
+     if(a.direct)await rpc(c,'approve_proposal',{p_id:row.id});
+     added++;
+   }
++  if(a.direct||added===0)c.next=added?'tell the user the cards were added':'continue with the user';
+   return (a.direct?added+' cards added':added+' cards wait for approval in Lemma')+(skipped?'; skipped '+skipped+' duplicate':'')+longCardAdvice(a.cards);
+ }
+ export async function proposeCardEdits(c:Context,a:any):Promise<string>{

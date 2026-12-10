@@ -1,0 +1,61 @@
+diff --git a/foreman/collect.py b/foreman/collect.py
+index b3409ba..f696708 100644
+--- a/foreman/collect.py
++++ b/foreman/collect.py
+@@ -191,7 +191,7 @@ def collect_orders(gh: GitHub, control: str, crew: str, owner: str = "") -> list
+         if not t:
+             continue
+         o = Order(issue=issue["number"], order_id=t[0], kind=t[1], task=t[2], open=True,
+-                  created_at=parse.ts(issue["created_at"]))
++                  created_at=parse.ts(issue["created_at"]), head=parse.order_head(issue.get("body") or "", t[0]))
+         if issue.get("comments"):
+             for c in gh.list(f"repos/{control}/issues/{issue['number']}/comments"):
+                 if (c.get("user") or {}).get("login") not in trusted:
+diff --git a/foreman/model.py b/foreman/model.py
+index 3935251..6af5f5b 100644
+--- a/foreman/model.py
++++ b/foreman/model.py
+@@ -64,6 +64,7 @@ class Order:
+     launch_url: str | None = None
+     failed_at: datetime | None = None
+     failed_reason: str | None = None
++    head: str | None = None  # full review head retained in the durable order body
+ 
+ 
+ @dataclass
+diff --git a/foreman/orders.py b/foreman/orders.py
+index 33644ef..93f3272 100644
+--- a/foreman/orders.py
++++ b/foreman/orders.py
+@@ -401,6 +401,13 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
+     for o in [o for o in world.orders if o.open]:
+         if o.task == "incident":  # Control, 7 Dec 2026: Control files S0-fix reviewer orders by hand; Control closes them
+             continue
++        # An issue creation can survive a failed tick before state.json is saved.
++        # Rebuild its identity from the durable issue before counting/closing it.
++        if o.kind == "reviewer" and o.head:
++            recovered = meta_all.setdefault(o.order_id, {})
++            for key, value in {"task": o.task, "kind": o.kind, "head": o.head,
++                               "issue": o.issue, "filed": o.created_at.isoformat()}.items():
++                recovered.setdefault(key, value)
+         meta = meta_all.get(o.order_id, {})
+         if o.launched_at and o.order_id in meta_all and not meta.get("launched"):
+             meta["launched"] = o.launched_at.isoformat()  # its work task can take a later continuation
+diff --git a/foreman/parse.py b/foreman/parse.py
+index fbc362e..d8a5db1 100644
+--- a/foreman/parse.py
++++ b/foreman/parse.py
+@@ -111,6 +111,13 @@ def order_title(title: str) -> tuple[str, str, str] | None:
+     return m.group("id"), m.group("role").lower(), m.group("task")
+ 
+ 
++def order_head(body: str, order_id: str) -> str | None:
++    """The full head in a generated reviewer order, not its abbreviated ID."""
++    m = re.search(r"^Order " + re.escape(order_id) + r": [^\n]*\bat head (" + SHA + r")\.\s*$",
++                  body or "", re.MULTILINE)
++    return m.group(1) if m else None
++
++
+ def parse_need(need: str) -> tuple[str, int]:
+     """'P4+14d' -> ('P4', 14); 'B7' -> ('B7', 0)."""
+     m = re.fullmatch(r"(.+)\+(\d+)d", str(need))

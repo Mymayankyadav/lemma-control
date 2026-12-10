@@ -1,0 +1,20 @@
+diff --git a/supabase/migrations/20261224000013_mcp_transcript_extent.sql b/supabase/migrations/20261224000013_mcp_transcript_extent.sql
+new file mode 100644
+index 00000000..4f10e71b
+--- /dev/null
++++ b/supabase/migrations/20261224000013_mcp_transcript_extent.sql
+@@ -0,0 +1,14 @@
++-- save_pages creates immutable pages before updating their cached source extent.
++-- A concurrent writer can hold a perfectly valid, older view of the previous maximum.
++create function public.lemma_preserve_transcript_extent() returns trigger
++language plpgsql set search_path='' as $$
++begin
++  new.page_count := greatest(old.page_count,new.page_count);
++  return new;
++end;
++$$;
++revoke all on function public.lemma_preserve_transcript_extent() from public,anon,authenticated,service_role;
++create trigger lemma_preserve_transcript_extent
++before update of page_count on public.sources for each row
++when (current_setting('role',true)='service_role' and current_setting('lemma.tool',true)='save_pages')
++execute function public.lemma_preserve_transcript_extent();

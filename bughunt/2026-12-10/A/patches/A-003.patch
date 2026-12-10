@@ -1,0 +1,20 @@
+diff --git a/supabase/functions/push/notice.ts b/supabase/functions/push/notice.ts
+index 916a135a..2b937cc1 100644
+--- a/supabase/functions/push/notice.ts
++++ b/supabase/functions/push/notice.ts
+@@ -209,7 +209,14 @@ export function noticePlan(facts: NoticeFacts, prefs: NoticePrefs, now: number):
+   const next = facts.tomorrow?.[0] ?? (facts.late?.[0] && {project: facts.late[0].project, code: facts.late[0].code});
+   if (kinds.rhythm === true && (facts.quietDays ?? 0) >= 2 && due && (due.count ?? 0) > 0 && next) {
+     const key = 'rhythm:' + today;
+-    add(withSent({kind: 'rhythm', key, enabled: true, dismissals: history.dismissStreak?.rhythm ?? 0, dueAt}, key),
++    const candidate: ReminderCandidate = {kind: 'rhythm', key, enabled: true, dismissals: history.dismissStreak?.rhythm ?? 0, dueAt};
++    for (const [other, at] of Object.entries(lastByKey)) {
++      const sent = ms(at);
++      if (other.startsWith('rhythm:') && sent !== undefined && (candidate.lastSentAt === undefined || sent > candidate.lastSentAt)) {
++        candidate.lastSentAt = sent;
++      }
++    }
++    add(candidate,
+       {kind: 'rhythm', ...pick(notificationCopy({kind: 'rhythm', count: due.count as number, minutes: due.minutes ?? 0, code: next.code, project: next.project})),
+         url: '#/review', actions: [open('#/review', 'Start review'), {action: 'not_today', title: 'Not today'}]});
+   }

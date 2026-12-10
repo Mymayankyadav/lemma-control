@@ -1,0 +1,75 @@
+diff --git a/supabase/functions/push/notice.ts b/supabase/functions/push/notice.ts
+index 916a135a..e0ad2c07 100644
+--- a/supabase/functions/push/notice.ts
++++ b/supabase/functions/push/notice.ts
+@@ -31,7 +31,7 @@ export interface NoticePrefs {
+ }
+ /** A button on the notification. `open` needs only a link; every other action carries a signed token made at delivery. */
+ export interface ActionSpec {action: 'open' | 'later' | 'not_today' | 'approve_cards' | 'undo'; title: string; url?: string; x?: {ids?: string[]; scope?: string; action?: number}}
+-export interface Display {kind: ReminderKind; title: string; body: string; url: string; actions: ActionSpec[]}
++export interface Display {queueKey?: string; kind: ReminderKind; title: string; body: string; url: string; actions: ActionSpec[]}
+ export interface NoticePlan {candidates: ReminderCandidate[]; context: ReminderContext; display: Map<string, Display>}
+ 
+ const CLOCK = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
+@@ -139,7 +139,13 @@ export function noticePlan(facts: NoticeFacts, prefs: NoticePrefs, now: number):
+     const candidate: ReminderCandidate = {kind: 'behind', key, enabled: kinds.behind !== false, dismissals: history.dismissStreak?.behind ?? 0,
+       behindTransitionAt: zonedInstant(addDays(item.dueOn, 3), studyTime, zone), lateDueOn: ms(item.dueOn), projectSentToday: sentToday('behind:' + item.slug + ':')};
+     const targetDate = ms(item.targetDate); if (targetDate !== undefined) candidate.targetDate = targetDate;
+-    add(withSent(candidate, key), {kind: 'behind', ...pick(notificationCopy({kind: 'behind', project: item.project, code: item.code, dueDate: shortDate(item.dueOn)})),
++    // Both the original checkpoint key and dated occurrences contribute to its cooldown.
++    for (const [other, at] of Object.entries(lastByKey)) {
++      if (other !== key && other.replace(/:\d{4}-\d{2}-\d{2}$/, '') !== key) continue;
++      const sent = ms(at);
++      if (sent !== undefined && (candidate.lastSentAt === undefined || sent > candidate.lastSentAt)) candidate.lastSentAt = sent;
++    }
++    add(candidate, {kind: 'behind', queueKey: key + ':' + today, ...pick(notificationCopy({kind: 'behind', project: item.project, code: item.code, dueDate: shortDate(item.dueOn)})),
+       url: link(item.slug), actions: [open(link(item.slug), 'Open'), {action: 'not_today', title: 'Not today'}]});
+   }
+ 
+diff --git a/supabase/functions/push/tick.ts b/supabase/functions/push/tick.ts
+index 2a243eeb..45d022cd 100644
+--- a/supabase/functions/push/tick.ts
++++ b/supabase/functions/push/tick.ts
+@@ -94,7 +94,7 @@ export function createNoticeAdapters(db: NoticeDb, sender: Sender, options: Noti
+       // Only a decision to send is queued: a skipped or deferred key must stay free for a later tick.
+       const rows = decisions.filter(decision => decision.status === 'send').flatMap(decision => {
+         const item = shown.get(decision.candidate.key);
+-        return item ? [{kind: item.kind, key: decision.candidate.key, title: item.title, body: item.body, url: item.url, facts: {actions: item.actions}}] : [];
++        return item ? [{kind: item.kind, key: item.queueKey ?? decision.candidate.key, title: item.title, body: item.body, url: item.url, facts: {actions: item.actions}}] : [];
+       });
+       return rows.length ? db.queue(userId, rows) : 0;
+     },
+diff --git a/supabase/migrations/20261224000004_active_behind_cooldowns.sql b/supabase/migrations/20261224000004_active_behind_cooldowns.sql
+new file mode 100644
+index 00000000..9de46896
+--- /dev/null
++++ b/supabase/migrations/20261224000004_active_behind_cooldowns.sql
+@@ -0,0 +1,28 @@
++-- Preserve one last-send timestamp for each of the five active overdue checkpoints,
++-- independently of the general fifty-key history window.
++create or replace function public.exam_notice_facts(p_user uuid,p_now timestamptz) returns jsonb
++language sql stable security definer set search_path='' as $$
++ with base as materialized (
++   select public.notify_candidates(p_user,p_now) as facts where current_setting('role',true)='service_role'
++ ), active as (
++   select 'behind:'||(late->>'slug')||':'||(late->>'code') as key from base
++   cross join lateral jsonb_array_elements(coalesce(facts->'late','[]'::jsonb)) late limit 5
++ ), recent as (
++   select jsonb_object_agg(a.key,latest.sent_at) as by_key from active a cross join lateral (
++     select n.sent_at from public.notifications n where n.user_id=p_user and n.kind='behind'
++       and n.sent_at between p_now-interval '14 days' and p_now
++       and (n.key=a.key or pg_catalog.starts_with(n.key,a.key||':'))
++     order by n.sent_at desc limit 1
++   ) latest
++ )
++ select jsonb_set(base.facts,'{history,lastByKey}',coalesce(base.facts#>'{history,lastByKey}','{}'::jsonb)
++   ||coalesce(recent.by_key,'{}'::jsonb))||jsonb_build_object('exams',coalesce((
++   select jsonb_agg(jsonb_build_object('id',s.id,'title',s.title,'slug',p.slug,'startsAt',s.starts_at,'zone',s.time_zone,
++     'minutes',s.duration_minutes) order by s.starts_at,s.id)
++   from public.exam_sittings s join public.projects p on p.id=s.project_id and p.user_id=s.user_id
++   join public.settings st on st.user_id=s.user_id
++   where s.user_id=p_user and s.status='active' and p.status<>'archived' and not p.system
++     and (st.notify->'kinds'->'examMorning'='true' or st.notify->'kinds'->'examFollowup'='true')
++     and s.starts_at between p_now-interval '2 days' and p_now+interval '1 day'),'[]'::jsonb))
++ from base cross join recent;
++$$;

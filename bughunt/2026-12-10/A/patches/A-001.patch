@@ -1,0 +1,132 @@
+diff --git a/supabase/functions/reader-import/handler.ts b/supabase/functions/reader-import/handler.ts
+index e825d7f4..4172a941 100644
+--- a/supabase/functions/reader-import/handler.ts
++++ b/supabase/functions/reader-import/handler.ts
+@@ -19,7 +19,7 @@ export interface ImportDependencies {
+   markdownEnabled?: (token: string, userId: string) => Promise<boolean>;
+   saveMarkdown?: (token: string, userId: string, pathId: string, document: {
+     title: string; markdown: string; sections: MarkdownSection[]; operationId: string;
+-  }) => Promise<string>;
++  }) => Promise<string | null>;
+   fetch?: typeof fetch;
+ }
+ 
+@@ -57,8 +57,8 @@ export function readerImport(deps: ImportDependencies) {
+         const operationId = typeof body.operationId === 'string' ? body.operationId : crypto.randomUUID();
+         const title = body.title.trim();
+         const sections = await markdownSections(body.markdown, title, operationId);
+-        if (!await deps.reserve(auth.userId)) throw new ImportProblem(429, 'You can import 20 documents an hour. Try again later.');
+         const sourceId = await deps.saveMarkdown(token, auth.userId, body.pathId, { title, markdown: body.markdown, sections, operationId });
++        if (sourceId === null) throw new ImportProblem(429, 'You can import 20 documents an hour. Try again later.');
+         return Response.json({ sourceId }, { status: 201, headers });
+       }
+       if (bytes.byteLength > 2048) throw invalid;
+diff --git a/supabase/functions/reader-import/index.ts b/supabase/functions/reader-import/index.ts
+index a334083c..3b46341c 100644
+--- a/supabase/functions/reader-import/index.ts
++++ b/supabase/functions/reader-import/index.ts
+@@ -63,11 +63,13 @@ Deno.serve(readerImport({
+   },
+   async saveMarkdown(_token, userId, pathId, document) {
+     if (!admin) throw unavailable();
+-    const { data, error } = await admin.rpc('life_research_import_markdown', {
++    const { data, error } = await admin.rpc('life_research_import_markdown_with_quota', {
+       p_owner_id: userId, p_path_id: pathId, p_title: document.title, p_markdown: document.markdown,
+       p_sections: document.sections, p_operation_id: document.operationId,
+     });
+-    if (error || typeof data?.source_id !== 'string') throw unavailable();
++    if (error) throw unavailable();
++    if (data?.status === 'quota_exceeded') return null;
++    if (typeof data?.source_id !== 'string') throw unavailable();
+     return data.source_id;
+   },
+   async save(token, userId, pathId, file) {
+diff --git a/supabase/migrations/20261224000001_reader_markdown_replay_quota.sql b/supabase/migrations/20261224000001_reader_markdown_replay_quota.sql
+new file mode 100644
+index 00000000..92ee9385
+--- /dev/null
++++ b/supabase/migrations/20261224000001_reader_markdown_replay_quota.sql
+@@ -0,0 +1,56 @@
++-- Keep the original RPC available to Edge versions which reserve before calling it.
++create function public.life_research_import_markdown_with_quota(p_owner_id uuid,p_path_id uuid,p_title text,
++  p_markdown text,p_sections jsonb,p_operation_id uuid)
++returns jsonb language plpgsql security definer set search_path = '' as $$
++declare
++  prior_result jsonb;
++  slot integer;
++  prior public.command_receipts%rowtype;
++  slot_digest bytea;
++  slot_id uuid;
++  reserved boolean := false;
++begin
++  perform lemma_life.research_journal_context('reader_import','Import Markdown into the Reader');
++  if not lemma_life.research_enabled(p_owner_id) then
++    raise exception 'Research is unavailable' using errcode = '42501';
++  end if;
++  if p_operation_id is null or p_path_id is null or octet_length(p_markdown) > 262144 then
++    raise exception 'Invalid Markdown import' using errcode = '22023';
++  end if;
++
++  prior_result := public.lemma_trusted_receipt_begin(p_owner_id,p_operation_id,'reader_import_markdown',
++    jsonb_build_object('path_id',p_path_id,'title',p_title,'markdown',p_markdown));
++  if prior_result is not null then
++    if not prior_result ? 'source_id' then
++      raise exception 'Markdown operation ID already used' using errcode = '22023';
++    end if;
++    return prior_result;
++  end if;
++  -- The operation lock above serializes exact retries. Reserve the same rolling
++  -- slots as arXiv, using its rate.ts UUID derivation so concurrent clients
++  -- racing for one slot cannot both claim it.
++  for slot in 0..19 loop
++    select r.* into prior from public.command_receipts r
++      where r.user_id = p_owner_id and r.resource = 'reader_import_quota'
++        and r.result->>'slot' = slot::text
++      order by r.created_at desc limit 1;
++    if found and prior.created_at > clock_timestamp() - interval '1 hour' then continue; end if;
++    slot_digest := substring(sha256(convert_to(
++      'reader_import_quota/' || p_owner_id::text || '/' || slot::text || '/' ||
++      coalesce(prior.operation_id::text,''),'UTF8')) from 1 for 16);
++    slot_digest := set_byte(slot_digest,6,(get_byte(slot_digest,6) & 15) | 128);
++    slot_digest := set_byte(slot_digest,8,(get_byte(slot_digest,8) & 63) | 128);
++    slot_id := encode(slot_digest,'hex')::uuid;
++    insert into public.command_receipts(user_id,operation_id,resource,result)
++      values(p_owner_id,slot_id,'reader_import_quota',jsonb_build_object('slot',slot))
++      on conflict (user_id,operation_id) do nothing;
++    if found then reserved := true; exit; end if;
++  end loop;
++  if not reserved then return jsonb_build_object('status','quota_exceeded'); end if;
++  return public.life_research_import_markdown(p_owner_id,p_path_id,p_title,p_markdown,p_sections,p_operation_id);
++end
++$$;
++revoke all on function public.life_research_import_markdown_with_quota(uuid,uuid,text,text,jsonb,uuid)
++  from public,anon,authenticated,service_role;
++grant execute on function public.life_research_import_markdown_with_quota(uuid,uuid,text,text,jsonb,uuid)
++  to service_role;
+diff --git a/tests/unit/reader/research-markdown.test.ts b/tests/unit/reader/research-markdown.test.ts
+index dd550bb4..800ca25b 100644
+--- a/tests/unit/reader/research-markdown.test.ts
++++ b/tests/unit/reader/research-markdown.test.ts
+@@ -103,7 +103,7 @@ function fixture() {
+   const pathExists = vi.fn(async () => true);
+   const markdownEnabled = vi.fn(async () => true);
+   const reserve = vi.fn(async () => true);
+-  const saveMarkdown = vi.fn(async () => sourceId);
++  const saveMarkdown = vi.fn(async (): Promise<string | null> => sourceId);
+   const save = vi.fn(async () => sourceId);
+   const fetch = vi.fn<typeof globalThis.fetch>();
+   const serve = readerImport({ verifyUser, pathExists, markdownEnabled, reserve, saveMarkdown, save, fetch });
+@@ -147,9 +147,11 @@ describe('OS-L47 Markdown import request', () => {
+     }
+     f.pathExists.mockResolvedValueOnce(false);
+     expect((await f.request(document)).status).toBe(404);
+-    f.reserve.mockResolvedValueOnce(false);
+-    expect((await f.request(document)).status).toBe(429);
+     expect(f.saveMarkdown).not.toHaveBeenCalled();
++    f.saveMarkdown.mockResolvedValueOnce(null);
++    expect((await f.request(document)).status).toBe(429);
++    expect(f.saveMarkdown).toHaveBeenCalledOnce();
++    expect(f.reserve).not.toHaveBeenCalled();
+     expect(f.fetch).not.toHaveBeenCalled();
+   });
+ 

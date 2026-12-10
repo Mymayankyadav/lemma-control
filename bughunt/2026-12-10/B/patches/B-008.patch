@@ -1,0 +1,39 @@
+diff --git a/foreman/collect.py b/foreman/collect.py
+index b3409ba..11893c4 100644
+--- a/foreman/collect.py
++++ b/foreman/collect.py
+@@ -48,6 +48,21 @@ def slim_prs(data: list) -> list:
+     } for p in (data or [])]
+ 
+ 
++def pr_inventory(gh: GitHub, full: str, state: str, cutoff: datetime | None = None) -> list:
++    """Read every relevant page; an older closed page ends the recent updated window."""
++    out = []
++    page = 1
++    while True:
++        params = {"state": state, "per_page": 100, "page": page}
++        if state == "closed":
++            params.update(sort="updated", direction="desc")
++        batch = gh.get_cached(f"repos/{full}/pulls", params, slim=slim_prs)
++        out.extend(batch)
++        if len(batch) < 100 or (cutoff and parse.ts(batch[-1]["updated_at"]) < cutoff):
++            return out
++        page += 1
++
++
+ def trusted_logins(settings: dict) -> set[str]:
+     return {x for x in (settings.get("owner_login"), settings.get("crew_login")) if x and x != "CHANGE-ME"}
+ 
+@@ -223,10 +238,8 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
+         if short == "lemma-private":
+             continue  # private: Control-lane tasks only; state comes from tasks.yaml
+         try:
+-            open_prs = gh.get_cached(f"repos/{full}/pulls", {"state": "open", "per_page": 100}, slim=slim_prs)
+-            closed = gh.get_cached(f"repos/{full}/pulls",
+-                                   {"state": "closed", "sort": "updated", "direction": "desc", "per_page": 100},
+-                                   slim=slim_prs)
++            open_prs = pr_inventory(gh, full, "open")
++            closed = pr_inventory(gh, full, "closed", cutoff)
+         except GitHubError as e:
+             notes.append(f"{short}: could not list PRs ({e})")
+             continue

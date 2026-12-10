@@ -1,0 +1,52 @@
+diff --git a/src/features/tasks/Page.tsx b/src/features/tasks/Page.tsx
+index 1fe12d4..70f7297 100644
+--- a/src/features/tasks/Page.tsx
++++ b/src/features/tasks/Page.tsx
+@@ -188,7 +188,7 @@ function Backlog(){
+   </>}
+   {editing&&<TaskSheet key={editing.id+':'+editing.version} task={editing} onDismiss={dismissEdit}
+    onSaved={record=>{setRows(old=>appendTaskPage(old.filter(t=>t.id!==record.id),{items:[record],total,nextCursor:null}));}}
+-   onConflict={()=>{setMessage('Task changed elsewhere. The latest version was reloaded.');refresh();dismissEdit();}}/>}
++   onConflict={()=>{setMessage('Task changed elsewhere. The latest version was reloaded.');refresh();}}/>}
+  </section>;
+ }
+ const TasksV7=retryLazy(()=>import('./v7/TasksV7'));
+diff --git a/src/features/tasks/TaskSheet.tsx b/src/features/tasks/TaskSheet.tsx
+index ae2ab23..aceb119 100644
+--- a/src/features/tasks/TaskSheet.tsx
++++ b/src/features/tasks/TaskSheet.tsx
+@@ -56,7 +56,7 @@ export default function TaskSheet({onDismiss,task,onSaved,onConflict}:{
+     } catch (e) {
+       const failure=e as {code?:string;message?:string};
+       if(task&&(failure?.code==='conflict'||/conflict|version|stale/i.test(failure?.message??''))){
+-       onConflict?.();setError('Task changed elsewhere. Reload the task and try again.');
++       onConflict?.();setError('Task changed elsewhere. Your edits are still here. Copy the changes you want to keep before reopening the latest task.');
+       }else setError(e instanceof Error?e.message:'Could not save task. Try again.');
+     } finally {busy.current=false;setSaving(false);}
+   }
+diff --git a/src/features/tasks/v7/TaskSheetV7.tsx b/src/features/tasks/v7/TaskSheetV7.tsx
+index cd6a11e..1eadc38 100644
+--- a/src/features/tasks/v7/TaskSheetV7.tsx
++++ b/src/features/tasks/v7/TaskSheetV7.tsx
+@@ -77,7 +77,7 @@ export default function TaskSheetV7({onDismiss,task,initialDraft,initialTitle,on
+    onSaved?.(saved.record);onDismiss();
+   }catch(e){
+    const failure=e as {code?:string;message?:string};
+-   if(task&&(failure?.code==='conflict'||/conflict|version|stale/i.test(failure?.message??''))){onConflict?.();setError('This task changed on another device. Close and open it again to see the latest version.');}
++   if(task&&(failure?.code==='conflict'||/conflict|version|stale/i.test(failure?.message??''))){onConflict?.();setError('This task changed on another device. Your edits are still here. Copy the changes you want to keep before reopening the latest task.');}
+    else setError('We couldn’t save this task. Your changes are still here; try again.');
+   }finally{busy.current=false;setSaving(false);}
+  }
+diff --git a/src/features/tasks/v7/TasksV7.tsx b/src/features/tasks/v7/TasksV7.tsx
+index 16a8820..31d7548 100644
+--- a/src/features/tasks/v7/TasksV7.tsx
++++ b/src/features/tasks/v7/TasksV7.tsx
+@@ -222,7 +222,7 @@ export default function TasksV7(){
+      .map(project=>({value:project.id,className:'v7-filter-chip',children:project.title}))]}/>
+   </Sheet>
+   {editing&&<TaskSheet key={editing.id+':'+editing.version} task={editing} onDismiss={()=>setEditing(null)} onSaved={put}
+-   onConflict={()=>{setMessage('Task changed elsewhere. The latest version was loaded.');setReload(value=>value+1);setEditing(null);}}/>}
++   onConflict={()=>{setMessage('Task changed elsewhere. The latest version was loaded.');setReload(value=>value+1);}}/>}
+   {creating&&<TaskSheet initialTitle={params.get('title')??undefined} initialDraft={initialDraft} onDismiss={closeNew} onSaved={repair?undefined:add}/>}
+  </main>;
+ }

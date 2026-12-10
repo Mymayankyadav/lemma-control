@@ -1,0 +1,138 @@
+diff --git a/scripts/ci/registry-turn.mjs b/scripts/ci/registry-turn.mjs
+new file mode 100644
+index 0000000..0770a47
+--- /dev/null
++++ b/scripts/ci/registry-turn.mjs
+@@ -0,0 +1,61 @@
++import { api, repoPath } from './gh.mjs';
++
++// Comments on this single issue assign monotonically increasing tickets.
++// Keep reads and writes together inside the callback holding the oldest ticket.
++const TICKET = /^<!-- lemma-registry-writer (manual|\d+) (\d+) -->$/;
++export async function withIssueTurn(issue, apply) {
++  const run = process.env.GITHUB_RUN_ID;
++  const path = repoPath(`/issues/${issue.number}/comments`);
++  const attempt = process.env.GITHUB_RUN_ATTEMPT || '1';
++  const identity = run || 'manual';
++  const ticket = await api('POST', path, { body: `<!-- lemma-registry-writer ${identity} ${attempt} -->` });
++  const release = async (id) => {
++    try { await api('DELETE', repoPath(`/issues/comments/${id}`)); }
++    catch (e) { if (e.status !== 404) throw e; }
++  };
++  const deadline = Date.now() + 4 * 60_000;
++  try {
++    while (Date.now() < deadline) {
++      // New comments append. As completed tickets are deleted, earlier tickets
++      // can move to smaller page numbers. Read backwards so none can move past us.
++      const info = await api('GET', repoPath(`/issues/${issue.number}`));
++      const comments = [];
++      for (let page = Math.max(1, Math.ceil((info.comments || 0) / 100)); page >= 1; page--) {
++        comments.push(...await api('GET', `${path}?per_page=100&page=${page}`));
++      }
++      let waiting = !comments.some((c) => c.id === ticket.id);
++      for (const c of comments) {
++        if (c.id >= ticket.id) continue;
++        const trusted = c.user?.id === ticket.user?.id || c.user?.login === 'github-actions[bot]'
++          || ['OWNER', 'MEMBER', 'COLLABORATOR'].includes(c.author_association);
++        const match = trusted && TICKET.exec(c.body || '');
++        if (!match) continue;
++        let finished = false;
++        if (match[1] !== 'manual') {
++          try {
++            const previous = await api('GET', repoPath(`/actions/runs/${match[1]}`));
++            finished = previous.status === 'completed' || Number(previous.run_attempt) > Number(match[2]);
++          } catch (error) {
++            if (error.status !== 404) throw error;
++            // A very recent run can still be indexing. Also distinguish a missing
++            // historical run from a caller lacking access to Actions in this repo.
++            if (Date.now() - Date.parse(c.created_at) > 60_000) {
++              await api('GET', repoPath('/actions/runs?per_page=1'));
++              finished = true;
++            }
++          }
++        }
++        if (finished) await release(c.id);
++        else { waiting = true; break; }
++      }
++      if (!waiting) {
++        const current = await api('GET', repoPath(`/issues/${issue.number}`));
++        return await apply(current);
++      }
++      await new Promise((resolve) => setTimeout(resolve, 1000));
++    }
++    throw new Error('Timed out waiting for an earlier registry writer');
++  } finally {
++    await release(ticket.id);
++  }
++}
+diff --git a/scripts/ci/sessions.mjs b/scripts/ci/sessions.mjs
+index d93eb7f..8805dd7 100644
+--- a/scripts/ci/sessions.mjs
++++ b/scripts/ci/sessions.mjs
+@@ -1,7 +1,8 @@
+ // Chat session lock. Ordinary chats sign as `chat-<n>#<tag>`; <tag> is chosen once per conversation. CI records, in a
+ // closed `ci-registry` issue, the last tag and time seen for each chat-<n>. If a different tag uses the same chat-<n>
+ // within 3 hours of the last activity, its PR fails `scope` and its verdicts are ignored.
+-import { api, paginate, repoPath } from './gh.mjs';
++import { api, repoPath } from './gh.mjs';
++import { withIssueTurn } from './registry-turn.mjs';
+ import { chatParts } from './lib.mjs';
+ 
+ export const LOCK_MS = 3 * 3600e3;
+@@ -40,16 +41,50 @@ export function parseSessions(body) {
+   try { return m ? JSON.parse(m[1]) : {}; } catch { return {}; }
+ }
+ 
++async function findSessionRegistry() {
++  // Both first-use writers must choose the same issue after creation.
++  for (let page = 1; ; page++) {
++    const list = await api('GET', repoPath(`/issues?labels=ci-registry&state=all&sort=created&direction=asc&per_page=100&page=${page}`));
++    const matches = list.filter((i) => !i.pull_request && i.title === SESSIONS_TITLE());
++    if (matches.length) return matches.reduce((oldest, next) => oldest.number < next.number ? oldest : next);
++    if (list.length < 100) return null;
++  }
++}
++
+ export async function loadSessions() {
+-  const found = await paginate(repoPath('/issues?labels=ci-registry&state=all'));
+-  let issue = found.find((i) => !i.pull_request && i.title === SESSIONS_TITLE());
++  let issue = await findSessionRegistry();
+   if (!issue) {
+-    issue = await api('POST', repoPath('/issues'), { title: SESSIONS_TITLE(), body: renderSessions({}), labels: ['ci-registry'] });
+-    issue = await api('PATCH', repoPath(`/issues/${issue.number}`), { state: 'closed', state_reason: 'not_planned' });
++    const created = await api('POST', repoPath('/issues'), { title: SESSIONS_TITLE(), body: renderSessions({}), labels: ['ci-registry'] });
++    await api('PATCH', repoPath(`/issues/${created.number}`), { state: 'closed', state_reason: 'not_planned' });
++    issue = await findSessionRegistry();
++    if (!issue) throw new Error('Could not read the session registry after creating it');
+   }
+   return { issue, map: parseSessions(issue.body) };
+ }
++
+ export async function saveSessions(issue, map) {
+-  prune(map);
+-  await api('PATCH', repoPath(`/issues/${issue.number}`), { body: renderSessions(map) });
++  const before = parseSessions(issue.body);
++  const changes = Object.entries(map).filter(([base, next]) => {
++    const prev = before[base];
++    return !prev || prev.tag !== next.tag || prev.seen !== next.seen;
++  });
++  const committed = await withIssueTurn(issue, async (current) => {
++    const latest = parseSessions(current.body);
++    for (const [base, next] of changes) {
++      const name = `${base}#${next.tag}`;
++      const lock = checkSession(latest, name);
++      if (!lock.ok) throw new Error(lockMessage(lock));
++      if (!latest[base] || Date.parse(next.seen) > Date.parse(latest[base].seen)) {
++        touchSession(latest, name, next.seen);
++      }
++    }
++    prune(latest);
++    const body = renderSessions(latest);
++    if (body !== current.body) await api('PATCH', repoPath(`/issues/${issue.number}`), { body });
++    return { latest, body };
++  });
++  // Sweep reuses both the original snapshot and its mutable map across comments.
++  issue.body = committed.body;
++  for (const key of Object.keys(map)) delete map[key];
++  Object.assign(map, committed.latest);
+ }

@@ -1,0 +1,14 @@
+diff --git a/src/ui/timeline/progress.ts b/src/ui/timeline/progress.ts
+index 3a6ddb9..51b1fbb 100644
+--- a/src/ui/timeline/progress.ts
++++ b/src/ui/timeline/progress.ts
+@@ -70,6 +70,9 @@ export function estimateFinish(input:{
+  }
+  const dates=dueDates.map(date=>targetMs(date)).filter((value):value is number=>Number.isFinite(value))
+  const target=targetMs(targetDate)
++ // A target represents remaining work only while approved checkpoints remain.
++ if(total>0&&remaining===0)return {pace:0,finish:new Date(now),source:'plan',
++  spare:Number.isFinite(target)?Math.floor((target-now)/DAY):null}
+  const planEnd=Math.max(...dates,...(Number.isFinite(target)?[target]:[]),Number.NEGATIVE_INFINITY)
+  if(Number.isFinite(planEnd)&&planEnd>now){
+   const pace=remaining>0?Math.max(.01,remaining*7*DAY/(planEnd-now)):0

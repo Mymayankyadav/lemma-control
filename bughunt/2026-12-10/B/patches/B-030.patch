@@ -1,0 +1,15 @@
+diff --git a/foreman/engine.py b/foreman/engine.py
+index 6aad46c..344de15 100644
+--- a/foreman/engine.py
++++ b/foreman/engine.py
+@@ -205,7 +205,9 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
+                 known = _known(known_orders, tid, t, pr)
+                 st = _pr_state(v, pr, world, known, timing, now)
+                 waiting_for_base = "waiting for base" in (pr.body or "").lower()
+-                if waiting_for_base and s.get("prereview_stacked"):
++                if st == "spec-question":
++                    v.state = st
++                elif waiting_for_base and s.get("prereview_stacked"):
+                     # Mayank, 9 Dec 2026: a finished stacked PR is reviewed while its base is still open, so after
+                     # the base merges only the take-main merge needs a second look. No Ready until the base merges.
+                     v.needs_ready = False

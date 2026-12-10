@@ -1,0 +1,57 @@
+diff --git a/supabase/functions/mcp/server.ts b/supabase/functions/mcp/server.ts
+index e0e88980..150fc2ef 100644
+--- a/supabase/functions/mcp/server.ts
++++ b/supabase/functions/mcp/server.ts
+@@ -186,7 +186,7 @@ export function buildServer(c:Context,tutor?:TutorConnector,reader?:ReaderConnec
+   const card=z.object({
+     front:S().min(1).max(1500),back:S().max(3000).optional(),
+     type:z.enum(['basic','cloze','reverse']).optional(),kind:z.enum(['definition','theorem','why','example','counterexample','proof','other']).optional(),
+-    checkpoint:cp.optional(),concept:S().max(60).optional(),page:S().max(12).optional(),
++    checkpoint:cp.optional(),concept:S().max(60).optional(),page:S().max(12).optional(),source:S().min(1).max(60).optional(),
+     reason:S().max(200).optional()
+   });
+   register('propose_cards',"Draft cards.",z.object({
+diff --git a/supabase/functions/mcp/tools/write.ts b/supabase/functions/mcp/tools/write.ts
+index 44ee9ee9..423b7f33 100644
+--- a/supabase/functions/mcp/tools/write.ts
++++ b/supabase/functions/mcp/tools/write.ts
+@@ -72,19 +72,36 @@ export async function endSession(c:Context,a:any):Promise<string>{
+   if(error)throw new Error(error.message);
+   return 'closed S'+s.number+' ('+mins+' min). '+(data?.length??0)+' proposals wait in Lemma.';
+ }
++async function proposalPageSource(c:Context,p:any,card:any,checkpoints:any[]):Promise<string|undefined>{
++  if(card.source)return (await source(c,p,card.source)).short;
++  const target=card.checkpoint&&checkpoints.find(row=>row.code.toLowerCase()===card.checkpoint.toLowerCase());
++  if(target){
++    const {data:links,error}=await scoped(c,'checkpoint_sources','source_id').eq('checkpoint_id',target.id).limit(2);
++    if(error)throw Error(error.message);
++    if((links?.length??0)>1)throw Error('Name the source for a page cited from multiple checkpoint books');
++    const id=links?.[0]?.source_id??target.source_id;
++    if(id){
++      const reply=await scoped(c,'sources','short').eq('project_id',p.id).eq('id',id).maybeSingle();
++      if(reply.error||!reply.data)throw Error(reply.error?.message??'Checkpoint source not found');
++      return reply.data.short;
++    }
++  }
++  const {data:books,error}=await scoped(c,'sources','short').eq('project_id',p.id).limit(2);
++  if(error)throw Error(error.message);
++  if((books?.length??0)>1)throw Error('Name the source for a page cited in a path with multiple books');
++  return books?.[0]?.short;
++}
+ export async function proposeCards(c:Context,a:any):Promise<string>{
+   const p=await project(c,a.project),s=a.session?await session(c,p,a.session):null;
+   const notes=(await scoped(c,'notes','front').eq('project_id',p.id).eq('status','active').limit(1000)).data||[];
+   const existing=new Set(notes.map((x:any)=>normalizedFront(x.front)));
+   const cps=await checkpoints(c,p);let added=0,skipped=0;
+-  const {data:sources,error:sourceError}=await scoped(c,'sources','short').eq('project_id',p.id).order('created_at').limit(1);
+-  if(sourceError)throw new Error(sourceError.message);
+-  const book=sources?.[0]?.short;
+   for(const card of a.cards){
+     const front=normalizedFront(card.front);
+     if(existing.has(front)){skipped++;continue}
+     existing.add(front);
+     if(card.checkpoint&&!cps.some((x:any)=>x.code.toLowerCase()===card.checkpoint.toLowerCase()))throw new Error('Unknown checkpoint '+card.checkpoint);
++    const book=card.page?await proposalPageSource(c,p,card,cps):undefined;
+     const payload={front:card.front,back:card.back||'',type:card.type||'basic',kind:card.kind||'other',checkpoint:card.checkpoint,concept:card.concept,page:card.page,...(card.page&&book?{source:book}:{}),direct:!!a.direct};
+     const row=await addProposal(c,p,'card',payload,card.reason,s);
+     if(a.direct)await rpc(c,'approve_proposal',{p_id:row.id});

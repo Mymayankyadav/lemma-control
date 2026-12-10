@@ -1,0 +1,108 @@
+diff --git a/supabase/functions/push/notice.ts b/supabase/functions/push/notice.ts
+index 916a135a..b44c1543 100644
+--- a/supabase/functions/push/notice.ts
++++ b/supabase/functions/push/notice.ts
+@@ -22,7 +22,7 @@ export interface NoticeFacts {
+   tutor?: {pending?: {card?: number; card_edit?: number; plan?: number; plan_change?: number}; newestAt?: string | null; cardIds?: string[];
+     origins?: string[]; projects?: string[]; answeredNotes?: number; endedSession?: {number?: number | string; summary?: string; endedAt?: string} | null};
+   week?: {daysStudied?: number; reviews?: number; demonstrated?: string[]; next?: {code: string; title: string; dueOn?: string} | null};
+-  history?: {sentToday?: number; lastSentAt?: string | null; lastByKey?: Record<string, string>; dismissStreak?: Record<string, number>};
++  history?: {dueLaterAt?: string; sentToday?: number; lastSentAt?: string | null; lastByKey?: Record<string, string>; dismissStreak?: Record<string, number>};
+ }
+ export interface NoticePrefs {
+   enabled?: boolean; mode?: string; studyTime?: string; quiet?: {start?: string; end?: string}; maxPerDay?: number;
+@@ -117,11 +117,17 @@ export function noticePlan(facts: NoticeFacts, prefs: NoticePrefs, now: number):
+   // K1 due: only when the owner switched it on (as the phone's own reminder is), once a day at their study time.
+   const due = facts.due;
+   if (due && Number.isFinite(due.count)) {
+-    const key = 'due:' + today, count = due.count as number;
+-    add(withSent({kind: 'due', key, enabled: kinds.due === true, cardsDue: count, threshold: Number.isSafeInteger(prefs.dueThreshold) ? prefs.dueThreshold : 10,
+-      studiedToday: facts.studiedToday === true, sentToday: sentOn(key) === undefined ? 0 : 1, dismissals: history.dismissStreak?.due ?? 0, dueAt}, key),
+-    {kind: 'due', ...pick(notificationCopy({kind: 'due', count, backlog: Math.max(count, due.backlog ?? count), minutes: due.minutes ?? 0})), url: '#/review',
+-      actions: [open('#/review', 'Start review'), {action: 'later', title: 'Later'}]});
++    const base = 'due:' + today, repeat = base + ':later', count = due.count as number;
++    const laterAt = ms(history.dueLaterAt), followup = sentOn(base) !== undefined && laterAt !== undefined;
++    const sent = Number(sentOn(base) !== undefined) + Number(sentOn(repeat) !== undefined);
++    if ((ms(facts.holds?.[base]) ?? 0) <= now) {
++      add(withSent({kind: 'due', key: followup ? repeat : base, enabled: kinds.due === true, cardsDue: count,
++        threshold: Number.isSafeInteger(prefs.dueThreshold) ? prefs.dueThreshold : 10,
++        studiedToday: facts.studiedToday === true, sentToday: sent, dismissals: history.dismissStreak?.due ?? 0, dueAt,
++        ...(followup ? {laterRequested:true,laterRequestedAt:laterAt} : {})}, base),
++      {kind: 'due', ...pick(notificationCopy({kind: 'due', count, backlog: Math.max(count, due.backlog ?? count), minutes: due.minutes ?? 0})), url: '#/review',
++        actions: followup ? [open('#/review', 'Start review')] : [open('#/review', 'Start review'), {action: 'later', title: 'Later'}]});
++    }
+   }
+ 
+   // K2 deadline: tomorrow's checkpoints, once a day at the study time.
+diff --git a/supabase/migrations/20261224000022_due_later_facts.sql b/supabase/migrations/20261224000022_due_later_facts.sql
+new file mode 100644
+index 00000000..265bc473
+--- /dev/null
++++ b/supabase/migrations/20261224000022_due_later_facts.sql
+@@ -0,0 +1,66 @@
++-- Carry the actual Later tap on the original daily reminder into K1.
++create or replace function public.money_notice_facts(p_user uuid,p_now timestamptz) returns jsonb
++language plpgsql stable security definer set search_path='' as $$
++declare
++  standard jsonb;
++  due_later timestamptz;
++  preferences jsonb;
++  zone text;
++  local_day date;
++  notice_time time;
++  chosen_day integer;
++  items jsonb;
++begin
++  if pg_catalog.current_setting('role',true) is distinct from 'service_role' then
++    raise exception 'Money service authorization required' using errcode='42501';
++  end if;
++  standard:=public.exam_notice_facts(p_user,p_now);
++  select n.action_at into due_later from public.notifications n
++  where n.user_id=p_user and n.key='due:'||(standard->>'today') and n.kind='due'
++    and n.action='later' and n.sent_at is not null and n.action_at<=p_now;
++  if due_later is not null then
++    standard:=pg_catalog.jsonb_set(standard,'{history,dueLaterAt}',pg_catalog.to_jsonb(due_later));
++  end if;
++  select notify into preferences from public.settings where user_id=p_user;
++  if coalesce(preferences->>'enabled','false')<>'true'
++     or not exists(select 1 from public.money_settings where user_id=p_user and reminders_enabled) then
++    return standard;
++  end if;
++  zone:=lemma_money.settings(p_user)->>'timeZone';
++  local_day:=(p_now at time zone zone)::date;
++  chosen_day:=(lemma_money.settings(p_user)->>'reviewDay')::integer;
++  notice_time:=case when preferences->>'studyTime' ~ '^(0[0-9]|1[0-9]|2[0-3]):[0-5][0-9]$'
++    then (preferences->>'studyTime')::time else time '09:00' end;
++
++  with potential as (
++    select 'money:bill:'||o.id||':'||o.due_on as key,'bill'::text as reason_type, o.due_on as value_on,1 as priority
++      from public.money_obligations o where o.user_id=p_user and o.status='scheduled'
++        and o.kind in ('bill','card_due','sip') and not o.autopay and o.due_on=local_day+1
++    union all
++    select 'money:reserve:'||local_day,'reserve',local_day,2
++      where lemma_money.notice_reserve_dip(p_user,local_day)
++    union all
++    select 'money:wishlist:'||w.id||':'||w.check_on,'wishlist',w.check_on,3
++      from public.money_wishlist_items w where w.user_id=p_user and w.status='waiting' and w.check_on=local_day
++    union all
++    select 'money:statement:'||a.id||':'||s.expected_on,'statement',s.expected_on,4
++      from public.money_accounts a
++      cross join lateral (select lemma_money.notice_month_day(local_day-3,a.statement_day) expected_on) s
++      where a.user_id=p_user and a.status='active' and a.kind='credit_card' and a.statement_day is not null
++        and s.expected_on=local_day-3 and not exists(
++          select 1 from public.money_import_batches b where b.user_id=p_user and b.account_id=a.id
++            and b.status='committed' and b.to_on>=s.expected_on)
++    union all
++    select 'money:monthly:'||pg_catalog.to_char(local_day,'YYYY-MM'),'monthly',local_day,5
++      where chosen_day is not null and lemma_money.notice_month_day(local_day,chosen_day)=local_day
++  ), priority as (
++    select p.key,p.reason_type,p.value_on,p.priority
++      from potential p where not exists(select 1 from public.notifications n where n.user_id=p_user and n.key=p.key)
++      order by p.priority,p.value_on,p.key limit 5
++  )
++  select coalesce(pg_catalog.jsonb_agg(pg_catalog.jsonb_build_object(
++    'key',q.key,'reason',q.reason_type,'dueAt',(local_day+case when q.reason_type='bill' then time '09:00' else notice_time end) at time zone zone)
++    order by q.priority,q.value_on,q.key),'[]') into items from priority q;
++  return coalesce(standard,'{}')||pg_catalog.jsonb_build_object('money',items);
++end;
++$$;

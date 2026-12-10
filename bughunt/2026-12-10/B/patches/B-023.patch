@@ -1,0 +1,45 @@
+diff --git a/src/features/ritual/v7/CloseDayV7.tsx b/src/features/ritual/v7/CloseDayV7.tsx
+index 42b4406..166ea9b 100644
+--- a/src/features/ritual/v7/CloseDayV7.tsx
++++ b/src/features/ritual/v7/CloseDayV7.tsx
+@@ -64,6 +64,7 @@ export default function CloseDayV7(){
+  // The day closing lands with the completion haptic (it used to ride on the day-closed animation).
+  useEffect(()=>{haptic('complete');},[]);
+  const [step,setStep]=useState<CloseStep>(0),[data,setData]=useState<DayData|null>(null),[error,setError]=useState(''),[reload,setReload]=useState(0);
++ const [loadError,setLoadError]=useState('');
+  const [busy,setBusy]=useState(false),[closed,setClosed]=useState(false),[aim,setAim]=useState(''),[first,setFirst]=useState('');
+  const timer=useRef<number|null>(null);
+  useEffect(()=>()=>{if(timer.current)window.clearTimeout(timer.current);},[]);
+@@ -93,8 +94,8 @@ export default function CloseDayV7(){
+    setFirst(typeof ritual.tomorrowFirstTaskId==='string'?ritual.tomorrowFirstTaskId:plan?.tomorrowFirstTaskId??'');
+    setAim(typeof ritual.tomorrowAim==='string'?ritual.tomorrowAim:'');
+    setData({plan,tasks,thoughts,saved:entries.filter(entry=>savedFocusTouchesOwnerDay(entry,date,tz)),blocks,tomorrow,reviewsDone,practice});
+-   setError('');
+-  })().catch(failure=>{if(live)setError(failure instanceof Error?failure.message:'Erratum: the day didn’t load. Try again.');});
++   setLoadError('');
++  })().catch(failure=>{if(live)setLoadError(failure instanceof Error?failure.message:'Erratum: the day didn’t load. Try again.');});
+   return()=>{live=false;};
+  },[date,zone,invalid,settings.isPending,reload]);
+  const tz=data?.plan?.timeZone??zone;
+@@ -105,8 +106,8 @@ export default function CloseDayV7(){
+  const act=useCallback(async(work:()=>Promise<unknown>)=>{
+   if(busy)return;
+   setBusy(true);setError('');
+-  try{await work();setReload(value=>value+1);}catch(failure){setError(failure instanceof Error?failure.message:'Could not save this change.');}
+-  finally{setBusy(false);}
++  try{await work();}catch(failure){setError(failure instanceof Error?failure.message:'Could not save this change.');}
++  finally{setReload(value=>value+1);setBusy(false);}
+  },[busy]);
+  const tomorrowDate=nextDay(date),study=getStudyApi();
+  const settle=(end:LooseEnd,choice:'tomorrow'|'drop'|'task'|'dismiss')=>act(async()=>{
+@@ -165,8 +166,8 @@ export default function CloseDayV7(){
+     :<ImmersiveHeader leave={leave} center={page?<span className="v7-meta">{dayName}</span>:dots}/>}
+   {!v8&&(page||!data)&&<h1 className={'v7-hub-title v7-cd-page-title'+(!data?' v7-sr-only':'')}>Close the day</h1>}
+   {invalid&&<p role="alert" className="v7-alert">Choose a real YYYY-MM-DD date.</p>}
+-  {!!error&&<p role="alert" className="v7-alert">{error}</p>}
+-  {!invalid&&!data&&!error&&<Loader className="v7-meta" label="Loading your day…"/>}
++  {(error||loadError)&&<p role="alert" className="v7-alert">{error||loadError}</p>}
++  {!invalid&&!data&&!error&&!loadError&&<Loader className="v7-meta" label="Loading your day…"/>}
+   {data&&(page||step===0)&&<section className="v7-cd-step" aria-label={page?'Today':'Today'}>
+    {!page&&<p className="v7-eyebrow">{dayName}</p>}
+    {page||v8?<h2 className="v7-subhead">Today</h2>:<h1 className="v7-hub-title">Today</h1>}

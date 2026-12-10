@@ -1,0 +1,91 @@
+diff --git a/src/features/calendar/deadlines/OverdueBanner.tsx b/src/features/calendar/deadlines/OverdueBanner.tsx
+index 1837d66..2ec2e57 100644
+--- a/src/features/calendar/deadlines/OverdueBanner.tsx
++++ b/src/features/calendar/deadlines/OverdueBanner.tsx
+@@ -1,3 +1,4 @@
++import {moveDueToDate} from '../../time-log/local-time';
+ import {useState} from 'react';
+ import {Link} from 'react-router';
+ import {getDeadlineApi} from '../../../data/deadlines';
+@@ -58,7 +59,7 @@ export default function OverdueBanner({dues,zone,projects=[],onRefresh}:{
+   setBusy(true);
+   const before=row.due;
+   try{
+-   const receipt=await getDeadlineApi().updateDeadline(row.id,row.version,{due:{kind:'date',date:newDate}});
++   const receipt=await getDeadlineApi().updateDeadline(row.id,row.version,{due:moveDueToDate(row.due,newDate,zone)});
+    setRescheduling(null);onRefresh();
+    notify('Moved to '+formatDay(newDate,{zone}),{tone:'success',action:{label:'Undo',onClick:()=>{
+     void getDeadlineApi().updateDeadline(row.id,receipt.record.version,{due:before}).then(onRefresh)
+diff --git a/src/features/calendar/v7/OverdueSheetV7.tsx b/src/features/calendar/v7/OverdueSheetV7.tsx
+index b9562b6..acf32cd 100644
+--- a/src/features/calendar/v7/OverdueSheetV7.tsx
++++ b/src/features/calendar/v7/OverdueSheetV7.tsx
+@@ -1,3 +1,4 @@
++import {moveDueToDate} from '../../time-log/local-time';
+ import {useEffect,useState} from 'react';
+ import {Link} from 'react-router';
+ import {getDeadlineApi} from '../../../data/deadlines';
+@@ -39,7 +40,7 @@ export default function OverdueSheetV7({open,dues,zone,onClose,onRefresh}:{open:
+  async function move(row:DeadlineRecord){
+   if(busy||!/^\d{4}-\d\d-\d\d$/.test(date)||date<today)return;setBusy(true);const before=row.due;
+   try{
+-   const receipt=await getDeadlineApi().updateDeadline(row.id,row.version,{due:{kind:'date',date}});setMoving(null);onRefresh();
++   const receipt=await getDeadlineApi().updateDeadline(row.id,row.version,{due:moveDueToDate(row.due,date,zone)});setMoving(null);onRefresh();
+    notify('Moved to '+formatShortDate(date,{zone}),{tone:'success',action:{label:'Undo',onClick:()=>{void getDeadlineApi().updateDeadline(row.id,receipt.record.version,{due:before}).then(onRefresh).catch(()=>notify('Could not undo the new date',{tone:'danger'}));}}});
+   }catch{notify('Could not change the date. Try again.',{tone:'danger'});}finally{setBusy(false);}
+  }
+diff --git a/src/features/ritual/v7/CloseDayV7.tsx b/src/features/ritual/v7/CloseDayV7.tsx
+index 42b4406..dfd7e13 100644
+--- a/src/features/ritual/v7/CloseDayV7.tsx
++++ b/src/features/ritual/v7/CloseDayV7.tsx
+@@ -1,3 +1,4 @@
++import {moveDueToDate} from '../../time-log/local-time';
+ import {Dock} from '../../../ui/v7/Dock';
+ import {useStudyUi} from '../../../data/StudyUiRelease';
+ import {isFlagOn} from '../../../flags';
+@@ -114,14 +115,14 @@ export default function CloseDayV7(){
+    if(choice==='tomorrow')await study.updateCalendarBlock(end.block.id,end.block.version,blockTomorrow(end.block,tz));
+    else await study.updateCalendarBlock(end.block.id,end.block.version,{status:'cancelled'});
+   }else if(end.kind==='task'){
+-   await getTaskApi().updateTask(end.task.id,end.task.version,{due:choice==='tomorrow'?{kind:'date',date:tomorrowDate}:{kind:'none'}});
++   await getTaskApi().updateTask(end.task.id,end.task.version,{due:choice==='tomorrow'?moveDueToDate(end.task.due,tomorrowDate,tz):{kind:'none'}});
+   }else if(choice==='task')await getThoughtApi().convertToTask(end.thought.id,end.thought.version,{title:end.thought.text.slice(0,120),body:end.thought.text});
+   else await getThoughtApi().dismissThought(end.thought.id,end.thought.version);
+  });
+  const moveAll=()=>act(async()=>{
+   for(const end of ends){
+    if(end.kind==='block')await study.updateCalendarBlock(end.block.id,end.block.version,blockTomorrow(end.block,tz));
+-   else if(end.kind==='task')await getTaskApi().updateTask(end.task.id,end.task.version,{due:{kind:'date',date:tomorrowDate}});
++   else if(end.kind==='task')await getTaskApi().updateTask(end.task.id,end.task.version,{due:moveDueToDate(end.task.due,tomorrowDate,tz)});
+   }
+  });
+  async function finish(){
+diff --git a/src/features/time-log/local-time.ts b/src/features/time-log/local-time.ts
+index 8737634..4b10f7d 100644
+--- a/src/features/time-log/local-time.ts
++++ b/src/features/time-log/local-time.ts
+@@ -1,3 +1,4 @@
++import type {TaskDue} from '../../data/tasks/contract';
+ import type {ClosedStudyIntervalInput} from '../../data/study/contract';
+ 
+ const validDay=/^\d{4}-\d{2}-\d{2}$/;
+@@ -25,6 +26,19 @@ export function localWallParts(instant:string,zone:string):{day:string;clock:str
+  const precise=at.getUTCSeconds()!==0||at.getUTCMilliseconds()!==0;
+  return {day:parts.year+'-'+parts.month+'-'+parts.day,clock:parts.hour+':'+parts.minute+(precise?':'+parts.second+(at.getUTCMilliseconds()?'.'+String(at.getUTCMilliseconds()).padStart(3,'0'):''):'')};
+ }
++/**
++ * Reschedule only the civil date, retaining an instant deadline's owner-local clock and precision.
++ * Gap times have no such instant on the requested day and must be chosen explicitly.
++ */
++export function moveDueToDate(due:TaskDue,date:string,zone:string):Exclude<TaskDue,{kind:'none'}>{
++ if(due.kind!=='instant')return {kind:'date',date};
++ const original=localWallParts(due.at,zone);
++ if(original.day===date)return due;
++ const at=localClockInstant(date,original.clock,zone);
++ if(!at)throw new Error('That due time does not exist on the selected day. Choose another date.');
++ return {kind:'instant',at};
++}
++
+ export function manualFocusInterval(day:string,start:string,end:string,zone:string):ClosedStudyIntervalInput{
+  const from=localClockInstant(day,start,zone),until=localClockInstant(day,end,zone);
+  if(!from||!until)throw Error('Choose a valid date and local start/end times.');

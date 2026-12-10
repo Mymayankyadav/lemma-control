@@ -1,0 +1,19 @@
+diff --git a/foreman/engine.py b/foreman/engine.py
+index 6aad46c..df42e22 100644
+--- a/foreman/engine.py
++++ b/foreman/engine.py
+@@ -66,9 +66,12 @@ def chat_crew(t: dict) -> bool:
+ 
+ 
+ def count_approvals(pr: PR, known_orders: set[str]) -> int:
+-    ids = {v.order_id for v in pr.verdicts
++    # Like core's gate, only a reviewer's latest verdict on this head stands.
++    latest = {v.agent.lower(): v for v in sorted(pr.verdicts, key=lambda v: v.at) if v.head == pr.head}
++    ids = {v.order_id for v in latest.values()
+            if v.kind == "approve" and v.head == pr.head and v.order_id in known_orders
+-           and v.order_id.startswith("R-") and v.agent not in pr.trailers}
++           and v.order_id.startswith("R-") and v.agent not in pr.trailers
++           and v.agent in (f"codex-{v.order_id}", f"claude-{v.order_id}")}
+     return len(ids)
+ 
+ 

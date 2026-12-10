@@ -1,0 +1,58 @@
+id,severity,confidence,repo,file,line,title
+B-001,High,Confirmed,lemma-control,foreman/collect.py,225,Transient closed-PR listing failure issues a duplicate builder order
+B-002,High,Confirmed,lemma,scripts/ci/affected.mjs,106,Affected-test selection omits all nested Reader end-to-end tests
+B-003,High,Confirmed,lemma-control,foreman/parse.py,63,Foreman accepts a Ready comment that the merge gate rejects
+B-004,Medium,Confirmed,lemma,src/features/project/transcriptionExport.ts,27,Escaped currency dollars produce an invalid LaTeX download
+B-005,High,Confirmed,lemma,src/features/time-log/interval-editor.ts,30,Unchanged saved interval can gain an hour in a daylight-saving fold
+B-006,Medium,Confirmed,lemma,src/features/calendar/v7/quickAddModel.ts,10,Quick-add can select a time in the past in a daylight-saving fold
+B-007,High,Confirmed,lemma,src/features/calendar/model.ts,143,Calendar totals ignore timer-reconciled excluded time
+B-008,High,Confirmed,lemma-control,foreman/collect.py,227,Foreman ignores open PRs and recent reverts beyond the first 100 results
+B-009,Medium,Confirmed,lemma,src/features/reader/read/readerV8.css,20,Reader layer controls are clipped and toolbar labels overlap at 200% text size
+B-010,High,Confirmed,lemma,src/features/time-log/v7/EntrySheetV7.tsx,32,Time-log editor changes owner-zone times into browser-zone instants
+B-011,High,Confirmed,lemma,src/features/time-log/v7/TimeLogV7.tsx,77,Weekly time log miscounts boundary-spanning and overlapping sessions
+B-012,High,Confirmed,lemma-control,foreman/engine.py,68,Superseded or incorrectly signed approvals leave tasks stuck merging
+B-013,High,Confirmed,lemma,scripts/ci/incident.mjs,40,Concurrent failure reports overwrite the signature registry and suppress an incident
+B-014,High,Confirmed,lemma-control,foreman/gh.py,44,An uncertain POST is retried and creates duplicate runnable orders
+B-015,Critical,Confirmed,lemma,src/features/plan-proposal/useProposalDraft.ts,111,Successful save receipts discard newer accepted edits
+B-016,High,Confirmed,lemma-control,foreman/collect.py,88,Edited Ready and approval comments strand tasks in merging
+B-017,High,Confirmed,lemma-control,foreman/orders.py,441,Recovering after a failed state checkpoint duplicates or leaves stale reviewer orders
+B-018,High,Confirmed,lemma,scripts/ci/board.mjs,27,Valid reviewer orders beyond rank 300 are rejected by the merge gate
+B-019,High,Confirmed,lemma,src/features/review-run/v7/ReviewRoundV7.tsx,272,Late review actions overwrite or navigate away from a newly opened round
+B-020,Critical,Confirmed,lemma,src/features/project/SourceTranscriptionView.tsx,40,A background Source Reader refresh closes the editor and discards unsaved text
+B-021,Critical,Confirmed,lemma,src/features/ritual/v7/CloseDayV7.tsx,93,Moving a loose end erases the Close Day draft and tomorrow’s selected first task
+B-022,High,Confirmed,lemma,src/features/ritual/v7/CloseDayV7.tsx,196,"Label-based pickers save the wrong task, path, project or subject ID"
+B-023,High,Confirmed,lemma,src/features/ritual/v7/CloseDayV7.tsx,121,A partly completed Move all retries with stale versions and cannot finish
+B-024,High,Confirmed,lemma,src/features/ritual/v7/closeModel.ts,13,Close Day overstates study time by ignoring day boundaries and excluded spans
+B-025,High,Confirmed,lemma-control,foreman/engine.py,236,A pre-approved stacked PR skips taking main and fresh review after its base merges
+B-026,High,Confirmed,lemma-control,foreman/orders.py,70,An active take-main continuation is closed and reissued on every sweep
+B-027,High,Confirmed,lemma,src/features/ritual/v7/CloseDayV7.tsx,127,Changing the Close Day date can close the previous day’s plan
+B-028,High,Confirmed,lemma,src/features/home/v7/useTodayDay.ts,32,Today and Goals lose saved distraction exclusions and overstate completed focus
+B-029,Medium,Confirmed,lemma,scripts/ci/signatures.mjs,40,XML in a successful test’s log becomes a false CI failure and quarantine
+B-030,High,Confirmed,lemma-control,foreman/engine.py,213,Stacked pre-review suppresses an unresolved Spec question and orders another reviewer
+B-031,High,Confirmed,lemma-control,foreman/orders.py,595,Stacked chat prompts omit required rework and offer new work over the PR limit
+B-032,High,Confirmed,lemma-control,foreman/orders.py,420,Missed-order retries ignore the current chat handoff
+B-033,High,Confirmed,lemma,src/features/review/v7/ReviewHubV7.tsx,94,Period statistics treat bounded live aggregates as empty raw history
+B-034,Medium,Confirmed,lemma,src/features/reader/tools/search.ts,212,Reader search misses canonically equivalent Hindi text in selectable PDFs
+B-035,High,Confirmed,lemma-control,foreman/collect.py,169,Incomplete or failed main-health reads reset the foreman stall timer
+B-036,High,Confirmed,lemma,scripts/ci/incident.mjs,112,Successful reruns on unchanged PR heads leave resolved shared incidents open
+B-037,High,Confirmed,lemma,scripts/ci/approve.mjs,252,The requested full E2E rerun can start before its label and strand the PR
+B-038,High,Confirmed,lemma,src/features/review-done/v7/RoundCompleteV7.tsx,45,Round results ignore durable receipt identities and count answers from other rounds
+B-039,High,Confirmed,lemma,src/features/insights/v7/ProgressV7.tsx,77,Progress omits saved study outside its chart window when evaluating custom goals
+B-040,High,Confirmed,lemma-control,foreman/engine.py,261,A chat that finishes an older PR between sweeps is held for two hours before review
+B-041,High,Confirmed,lemma,src/features/insights/v7/ProgressV7.tsx,79,Goal lists hide saved goals or misreport failed reads as empty
+B-042,Medium,Confirmed,lemma,src/features/calendar/v7/SuggestionsBanner.tsx,53,Calendar Undo or a late suggestion acknowledgement replaces the selected day’s suggestions
+B-043,Medium,Confirmed,lemma-control,foreman/engine.py,111,A dated completed bundle never releases a time gate through its member
+B-044,High,Confirmed,lemma,src/features/calendar/block-sheet/BlockSheet.tsx,259,Changing an overnight block’s date can turn one hour into 73 hours
+B-045,Critical,Confirmed,lemma,src/features/tasks/v7/TasksV7.tsx,225,A task version conflict silently discards the unsaved task edit in both layouts
+B-046,Medium,Confirmed,lemma,src/features/calendar/v7/V7CalendarDay.tsx,408,Calendar’s Hide until tomorrow leaves the overdue prompt visible on the same day
+B-047,High,Confirmed,lemma,src/features/calendar/v7/OverdueSheetV7.tsx,42,Rescheduling a timed deadline or task silently converts it to an all-day date
+B-048,High,Confirmed,lemma,src/features/time-log/v7/TimeLogV7.tsx,82,Time log exports the previous week's saved records under the newly selected week's filename
+B-049,High,Confirmed,lemma,scripts/ci/sessions.mjs,54,Concurrent session-registry writes erase active chat registrations
+B-050,High,Confirmed,lemma,src/features/insights/v7/ProgressV7.tsx,99,Progress freezes its focus subtotal and Practice shows stale owner-date badges
+B-051,High,Confirmed,lemma,src/features/ritual/v7/CloseDayV7.tsx,90,Later practice makes Close Day forget earlier recorded practice
+B-052,High,Confirmed,lemma,src/features/practice/v7/PracticeV7.tsx,57,Practice treats a successful write as failed when refreshing the list fails
+B-053,High,Confirmed,lemma,src/features/card/v7/CardV7.tsx,125,A tutor-note draft can be saved against a different card after navigation
+B-054,High,Confirmed,lemma,src/features/review-run/v7/ReviewRoundV7.tsx,305,Review schedules the next attempt from question display instead of the answer
+B-055,High,Confirmed,lemma,src/features/project/v7/pathModel.ts,21,A locked path checkpoint names an unrelated neighbor as its prerequisite
+B-056,High,Confirmed,lemma,src/features/review-run/retry.ts,25,Restored reviews reuse the old card version after Again or Undo
+B-057,Medium,Confirmed,lemma,src/ui/timeline/progress.ts,73,Completed paths still forecast a finish at a future target date

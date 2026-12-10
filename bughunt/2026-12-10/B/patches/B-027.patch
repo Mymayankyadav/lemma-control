@@ -1,0 +1,34 @@
+diff --git a/src/features/ritual/v7/CloseDayV7.tsx b/src/features/ritual/v7/CloseDayV7.tsx
+index 42b4406..25e4343 100644
+--- a/src/features/ritual/v7/CloseDayV7.tsx
++++ b/src/features/ritual/v7/CloseDayV7.tsx
+@@ -52,6 +52,11 @@ async function collect<T>(fetch:(cursor:string|null)=>Promise<{items:T[];nextCur
+ 
+ /** PLAN §6.7: Close the day as three steps over the same records as the existing ritual. */
+ export default function CloseDayV7(){
++ const [params]=useSearchParams();
++ return <CloseDayForDate key={params.get('date')??''}/>;
++}
++
++function CloseDayForDate(){
+  const studyRepair=useStudyUi();
+  const v8=isFlagOn('v8Look');
+  const navigate=useNavigate(),notify=useToast(),settings=useSettings(),home=useHome(),[params]=useSearchParams();
+@@ -66,7 +71,8 @@ export default function CloseDayV7(){
+  const [step,setStep]=useState<CloseStep>(0),[data,setData]=useState<DayData|null>(null),[error,setError]=useState(''),[reload,setReload]=useState(0);
+  const [busy,setBusy]=useState(false),[closed,setClosed]=useState(false),[aim,setAim]=useState(''),[first,setFirst]=useState('');
+  const timer=useRef<number|null>(null);
+- useEffect(()=>()=>{if(timer.current)window.clearTimeout(timer.current);},[]);
++ const mounted=useRef(true);
++ useEffect(()=>{mounted.current=true;return()=>{mounted.current=false;if(timer.current)window.clearTimeout(timer.current);};},[]);
+  // LT7: Day closed is one tap away on this page: fetch its player in idle time.
+  useEffect(()=>{
+   if(invalid||settings.isPending)return;
+@@ -129,6 +135,7 @@ export default function CloseDayV7(){
+   setBusy(true);setError('');
+   try{
+    await closeDayRecord(getDayPlanApi(),{plan:data.plan,date,zone:tz,aim,first,taskIds:data.tasks.map(task=>task.id)},plan=>setData(previous=>previous?{...previous,plan}:previous));
++   if(!mounted.current)return;
+    setClosed(true);
+    // N131 · A5: the low chime, when Sounds is on.
+    void playSound('chime',soundsOn(settings.data?.ui));

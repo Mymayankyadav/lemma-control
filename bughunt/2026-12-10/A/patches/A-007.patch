@@ -1,0 +1,15 @@
+diff --git a/supabase/functions/mcp/tools/control.ts b/supabase/functions/mcp/tools/control.ts
+index 2092cc52..aeb67eb1 100644
+--- a/supabase/functions/mcp/tools/control.ts
++++ b/supabase/functions/mcp/tools/control.ts
+@@ -291,7 +291,9 @@ export async function review(c:Context,a:any){const p=a.project?await project(c,
+   return !x.undone_at&&reviewed<=now&&clock.dayIndex(reviewed)===studyIndex;
+  });
+  const newLeft=Math.max(0,s.new_per_day-logs.filter(x=>x.state_before===0).length),left=Math.max(0,s.reviews_per_day-logs.length);
+- const seenNotes=new Set<string>();const priority=(x:any)=>[1,3].includes(x.state)?0:x.state===2?1:2;
++ const seenNotes=new Set<string>();
++ // Only ready learning cards get first choice of their note's sibling slot.
++ const priority=(x:any)=>x.state===0?2:([1,3].includes(x.state)&&Date.parse(x.due)<=now?0:1);
+  const eligible=cards.sort((a,b)=>priority(a)-priority(b)||Date.parse(a.due)-Date.parse(b.due)||nm.get(a.note_id).no-nm.get(b.note_id).no||a.ord-b.ord).filter(x=>seenNotes.has(x.note_id)?false:(seenNotes.add(x.note_id),true));
+  const learning=eligible.filter(x=>[1,3].includes(x.state)),due=eligible.filter(x=>x.state===2),fresh=eligible.filter(x=>x.state===0).slice(0,newLeft);const queue:any[]=[];let since=0,last='',ratio=Math.max(1,Math.ceil(due.length/(fresh.length+1)));
+  const key=(x:any)=>{const n=nm.get(x.note_id);return n.project_id+':'+(n.checkpoint_id||'');};

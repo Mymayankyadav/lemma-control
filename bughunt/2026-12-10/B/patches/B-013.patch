@@ -1,0 +1,151 @@
+diff --git a/scripts/ci/incident.mjs b/scripts/ci/incident.mjs
+index 7d931ef..facda29 100644
+--- a/scripts/ci/incident.mjs
++++ b/scripts/ci/incident.mjs
+@@ -22,36 +22,101 @@ const titleOf = (sig) => `incident: ${sig.length > 200 ? sig.slice(0, 200) + '
+ 
+ export async function loadRegistry() {
+   // Other CI state issues carry the same label (chat sessions, agent-metrics, run-logs): match by title.
+-  const found = await api('GET', repoPath('/issues?labels=ci-registry&state=all&per_page=100'));
+-  let issue = found.find((i) => !i.pull_request && i.title === REG_TITLE);
++  const findRegistry = async () => {
++    // Creation order makes the first matching issue the original registry, even
++    // after thousands of other CI-maintained issues have accumulated this label.
++    for (let page = 1; ; page++) {
++      const batch = await api('GET', repoPath(`/issues?labels=ci-registry&state=all&sort=created&direction=asc&per_page=100&page=${page}`));
++      const matches = batch.filter((i) => !i.pull_request && i.title === REG_TITLE);
++      if (matches.length) return matches.reduce((a, b) => a.number < b.number ? a : b);
++      if (batch.length < 100) return null;
++    }
++  };
++  let issue = await findRegistry();
+   if (!issue) {
+-    issue = await api('POST', repoPath('/issues'), { title: REG_TITLE, body: renderRegistry({ version: 1, signatures: {} }), labels: ['ci-registry'] });
+-    issue = await api('PATCH', repoPath(`/issues/${issue.number}`), { state: 'closed', state_reason: 'not_planned' });
++    const created = await api('POST', repoPath('/issues'), {
++      title: REG_TITLE, body: renderRegistry({ version: 1, signatures: {} }), labels: ['ci-registry'],
++    });
++    await api('PATCH', repoPath(`/issues/${created.number}`), { state: 'closed', state_reason: 'not_planned' });
++    // Two first-time reporters may both create a registry. Both use the oldest issue.
++    issue = await findRegistry();
++    if (!issue) throw new Error('Could not read the incident registry after creating it');
+   }
++  return { issue, data: readRegistry(issue) };
++}
++
++function readRegistry(issue) {
+   const m = /```json\n([\s\S]*?)\n```/.exec(issue.body || '');
+   let data = { version: 1, signatures: {} };
+   try { if (m) data = JSON.parse(m[1]); } catch { /* start fresh */ }
+   data.signatures ||= {};
+-  return { issue, data };
++  return data;
+ }
+ export const renderRegistry = (data) => `CI-maintained state. **Not work; do not edit.** Closed on purpose.\n\n\`\`\`json\n${JSON.stringify(data)}\n\`\`\`\n`;
+ 
+-async function saveRegistry(issue, data, mustContain) {
+-  for (let attempt = 0; attempt < 5; attempt++) {
+-    await api('PATCH', repoPath(`/issues/${issue.number}`), { body: renderRegistry(data) });
+-    const back = await api('GET', repoPath(`/issues/${issue.number}`));
+-    const m = /```json\n([\s\S]*?)\n```/.exec(back.body || '');
+-    const now = m ? JSON.parse(m[1]) : { signatures: {} };
+-    if (!mustContain || mustContain.every(([sig, ctx]) => now.signatures?.[sig]?.contexts?.[ctx])) return;
+-    // a concurrent job overwrote us: merge what it wrote and try again
+-    for (const [sig, v] of Object.entries(now.signatures || {})) {
+-      data.signatures[sig] ||= v;
+-      data.signatures[sig].contexts = { ...v.contexts, ...data.signatures[sig].contexts };
++// Ticket comment IDs order concurrent writers on the same registry. Each holder
++// keeps its ticket through both the registry update and the incident issue writes.
++const TICKET = /^<!-- lemma-incident-writer (manual|\d+) (\d+) -->$/;
++async function withRegistryTurn(issue, run, apply) {
++  const path = repoPath(`/issues/${issue.number}/comments`);
++  const attempt = process.env.GITHUB_RUN_ATTEMPT || '1';
++  const identity = run || 'manual';
++  const ticket = await api('POST', path, { body: `<!-- lemma-incident-writer ${identity} ${attempt} -->` });
++  const release = async (id) => {
++    try { await api('DELETE', repoPath(`/issues/comments/${id}`)); }
++    catch (e) { if (e.status !== 404) throw e; }
++  };
++  const deadline = Date.now() + 4 * 60_000;
++  try {
++    while (Date.now() < deadline) {
++      // New comments append. As completed tickets are deleted, earlier tickets
++      // can move to smaller page numbers. Read backwards so none can move past us.
++      const info = await api('GET', repoPath(`/issues/${issue.number}`));
++      const comments = [];
++      for (let page = Math.max(1, Math.ceil((info.comments || 0) / 100)); page >= 1; page--) {
++        comments.push(...await api('GET', `${path}?per_page=100&page=${page}`));
++      }
++      let waiting = !comments.some((c) => c.id === ticket.id);
++      for (const c of comments) {
++        if (c.id >= ticket.id) continue;
++        const trusted = c.user?.id === ticket.user?.id || c.user?.login === 'github-actions[bot]'
++          || ['OWNER', 'MEMBER', 'COLLABORATOR'].includes(c.author_association);
++        const match = trusted && TICKET.exec(c.body || '');
++        if (!match) continue;
++        let finished = false;
++        if (match[1] !== 'manual') {
++          try {
++            const previous = await api('GET', repoPath(`/actions/runs/${match[1]}`));
++            finished = previous.status === 'completed' || Number(previous.run_attempt) > Number(match[2]);
++          } catch (error) {
++            if (error.status !== 404) throw error;
++            // A very recent run can still be indexing. Also distinguish a missing
++            // historical run from a caller lacking access to Actions in this repo.
++            if (Date.now() - Date.parse(c.created_at) > 60_000) {
++              await api('GET', repoPath('/actions/runs?per_page=1'));
++              finished = true;
++            }
++          }
++        }
++        if (finished) await release(c.id);
++        else { waiting = true; break; }
++      }
++      if (!waiting) {
++        const current = await api('GET', repoPath(`/issues/${issue.number}`));
++        return await apply(readRegistry(current));
++      }
++      await new Promise((resolve) => setTimeout(resolve, 1000));
+     }
+-    await new Promise((r) => setTimeout(r, 500 + Math.random() * 1500));
++    throw new Error('Timed out waiting for an earlier incident registry writer');
++  } finally {
++    await release(ticket.id);
+   }
+ }
+ 
++async function saveRegistry(issue, data) {
++  await api('PATCH', repoPath(`/issues/${issue.number}`), { body: renderRegistry(data) });
++}
++
+ /** Drop stale contexts, closed PRs, and empty signatures. */
+ export function prune(data, openPrNumbers, now = Date.now()) {
+   for (const [sig, v] of Object.entries(data.signatures)) {
+@@ -166,7 +231,11 @@ async function main() {
+   const run = process.env.GITHUB_RUN_ID;
+   const at = new Date().toISOString();
+   await ensureLabels(readJson('ci/labels.json'));
+-  const { issue, data } = await loadRegistry();
++  const { issue } = await loadRegistry();
++  await withRegistryTurn(issue, run, (data) => recordIncident(mode, sigsFile, run, at, issue, data));
++}
++
++async function recordIncident(mode, sigsFile, run, at, issue, data) {
+   const open = await paginate(repoPath('/pulls?state=open'));
+   const openNums = new Set(open.map((p) => p.number));
+   prune(data, openNums);
+@@ -194,13 +263,11 @@ async function main() {
+   const sigs = loadSigs(sigsFile);
+   const ctx = mode === 'main' ? 'main' : `pr:${process.env.PR_NUMBER}`;
+   if (mode === 'pr' && !process.env.PR_NUMBER) { console.log('no PR number; nothing to record'); return; }
+-  const mustContain = [];
+   for (const s of sigs) {
+     data.signatures[s.sig] ||= { first: at, contexts: {} };
+     data.signatures[s.sig].contexts[ctx] = { run, at, sha: process.env.GITHUB_SHA };
+-    mustContain.push([s.sig, ctx]);
+   }
+-  await saveRegistry(issue, data, mustContain);
++  await saveRegistry(issue, data);
+ 
+   if (mode === 'pr') {
+     for (const s of sigs) {

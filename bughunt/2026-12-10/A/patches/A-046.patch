@@ -1,0 +1,144 @@
+diff --git a/supabase/functions/mcp/adaptive.ts b/supabase/functions/mcp/adaptive.ts
+index 9ff40a39..e6777ebb 100644
+--- a/supabase/functions/mcp/adaptive.ts
++++ b/supabase/functions/mcp/adaptive.ts
+@@ -1,3 +1,4 @@
++import {eligibleReviewQueue} from './review-queue.ts';
+ // N169 adapter: loads facts, calls the pure core (supabase/functions/_shared/adaptive), renders tutor text.
+ // Derived values (rechecks, queue, feasibility) are caches: written best-effort, never registered for undo,
+ // and always recomputed from facts, so undo/redo of any fact is exact (I7). No LLM, no clock beyond `now`.
+@@ -25,16 +26,17 @@ export const flagOn=(s:any,name:FlagName)=>s?.flags?.[name]===true;
+ export const tokens=(text:string)=>Math.ceil(text.length/3);              // conservative: chars/3
+ const must=(r:{data:any;error:{message:string}|null})=>{if(r.error)throw new Error(r.error.message);return r.data||[]};
+ 
+-async function dueCardsByProject(c:Context):Promise<Record<string,number>>{
+-  try{
+-    const due=must(await scoped(c,'v_due_cards','card_id,state,due').limit(2000));
+-    if(!due.length)return {};
+-    const cards=await all(c,'cards','id,note_id'),notes=await all(c,'notes','id,project_id');
+-    const noteProject=new Map(notes.map((n:any)=>[n.id,n.project_id])),cardNote=new Map(cards.map((x:any)=>[x.id,x.note_id]));
+-    const out:Record<string,number>={};
+-    for(const d of due){const p=noteProject.get(cardNote.get(d.card_id));if(p)out[p]=(out[p]??0)+1}
+-    return out;
+-  }catch{return {}}
++async function dueCardsByProject(c:Context,settings:any,now:Date):Promise<Record<string,number>>{
++ const admitted=await eligibleReviewQueue(c,settings,now.getTime()).catch(()=>null);
++ // Other adaptive facts remain available when review data cannot be read.
++ if(!admitted)return {};
++ const {queue,notesById}=admitted;
++ const counts:Record<string,number>={};
++ for(const face of queue){
++  const projectId=notesById.get(face.note_id).project_id;
++  counts[projectId]=(counts[projectId]??0)+1;
++ }
++ return counts;
+ }
+ export async function loadRows(c:Context,now=new Date()):Promise<Rows>{
+   const sinceDay=new Date(now.getTime()-3*86400000).toISOString();
+@@ -51,7 +53,7 @@ export async function loadRows(c:Context,now=new Date()):Promise<Rows>{
+     scoped(c,'evidence','id,occurred_at,session_id,concept_id,item_id,level,role,outcome,hint_level,novelty,kind,origin,confidence,ctx,voided_at').order('id').limit(5000).then(must),
+     scoped(c,'study_intervals','kind,started_at,ended_at').gte('started_at',sinceDay).limit(500).then(must),
+     scoped(c,'calendar_blocks','kind,status,starts_at,ends_at,time_zone').gte('ends_at',sinceDay).limit(500).then(must),
+-    dueCardsByProject(c),
++    dueCardsByProject(c,settings,now),
+     scoped(c,'scheduler_runs','*').gte('study_day',new Date(now.getTime()-4*86400000).toISOString().slice(0,10)).limit(200).then(must).catch(()=>[] as any[])]);
+   let examInputs:Rows['examInputs']=[];
+   try {
+diff --git a/supabase/functions/mcp/review-queue.ts b/supabase/functions/mcp/review-queue.ts
+new file mode 100644
+index 00000000..68c69b4d
+--- /dev/null
++++ b/supabase/functions/mcp/review-queue.ts
+@@ -0,0 +1,34 @@
++import {paged,type Context} from './db.ts';
++import {reviewableProjects} from './v3.ts';
++import {DAY,studyClock} from '../_shared/calendar.ts';
++
++/** Return the queue admitted by this owner's current civil-day budgets and sibling policy. */
++export async function eligibleReviewQueue(c:Context,s:any,now:number,projectId?:string,includeNew=true){
++ const clock=studyClock(s.rollover_hour,s.time_zone),studyIndex=clock.dayIndex(now),dayEnd=clock.dayStart(studyIndex+1);
++ const ps=reviewableProjects(await paged(c,'projects'),c.selftestProjectIds);
++ const notes=(await paged(c,'notes','*',q=>q.eq('status','active'))).filter(x=>x.status==='active'&&ps.some(project=>project.id===x.project_id)&&(!projectId||x.project_id===projectId));const nm=new Map(notes.map(x=>[x.id,x]));
++ const ownerCards=await paged(c,'cards');
++ const cards=ownerCards.filter(x=>nm.has(x.note_id)&&(x.state!==0?Date.parse(x.due)<dayEnd:includeNew));
++ // Treat the wall-clock cutoff as UTC and back up a day to cover every IANA
++ // offset. Exact civil-day membership handles both gaps and folds.
++ const lowerBound=new Date((studyIndex-1)*DAY+clock.rolloverHour*3_600_000).toISOString(),upperBound=new Date(now).toISOString();
++ // The decimal cursor for a bigint review ID must survive JSON parsing exactly.
++ const logs=(await paged(c,'reviews','id::text,reviewed_at,state_before,undone_at',q=>
++  q.is('undone_at',null).gte('reviewed_at',lowerBound).lte('reviewed_at',upperBound)
++ )).filter(x=>{
++  const reviewed=Date.parse(x.reviewed_at);
++  return !x.undone_at&&reviewed<=now&&clock.dayIndex(reviewed)===studyIndex;
++ });
++ const newLeft=Math.max(0,s.new_per_day-logs.filter(x=>x.state_before===0).length),left=Math.max(0,s.reviews_per_day-logs.length);
++ const seenNotes=new Set<string>();const priority=(x:any)=>[1,3].includes(x.state)?0:x.state===2?1:2;
++ const eligible=cards.sort((a,b)=>priority(a)-priority(b)||Date.parse(a.due)-Date.parse(b.due)||nm.get(a.note_id).no-nm.get(b.note_id).no||a.ord-b.ord).filter(x=>seenNotes.has(x.note_id)?false:(seenNotes.add(x.note_id),true));
++ const learning=eligible.filter(x=>[1,3].includes(x.state)),due=eligible.filter(x=>x.state===2),fresh=eligible.filter(x=>x.state===0).slice(0,newLeft);const queue:any[]=[];let since=0,last='',ratio=Math.max(1,Math.ceil(due.length/(fresh.length+1)));
++ const key=(x:any)=>{const n=nm.get(x.note_id);return n.project_id+':'+(n.checkpoint_id||'');};
++ const take=(list:any[])=>{let i=s.mix_decks?list.findIndex(x=>key(x)!==last):0;if(i<0)i=0;const [x]=list.splice(i,1);if(x){last=key(x);queue.push(x);}return x;};
++ while(queue.length<left&&(learning.length||due.length||fresh.length)){
++  if(learning.some(x=>Date.parse(x.due)<=now)){const ready=learning.findIndex(x=>Date.parse(x.due)<=now);const [x]=learning.splice(ready,1);queue.push(x);last=key(x);continue;}if(!due.length&&!fresh.length){const i=learning.findIndex(x=>Date.parse(x.due)<=now+s.learn_ahead_minutes*60000);if(i<0)break;queue.push(learning.splice(i,1)[0]);continue;}let pickNew=!!fresh.length&&(!due.length||since>=ratio);
++  if(s.mix_decks&&last){const pref=pickNew?fresh:due,alt=pickNew?due:fresh;if(!pref.some(x=>key(x)!==last)&&alt.some(x=>key(x)!==last))pickNew=!pickNew;}
++  take(pickNew?fresh:due);since=pickNew?0:since+1;
++ }
++ return {queue,notesById:nm};
++}
+diff --git a/supabase/functions/mcp/tools/control.ts b/supabase/functions/mcp/tools/control.ts
+index 2092cc52..f67a590f 100644
+--- a/supabase/functions/mcp/tools/control.ts
++++ b/supabase/functions/mcp/tools/control.ts
+@@ -1,8 +1,9 @@
++import {eligibleReviewQueue} from '../review-queue.ts';
+ import {resolveQuickCapture} from './quick-captures.ts';
+ import {reviewableProjects} from '../v3.ts';
+ import {reuseSubject} from '../v3.ts';
+ import {planningFields} from '../planning.ts';
+-import {Context,scoped,all,paged,insert,update,rpc} from '../db.ts';
++import {Context,scoped,all,insert,update,rpc} from '../db.ts';
+ import {project,checkpoint,session,source} from '../resolve.ts';
+ import {settings} from '../packet.ts';
+ import {ownerEditableSettingsFields,settingsEditCommand} from './settings-edit.ts';
+@@ -12,7 +13,7 @@ import {slug,cut} from '../text.ts';
+ import {flagOn,lintNotices} from '../adaptive.ts';
+ import {cardMovePatch} from './card-move.ts';
+ import {confirmedSourceUpload,pageCount} from './source-upload.ts';
+-import {DAY,studyClock} from '../../_shared/calendar.ts';
++import {studyClock} from '../../_shared/calendar.ts';
+ import FSRS from '../../_shared/fsrs.js';
+ const allowed:Record<string,string[]|string>={
+  projects:projectEditFields.join(' '),checkpoints:'stage code title objective criterion steps pages book prereqs ideas status current_step recheck_prompt recheck_due due_on needs_revisit after kind tier estimate_minutes pinned plan_state deferred_reason step_meta',
+@@ -275,32 +276,7 @@ export async function remove(c:Context,a:any){
+  return `${a.target}: ${deletions}.${retained} Confirm before deleting. previewToken: ${data.token}`;
+ }
+ export async function review(c:Context,a:any){const p=a.project?await project(c,a.project):null,s=await settings(c),now=Date.now();
+- const clock=studyClock(s.rollover_hour,s.time_zone),studyIndex=clock.dayIndex(now),dayEnd=clock.dayStart(studyIndex+1);
+- const ps=reviewableProjects(await paged(c,'projects'),c.selftestProjectIds);
+- const notes=(await paged(c,'notes','*',q=>q.eq('status','active'))).filter(x=>x.status==='active'&&ps.some(project=>project.id===x.project_id)&&(!p||x.project_id===p.id));const nm=new Map(notes.map(x=>[x.id,x]));
+- const ownerCards=await paged(c,'cards');
+- const cards=ownerCards.filter(x=>nm.has(x.note_id)&&(x.state!==0?Date.parse(x.due)<dayEnd:a.new!==false));
+- // Treat the wall-clock cutoff as UTC and back up a day to cover every IANA
+- // offset. Exact civil-day membership handles both gaps and folds.
+- const lowerBound=new Date((studyIndex-1)*DAY+clock.rolloverHour*3_600_000).toISOString(),upperBound=new Date(now).toISOString();
+- // The decimal cursor for a bigint review ID must survive JSON parsing exactly.
+- const logs=(await paged(c,'reviews','id::text,reviewed_at,state_before,undone_at',q=>
+-  q.is('undone_at',null).gte('reviewed_at',lowerBound).lte('reviewed_at',upperBound)
+- )).filter(x=>{
+-  const reviewed=Date.parse(x.reviewed_at);
+-  return !x.undone_at&&reviewed<=now&&clock.dayIndex(reviewed)===studyIndex;
+- });
+- const newLeft=Math.max(0,s.new_per_day-logs.filter(x=>x.state_before===0).length),left=Math.max(0,s.reviews_per_day-logs.length);
+- const seenNotes=new Set<string>();const priority=(x:any)=>[1,3].includes(x.state)?0:x.state===2?1:2;
+- const eligible=cards.sort((a,b)=>priority(a)-priority(b)||Date.parse(a.due)-Date.parse(b.due)||nm.get(a.note_id).no-nm.get(b.note_id).no||a.ord-b.ord).filter(x=>seenNotes.has(x.note_id)?false:(seenNotes.add(x.note_id),true));
+- const learning=eligible.filter(x=>[1,3].includes(x.state)),due=eligible.filter(x=>x.state===2),fresh=eligible.filter(x=>x.state===0).slice(0,newLeft);const queue:any[]=[];let since=0,last='',ratio=Math.max(1,Math.ceil(due.length/(fresh.length+1)));
+- const key=(x:any)=>{const n=nm.get(x.note_id);return n.project_id+':'+(n.checkpoint_id||'');};
+- const take=(list:any[])=>{let i=s.mix_decks?list.findIndex(x=>key(x)!==last):0;if(i<0)i=0;const [x]=list.splice(i,1);if(x){last=key(x);queue.push(x);}return x;};
+- while(queue.length<left&&(learning.length||due.length||fresh.length)){
+-  if(learning.some(x=>Date.parse(x.due)<=now)){const ready=learning.findIndex(x=>Date.parse(x.due)<=now);const [x]=learning.splice(ready,1);queue.push(x);last=key(x);continue;}if(!due.length&&!fresh.length){const i=learning.findIndex(x=>Date.parse(x.due)<=now+s.learn_ahead_minutes*60000);if(i<0)break;queue.push(learning.splice(i,1)[0]);continue;}let pickNew=!!fresh.length&&(!due.length||since>=ratio);
+-  if(s.mix_decks&&last){const pref=pickNew?fresh:due,alt=pickNew?due:fresh;if(!pref.some(x=>key(x)!==last)&&alt.some(x=>key(x)!==last))pickNew=!pickNew;}
+-  take(pickNew?fresh:due);since=pickNew?0:since+1;
+- }
++ const {queue,notesById:nm}=await eligibleReviewQueue(c,s,now,p?.id,a.new!==false);
+  return queue.length+' due.\n'+queue.slice(0,a.count||5).map(x=>{const n=nm.get(x.note_id);const reverse=n.type==='reverse'&&x.ord===2;return 'N'+n.no+'.'+x.ord+' v'+x.version+' Front: '+(reverse?n.back:n.front)+' / Back: '+(reverse?n.front:n.back);}).join('\n');}
+ export async function grade(c:Context,a:any){const s=await settings(c),out:string[]=[];const seen=new Set<string>();
+  for(const ans of a.answers){

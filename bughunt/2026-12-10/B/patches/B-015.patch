@@ -1,0 +1,124 @@
+diff --git a/src/features/card/v7/CardV7.tsx b/src/features/card/v7/CardV7.tsx
+index 40c4c3a..b107bde 100644
+--- a/src/features/card/v7/CardV7.tsx
++++ b/src/features/card/v7/CardV7.tsx
+@@ -124,7 +124,7 @@ export default function CardV7({selectedNo}:{selectedNo?:number}={}){
+  }
+  async function comment(){
+   if(!note||!message.trim()||add.isPending)return;
+-  try{await add.mutateAsync({noteNo:note.noteNo,body:message.trim()});setMessage('');notify('Saved for your tutor',{tone:'success'});}
++  try{await add.mutateAsync({noteNo:note.noteNo,body:message.trim()});setMessage(current=>current===message?'':current);notify('Saved for your tutor',{tone:'success'});}
+   catch{notify('Could not save your note.',{tone:'danger'});}
+  }
+  const comments=detail.comments.filter(item=>item.status!=='dismissed');
+diff --git a/src/features/plan-proposal/useProposalDraft.ts b/src/features/plan-proposal/useProposalDraft.ts
+index c4e8b75..89b5e6a 100644
+--- a/src/features/plan-proposal/useProposalDraft.ts
++++ b/src/features/plan-proposal/useProposalDraft.ts
+@@ -25,6 +25,13 @@ export function useProposalDraft(id:string,data:object|null|undefined){
+  const [problem,setProblem]=useState(''),[pending,setPending]=useState(false);
+  const [conflict,setConflict]=useState<ProposalDraftConflict|null>(null),[reload,setReload]=useState(0);
+  const loadedDraftKey=useRef('');
++ const editRevision=useRef(0);
++ function editText(value:string){editRevision.current++;setText(value);}
++ function finishSave(record:ProposalDraftRecord,submittedRevision:number){
++  setDraft(record);
++  if(editRevision.current!==submittedRevision)return;
++  setText(payloadText(record.payload));setEditor(false);
++ }
+  const draftSupported=/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id);
+  const routeRef=useRef(id);
+  // React Router reuses this route component between proposal IDs. An open
+@@ -83,7 +90,7 @@ export function useProposalDraft(id:string,data:object|null|undefined){
+  },[id,data,reload,draftSupported]);
+  async function create(){
+   if(draft||!editor||pending||status!=='ready'||!data)return;
+-  const createFor=id;
++  const createFor=id,revision=editRevision.current;
+   setPending(true);setProblem('');setConflict(null);
+   try{
+    const payload=readPayload(text),api=getProposalDraftApi();
+@@ -93,7 +100,7 @@ export function useProposalDraft(id:string,data:object|null|undefined){
+     throw new ProposalDraftError('not_found','No editable owner proposal target is available');
+    const created=await api.createDraft({...source,payload});
+    if(routeRef.current!==createFor)return;
+-   setDraft(created.record);setText(payloadText(created.record.payload));setEditor(false);
++   finishSave(created.record,revision);
+   }catch(e){
+    if(routeRef.current!==createFor)return;
+    if(e instanceof ProposalDraftError&&e.details)setConflict(e.details);
+@@ -102,13 +109,13 @@ export function useProposalDraft(id:string,data:object|null|undefined){
+  }
+  async function save(){
+   if(!draft||pending||!['draft','saved'].includes(draft.status))return;
+-  const saveFor=id;
++  const saveFor=id,revision=editRevision.current;
+   setPending(true);setProblem('');setConflict(null);
+   try{
+    const candidate=readPayload(text);
+    const result=await getProposalDraftApi().saveDraft(draft.id,draft.draftVersion,candidate);
+    if(routeRef.current!==saveFor)return;
+-   setDraft(result.record);setText(payloadText(result.record.payload));setEditor(false);
++   finishSave(result.record,revision);
+   }catch(e){
+    if(routeRef.current!==saveFor)return;
+    if(e instanceof ProposalDraftError&&e.details)setConflict(e.details);
+@@ -130,5 +137,5 @@ export function useProposalDraft(id:string,data:object|null|undefined){
+    setProblem(draftProblem(e,'Could not send your edit. Try again.'));
+   }finally{if(routeRef.current===submitFor)setPending(false)}
+  }
+- return {draft,editor,setEditor,text,setText,status,problem,setProblem,pending,setPending,conflict,setReload,draftSupported,routeRef,create,save,submit};
++ return {draft,editor,setEditor,text,setText:editText,status,problem,setProblem,pending,setPending,conflict,setReload,draftSupported,routeRef,create,save,submit};
+ }
+diff --git a/src/features/practice/Page.tsx b/src/features/practice/Page.tsx
+index 2531be3..bb64aad 100644
+--- a/src/features/practice/Page.tsx
++++ b/src/features/practice/Page.tsx
+@@ -193,7 +193,7 @@ function LegacyPracticePage(){
+      </button>
+     </div>
+     {selected===topic.id&&<div className="mt-3 space-y-4 border-t border-edge pt-3">
+-     <form noValidate onSubmit={record} aria-label={'Record '+topic.title} className="space-y-3">
++     <form inert={busy} noValidate onSubmit={record} aria-label={'Record '+topic.title} className="space-y-3">
+       <h3 className="text-label font-semibold">Record practice</h3>
+       <label className="block text-label">How did it go?
+        <select className={field+' ml-2'} aria-label="Practice rating" value={rating}
+diff --git a/src/features/practice/v7/PracticeV7.tsx b/src/features/practice/v7/PracticeV7.tsx
+index 79d240d..be6bf1b 100644
+--- a/src/features/practice/v7/PracticeV7.tsx
++++ b/src/features/practice/v7/PracticeV7.tsx
+@@ -119,7 +119,7 @@ function RecordSheet({topic,busy,onClose,onSave}:{topic:PracticeTopicRecord;busy
+  }
+  return <Sheet open onClose={onClose} title={'Practice: '+topic.title} eyebrow="How did it go?"
+   footer={<Button variant="primary" loading={busy} disabled={rating===null} onClick={save}>Save</Button>}>
+-  <div className="v7-pr-sheet">
++  <div className="v7-pr-sheet" inert={busy}>
+    <RadioGroup label="How did it go?" className="v7-pr-ratings" value={rating??undefined} onChange={setRating}
+     options={ratings.map(value=>({value,className:'v7-filter-chip',children:ratingNames[value]}))}/>
+    <label className="v7-pr-field">Notes (optional)
+diff --git a/src/features/tasks/TaskSheet.tsx b/src/features/tasks/TaskSheet.tsx
+index ae2ab23..2a1c9b1 100644
+--- a/src/features/tasks/TaskSheet.tsx
++++ b/src/features/tasks/TaskSheet.tsx
+@@ -68,7 +68,7 @@ export default function TaskSheet({onDismiss,task,onSaved,onConflict}:{
+     </button>
+    </>}>
+     <p className="mt-1 text-label text-ink-2">{task?'Update this task in your backlog.':'Add a task to your backlog.'}</p>
+-    <form id={id} noValidate className="mt-4 flex flex-col gap-3" onSubmit={e=>{void submit(e);}}>
++    <form id={id} inert={saving} noValidate className="mt-4 flex flex-col gap-3" onSubmit={e=>{void submit(e);}}>
+       <label className={label}>Title
+         <textarea aria-label="Task title" className={field+' min-h-11 resize-y py-2'} value={title} autoFocus rows={title.length>40?3:1}
+           aria-invalid={titleError||undefined} aria-describedby={titleError?id+'-title-error':undefined}
+diff --git a/src/features/tasks/v7/TaskSheetV7.tsx b/src/features/tasks/v7/TaskSheetV7.tsx
+index cd6a11e..64421cf 100644
+--- a/src/features/tasks/v7/TaskSheetV7.tsx
++++ b/src/features/tasks/v7/TaskSheetV7.tsx
+@@ -91,7 +91,7 @@ export default function TaskSheetV7({onDismiss,task,initialDraft,initialTitle,on
+    if(Frame===Sheet&&dialog)requestLayerClose(dialog,'close');
+    else onDismiss();
+   }}>Cancel</Button><Button variant="primary" loading={saving} onClick={()=>{void save();}}>{task?'Save changes':'Save task'}</Button></>}>
+-  <form className="v7-form-stack" noValidate onSubmit={event=>{event.preventDefault();void save();}}>
++  <form className="v7-form-stack" inert={saving} noValidate onSubmit={event=>{event.preventDefault();void save();}}>
+    <Field label="Title" value={title} maxLength={200} error={titleError} onChange={event=>{setTitle(event.target.value);if(titleError)setError('');}}/>
+    <div className="v7-task-sentence" aria-label="Task details">
+     <Picker label="Due" value={label(DUE,dueKind)} options={Object.keys(DUE)} onChange={value=>setDueKind(DUE[value])}/>

@@ -1,0 +1,107 @@
+diff --git a/src/features/insights/v7/GoalEditor.tsx b/src/features/insights/v7/GoalEditor.tsx
+index b991ad4..12e03b8 100644
+--- a/src/features/insights/v7/GoalEditor.tsx
++++ b/src/features/insights/v7/GoalEditor.tsx
+@@ -76,12 +76,20 @@ export function GoalEditor({goal,onClose,onSaved}: {goal:GoalRecord|null;onClose
+ 
+ export function PlanningGoals() {
+   const [rows,setRows]=useState<GoalRecord[]|null>(null),[error,setError]=useState(false);
+-  const [editing,setEditing]=useState<GoalRecord|null|undefined>(undefined);
+-  function reload(){
+-    void getGoalApi().listGoals({limit:50}).then(page=>{setRows(page.items);setError(false);}).catch(()=>setError(true));
+-  }
+-  useEffect(reload,[]);
+-  return <section aria-label="Goals" className="v7-goals">
++ const [editing,setEditing]=useState<GoalRecord|null|undefined>(undefined);
++ const [cursors,setCursors]=useState<(string|null)[]>([null]),[nextCursor,setNextCursor]=useState<string|null>(null);
++ const [revision,setRevision]=useState(0);
++ const cursor=cursors[cursors.length-1];
++ function reload(){setRevision(value=>value+1);}
++ useEffect(()=>{
++  let current=true;
++  setRows(null);setNextCursor(null);setError(false);
++  void getGoalApi().listGoals({limit:50,cursor}).then(page=>{
++   if(current){setRows(page.items);setNextCursor(page.nextCursor);}
++  }).catch(()=>{if(current)setError(true);});
++  return ()=>{current=false;};
++ },[cursor,revision]);
++ return <section aria-label="Goals" className="v7-goals">
+     <div className="v7-card-heading"><h2 className="v7-learn-h2">Goals</h2><Button small onClick={()=>setEditing(null)}>Add a goal</Button></div>
+     {error&&<p role="alert">Could not load goals. <button type="button" onClick={reload}>Retry</button></p>}
+     {rows?.length===0&&<p className="v7-meta">No goals yet.</p>}
+@@ -89,6 +97,10 @@ export function PlanningGoals() {
+       <span>{goal.period==='week'?'Weekly':goal.period==='month'?'Monthly':'Custom'} · {formatDuration(goal.targetMinutes)}</span>
+       <Button small variant="ghost" onClick={()=>setEditing(goal)}>Edit</Button>
+     </li>)}</ul>
+-    {editing!==undefined&&<GoalEditor goal={editing} onClose={()=>setEditing(undefined)} onSaved={reload}/>}
++    {(cursors.length>1||nextCursor)&&<nav aria-label="Goal pages">
++    <Button small variant="ghost" disabled={cursors.length===1} onClick={()=>setCursors(previous=>previous.slice(0,-1))}>Previous goals</Button>
++    <Button small variant="ghost" disabled={!nextCursor} onClick={()=>{if(nextCursor)setCursors(previous=>[...previous,nextCursor]);}}>Next goals</Button>
++  </nav>}
++  {editing!==undefined&&<GoalEditor goal={editing} onClose={()=>setEditing(undefined)} onSaved={reload}/>}
+   </section>;
+ }
+diff --git a/src/features/insights/v7/ProgressV7.tsx b/src/features/insights/v7/ProgressV7.tsx
+index b452ded..b019c1d 100644
+--- a/src/features/insights/v7/ProgressV7.tsx
++++ b/src/features/insights/v7/ProgressV7.tsx
+@@ -65,15 +65,16 @@ function progressPeriods(range:ProgressRange,now:Date,zone:string){
+  const period=currentPeriod(range,now,zone),previous=previousPeriod(period,zone),almanac=almanacPeriod(now,zone);
+  return {period,previous,almanac,span:coveringSpan(period,previous,almanac)};
+ }
+-function progressStudyQuery(identity:string,span:StudyRange){
++function progressStudyQuery(identity:string,span:StudyRange,cursor:string|null=null){
+  return queryOptions({
+-  queryKey:['progress-study',identity,span.start,span.end],
++  queryKey:['progress-study',identity,span.start,span.end,...(cursor?[cursor]:[])],
++  placeholderData:(previous,query)=>query?.queryKey[1]===identity&&query.queryKey[2]===span.start&&query.queryKey[3]===span.end?previous:undefined,
+   staleTime:30_000,refetchOnMount:'always',enabled:()=>!authSignedOut(),retry:false,
+   queryFn:async()=>{
+    const [entries,page]=await Promise.all([
+-    getStudyApi().listStudyEntries(span),getGoalApi().listGoals({limit:10}).catch(()=>({items:[] as GoalRecord[]})),
++    getStudyApi().listStudyEntries(span),getGoalApi().listGoals({limit:10,...(cursor?{cursor}:{})}).catch(()=>null),
+    ]);
+-   return {entries,goals:page.items};
++   return {entries,goals:page?.items??[],goalReadFailed:page===null,nextCursor:page?.nextCursor??null};
+   },
+  });
+ }
+@@ -99,9 +100,13 @@ export default function ProgressV7(){
+  const zone=ownerZone(settings.data),now=useMemo(()=>new Date(),[]);
+  const {period,previous,almanac,span}=useMemo(()=>progressPeriods(range,now,zone),[range,now,zone]);
+  const identity=useCalendarIdentity();
+- const study=useQuery(progressStudyQuery(identity,span));
++ const [goalPages,setGoalPages]=useState<{identity:string;cursors:string[]}>({identity,cursors:[]});
++ const cursors=goalPages.identity===identity?goalPages.cursors:[];
++ const study=useQuery(progressStudyQuery(identity,span,cursors.at(-1)??null));
++ const nextGoalCursor=study.data?.nextCursor;
+  const status=study.data?'ready':study.isError?'error':'loading';
+  const entries=study.data?.entries??noEntries,goals=study.data?.goals??noGoals;
++ const goalReadFailed=study.data?.goalReadFailed===true;
+  const [editing,setEditing]=useState<GoalRecord|null|undefined>(undefined),[details,setDetails]=useState(false);
+  const insight=useInsightData(insightDays(range));
+  const stamp=now.toISOString();
+@@ -190,15 +195,20 @@ export default function ProgressV7(){
+    {checkpoints.length>0&&<Chart title="Checkpoints demonstrated" kind="bars" data={groups.map(days=>({label:columnLabel({from:days[0],to:days[days.length-1]}),tickLabel:tick(days[0]),values:[checkpoints.filter(event=>{const day=civilDay(new Date(event.at),zone);return day>=days[0]&&day<=days[days.length-1];}).length]}))} series={[{label:'Demonstrated'}]}/>}
+    {learn.minutes>0&&<StatTile label="Tutor sessions" value={formatDuration(learn.minutes)}/>}
+   </>:<Skeleton/>)}
+-  {status==='ready'&&tab==='overview'&&(total>0||goals.length>0)&&<>
++  {status==='ready'&&tab==='overview'&&(total>0||goalReadFailed||goals.length>0||cursors.length>0)&&<>
+    <section id="progress-goals" aria-label="Goals" className="v7-goals">
+     <div className="v7-card-heading"><h2 className="v7-learn-h2">Goals</h2><Button small onClick={()=>setEditing(null)}>Add a goal</Button></div>
+-    {goals.filter(goal=>!goal.archivedAt&&goal.endDate>=period.days[0]).length?<ul>{goals.filter(goal=>!goal.archivedAt&&goal.endDate>=period.days[0]).map(goal=>
++    {goalReadFailed?<p role="alert">Could not load goals. <Button small onClick={()=>{void study.refetch();}}>Retry</Button></p>:
++     goals.filter(goal=>!goal.archivedAt&&goal.endDate>=period.days[0]).length?<ul>{goals.filter(goal=>!goal.archivedAt&&goal.endDate>=period.days[0]).map(goal=>
+      <GoalCard key={goal.id} goal={goal} entries={entries} scope={goal.subjectId?name(goal.subjectId):'All subjects'} onEdit={()=>setEditing(goal)}/>)}</ul>
+-     :<p className="v7-meta">No goals yet.</p>}
++     :<p className="v7-meta">{nextGoalCursor||cursors.length?'No current goals on this page.':'No goals yet.'}</p>}
+     {goals.some(goal=>goal.endDate<period.days[0])&&<><h3 className="v7-eyebrow">Past goals</h3><ul className="v7-goals-past">{goals.filter(goal=>goal.endDate<period.days[0]).map(goal=>{
+      const view=goalView(goal,goalSavedMinutes(entries,goal,stamp),goal.subjectId?name(goal.subjectId):'All subjects',now);
+      return <li key={goal.id}><span>{view.title}</span>{view.reached?<StatusBadge tone="success">Reached</StatusBadge>:<span className="v7-meta">{view.rest}</span>}</li>;})}</ul></>}
++    {(nextGoalCursor||cursors.length>0)&&<nav aria-label="Goal pages">
++     <Button small disabled={study.isPlaceholderData||!cursors.length} onClick={()=>setGoalPages({identity,cursors:cursors.slice(0,-1)})}>Previous goals</Button>
++     <Button small disabled={study.isPlaceholderData||!nextGoalCursor} onClick={()=>{if(nextGoalCursor)setGoalPages({identity,cursors:[...cursors,nextGoalCursor]});}}>Next goals</Button>
++    </nav>}
+    </section>
+   </>}
+   {tab==='overview'&&daily.some(day=>day.minutes>0)&&<Heatmap title="Study almanac" format={minutes}

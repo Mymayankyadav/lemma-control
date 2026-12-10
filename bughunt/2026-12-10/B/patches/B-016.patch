@@ -1,0 +1,61 @@
+diff --git a/foreman/collect.py b/foreman/collect.py
+index b3409ba..5b94f61 100644
+--- a/foreman/collect.py
++++ b/foreman/collect.py
+@@ -20,7 +20,7 @@ REVERT = re.compile(r"^revert #(\d+)\b", re.IGNORECASE)
+ # they must not reset the stall clock.
+ CI_LOGINS = {"lemma-ci", "github-actions[bot]"}
+ CI_COMMIT = re.compile(r"^ci: merge main\b", re.IGNORECASE)
+-CACHE_VERSION = 2  # bump when what fetch_details derives changes, so cached PR details are fetched again
++CACHE_VERSION = 3  # bump when what fetch_details derives changes, so cached PR details are fetched again
+ 
+ 
+ def is_ci_commit(c: dict) -> bool:
+@@ -84,12 +84,14 @@ def fetch_details(gh: GitHub, full: str, pr: PR, trusted: set[str]) -> None:
+             continue
+         at = parse.ts(c["created_at"])
+         body = c.get("body") or ""
++        edited = bool(c.get("updated_at") and c["updated_at"] != c["created_at"])
+         r = parse.parse_ready(body)
+         if r:
+-            pr.readies.append(Ready(r[0], r[1], author, at))
++            if not edited:  # core's forHead accepts only immutable positive signals
++                pr.readies.append(Ready(r[0], r[1], author, at))
+             continue
+         v = parse.parse_verdict(body)
+-        if v:
++        if v and not (edited and v[0] == "approve"):
+             pr.verdicts.append(Verdict(v[0], v[1], v[2], v[3], author, at))
+     commits = gh.list(f"repos/{full}/pulls/{pr.number}/commits", max_pages=3)
+     for c in commits:
+diff --git a/tests/test_collect_and_run.py b/tests/test_collect_and_run.py
+index cfd96c6..2989bcb 100644
+--- a/tests/test_collect_and_run.py
++++ b/tests/test_collect_and_run.py
+@@ -8,7 +8,7 @@ from datetime import timedelta
+ from pathlib import Path
+ 
+ from foreman import cli, config, parse
+-from foreman.collect import collect
++from foreman.collect import CACHE_VERSION, collect
+ from foreman.engine import compute
+ from foreman.render import owner_queue
+ from tests.helpers import (CREW, NOW, OWNER, FakeGitHub, api_comment, api_commit, api_pr, ago, sha, settings, task,
+@@ -111,7 +111,7 @@ class Collection(unittest.TestCase):
+         self.assertEqual(w.open_counts["lemma"], 1)
+ 
+     def test_launched_counts_from_dot_and_the_owner_only(self):
+-        from foreman.collect import collect_orders
++        from foreman.collect import CACHE_VERSION, collect_orders
+         def order(n):
+             return {"number": n, "title": f"R-B35-{sha(5)[:7]}-{n} · reviewer · B35", "comments": 1,
+                     "created_at": ago(30).strftime("%Y-%m-%dT%H:%M:%SZ")}
+@@ -158,7 +158,7 @@ class Collection(unittest.TestCase):
+         gh = FakeGitHub(self.routes())
+         collect(gh, settings(), self.board_tasks(), cache, NOW)
+         self.assertGreater(sum(1 for g in gh.gets if g.endswith("/1943/comments")), 0)
+-        self.assertEqual(cache["prs"]["lemma#1943"]["v"], 2)
++        self.assertEqual(cache["prs"]["lemma#1943"]["v"], CACHE_VERSION)
+ 
+     def test_main_red_uses_the_latest_completed_run_per_workflow(self):
+         r = self.routes()

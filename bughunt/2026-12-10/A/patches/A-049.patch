@@ -1,0 +1,43 @@
+diff --git a/supabase/functions/mcp/tools/read.ts b/supabase/functions/mcp/tools/read.ts
+index 5f384167..6a8b5b2d 100644
+--- a/supabase/functions/mcp/tools/read.ts
++++ b/supabase/functions/mcp/tools/read.ts
+@@ -242,7 +242,9 @@ async function addMissingPrintedPages(pages: SourcePage[], labels: string[], rea
+ }
+ 
+ async function printedRangePages(c: Context, sourceIds: string[], labels: string[], plainFallback = false): Promise<SourcePage[]> {
+- const exact = (values: string[]) => pageRows(sourcePageQuery(c, sourceIds).in('label', values).limit(40));
++ // Keep each requested number reachable even when many books share the opening label.
++ const exact = async (values:string[]) => (await Promise.all(values.map(label =>
++  pageRows(sourcePageQuery(c,sourceIds).eq('label',label).order('source_id').limit(40))))).flat();
+  if (labels.length === 1) return exact(labels);
+ 
+  const from = labels[0], to = labels[labels.length - 1];
+@@ -336,7 +338,7 @@ async function printedRangePages(c: Context, sourceIds: string[], labels: string
+    replacements.set(sourceId, [first, ...matches, last]);
+   }
+  }
+- if (!replacements.size) return literal;
++ if (!replacements.size) return orderPrintedPages(literal,from,to);
+  const completeSources = new Set(bounds.map(bound => bound.sourceId));
+  const complete = literal.filter(row => completeSources.has(row.source_id) && !replacements.has(row.source_id));
+  const partial = literal.filter(row => !completeSources.has(row.source_id) &&
+@@ -360,10 +362,14 @@ export async function readPages(c:Context,a:any):Promise<string>{
+  if(a.pdf&&labels.some((x:string)=>!validPdfPageIndex(x)))
+    throw Error('PDF page indexes must be positive integers');
+  const sourceIds = readable.map((x:any)=>x.id);
+- const pages = a.pdf
+-  ? await pageRows(sourcePageQuery(c, sourceIds).gte('page', Number(labels[0]))
+-   .lte('page', Number(labels[labels.length - 1])).limit(40))
+-  : await printedRangePages(c, sourceIds, labels);
++ let pages:SourcePage[];
++ if(a.pdf){
++  const copies=await Promise.all(labels.map(label=>pageRows(
++   sourcePageQuery(c,sourceIds).eq('page',Number(label)).order('source_id').limit(5))));
++  pages=copies.filter(group=>group.length).map(group=>group[0]).concat(copies.flatMap(group=>group.slice(1)));
++ } else {
++  pages=await printedRangePages(c,sourceIds,labels);
++ }
+  if (!pages.length) throw Error('No pages found. Use get(what=outline) for page indexes.');
+  const parts:string[]=[];
+  for(const row of pages.slice(0,5)){

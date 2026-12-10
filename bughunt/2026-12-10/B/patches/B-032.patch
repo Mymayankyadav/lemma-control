@@ -1,0 +1,17 @@
+diff --git a/foreman/orders.py b/foreman/orders.py
+index 33644ef..82ab534 100644
+--- a/foreman/orders.py
++++ b/foreman/orders.py
+@@ -418,8 +418,10 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
+         miss = _missed(o, v, timing, now)
+         if miss:
+             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=miss))
+-            if s.get("chats_only") and o.kind in BUILD_KINDS:
+-                continue  # the task is on the Prompts issue for a chat
++            if v and v.chat_claim:
++                continue  # new orders wait until the claimed round finishes
++            if o.kind in BUILD_KINDS and (s.get("chats_only") or (v and chat_crew(v.task))):
++                continue  # the builder round now belongs to a chat
+             to_chat = (bool(s.get("missed_builds_to_chats")) and o.kind in BUILD_KINDS and o.launched_at is not None
+                        and not (v and v.needs_ready))  # posting Ready is no chat prompt: re-file it once
+             if meta.get("refile_of") or to_chat:

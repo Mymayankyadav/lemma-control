@@ -1,0 +1,57 @@
+diff --git a/supabase/migrations/20261224000010_kite_snapshot_order.sql b/supabase/migrations/20261224000010_kite_snapshot_order.sql
+new file mode 100644
+index 00000000..9d389dcd
+--- /dev/null
++++ b/supabase/migrations/20261224000010_kite_snapshot_order.sql
+@@ -0,0 +1,51 @@
++-- Among successful holding refreshes, the latest admitted claim wins. The broker
++-- supplies no intraday holdings observation timestamp. Preserve trade evidence independently.
++create sequence lemma_money.kite_claim_revision;
++create table lemma_money.kite_holding_heads (
++  user_id uuid not null,
++  account_id uuid not null,
++  revision bigint not null,
++  claimed_at timestamptz not null,
++  job_id uuid not null,
++  primary key (user_id,account_id),
++  foreign key (user_id,account_id) references public.money_accounts(user_id,id) on delete cascade
++);
++revoke insert,update,delete,truncate on lemma_money.kite_holding_heads from anon,authenticated;
++
++create function lemma_money.order_kite_holdings() returns trigger
++language plpgsql security definer set search_path='' as $$
++declare
++  account uuid := (new.payload->>'accountId')::uuid;
++  revision bigint;
++  holdings jsonb;
++  other_rows jsonb;
++begin
++  if new.status='running' then
++    new.payload := new.payload || jsonb_build_object('holdingRevision',nextval('lemma_money.kite_claim_revision'));
++    return new;
++  end if;
++  if account is null or jsonb_typeof(new.cursor->'rows') is distinct from 'array' then return new; end if;
++  -- Jobs already in flight at migration time have no revision. Compare their
++  -- actual claim timestamps and let subsequently claimed jobs take precedence.
++  revision := coalesce((old.payload->>'holdingRevision')::bigint,0);
++  insert into lemma_money.kite_holding_heads as head(user_id,account_id,revision,claimed_at,job_id)
++    values(new.user_id,account,revision,old.updated_at,new.id)
++    on conflict(user_id,account_id) do update set
++      revision=excluded.revision,claimed_at=excluded.claimed_at,job_id=excluded.job_id
++    where (excluded.revision,excluded.claimed_at,excluded.job_id) > (head.revision,head.claimed_at,head.job_id);
++  if not found then
++    -- The original finish RPC has already persisted the immutable observations.
++    -- Its downstream fill trigger must still see trades from this batch.
++    select coalesce(jsonb_agg(r order by n) filter(where r->>'kind'='api_holding'),'[]'::jsonb),
++           coalesce(jsonb_agg(r order by n) filter(where r->>'kind' is distinct from 'api_holding'),'[]'::jsonb)
++      into holdings,other_rows from jsonb_array_elements(new.cursor->'rows') with ordinality rows(r,n);
++    new.cursor := new.cursor || jsonb_build_object('rows',other_rows,'supersededHoldings',holdings,'holdingsSuperseded',true);
++  end if;
++  return new;
++end
++$$;
++revoke all on function lemma_money.order_kite_holdings() from public,anon,authenticated,service_role;
++create trigger money_kite_holding_order before update on public.money_jobs for each row
++  when (new.kind='kite_sync' and ((old.status='queued' and new.status='running') or
++    (old.status='running' and new.status='done')))
++  execute function lemma_money.order_kite_holdings();

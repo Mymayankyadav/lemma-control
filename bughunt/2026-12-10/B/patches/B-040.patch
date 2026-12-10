@@ -1,0 +1,19 @@
+diff --git a/foreman/engine.py b/foreman/engine.py
+index 6aad46c..98db240 100644
+--- a/foreman/engine.py
++++ b/foreman/engine.py
+@@ -270,6 +270,14 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
+                 # Ready within minutes and then waited over an hour for a review behind their own claim).
+                 if since - v.pr.created_at < timedelta(minutes=30):
+                     moved = moved or any(r.at > v.pr.created_at for r in v.pr.readies if r.head == v.pr.head)
++                # A continuation can claim an existing PR, push and post its Ready
++                # between two polls. The same chat's post on its current reviewable
++                # head ends that round even if we first observed the name later.
++                if v.state == "review" and v.pr.last_push:
++                    moved = moved or any(
++                        r.agent == agent and r.head == v.pr.head and r.at >= v.pr.last_push
++                        for r in v.pr.readies
++                    )
+                 if not moved and now - since < timedelta(minutes=int(timing.get("chat_claim_minutes", 120))):
+                     v.chat_claim = agent
+             elif mem:

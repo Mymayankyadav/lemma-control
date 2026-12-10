@@ -1,0 +1,45 @@
+diff --git a/src/features/project/transcriptionExport.ts b/src/features/project/transcriptionExport.ts
+index 7ec0bb9..44791e9 100644
+--- a/src/features/project/transcriptionExport.ts
++++ b/src/features/project/transcriptionExport.ts
+@@ -12,20 +12,35 @@ function texEscape(text:string):string{
+   '$':'\\$','&':'\\&','_':'\\_','~':'\\textasciitilde{}','^':'\\textasciicircum{}',
+  } as Record<string,string>)[ch]);
+ }
++// A Markdown escape before a dollar is already the correct TeX for a literal dollar.
++function escapeProse(text:string):string{
++ return text.split(/(\\[\\$])/g).map(part=>part==='\\$'?part:texEscape(part)).join('');
++}
+ function texPlain(text:string):string{
+  return text.split(/\r?\n/).map(line=>{
+   const heading=/^(#{1,3})\s+(.+)$/.exec(line);
+-  if(heading)return '\\'+(['section','subsection','subsubsection'][heading[1].length-1])+'*{'+texEscape(heading[2])+'}';
++  if(heading)return '\\'+(['section','subsection','subsubsection'][heading[1].length-1])+'*{'+escapeProse(heading[2])+'}';
+   const bullet=/^\s*[-*]\s+(.+)$/.exec(line);
+-  if(bullet)return '\\par\\textbullet\\ '+texEscape(bullet[1]);
+-  return line.trim()?texEscape(line):'\\par';
++  if(bullet)return '\\par\\textbullet\\ '+escapeProse(bullet[1]);
++  return line.trim()?escapeProse(line):'\\par';
+  }).join('\n');
+ }
+ /** Convert Markdown prose to LaTeX while preserving all supported math delimiters. */
+ export function sourceTex(title:string,pages:readonly TranscribedSourcePage[]):string{
+  const chunks=ordered(pages).map(p=>{
+-  const blocks=p.body.split(/(\$\$[\s\S]*?\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$[^$\n]+\$)/g);
+-  return '% page '+p.page+'\n'+blocks.map((block,i)=>i%2?block:texPlain(block)).join('')+'\n';
++  const source=p.body;
++  // Consume escaped dollar/backslash pairs as prose. A TeX escape inside dollar
++  // math belongs to that math, including a literal dollar before the true closer.
++  const tokens=/\\[\\$]|\$\$(?:\\[\s\S]|(?!\$\$)[^\\])*\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?:\\[^\r\n]|[^\\$\r\n])+\$/g;
++  let from=0;
++  const result:string[]=[];
++  for(const match of source.matchAll(tokens)){
++   if(match[0]==='\\$'||match[0]==='\\\\')continue;
++   result.push(texPlain(source.slice(from,match.index)),match[0]);
++   from=match.index+match[0].length;
++  }
++  result.push(texPlain(source.slice(from)));
++  return '% page '+p.page+'\n'+result.join('')+'\n';
+  });
+  return '\\documentclass{article}\n\\usepackage{amsmath,amssymb}\n'+
+   '\\title{'+texEscape(title)+'}\n\\begin{document}\n\\maketitle\n'+

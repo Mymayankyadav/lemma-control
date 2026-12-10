@@ -1,0 +1,22 @@
+diff --git a/supabase/functions/mcp/tools/read.ts b/supabase/functions/mcp/tools/read.ts
+index 5f384167..be49ac3a 100644
+--- a/supabase/functions/mcp/tools/read.ts
++++ b/supabase/functions/mcp/tools/read.ts
+@@ -76,7 +76,7 @@ export async function get(c: Context, a:any):Promise<string>{
+     const links=(await scoped(c,'checkpoint_concepts').eq('checkpoint_id',cp.id)).data||[];
+     const concepts=(await all(c,'concepts')).filter((x:any)=>links.some((z:any)=>z.concept_id===x.id)).map((x:any)=>x.slug);
+     const src=cp.source_id?(await scoped(c,'sources').eq('id',cp.source_id).maybeSingle()).data:null;
+-    const events=(await scoped(c,'session_events').eq('checkpoint_id',cp.id).order('created_at',{ascending:false}).limit(8)).data||[];
++    const events=(await scoped(c,'session_events').eq('checkpoint_id',cp.id).is('superseded_by',null).is('voided_at',null).order('created_at',{ascending:false}).limit(8)).data||[];
+     const ss=(await all(c,'sessions')).filter((x:any)=>x.project_id===p.id);
+     const lines=[cp.code+' '+cp.title+' ['+status(cp)+', step '+cp.current_step+'/'+cp.steps.length+']','OBJ '+cp.objective,'CRIT '+cp.criterion,'STEPS '+cp.steps.map((x:string,i:number)=>(i+1)+' '+x+(i+1<cp.current_step?' ✓':i+1===cp.current_step?' ←':'')).join(' | ') ];
+     if(cp.stage)lines.push('STAGE '+cp.stage);
+@@ -97,7 +97,7 @@ export async function get(c: Context, a:any):Promise<string>{
+   if(a.what==='session'){
+     if(!a.id)throw new Error('Provide session id, e.g. S7');
+     const x=await session(c,p,a.id);
+-    const ev=(await scoped(c,'session_events').eq('session_id',x.id).order('id',{ascending:true}).limit(100)).data||[];
++    const ev=(await scoped(c,'session_events').eq('session_id',x.id).is('superseded_by',null).is('voided_at',null).order('id',{ascending:true}).limit(100)).data||[];
+     const lines=['S'+x.number+' '+display(x)+' '+date(x.last_activity_at)+' '+(x.minutes||0)+'m goal '+(x.goal_met||'pending'),'GOAL '+x.goal,'SUMMARY '+(x.summary||x.resume_note||'')];
+     for(const e of ev.slice(-15))lines.push(e.kind+(e.hint_level?' L'+e.hint_level:'')+': '+cut(e.body,125));
+     return capped(lines.join('\n'),2000);

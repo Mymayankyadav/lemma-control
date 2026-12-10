@@ -1,0 +1,45 @@
+diff --git a/src/features/review-done/Page.tsx b/src/features/review-done/Page.tsx
+index 146bcbc..b215405 100644
+--- a/src/features/review-done/Page.tsx
++++ b/src/features/review-done/Page.tsx
+@@ -79,7 +79,8 @@ function LegacyReviewDonePage(){
+   const latest=new Map(answers.map(a=>[a.card.cardId,a]));
+   const cards=missed.map(a=>{
+    const last=latest.get(a.card.cardId)!;
+-   return {...a.card,state:{...last.next,due:new Date().toISOString()}};
++   const reviewed=last.card.version===undefined?last.card:{...last.card,version:last.card.version+1};
++   return {...reviewed,state:{...last.next,due:new Date().toISOString()}};
+   });
+   useReviewSession.getState().initialize(cards,settings.data,filter);
+   navigate('/review/run');
+diff --git a/src/features/review-run/retry.ts b/src/features/review-run/retry.ts
+index ec73e88..213e5ef 100644
+--- a/src/features/review-run/retry.ts
++++ b/src/features/review-run/retry.ts
+@@ -22,7 +22,9 @@ export function afterRoundGrade(
+   // advanceQueue already scheduled the FSRS relearning state; replace its
+   // in-round copy rather than reviewing it twice.
+   learning=learning.filter(item=>item.cardId!==card.cardId)
+-  waiting=[...waiting,{item:{...card,state:{...next,due:new Date(now).toISOString()}},remaining:2}]
++  // The accepted record_review advances a versioned live card exactly once.
++  const reviewed=card.version===undefined?card:{...card,version:card.version+1};
++  waiting=[...waiting,{item:{...reviewed,state:{...next,due:new Date(now).toISOString()}},remaining:2}]
+  }
+  const ready=waiting.filter(entry=>entry.remaining<=0)
+  let rest=waiting.filter(entry=>entry.remaining>0)
+diff --git a/src/features/review-run/store.ts b/src/features/review-run/store.ts
+index 0bdc27b..3bf9f67 100644
+--- a/src/features/review-run/store.ts
++++ b/src/features/review-run/store.ts
+@@ -76,7 +76,10 @@ export const useReviewSession=create<ReviewState>((set,get)=>({
+  undoCommitted(){
+   const {lastUndo,answers}=get()
+   if(!lastUndo || answers.at(-1)?.reviewId!==lastUndo.reviewId)return null
+-  set({current:lastUndo.card,queue:lastUndo.queueBefore,pendingAgain:lastUndo.pendingBefore,roundOrder:lastUndo.orderBefore,answers:answers.slice(0,-1),
++  // Confirmed grade and undo each advance the version, even as undo restores the old FSRS state.
++  const prior=lastUndo.card;
++  const restored=prior.version===undefined?prior:{...prior,version:prior.version+2};
++  set({current:restored,queue:lastUndo.queueBefore,pendingAgain:lastUndo.pendingBefore,roundOrder:lastUndo.orderBefore,answers:answers.slice(0,-1),
+    lastUndo:null,confidence:null,revealed:false,submitting:false,startTime:Date.now()})
+   return lastUndo
+  },

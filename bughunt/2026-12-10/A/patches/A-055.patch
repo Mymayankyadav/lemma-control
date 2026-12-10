@@ -1,0 +1,146 @@
+diff --git a/supabase/functions/reader-import/literal-blocks.ts b/supabase/functions/reader-import/literal-blocks.ts
+new file mode 100644
+index 00000000..ed07ed7f
+--- /dev/null
++++ b/supabase/functions/reader-import/literal-blocks.ts
+@@ -0,0 +1,43 @@
++const rawTag = /^ {0,3}<(pre|script|style|textarea)(?=[\t >]|$)/i;
++const blockTag = /^ {0,3}<\/?(?:address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul)(?=[\t ]|\/?>|$)/i;
++const standaloneTag = /^ {0,3}(?:<[a-z][a-z0-9-]*(?:[\t ]+[a-z_:][\w.:-]*(?:[\t ]*=[\t ]*(?:"[^"]*"|'[^']*'|[^\s"'=<>`]+))?)*[\t ]*\/?>|<\/[a-z][a-z0-9-]*[\t ]*>)[\t ]*$/i;
++const mathOpener = /^ {0,3}\$\$/;
++function htmlEnd(line: string): RegExp | undefined {
++  const tag = rawTag.exec(line);
++  if (tag) return new RegExp('</' + tag[1] + '>', 'i');
++  if (/^ {0,3}<!--/.test(line)) return /-->/;
++  if (/^ {0,3}<\?/.test(line)) return /\?>/;
++  if (/^ {0,3}<!\[CDATA\[/.test(line)) return /\]\]>/;
++  if (/^ {0,3}<![a-z]/i.test(line)) return />/;
++}
++const blankTerminated = (line: string, blockStart: boolean) =>
++  blockTag.test(line) || (blockStart && standaloneTag.test(line));
++
++export function literalEnd(lines: string[], start: number, blockStart: boolean): number | undefined {
++  const line = lines[start], close = htmlEnd(line);
++  if (close) {
++    let end = start;
++    while (end < lines.length - 1 && !close.test(lines[end])) end++;
++    return end;
++  }
++  if (blankTerminated(line, blockStart)) {
++    let end = start;
++    while (end + 1 < lines.length && lines[end + 1].trim() !== '') end++;
++    return end;
++  }
++  const opening = mathOpener.exec(line);
++  if (!opening) return undefined;
++  // Match the Reader's block-level $$ delimiter, ignoring escaped dollars.
++  let hasContent = false;
++  for (let index = start; index < lines.length; index++) {
++    const text = lines[index];
++    for (let offset = index === start ? opening[0].length : 0; offset < text.length; offset++) {
++      if (text[offset] === '\\') { hasContent = true; offset++; continue; }
++      if (text.startsWith('$$', offset)) {
++        return hasContent && !text.slice(offset + 2).trim() ? index : undefined;
++      }
++      if (text[offset].trim()) hasContent = true;
++    }
++  }
++  return undefined;
++}
+diff --git a/supabase/functions/reader-import/markdown.ts b/supabase/functions/reader-import/markdown.ts
+index 3d10a8ab..ae34f87f 100644
+--- a/supabase/functions/reader-import/markdown.ts
++++ b/supabase/functions/reader-import/markdown.ts
+@@ -1,3 +1,4 @@
++import {literalEnd} from './literal-blocks.ts';
+ /** OS-L47: bounded, heading-based Markdown import shared with research reports. */
+ export const MAX_MARKDOWN_BYTES = 256 * 1024;
+ export const MAX_MARKDOWN_SECTIONS = 256;
+@@ -38,18 +39,63 @@ const paragraphLine = (line: string, first: boolean) => line.trim() !== '' &&
+   !/^ {0,3}(?:(?:\*[\t ]*){3,}|(?:_[\t ]*){3,}|(?:-[\t ]*){3,})$/.test(line);
+ 
+ function boundedParts(body: string): string[] {
+-  if (!body) return [''];
++  if (body.length <= MAX_SECTION_CHARS) return [body];
++  // Section bodies are rendered individually. A continued code fence needs an
++  // opening delimiter in the next section, even when the list contains a heading-like line.
++  const delimiters: {start:number;end:number;insideAfter:string}[] = [];
++  const literalSpans: {start:number;end:number}[] = [];
++  let open: {marker:string;line:string} | undefined;
++  const lines=body.split('\n');
++  let nextOffset=0;
++  for (let lineNumber=0;lineNumber<lines.length;lineNumber++) {
++    const line=lines[lineNumber], start=nextOffset;
++    nextOffset+=line.length+Number(lineNumber+1<lines.length);
++    if(!open){
++      const literal=literalEnd(lines,lineNumber,lineNumber===0||!lines[lineNumber-1].trim());
++      if(literal!==undefined){
++        while(lineNumber<literal){lineNumber++;nextOffset+=lines[lineNumber].length+Number(lineNumber+1<lines.length);}
++        const end=nextOffset-Number(lineNumber+1<lines.length);
++        if(end-start>MAX_SECTION_CHARS) {
++          throw new MarkdownProblem('A single HTML or display-math block exceeds the 60,000-character Reader section limit.');
++        }
++        literalSpans.push({start,end});
++        continue;
++      }
++    }
++    const match=/^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
++    if(!match)continue;
++    const marker = match[1], info = match[2];
++    if (open) {
++      if (marker[0] !== open.marker[0] || marker.length < open.marker.length || info.trim()) continue;
++      open = undefined;
++    } else {
++      if (marker[0] === '`' && info.includes('`')) continue;
++      open = {marker,line:match[0].trimEnd()+'\n'};
++    }
++    delimiters.push({start,end:nextOffset,insideAfter:open?.line??''});
++  }
++
+   const parts: string[] = [];
+-  while (body.length > MAX_SECTION_CHARS) {
+-    let cut = body.lastIndexOf('\n', MAX_SECTION_CHARS - 1);
+-    if (cut < MAX_SECTION_CHARS / 2) cut = MAX_SECTION_CHARS;
+-    else cut++;
+-    // Preserve non-BMP characters when a paragraph needs a hard cut.
+-    if (cut === MAX_SECTION_CHARS && /[\uD800-\uDBFF]/.test(body[cut - 1])) cut--;
+-    parts.push(body.slice(0, cut));
+-    body = body.slice(cut);
++  let offset=0, prefix='', index=0;
++  while (offset < body.length) {
++    const room=MAX_SECTION_CHARS-prefix.length;
++    if (room < 2) throw new MarkdownProblem('A Markdown fence delimiter is too long for a Reader section.');
++    let cut=Math.min(offset+room,body.length);
++    if(cut<body.length) {
++      const newline=body.lastIndexOf('\n',cut-1);
++      if(newline>=offset+room/2)cut=newline+1;
++      if(/[\uD800-\uDBFF]/.test(body[cut-1]))cut--;
++      // Never split the opener or closer itself.
++      const delimiter=delimiters.find(d=>d.start<cut&&cut<d.end);
++      if(delimiter)cut=delimiter.start;
++      const literal=literalSpans.find(span=>span.start<cut&&cut<span.end);
++      if(literal)cut=literal.start===offset && literal.end<=offset+room ? literal.end : literal.start;
++      if(cut<=offset)throw new MarkdownProblem('A Markdown fence delimiter is too long for a Reader section.');
++    }
++    parts.push(prefix+body.slice(offset,cut));
++    while(index<delimiters.length && delimiters[index].end<=cut)prefix=delimiters[index++].insideAfter;
++    offset=cut;
+   }
+-  if (body) parts.push(body);
+   return parts;
+ }
+ 
+@@ -97,6 +143,13 @@ export async function markdownSections(markdown: string, title = 'Research repor
+       fence = { marker: marker[1][0], width: marker[1].length };
+       continue;
+     }
++    const literal = literalEnd(lines, index, index > paragraphThrough);
++    if (literal !== undefined) {
++      if (!current) begin(0, title);
++      while (index <= literal) current!.lines.push(lines[index++]);
++      index--;
++      continue;
++    }
+     const heading = /^ {0,3}(#{1,6})(?:[\t ]+|$)(.*)$/.exec(line);
+     if (heading) {
+       begin(heading[1].length, heading[2].replace(/[\t ]+#+[\t ]*$/, ''));

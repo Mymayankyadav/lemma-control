@@ -1,0 +1,179 @@
+diff --git a/supabase/functions/mcp/deno.json b/supabase/functions/mcp/deno.json
+new file mode 100644
+index 00000000..d4c2f18f
+--- /dev/null
++++ b/supabase/functions/mcp/deno.json
+@@ -0,0 +1,3 @@
++{
++  "imports": { "marked": "npm:marked@18.1.2" }
++}
+diff --git a/supabase/functions/reader-import/deno.json b/supabase/functions/reader-import/deno.json
+new file mode 100644
+index 00000000..d4c2f18f
+--- /dev/null
++++ b/supabase/functions/reader-import/deno.json
+@@ -0,0 +1,3 @@
++{
++  "imports": { "marked": "npm:marked@18.1.2" }
++}
+diff --git a/supabase/functions/reader-import/markdown-references.ts b/supabase/functions/reader-import/markdown-references.ts
+new file mode 100644
+index 00000000..a058958c
+--- /dev/null
++++ b/supabase/functions/reader-import/markdown-references.ts
+@@ -0,0 +1,105 @@
++import {Lexer, Marked, walkTokens, type TokenizerAndRendererExtension} from 'marked';
++
++// Match the Reader's math and note token boundaries before resolving link definitions.
++function math(src: string, delimiter: '$' | '$$', lineOnly: boolean): { tex: string; raw: string } | undefined {
++  if (!src.startsWith(delimiter)) return
++  for (let end = delimiter.length; end < src.length; end++) {
++    if (src[end] === '\\') {
++      end++
++      continue
++    }
++    if (lineOnly && src[end] === '\n') return
++    if (src.startsWith(delimiter, end)) {
++      const tex = src.slice(delimiter.length, end).trim()
++      return tex ? { tex, raw: src.slice(0, end + delimiter.length) } : undefined
++    }
++  }
++}
++
++const mathExtensions: TokenizerAndRendererExtension[] = [
++  {
++    name: 'readerDisplay',
++    level: 'block',
++    start(src) {
++      return /(?:^|\n) {0,3}\$\$/.exec(src)?.index
++    },
++    tokenizer(src) {
++      const prefix = /^ {0,3}(?=\$\$)/.exec(src)?.[0]
++      if (prefix === undefined) return
++      const result = math(src.slice(prefix.length), '$$', false)
++      if (result && /^[ \t]*(?:\n|$)/.test(src.slice(prefix.length + result.raw.length))) {
++        return { type: 'readerDisplay', tex: result.tex, raw: prefix + result.raw }
++      }
++    },
++  },
++  {
++    name: 'readerMath',
++    level: 'inline',
++    start(src) {
++      return src.indexOf('$')
++    },
++    tokenizer(src) {
++      const display = src.startsWith('$$')
++      const result = math(src, display ? '$$' : '$', !display)
++      if (result) return { type: display ? 'readerDisplay' : 'readerMath', ...result }
++    },
++  },
++  {
++    name: 'readerNote',
++    level: 'block',
++    start(src) {
++      return /(?:^|\n) {0,3}\[\^[^\]\s]+\]:/.exec(src)?.index
++    },
++    tokenizer(src) {
++      const match = /^ {0,3}\[\^([^\]\s]+)\]:[ \t]*([^\n]*(?:\n {2,}[^\n]*)*)(?:\n|$)/.exec(src)
++      if (match)
++        return {
++          type: 'readerNote',
++          raw: match[0],
++          key: match[1],
++          tokens: this.lexer.blockTokens(match[2].replace(/\n {2,4}/g, '\n')),
++        }
++    },
++  },
++  {
++    name: 'readerNoteRef',
++    level: 'inline',
++    start(src) {
++      return src.indexOf('[^')
++    },
++    tokenizer(src) {
++      const match = /^\[\^([^\]\s]+)\]/.exec(src)
++      if (match) return { type: 'readerNoteRef', raw: match[0], key: match[1] }
++    },
++  },
++]
++const reader=new Marked({extensions:mathExtensions});
++
++
++export function referencePrefixFor(markdown: string): (body:string)=>string {
++  if (!markdown.includes(']:')) return ()=>'';
++  const document=reader.lexer(markdown);
++  const definitions=new Map<string,string>();
++  walkTokens(document,token=>{
++    if(token.type==='def'&&!definitions.has(token.tag)) definitions.set(token.tag,token.raw.trimEnd());
++  });
++  return body=>{
++    if(!body.includes('[')||!definitions.size)return '';
++    const local=reader.lexer(body).links;
++    const needed=new Set<string>();
++    const lexer=new Lexer(reader.defaults);
++    // Marked looks up a normalized reference only when its tokenizer recognizes
++    // one. Reuse that lookup so code, escaped brackets and inline links stay literal.
++    lexer.tokens.links=new Proxy({...document.links},{
++      get(links,key){
++        if(typeof key==='string'&&definitions.has(key)){
++          const match=links[key],here=local[key];
++          if(!here||here.href!==match.href||here.title!==match.title)needed.add(key);
++        }
++        return Reflect.get(links,key);
++      },
++    });
++    lexer.lex(body);
++    return needed.size?[...needed].map(key=>definitions.get(key)).join('\n\n')+'\n\n':'';
++  };
++}
+diff --git a/supabase/functions/reader-import/markdown.ts b/supabase/functions/reader-import/markdown.ts
+index 3d10a8ab..b9479f93 100644
+--- a/supabase/functions/reader-import/markdown.ts
++++ b/supabase/functions/reader-import/markdown.ts
+@@ -1,3 +1,4 @@
++import {referencePrefixFor} from './markdown-references.ts';
+ /** OS-L47: bounded, heading-based Markdown import shared with research reports. */
+ export const MAX_MARKDOWN_BYTES = 256 * 1024;
+ export const MAX_MARKDOWN_SECTIONS = 256;
+@@ -37,15 +38,15 @@ const paragraphLine = (line: string, first: boolean) => line.trim() !== '' &&
+   !/^ {0,3}(?:#{1,6}(?:[\t ]|$)|`{3,}|~{3,}|>|[-+*][\t ]|\d+[.)][\t ])/.test(line) &&
+   !/^ {0,3}(?:(?:\*[\t ]*){3,}|(?:_[\t ]*){3,}|(?:-[\t ]*){3,})$/.test(line);
+ 
+-function boundedParts(body: string): string[] {
++function boundedParts(body: string, maxSize: number): string[] {
+   if (!body) return [''];
+   const parts: string[] = [];
+-  while (body.length > MAX_SECTION_CHARS) {
+-    let cut = body.lastIndexOf('\n', MAX_SECTION_CHARS - 1);
+-    if (cut < MAX_SECTION_CHARS / 2) cut = MAX_SECTION_CHARS;
++  while (body.length > maxSize) {
++    let cut = body.lastIndexOf('\n', maxSize - 1);
++    if (cut < maxSize / 2) cut = maxSize;
+     else cut++;
+     // Preserve non-BMP characters when a paragraph needs a hard cut.
+-    if (cut === MAX_SECTION_CHARS && /[\uD800-\uDBFF]/.test(body[cut - 1])) cut--;
++    if (cut === maxSize && /[\uD800-\uDBFF]/.test(body[cut - 1])) cut--;
+     parts.push(body.slice(0, cut));
+     body = body.slice(cut);
+   }
+@@ -119,10 +120,18 @@ export async function markdownSections(markdown: string, title = 'Research repor
+     }
+     current!.lines.push(line);
+   }
++  const referencePrefix=referencePrefixFor(markdown);
+   const rows: MarkdownSection[] = [];
+   const draftIds = await Promise.all(drafts.map((_, index) => sectionId(identity, index)));
+   for (const [index, draft] of drafts.entries()) {
+-    const parts = boundedParts(sectionBody(draft.lines));
++    const original=sectionBody(draft.lines);
++    const available=MAX_SECTION_CHARS-referencePrefix(original).length;
++    if(available<2)throw new MarkdownProblem('The link reference definitions in one section exceed the Reader section limit.');
++    const parts=boundedParts(original,available).map(part=>{
++      const result=referencePrefix(part)+part;
++      if(result.length>MAX_SECTION_CHARS)throw new MarkdownProblem('The link references exceed the Reader section limit.');
++      return result;
++    });
+     for (const [part, body] of parts.entries()) {
+       if (rows.length >= MAX_MARKDOWN_SECTIONS) throw new MarkdownProblem('The Markdown document needs too many sections.');
+       const id = part ? await sectionId(identity, drafts.length + rows.length) : draftIds[index];

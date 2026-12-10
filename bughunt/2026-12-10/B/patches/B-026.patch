@@ -1,0 +1,14 @@
+diff --git a/foreman/orders.py b/foreman/orders.py
+index 33644ef..4dbc061 100644
+--- a/foreman/orders.py
++++ b/foreman/orders.py
+@@ -67,7 +67,8 @@ def purpose_met(o: Order, meta: dict, v: TaskView | None) -> str | None:
+         if v.needs_ready:
+             if not meta.get("ready_only"):
+                 return "approved without Ready: an order that only posts Ready replaces it"
+-        elif v.state not in ("stalled", "rework", "red"):
++        elif v.state not in ("stalled", "rework", "red") and not (
++                o.kind == "continue" and v.rebase_due and not meta.get("ready_only")):
+             return f"task is now {v.state}"
+         if meta.get("head") and v.head and v.head != meta["head"]:
+             return f"PR head moved to {v.head[:7]}"

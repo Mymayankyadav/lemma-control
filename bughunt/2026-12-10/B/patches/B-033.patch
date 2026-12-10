@@ -1,0 +1,156 @@
+diff --git a/src/data/api.ts b/src/data/api.ts
+index 60ff26f..a5170ea 100644
+--- a/src/data/api.ts
++++ b/src/data/api.ts
+@@ -225,6 +225,9 @@ export interface LemmaApi {
+  mergeConcept(id:string,expectedVersion:number,keepId:string,keepVersion:number):Promise<AtlasMutationResult>
+  /** Read non-undone reviews for the FSRS optimizer. */
+  getReviewLog(): Promise<ReviewLogEntry[]>
++ /** Median of positive answer times up to ten minutes in the owner's study window. */
++ getMedianAnswerMs(start: string, end: string): Promise<number | null>
++ getReviewCountInRange(start:string,end:string): Promise<number>
+  /** Read raw insight rows for the selected period. */
+  getInsightData(days: InsightDays): Promise<InsightData>
+  /** Export every owner record from registered undo tables, with a count and schema manifest.
+diff --git a/src/data/demo/adapter.ts b/src/data/demo/adapter.ts
+index 445b46e..6a35fe9 100644
+--- a/src/data/demo/adapter.ts
++++ b/src/data/demo/adapter.ts
+@@ -87,6 +87,7 @@ import { parseSteps } from "../../lib/fsrs";
+ import {clozeOrds} from "./cloze";
+ import { slugify } from "../../lib/text";
+ import { DAY, studyClock } from "../../lib/calendar";
++import { median } from "../../lib/insights";
+ import {fillStressAtlas, fillStressSources, makeStressInsightAggregate, makeStressNotes, makeStressProjectSources, stressSessionEvents, stressSourcePage} from "./stress";
+ 
+ // One parse per module, not once per each of the 1,000 virtual sessions.
+@@ -2839,6 +2840,20 @@ export class DemoAdapter implements LemmaApi {
+     c.pinX = x;
+     c.pinY = y;
+   }
++  async getMedianAnswerMs(start: string, end: string) {
++    const from = Date.parse(start), to = Date.parse(end);
++    return median(this.store.reviews.filter(row => {
++      const at = Date.parse(row.reviewedAt);
++      return !row.undoneAt && at >= from && at <= to && row.durationMs > 0 && row.durationMs <= 600_000;
++    }).map(row => row.durationMs));
++  }
++  async getReviewCountInRange(start:string,end:string): Promise<number> {
++    const from=Date.parse(start),until=Date.parse(end),now=this.now();
++    return this.store.reviews.filter(review=>{
++      const at=Date.parse(review.reviewedAt);
++      return !review.undoneAt && at>=from && at<until && at<=now;
++    }).length;
++  }
+   async getReviewLog(): Promise<ReviewLogEntry[]> {
+     return this.store.reviews
+       .filter((r) => !r.undoneAt)
+diff --git a/src/data/live/adapter.ts b/src/data/live/adapter.ts
+index 6716565..7d8b9d0 100644
+--- a/src/data/live/adapter.ts
++++ b/src/data/live/adapter.ts
+@@ -8,6 +8,7 @@ import { checked, fail, owner, rows, toDb, settingsRow, styleRow, subjectRow, pr
+ import { projectProgress, conceptStatus } from '../../lib/derive'
+ import {buildAtlasEnvelope,runAtlasMutation,runAtlasPreview} from './atlas-command'
+ import { studyDay } from '../../lib/calendar'
++import { median } from '../../lib/insights'
+ import { ingest } from '../../pdf/ingest'
+ import type { ProjectSummary, CheckpointView, ReviewItem, Proposal, AtlasGraph, Settings, SessionEvent } from '../types'
+ import { BackupTooLargeError, LemmaError, notImplemented } from '../api'
+@@ -1243,6 +1244,26 @@ export class LiveAdapter implements LemmaApi {
+     throw new LemmaError('invalid','Invalid Atlas coordinates')
+   checked(await db.from('concepts').update({pin_x:x,pin_y:y}).eq('id',id).eq('user_id',uid).select('id').single())
+  }
++ async getMedianAnswerMs(start: string, end: string): Promise<number|null> {
++  const db=liveClient(),uid=await owner(db)
++  const durations=(head:boolean)=>db.from('reviews').select('duration_ms',head?{count:'exact',head:true}:undefined)
++   .eq('user_id',uid).is('undone_at',null).gte('reviewed_at',start).lte('reviewed_at',end)
++   .gt('duration_ms',0).lte('duration_ms',600_000)
++  const {count,error}=await durations(true)
++  if (error) fail(error)
++  if (!count) return null
++  const first=Math.floor((count-1)/2),last=Math.floor(count/2)
++  const rows=checked(await durations(false).order('duration_ms').order('id').range(first,last)) as Row[]
++  return median(rows.map(r=>r.duration_ms))
++ }
++ async getReviewCountInRange(start:string,end:string):Promise<number> {
++  const db=liveClient(),uid=await owner(db)
++  const result=await db.from('reviews').select('id',{count:'exact',head:true})
++   .eq('user_id',uid).is('undone_at',null).gte('reviewed_at',start).lt('reviewed_at',end).lte('reviewed_at','now')
++  if(result.error)return fail(result.error)
++  if(result.count===null)throw new LemmaError('server','Review count unavailable')
++  return result.count
++ }
+  async getReviewLog(...args: Parameters<LemmaApi['getReviewLog']>): ReturnType<LemmaApi['getReviewLog']> {
+   const db=liveClient(),uid=await owner(db)
+   return (await rows(db,'reviews',uid)).filter(r=>!r.undone_at)
+diff --git a/src/features/review/v7/ReviewHubV7.tsx b/src/features/review/v7/ReviewHubV7.tsx
+index 864c486..9207365 100644
+--- a/src/features/review/v7/ReviewHubV7.tsx
++++ b/src/features/review/v7/ReviewHubV7.tsx
+@@ -30,6 +30,7 @@ import {kitSubject} from '../../atlas/v7/model';
+ import {resumeRun,type DurableRun} from '../../review-run/v6/adapter';
+ import {useReviewEstimate} from '../v6/estimate';
+ import {defaultSelection,manageableReviewBatch,reviewBatch} from '../v6/selection';
++import {studyClock} from '../../../lib/calendar';
+ import {activeSubject,subjectForecast,memoryStats,selectionFor,selectionForSlug,slugOf} from './reviewModel';
+ import {useStartRound} from './useStartRound';
+ import FirstCardPanel from '../../cards/v7/FirstCardPanel';
+@@ -91,7 +92,15 @@ export default function ReviewHubV7(){
+   return [...counts].map(([subject,due])=>({subject,due})).sort((a,b)=>b.due-a.due||a.subject.localeCompare(b.subject));
+  },[batch,subjectOf]);
+  const current=useMemo(()=>activeSubject(nodes,subjectOf,enabled),[nodes,subjectOf,enabled]);
+- const memory=useMemo(()=>memoryStats(insights.data?.reviews??[]),[insights.data]);
++ const aggregate=insights.data?.aggregate;
++ const answerMedian=useQuery({queryKey:['review-answer-median',insights.dataUpdatedAt,settings.data?.timeZone,settings.data?.rolloverHour],
++  enabled:!!aggregate?.reviews&&!!settings.data,staleTime:300_000,
++  queryFn:()=>{
++   const clock=studyClock(settings.data!.rolloverHour,settings.data!.timeZone),now=Date.now();
++   const start=clock.dayStart(clock.dayIndex(now)-29);
++   return getApi().getMedianAnswerMs(new Date(start).toISOString(),new Date(now).toISOString());
++  }});
++ const memory=useMemo(()=>memoryStats(insights.data?.reviews??[],aggregate,answerMedian.data),[insights.data,aggregate,answerMedian.data]);
+  const outlook=useMemo(()=>subjectForecast(forecast.data??[]),[forecast.data]);
+  // Home already includes the after-exam state. Commit the round and its hero together.
+  const waitingForExam=examEnabled&&home.isPending&&home.fetchStatus!=='paused';
+diff --git a/src/features/review/v7/reviewModel.ts b/src/features/review/v7/reviewModel.ts
+index 7a8b41c..27a0dc8 100644
+--- a/src/features/review/v7/reviewModel.ts
++++ b/src/features/review/v7/reviewModel.ts
+@@ -79,7 +79,12 @@ export function subjectForecast(days:readonly PathReviewForecastDay[]){
+ 
+ export interface MemoryStats{recallPct:number|null;reviews:number;typicalSeconds:number|null}
+ /** Recall and review count over the insight window, and the typical answer time (median, not mean). */
+-export function memoryStats(reviews:InsightData['reviews']):MemoryStats{
++export function memoryStats(reviews:InsightData['reviews'],aggregate?:InsightData['aggregate'],medianMs?:number|null):MemoryStats{
++ if(aggregate)return {
++  recallPct:aggregate.reviews?Math.round(100*aggregate.right/aggregate.reviews):null,
++  reviews:aggregate.reviews,
++  typicalSeconds:medianMs==null?null:Math.max(1,Math.round(medianMs/1000)),
++ };
+  const rated=reviews.filter(review=>review.rating>=1);
+  const times=rated.map(review=>review.durationMs).filter(ms=>ms>0&&ms<=600_000);
+  const middle=median(times);
+diff --git a/src/features/ritual/v7/CloseDayV7.tsx b/src/features/ritual/v7/CloseDayV7.tsx
+index 42b4406..c928d44 100644
+--- a/src/features/ritual/v7/CloseDayV7.tsx
++++ b/src/features/ritual/v7/CloseDayV7.tsx
+@@ -23,7 +23,6 @@ import {calendarRange} from '../../calendar/model';
+ import {loadAllPracticeTopics} from '../../practice/Page';
+ import {practiceProgress} from '../../practice/progress';
+ import {ownerCivilDate,savedFocusTouchesOwnerDay} from '../model';
+-import {civilDay} from '../../tasks/v7/tasksModel';
+ import {STEPS,blockTomorrow,closeDayRecord,focusMinutes,looseEnds,meters,nextDay,type CloseStep,type LooseEnd} from './closeModel';
+ import {Illustration} from '../../../ui/v7/Illustration';
+ import {haptic} from '../../../ui/v7/haptics';
+@@ -85,7 +84,9 @@ export default function CloseDayV7(){
+    const firstStudy=await getStudyApi().listCalendarBlocks(calendarRange(nextDay(date),tz)).then(list=>list.filter(block=>block.status==='planned'&&block.kind==='study').sort((a,b)=>a.startsAt.localeCompare(b.startsAt))[0]??null).catch(()=>null);
+    const tomorrow=firstStudy?{title:firstStudy.title,startsAt:firstStudy.startsAt,endsAt:firstStudy.endsAt,suggested:false}
+     :await loadSuggestions(nextDay(date),tz).then(next=>{const place=next.result.placements[0];return place?{title:next.tasks.find(task=>task.id===place.taskId)?.title??'Study task',startsAt:place.start,endsAt:place.end,suggested:true}:null;}).catch(()=>null);
+-   const reviewsDone=await getApi().getInsightData(7).then(insight=>insight.reviews.filter(review=>civilDay(review.reviewedAt,tz)===date).length).catch(()=>null);
++   let reviewsDone:number|null=null;
++   try{reviewsDone=await getApi().getReviewCountInRange(range.start,range.end);}
++   catch{/* Optional meter. A failed count must not prevent closing the day. */}
+    // V03: the same definition as Today's Practice target.
+    const practice=await loadAllPracticeTopics('active').then(topics=>practiceProgress(topics,date,tz)).catch(()=>null);
+    if(!live)return;

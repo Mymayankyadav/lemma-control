@@ -1,0 +1,1962 @@
+{
+  "environment": "Pinned main snapshots. Tests overlaid at paths relative to repository root. Core used Node 24.22.3, installed lockfile dependencies, TMPDIR pointing to writable scratch and TZ=UTC. Control used Python 3.12.16 with repository dependencies. Local checks used synthetic fixtures only.",
+  "apply": "Copy tests/B-XXX/ into the indicated repository root, run the baseline targeted command, apply patches/B-XXX.patch in that repository, then run the patched targeted command and affected command.",
+  "composition": "Independent diffs target pinned source. Combined control requires reconciling B001/B008 collector exception handling and sharing a single B003/B016 cache-version migration. Core composition keeps date-scoped drafts, effective intervals, exact card note identities, admitted review decisions, civil-day clocks and cursor/error metadata together where suggestions touch shared code. Independent checks and final joint-source results appear separately in the combined validation notes.",
+  "reports": [
+    {
+      "id": "B-001",
+      "repository": "lemma-control",
+      "title": "Transient closed-PR listing failure issues a duplicate builder order",
+      "test_paths": [
+        "tests/test_partial_pr_inventory.py"
+      ],
+      "source_patch": "patches/B-001.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_partial_pr_inventory",
+        "exit": 1,
+        "named_tests": 1,
+        "passed_named_tests": 0,
+        "failing_assertions": 2,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_partial_pr_inventory",
+        "exit": 0,
+        "named_tests": 1,
+        "passed_named_tests": 1,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 178,
+        "passed_named_tests": 178,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Healthy open and closed inventories around the synthetic read outage.",
+      "limitations": null
+    },
+    {
+      "id": "B-002",
+      "repository": "lemma",
+      "title": "Affected-test selection omits all nested Reader end-to-end tests",
+      "test_paths": [
+        "tests/unit/ci/guard-affected-nested.test.ts"
+      ],
+      "source_patch": "patches/B-002.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run tests/unit/ci/guard-affected-nested.test.ts",
+        "exit": 1,
+        "failed": 2,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run tests/unit/ci/guard-affected-nested.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run tests/unit/ci/guard-affected-nested.test.ts tests/unit/ci/guard-affected.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 7,
+        "skipped": 0
+      },
+      "controls": "Direct nested spec, shared all-selection, and smoke/performance exclusions.",
+      "limitations": null
+    },
+    {
+      "id": "B-003",
+      "repository": "lemma-control",
+      "title": "Foreman accepts a Ready comment that the merge gate rejects",
+      "test_paths": [
+        "tests/test_ready_syntax.py"
+      ],
+      "source_patch": "patches/B-003.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_ready_syntax",
+        "exit": 1,
+        "named_tests": 1,
+        "passed_named_tests": 0,
+        "failing_assertions": 5,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_ready_syntax",
+        "exit": 0,
+        "named_tests": 1,
+        "passed_named_tests": 1,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 178,
+        "passed_named_tests": 178,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Canonical v4 Ready and approved legacy two-line form.",
+      "limitations": null
+    },
+    {
+      "id": "B-004",
+      "repository": "lemma",
+      "title": "Currency in a transcribed page can make its LaTeX download uncompilable",
+      "test_paths": [
+        "tests/unit/project/transcription-literal-dollars.test.ts"
+      ],
+      "source_patch": "patches/B-004.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run tests/unit/project/transcription-literal-dollars.test.ts",
+        "exit": 1,
+        "failed": 3,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run tests/unit/project/transcription-literal-dollars.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run tests/unit/project/transcription-literal-dollars.test.ts tests/unit/project/transcriptionExport.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 7,
+        "skipped": 0
+      },
+      "controls": "Plain prose, ordinary inline math and escaped currency with real TeX compilation.",
+      "limitations": null
+    },
+    {
+      "id": "B-005",
+      "repository": "lemma",
+      "title": "Unchanged saved interval can gain an hour in a daylight-saving fold",
+      "test_paths": [
+        "tests/unit/time-log/dst-fold-save.test.ts"
+      ],
+      "source_patch": "patches/B-005.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --environment=node tests/unit/time-log/dst-fold-save.test.ts",
+        "exit": 1,
+        "failed": 3,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --environment=node tests/unit/time-log/dst-fold-save.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --environment=node tests/unit/time-log/dst-fold-save.test.ts tests/unit/time-log/n121-interval-editor.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 7,
+        "skipped": 0
+      },
+      "controls": "Ordinary unambiguous endpoints and omission of redundant occurrence fields.",
+      "limitations": null
+    },
+    {
+      "id": "B-006",
+      "repository": "lemma",
+      "title": "Quick-add can select a time in the past in a daylight-saving fold",
+      "test_paths": [
+        "tests/unit/calendar/block-creation-dst.test.tsx"
+      ],
+      "source_patch": "patches/B-006.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/block-creation-dst.test.tsx",
+        "exit": 1,
+        "failed": 4,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/block-creation-dst.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 5,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/block-creation-dst.test.tsx tests/unit/calendar/block-sheet.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 13,
+        "skipped": 0
+      },
+      "controls": "Ordinary next half-hour and explicitly tapped later repeated-hour slot.",
+      "limitations": null
+    },
+    {
+      "id": "B-007",
+      "repository": "lemma",
+      "title": "Calendar totals ignore timer-reconciled excluded time",
+      "test_paths": [
+        "tests/unit/calendar/saved-exclusions.test.tsx"
+      ],
+      "source_patch": "patches/B-007.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/saved-exclusions.test.tsx",
+        "exit": 1,
+        "failed": 1,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/saved-exclusions.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/saved-exclusions.test.tsx tests/unit/calendar/model.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 10,
+        "skipped": 0
+      },
+      "controls": "Zero excluded minutes; actual pause and excluded-time labels stay distinct.",
+      "limitations": null
+    },
+    {
+      "id": "B-008",
+      "repository": "lemma-control",
+      "title": "Foreman ignores open PRs and recent reverts beyond the first 100 results",
+      "test_paths": [
+        "tests/test_pr_inventory_pagination.py"
+      ],
+      "source_patch": "patches/B-008.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_pr_inventory_pagination",
+        "exit": 1,
+        "named_tests": 3,
+        "passed_named_tests": 1,
+        "failing_assertions": 2,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_pr_inventory_pagination",
+        "exit": 0,
+        "named_tests": 3,
+        "passed_named_tests": 3,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 180,
+        "passed_named_tests": 180,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "PR at rank 100 remains visible, rank 101 open and reverted cases, old closed-page cutoff.",
+      "limitations": null
+    },
+    {
+      "id": "B-009",
+      "repository": "lemma",
+      "title": "Large text clips reading layers and overlaps tool labels on a phone",
+      "test_paths": [
+        "tests/e2e/reader/reader-text-reflow.spec.ts"
+      ],
+      "source_patch": "patches/B-009.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/playwright test --config=fix-pw.config.ts reader-text-reflow.spec.ts",
+        "exit": 1,
+        "failed": 1,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/playwright test --config=fix-pw.config.ts reader-text-reflow.spec.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": null,
+      "controls": "Three layer labels and five footer labels at 360 CSS px and 100% text.",
+      "limitations": "Browser assertions cover Chromium geometry and text ranges. The recorded local run used a loopback dev-server config. The portable entry point below uses the repository Playwright configuration.",
+      "portable_command": "node_modules/.bin/playwright test tests/e2e/reader/reader-text-reflow.spec.ts --workers=1"
+    },
+    {
+      "id": "B-010",
+      "repository": "lemma",
+      "title": "Time-log editor changes owner-zone times into browser-zone instants",
+      "test_paths": [
+        "tests/unit/time-log/entry-owner-zone.test.tsx",
+        "tests/unit/time-log/legacy-owner-zone.test.tsx"
+      ],
+      "source_patch": "patches/B-010.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/entry-owner-zone.test.tsx tests/unit/time-log/legacy-owner-zone.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 2,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/entry-owner-zone.test.tsx tests/unit/time-log/legacy-owner-zone.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 4,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/entry-owner-zone.test.tsx tests/unit/time-log/legacy-owner-zone.test.tsx tests/unit/time-log/page.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 11,
+        "skipped": 0
+      },
+      "controls": "UTC owner/device match on both shells. West-Coast Sunday while UTC is Monday exercises V6 week and date.",
+      "limitations": null
+    },
+    {
+      "id": "B-011",
+      "repository": "lemma",
+      "title": "Weekly time log miscounts boundary-spanning and overlapping sessions",
+      "test_paths": [
+        "tests/unit/time-log/week-boundary-summary.test.tsx"
+      ],
+      "source_patch": "patches/B-011.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/week-boundary-summary.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/week-boundary-summary.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/week-boundary-summary.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "controls": "Both ordinary-day records visible and counted; cross-week entry and overlapping minutes.",
+      "limitations": null
+    },
+    {
+      "id": "B-012",
+      "repository": "lemma-control",
+      "title": "Superseded or incorrectly signed approvals leave tasks stuck merging",
+      "test_paths": [
+        "tests/test_effective_approvals.py"
+      ],
+      "source_patch": "patches/B-012.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_effective_approvals",
+        "exit": 1,
+        "named_tests": 4,
+        "passed_named_tests": 2,
+        "failing_assertions": 2,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_effective_approvals",
+        "exit": 0,
+        "named_tests": 4,
+        "passed_named_tests": 4,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 181,
+        "passed_named_tests": 181,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Reversing verdict order restores approval, duplicate orders count once, legitimate Claude reviewer.",
+      "limitations": null
+    },
+    {
+      "id": "B-013",
+      "repository": "lemma",
+      "title": "Concurrent failure reports overwrite the signature registry and suppress an incident",
+      "test_paths": [
+        "tests/unit/ci/guard-concurrent-incident-reports.test.ts",
+        "tests/unit/ci/guard-registry-page-boundary.test.ts"
+      ],
+      "source_patch": "patches/B-013.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-concurrent-incident-reports.test.ts tests/unit/ci/guard-registry-page-boundary.test.ts",
+        "exit": 1,
+        "failed": 8,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-concurrent-incident-reports.test.ts tests/unit/ci/guard-registry-page-boundary.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 9,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-concurrent-incident-reports.test.ts tests/unit/ci/guard-registry-page-boundary.test.ts tests/unit/ci/guard-v22.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 21,
+        "skipped": 0
+      },
+      "controls": "Serial writes and multiple simultaneous jobs, first use, manual/Actions, expired run, transient failure, registry label boundary.",
+      "limitations": "Synthetic REST visibility and monotonically allocated per-issue comment IDs. Forced death of a manual writer can require maintainer cleanup. Simultaneous bootstrap can leave an empty second closed issue. See validation-notes.md."
+    },
+    {
+      "id": "B-014",
+      "repository": "lemma-control",
+      "title": "An uncertain POST is retried and creates duplicate runnable orders",
+      "test_paths": [
+        "tests/test_creation_retries.py"
+      ],
+      "source_patch": "patches/B-014.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_creation_retries",
+        "exit": 1,
+        "named_tests": 2,
+        "passed_named_tests": 1,
+        "failing_assertions": 4,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_creation_retries",
+        "exit": 0,
+        "named_tests": 2,
+        "passed_named_tests": 2,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 179,
+        "passed_named_tests": 179,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "GET retries succeed after connection loss while non-idempotent POST is never replayed blindly.",
+      "limitations": null
+    },
+    {
+      "id": "B-015",
+      "repository": "lemma",
+      "title": "Successful save receipts discard newer accepted edits",
+      "test_paths": [
+        "tests/unit/cards/card-tutor-note-pending.test.tsx",
+        "tests/unit/plan-proposal-v6/keep-pending-draft-input.test.tsx",
+        "tests/unit/v7/practice-pending-draft.test.tsx",
+        "tests/unit/v7/task-pending-draft.test.tsx"
+      ],
+      "source_patch": "patches/B-015.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/plan-proposal-v6/keep-pending-draft-input.test.tsx tests/unit/v7/task-pending-draft.test.tsx tests/unit/v7/practice-pending-draft.test.tsx tests/unit/cards/card-tutor-note-pending.test.tsx",
+        "exit": 1,
+        "failed": 6,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/plan-proposal-v6/keep-pending-draft-input.test.tsx tests/unit/v7/task-pending-draft.test.tsx tests/unit/v7/practice-pending-draft.test.tsx tests/unit/cards/card-tutor-note-pending.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 7,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/plan-proposal-v6/keep-pending-draft-input.test.tsx tests/unit/v7/task-pending-draft.test.tsx tests/unit/v7/practice-pending-draft.test.tsx tests/unit/cards/card-tutor-note-pending.test.tsx tests/unit/cards/n239-editor-snapshot.test.tsx tests/unit/tasks-ui/sheet.test.tsx tests/unit/practice-ui/practice.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 25,
+        "skipped": 0
+      },
+      "controls": "Proposal, tutor note, V6 and V7 task title and Practice response all cover a delayed save. Ordinary saves close, and a follow-up proposal save uses the acknowledged version.",
+      "limitations": null
+    },
+    {
+      "id": "B-016",
+      "repository": "lemma-control",
+      "title": "Edited Ready and approval comments strand tasks in merging",
+      "test_paths": [
+        "tests/test_edited_positive_signals.py"
+      ],
+      "source_patch": "patches/B-016.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_edited_positive_signals",
+        "exit": 1,
+        "named_tests": 4,
+        "passed_named_tests": 2,
+        "failing_assertions": 2,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_edited_positive_signals",
+        "exit": 0,
+        "named_tests": 4,
+        "passed_named_tests": 4,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 181,
+        "passed_named_tests": 181,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Unedited Ready and Approve, plus edited negative Rework.",
+      "limitations": null
+    },
+    {
+      "id": "B-017",
+      "repository": "lemma-control",
+      "title": "Recovering after a failed state checkpoint duplicates or leaves stale reviewer orders",
+      "test_paths": [
+        "tests/test_recovered_reviewer.py"
+      ],
+      "source_patch": "patches/B-017.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_recovered_reviewer",
+        "exit": 1,
+        "named_tests": 3,
+        "passed_named_tests": 1,
+        "failing_assertions": 2,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_recovered_reviewer",
+        "exit": 0,
+        "named_tests": 3,
+        "passed_named_tests": 3,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 180,
+        "passed_named_tests": 180,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Recover unchanged reviewer head; close stale reviewer for changed head; preserve normal filed metadata.",
+      "limitations": null
+    },
+    {
+      "id": "B-018",
+      "repository": "lemma",
+      "title": "Valid reviewer orders beyond rank 300 are rejected by the merge gate",
+      "test_paths": [
+        "tests/unit/ci/reviewer-order-pagination.test.ts"
+      ],
+      "source_patch": "patches/B-018.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/reviewer-order-pagination.test.ts",
+        "exit": 1,
+        "failed": 1,
+        "passed": 2,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/reviewer-order-pagination.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/reviewer-order-pagination.test.ts tests/unit/ci/guard-board.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "controls": "Reviewer orders on ranks 1 and 300.",
+      "limitations": null
+    },
+    {
+      "id": "B-019",
+      "repository": "lemma",
+      "title": "Late review actions overwrite or navigate away from a newly opened round",
+      "test_paths": [
+        "tests/unit/cards/card-review-navigation.test.tsx",
+        "tests/unit/v7/atomic-grade-navigation.test.tsx",
+        "tests/unit/v7/review-start-route.test.tsx"
+      ],
+      "source_patch": "patches/B-019.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/atomic-grade-navigation.test.tsx tests/unit/v7/review-start-route.test.tsx tests/unit/cards/card-review-navigation.test.tsx",
+        "exit": 1,
+        "failed": 10,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/atomic-grade-navigation.test.tsx tests/unit/v7/review-start-route.test.tsx tests/unit/cards/card-review-navigation.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 13,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/atomic-grade-navigation.test.tsx tests/unit/v7/review-start-route.test.tsx tests/unit/cards/card-review-navigation.test.tsx tests/unit/v7/n195-scope-gate.test.tsx tests/unit/v7/review-round.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 21,
+        "skipped": 0
+      },
+      "controls": "Same-run operations complete. Changed route, card, or account fences stale local actions after Start, grade, retry, skip, leave or resume; an acknowledged review run remains saved.",
+      "limitations": null
+    },
+    {
+      "id": "B-020",
+      "repository": "lemma",
+      "title": "A background source-page refresh silently erases an unsaved correction",
+      "test_paths": [
+        "tests/unit/project/transcription-draft-refresh.test.tsx"
+      ],
+      "source_patch": "patches/B-020.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/project/transcription-draft-refresh.test.tsx",
+        "exit": 1,
+        "failed": 4,
+        "passed": 2,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/project/transcription-draft-refresh.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/project/transcription-draft-refresh.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "controls": "Reading view follows remote content; unchanged refresh keeps an editor open; both conflict choices tested.",
+      "limitations": null
+    },
+    {
+      "id": "B-021",
+      "repository": "lemma",
+      "title": "Moving a loose end erases the Close Day draft and tomorrow\u2019s selected first task",
+      "test_paths": [
+        "tests/unit/ritual/close-day-aim-reload.test.tsx",
+        "tests/unit/ritual/legacy-ritual-task-draft.test.tsx"
+      ],
+      "source_patch": "patches/B-021.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-aim-reload.test.tsx tests/unit/ritual/legacy-ritual-task-draft.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-aim-reload.test.tsx tests/unit/ritual/legacy-ritual-task-draft.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-aim-reload.test.tsx tests/unit/ritual/legacy-ritual-task-draft.test.tsx tests/unit/ritual/page.test.tsx tests/unit/ritual/model.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 16,
+        "skipped": 0
+      },
+      "controls": "Ordinary hydration and edits preserved through same-date settle refresh.",
+      "limitations": null
+    },
+    {
+      "id": "B-022",
+      "repository": "lemma",
+      "title": "Label-based pickers save the wrong task, path, project or subject ID",
+      "test_paths": [
+        "tests/unit/calendar/calendar-picker-identities.test.tsx",
+        "tests/unit/ritual/close-day-task-picker.test.tsx",
+        "tests/unit/ritual/record-picker-identities.test.tsx"
+      ],
+      "source_patch": "patches/B-022.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/calendar-picker-identities.test.tsx tests/unit/ritual/close-day-task-picker.test.tsx tests/unit/ritual/record-picker-identities.test.tsx",
+        "exit": 1,
+        "failed": 9,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/calendar-picker-identities.test.tsx tests/unit/ritual/close-day-task-picker.test.tsx tests/unit/ritual/record-picker-identities.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 9,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/calendar-picker-identities.test.tsx tests/unit/ritual/close-day-task-picker.test.tsx tests/unit/ritual/record-picker-identities.test.tsx tests/unit/cards/n239-editor-snapshot.test.tsx tests/unit/calendar/block-sheet.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 21,
+        "skipped": 0
+      },
+      "controls": "Separate task IDs with the same title, sentinel collisions and six other forms, including Calendar path, checkpoint and task links.",
+      "limitations": null
+    },
+    {
+      "id": "B-023",
+      "repository": "lemma",
+      "title": "A partly completed Move all retries with stale versions and cannot finish",
+      "test_paths": [
+        "tests/unit/ritual/close-day-bulk-retry.test.tsx"
+      ],
+      "source_patch": "patches/B-023.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-bulk-retry.test.tsx",
+        "exit": 1,
+        "failed": 1,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-bulk-retry.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 1,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-bulk-retry.test.tsx tests/unit/ritual/model.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 9,
+        "skipped": 0
+      },
+      "controls": "First move commits, second request fails once, retry touches only the remaining item.",
+      "limitations": null
+    },
+    {
+      "id": "B-024",
+      "repository": "lemma",
+      "title": "Close Day overstates study time by ignoring day boundaries and excluded spans",
+      "test_paths": [
+        "tests/unit/ritual/close-day-focus-totals.test.tsx",
+        "tests/unit/ritual/legacy-ritual-focus.test.tsx"
+      ],
+      "source_patch": "patches/B-024.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/legacy-ritual-focus.test.tsx tests/unit/ritual/close-day-focus-totals.test.tsx",
+        "exit": 1,
+        "failed": 3,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/legacy-ritual-focus.test.tsx tests/unit/ritual/close-day-focus-totals.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 4,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/legacy-ritual-focus.test.tsx tests/unit/ritual/close-day-focus-totals.test.tsx tests/unit/ritual/page.test.tsx tests/unit/ritual/model.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 17,
+        "skipped": 0
+      },
+      "controls": "Civil-day focus clipped at midnight and minus excluded time; ordinary no-drift agreement.",
+      "limitations": null
+    },
+    {
+      "id": "B-025",
+      "repository": "lemma-control",
+      "title": "A pre-approved stacked PR skips taking main and fresh review after its base merges",
+      "test_paths": [
+        "tests/test_approved_stack_integration.py"
+      ],
+      "source_patch": "patches/B-025.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_approved_stack_integration",
+        "exit": 1,
+        "named_tests": 1,
+        "passed_named_tests": 0,
+        "failing_assertions": 1,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_approved_stack_integration",
+        "exit": 0,
+        "named_tests": 1,
+        "passed_named_tests": 1,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 178,
+        "passed_named_tests": 178,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Stacked approval waits while base is open; new integration head gets its own review.",
+      "limitations": null
+    },
+    {
+      "id": "B-026",
+      "repository": "lemma-control",
+      "title": "An active take-main continuation is closed and reissued on every sweep",
+      "test_paths": [
+        "tests/test_running_stack_continuation.py"
+      ],
+      "source_patch": "patches/B-026.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_running_stack_continuation",
+        "exit": 1,
+        "named_tests": 1,
+        "passed_named_tests": 0,
+        "failing_assertions": 1,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_running_stack_continuation",
+        "exit": 0,
+        "named_tests": 1,
+        "passed_named_tests": 1,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 178,
+        "passed_named_tests": 178,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Launched take-main continuation survives ordinary ticks and closes when the head advances.",
+      "limitations": null
+    },
+    {
+      "id": "B-027",
+      "repository": "lemma",
+      "title": "Changing the Close Day date can close the previous day\u2019s plan",
+      "test_paths": [
+        "tests/unit/ritual/close-day-late-receipt.test.tsx",
+        "tests/unit/ritual/close-day-route-state.test.tsx"
+      ],
+      "source_patch": "patches/B-027.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/ritual/close-day-route-state.test.tsx tests/unit/ritual/close-day-late-receipt.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/ritual/close-day-route-state.test.tsx tests/unit/ritual/close-day-late-receipt.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/ritual/close-day-route-state.test.tsx tests/unit/ritual/close-day-late-receipt.test.tsx tests/unit/ritual/model.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 10,
+        "skipped": 0
+      },
+      "controls": "Actual demo plan A stays committed and date B closes when its read completes. Late receipts from A keep B open.",
+      "limitations": null
+    },
+    {
+      "id": "B-028",
+      "repository": "lemma",
+      "title": "Today and Goals lose saved distraction exclusions and overstate completed focus",
+      "test_paths": [
+        "tests/unit/home/focus-goal-saved-exclusions.test.tsx",
+        "tests/unit/home/today-saved-exclusions.test.tsx"
+      ],
+      "source_patch": "patches/B-028.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/home/today-saved-exclusions.test.tsx tests/unit/home/focus-goal-saved-exclusions.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/home/today-saved-exclusions.test.tsx tests/unit/home/focus-goal-saved-exclusions.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/home/today-saved-exclusions.test.tsx tests/unit/home/focus-goal-saved-exclusions.test.tsx tests/unit/home/today-day.test.tsx tests/unit/home/life-workspace-boot.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 15,
+        "skipped": 0
+      },
+      "controls": "Persisted timer minus recorded drift in Today, Life Today, Today Focus and configured goal.",
+      "limitations": null
+    },
+    {
+      "id": "B-029",
+      "repository": "lemma",
+      "title": "JUnit output can turn a passing check into a failure signature",
+      "test_paths": [
+        "tests/unit/ci/guard-junit-cdata.test.ts"
+      ],
+      "source_patch": "patches/B-029.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-junit-cdata.test.ts",
+        "exit": 1,
+        "failed": 2,
+        "passed": 0,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-junit-cdata.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-junit-cdata.test.ts tests/unit/ci/guard-signatures.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 9,
+        "skipped": 0
+      },
+      "controls": "Real JUnit error and skipped nodes remain recognized alongside literal XML in output.",
+      "limitations": null
+    },
+    {
+      "id": "B-030",
+      "repository": "lemma-control",
+      "title": "Stacked pre-review suppresses an unresolved Spec question and orders another reviewer",
+      "test_paths": [
+        "tests/test_stacked_spec_question.py"
+      ],
+      "source_patch": "patches/B-030.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_stacked_spec_question",
+        "exit": 1,
+        "named_tests": 1,
+        "passed_named_tests": 0,
+        "failing_assertions": 1,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_stacked_spec_question",
+        "exit": 0,
+        "named_tests": 1,
+        "passed_named_tests": 1,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 178,
+        "passed_named_tests": 178,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Control answers the question with a later spec commit, then the same head goes to Rework.",
+      "limitations": null
+    },
+    {
+      "id": "B-031",
+      "repository": "lemma-control",
+      "title": "Stacked chat prompts omit required rework and offer new work over the PR limit",
+      "test_paths": [
+        "tests/test_manual_stacked_rework.py"
+      ],
+      "source_patch": "patches/B-031.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_manual_stacked_rework",
+        "exit": 1,
+        "named_tests": 3,
+        "passed_named_tests": 1,
+        "failing_assertions": 3,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_manual_stacked_rework",
+        "exit": 0,
+        "named_tests": 3,
+        "passed_named_tests": 3,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 180,
+        "passed_named_tests": 180,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Manual stacked rework retains its PR branch and no-Ready line. Starting a new stacked task respects the configured open-PR limit; threshold checks run at 19, 20 and 21 PRs.",
+      "limitations": null
+    },
+    {
+      "id": "B-032",
+      "repository": "lemma-control",
+      "title": "Missed-order retries ignore the current chat handoff",
+      "test_paths": [
+        "tests/test_chat_crew_refile.py"
+      ],
+      "source_patch": "patches/B-032.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_chat_crew_refile",
+        "exit": 1,
+        "named_tests": 4,
+        "passed_named_tests": 2,
+        "failing_assertions": 3,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_chat_crew_refile",
+        "exit": 0,
+        "named_tests": 4,
+        "passed_named_tests": 4,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 181,
+        "passed_named_tests": 181,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Codex work still refiles once after timeout. A live temporary chat handoff suppresses missed reviewer and continuation orders; no outstanding order also respects the claim.",
+      "limitations": null
+    },
+    {
+      "id": "B-033",
+      "repository": "lemma",
+      "title": "Live review and learning summaries discard available aggregate activity",
+      "test_paths": [
+        "tests/unit/v7/close-day-civil-review-count.test.tsx",
+        "tests/unit/v7/review-grades-fixture.ts",
+        "tests/unit/v7/review-hub-bounded-memory.test.tsx"
+      ],
+      "source_patch": "patches/B-033.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/review-hub-bounded-memory.test.tsx tests/unit/v7/close-day-civil-review-count.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/review-hub-bounded-memory.test.tsx tests/unit/v7/close-day-civil-review-count.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 5,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/review-hub-bounded-memory.test.tsx tests/unit/v7/close-day-civil-review-count.test.tsx tests/unit/data/st5-insights.test.ts tests/unit/v7/n151-as-of.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 19,
+        "skipped": 0
+      },
+      "controls": "Aggregate-vs-raw Memory and empty aggregate; owner civil-day Close Day vs raw count.",
+      "limitations": "Partial source suggestion fixes live Memory count, recall and bounded median, and Close Day civil-day review count. Exact 30-day mean duration and 90-day civil checkpoint bins still require additional server aggregate fields. Unresolved reproductions are separate.",
+      "typecheck_exit": 0
+    },
+    {
+      "id": "B-034",
+      "repository": "lemma",
+      "title": "Reader search misses canonically equivalent Hindi text in selectable PDFs",
+      "test_paths": [
+        "tests/fixtures/reader/canonical-hindi-word.pdf",
+        "tests/unit/reader/canonical-native-range.test.ts",
+        "tests/unit/reader/pdf-canonical-hindi-search.test.ts"
+      ],
+      "source_patch": "patches/B-034.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/reader/canonical-native-range.test.ts tests/unit/reader/pdf-canonical-hindi-search.test.ts",
+        "exit": 1,
+        "failed": 3,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/reader/canonical-native-range.test.ts tests/unit/reader/pdf-canonical-hindi-search.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/reader/canonical-native-range.test.ts tests/unit/reader/pdf-canonical-hindi-search.test.ts tests/unit/reader/pdf-search.test.ts tests/unit/reader/search-highlight.test.tsx tests/unit/reader/search.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 54,
+        "skipped": 0
+      },
+      "controls": "Canonical equivalents, distinct nukta form, DOM end offsets and searchable real PDF text.",
+      "limitations": null
+    },
+    {
+      "id": "B-035",
+      "repository": "lemma-control",
+      "title": "Foreman can conceal a main failure or lose track of its alert",
+      "test_paths": [
+        "tests/test_main_status_outage.py",
+        "tests/test_main_workflow_history.py"
+      ],
+      "source_patch": "patches/B-035.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_main_workflow_history tests.test_main_status_outage",
+        "exit": 1,
+        "named_tests": 2,
+        "passed_named_tests": 0,
+        "failing_assertions": 7,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_main_workflow_history tests.test_main_status_outage",
+        "exit": 0,
+        "named_tests": 2,
+        "passed_named_tests": 2,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 179,
+        "passed_named_tests": 179,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Latest named completed main workflow, >1000 unrelated runs, missing workflow, explicit no-op, API outage before or after first escalation, and a confirmed green recovery.",
+      "limitations": null
+    },
+    {
+      "id": "B-036",
+      "repository": "lemma",
+      "title": "Successful reruns leave obsolete PR-origin incidents active on the same head",
+      "test_paths": [
+        "tests/unit/ci/guard-successful-pr-rerun.test.ts"
+      ],
+      "source_patch": "patches/B-036.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-successful-pr-rerun.test.ts",
+        "exit": 1,
+        "failed": 1,
+        "passed": 4,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-successful-pr-rerun.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 5,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-successful-pr-rerun.test.ts tests/unit/ci/guard-v22.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 17,
+        "skipped": 0
+      },
+      "controls": "Independent old-head and moved-head PR contexts, manual and main runs, open/merged state and later reports.",
+      "limitations": null
+    },
+    {
+      "id": "B-037",
+      "repository": "lemma",
+      "title": "The requested full E2E rerun can start before its label and strand the PR",
+      "test_paths": [
+        "tests/unit/ci/fixtures/local-board-only.mjs",
+        "tests/unit/ci/guard-full-e2e-dispatch-order.test.ts"
+      ],
+      "source_patch": "patches/B-037.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-full-e2e-dispatch-order.test.ts",
+        "exit": 1,
+        "failed": 2,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-full-e2e-dispatch-order.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/guard-full-e2e-dispatch-order.test.ts tests/unit/ci/guard-e2e-claims.test.ts tests/unit/ci/guard-board.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 14,
+        "skipped": 0
+      },
+      "controls": "Worker queued, worker starts immediately inside dispatch, and first dispatch denied before retry.",
+      "limitations": "Label-before-dispatch fixes new runs and removes its reservation after a dispatch error. A stale full-e2e label left by the earlier ordering can need one removal after confirming no full run is active. Absent an idempotency token, a lost successful dispatch acknowledgement can cause one additional full job on a retry."
+    },
+    {
+      "id": "B-038",
+      "repository": "lemma",
+      "title": "Round results include other rounds\u2019 answers or lose the round\u2019s grades entirely",
+      "test_paths": [
+        "tests/unit/v7/review-bounded-statistics.test.tsx",
+        "tests/unit/v7/review-grades-fixture.ts",
+        "tests/unit/v7/round-saved-receipts.test.tsx"
+      ],
+      "source_patch": "patches/B-038.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/review-bounded-statistics.test.tsx tests/unit/v7/round-saved-receipts.test.tsx",
+        "exit": 1,
+        "failed": 4,
+        "passed": 2,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/review-bounded-statistics.test.tsx tests/unit/v7/round-saved-receipts.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/review-bounded-statistics.test.tsx tests/unit/v7/round-saved-receipts.test.tsx tests/unit/v7/review-round.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 9,
+        "skipped": 0
+      },
+      "controls": "Ordinary single-run summary, paused and overlapping saved runs, receipt-ID batching, undo and owner filters.",
+      "limitations": null,
+      "typecheck_exit": 0
+    },
+    {
+      "id": "B-039",
+      "repository": "lemma",
+      "title": "Progress omits saved study outside its chart window when evaluating custom goals",
+      "test_paths": [
+        "tests/unit/v7/progress-goal-complete-window.test.tsx"
+      ],
+      "source_patch": "patches/B-039.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/progress-goal-complete-window.test.tsx",
+        "exit": 1,
+        "failed": 1,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/progress-goal-complete-window.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/progress-goal-complete-window.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "controls": "Recent goal inside almanac and earlier saved focus in displayed year-long goal.",
+      "limitations": null
+    },
+    {
+      "id": "B-040",
+      "repository": "lemma-control",
+      "title": "A chat that finishes an older PR between sweeps is held for two hours before review",
+      "test_paths": [
+        "tests/test_claim_before_poll.py"
+      ],
+      "source_patch": "patches/B-040.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_claim_before_poll",
+        "exit": 1,
+        "named_tests": 2,
+        "passed_named_tests": 1,
+        "failing_assertions": 1,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_claim_before_poll",
+        "exit": 0,
+        "named_tests": 2,
+        "passed_named_tests": 2,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 179,
+        "passed_named_tests": 179,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Fresh PR, unfinished continuation and Ready by a different agent preserve claim semantics.",
+      "limitations": null
+    },
+    {
+      "id": "B-041",
+      "repository": "lemma",
+      "title": "Progress and Settings omit saved goals, and a failed Progress read reports an empty list",
+      "test_paths": [
+        "tests/unit/v7/progress-goal-pagination.test.tsx",
+        "tests/unit/v7/progress-goal-read-retry.test.tsx",
+        "tests/unit/v7/settings-goal-pagination.test.tsx"
+      ],
+      "source_patch": "patches/B-041.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/progress-goal-pagination.test.tsx tests/unit/v7/settings-goal-pagination.test.tsx tests/unit/v7/progress-goal-read-retry.test.tsx",
+        "exit": 1,
+        "failed": 3,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/progress-goal-pagination.test.tsx tests/unit/v7/settings-goal-pagination.test.tsx tests/unit/v7/progress-goal-read-retry.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/progress-goal-pagination.test.tsx tests/unit/v7/settings-goal-pagination.test.tsx tests/unit/v7/progress-goal-read-retry.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "controls": "Previous/Next goal pages stay bounded and restore the owner\u2019s first page in both interfaces. A failed list read exposes Retry, preserves independent metrics, and later loads a real goal.",
+      "limitations": null
+    },
+    {
+      "id": "B-042",
+      "repository": "lemma",
+      "title": "Calendar Undo or a late suggestion acknowledgement replaces the selected day\u2019s suggestions",
+      "test_paths": [
+        "tests/unit/v7/calendar-suggestion-date-race.test.tsx"
+      ],
+      "source_patch": "patches/B-042.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/calendar-suggestion-date-race.test.tsx",
+        "exit": 1,
+        "failed": 4,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/calendar-suggestion-date-race.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 5,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/calendar-suggestion-date-race.test.tsx tests/unit/v7/n157-room-interactions.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 13,
+        "skipped": 0
+      },
+      "controls": "Same-date accepted and undone suggestions; move across days before undo, during refresh, or during a single or group commit.",
+      "limitations": null
+    },
+    {
+      "id": "B-043",
+      "repository": "lemma-control",
+      "title": "A dated completed bundle never releases a time gate through its member",
+      "test_paths": [
+        "tests/test_bundle_member_time_gate.py"
+      ],
+      "source_patch": "patches/B-043.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "python -m unittest -v tests.test_bundle_member_time_gate",
+        "exit": 1,
+        "named_tests": 5,
+        "passed_named_tests": 4,
+        "failing_assertions": 1,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "patched": {
+        "command": "python -m unittest -v tests.test_bundle_member_time_gate",
+        "exit": 0,
+        "named_tests": 5,
+        "passed_named_tests": 5,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "affected": {
+        "command": "python -m unittest discover -s tests",
+        "exit": 0,
+        "named_tests": 182,
+        "passed_named_tests": 182,
+        "failing_assertions": 0,
+        "subtest_note": "unittest can report several failing subtests inside one named test."
+      },
+      "controls": "Member gate just before and exactly at expiry, missing date, direct bundle and remembered merge precedence.",
+      "limitations": null
+    },
+    {
+      "id": "B-044",
+      "repository": "lemma",
+      "title": "Changing an overnight block\u2019s date can turn one hour into 73 hours",
+      "test_paths": [
+        "tests/unit/calendar/overnight-block-date.test.tsx",
+        "tests/unit/calendar/overnight-owner-date.test.tsx"
+      ],
+      "source_patch": "patches/B-044.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/overnight-block-date.test.tsx tests/unit/calendar/overnight-owner-date.test.tsx",
+        "exit": 1,
+        "failed": 4,
+        "passed": 2,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/overnight-block-date.test.tsx tests/unit/calendar/overnight-owner-date.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/overnight-block-date.test.tsx tests/unit/calendar/overnight-owner-date.test.tsx tests/unit/calendar/block-sheet.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 14,
+        "skipped": 0
+      },
+      "controls": "V7 UTC ordinary and overnight blocks in both move directions; V6 Asia/Kathmandu unchanged and across month boundaries.",
+      "limitations": null
+    },
+    {
+      "id": "B-045",
+      "repository": "lemma",
+      "title": "A task version conflict silently discards the unsaved task edit in both layouts",
+      "test_paths": [
+        "tests/unit/v7/task-draft-conflict.test.tsx"
+      ],
+      "source_patch": "patches/B-045.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/task-draft-conflict.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 4,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/task-draft-conflict.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/task-draft-conflict.test.tsx tests/unit/tasks-ui/backlog.test.tsx tests/unit/tasks-ui/sheet.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 20,
+        "skipped": 0
+      },
+      "controls": "V6 and V7 conflicted task edits preserve local input; same-version successful edits close normally.",
+      "limitations": null
+    },
+    {
+      "id": "B-046",
+      "repository": "lemma",
+      "title": "Calendar\u2019s Hide until tomorrow leaves the overdue prompt visible on the same day",
+      "test_paths": [
+        "tests/unit/v7/calendar-overdue-hide.test.tsx"
+      ],
+      "source_patch": "patches/B-046.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/calendar-overdue-hide.test.tsx",
+        "exit": 1,
+        "failed": 1,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/calendar-overdue-hide.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/calendar-overdue-hide.test.tsx tests/unit/calendar/n121-overdue.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 5,
+        "skipped": 0
+      },
+      "controls": "V7 and V6 owner-midnight hide, remount and next-day visibility with nonempty persisted overdue data.",
+      "limitations": null
+    },
+    {
+      "id": "B-047",
+      "repository": "lemma",
+      "title": "Rescheduling a timed deadline or task silently converts it to an all-day date",
+      "test_paths": [
+        "tests/unit/calendar/overdue-timed-deadline.test.tsx",
+        "tests/unit/ritual/close-day-timed-task.test.tsx"
+      ],
+      "source_patch": "patches/B-047.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/overdue-timed-deadline.test.tsx tests/unit/ritual/close-day-timed-task.test.tsx",
+        "exit": 1,
+        "failed": 4,
+        "passed": 2,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/overdue-timed-deadline.test.tsx tests/unit/ritual/close-day-timed-task.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/calendar/overdue-timed-deadline.test.tsx tests/unit/ritual/close-day-timed-task.test.tsx tests/unit/calendar/n121-overdue.test.ts tests/unit/ritual/model.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 17,
+        "skipped": 0
+      },
+      "controls": "Four date-only UI reschedules retain a timed task or deadline\u2019s owner-local clock and preserve date-only rows. Same-day repeated-hour and gap handling remain explicit.",
+      "limitations": null
+    },
+    {
+      "id": "B-048",
+      "repository": "lemma",
+      "title": "Time log exports another week\u2019s records under the selected week\u2019s filename",
+      "test_paths": [
+        "tests/unit/time-log/week-export-current.test.tsx"
+      ],
+      "source_patch": "patches/B-048.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/week-export-current.test.tsx",
+        "exit": 1,
+        "failed": 3,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/week-export-current.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/time-log/week-export-current.test.tsx tests/unit/audit/time-log-route.test.tsx tests/unit/time-log/n121-interval-editor.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 15,
+        "skipped": 0
+      },
+      "controls": "V6 and V7 completed week reads export the correct entries. Pending and failed newly selected reads never export the previous week.",
+      "limitations": null
+    },
+    {
+      "id": "B-049",
+      "repository": "lemma",
+      "title": "Concurrent session-registry writes erase active chat registrations",
+      "test_paths": [
+        "tests/unit/ci/session-registry-concurrency.test.ts"
+      ],
+      "source_patch": "patches/B-049.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/session-registry-concurrency.test.ts",
+        "exit": 1,
+        "failed": 4,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/session-registry-concurrency.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 5,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ci/session-registry-concurrency.test.ts tests/unit/ci/scope.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 28,
+        "skipped": 0
+      },
+      "controls": "Two ordinary unrelated chat numbers survive serial and simultaneous saves, first-use initialization, reversed same-session acknowledgements, and repeated saves from one sweep.",
+      "limitations": "Serialized read/merge/write uses the issue service\u2019s monotonic comment IDs and read-after-write visibility. A manual ticket from a hard-killed process may require operator cleanup. Claims about historical registry repair are excluded. See validation-notes.md."
+    },
+    {
+      "id": "B-050",
+      "repository": "lemma",
+      "title": "Progress freezes its focus subtotal and Practice shows stale owner-date badges",
+      "test_paths": [
+        "tests/unit/cards/card-review-clock.test.tsx",
+        "tests/unit/v7/calendar-overdue-clock.test.tsx",
+        "tests/unit/v7/practice-civil-timing.test.tsx",
+        "tests/unit/v7/progress-owner-midnight.test.tsx",
+        "tests/unit/v7/tasks-overdue-clock.test.tsx",
+        "tests/unit/v7/weekly-digest-clock.test.tsx"
+      ],
+      "source_patch": "patches/B-050.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/practice-civil-timing.test.tsx tests/unit/v7/progress-owner-midnight.test.tsx tests/unit/v7/calendar-overdue-clock.test.tsx tests/unit/v7/tasks-overdue-clock.test.tsx tests/unit/cards/card-review-clock.test.tsx tests/unit/v7/weekly-digest-clock.test.tsx",
+        "exit": 1,
+        "failed": 11,
+        "passed": 9,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/practice-civil-timing.test.tsx tests/unit/v7/progress-owner-midnight.test.tsx tests/unit/v7/calendar-overdue-clock.test.tsx tests/unit/v7/tasks-overdue-clock.test.tsx tests/unit/cards/card-review-clock.test.tsx tests/unit/v7/weekly-digest-clock.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 20,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/practice-civil-timing.test.tsx tests/unit/v7/progress-owner-midnight.test.tsx tests/unit/v7/calendar-overdue-clock.test.tsx tests/unit/v7/tasks-overdue-clock.test.tsx tests/unit/cards/card-review-clock.test.tsx tests/unit/v7/weekly-digest-clock.test.tsx tests/unit/v7/review-hub.test.ts tests/unit/practice-ui/practice.test.tsx tests/unit/agenda/practice-ui.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 43,
+        "skipped": 0
+      },
+      "controls": "Practice, Progress, Calendar, Tasks and Card detail advance their displayed dates or due counts at the relevant owner-day or wall-clock boundary. Remount and same-day refresh controls use the same persisted data.",
+      "limitations": null
+    },
+    {
+      "id": "B-051",
+      "repository": "lemma",
+      "title": "Later practice makes Close Day forget earlier recorded practice",
+      "test_paths": [
+        "tests/unit/practice-topics/day-event-read.test.ts",
+        "tests/unit/ritual/close-day-practice-history.test.tsx"
+      ],
+      "source_patch": "patches/B-051.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-practice-history.test.tsx tests/unit/practice-topics/day-event-read.test.ts",
+        "exit": 1,
+        "failed": 3,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-practice-history.test.tsx tests/unit/practice-topics/day-event-read.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/ritual/close-day-practice-history.test.tsx tests/unit/practice-topics/day-event-read.test.ts tests/unit/ritual/model.test.ts tests/unit/practice-topics/demo.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 24,
+        "skipped": 0
+      },
+      "controls": "Multiple stored practice events for the same topic across dates, duplicate events on one owner day, and voided events.",
+      "limitations": null
+    },
+    {
+      "id": "B-052",
+      "repository": "lemma",
+      "title": "Practice treats a successful write as failed when refreshing the list fails",
+      "test_paths": [
+        "tests/unit/v7/practice-refresh-outcome.test.tsx",
+        "tests/unit/v7/practice-void-topic-version.test.tsx"
+      ],
+      "source_patch": "patches/B-052.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/practice-refresh-outcome.test.tsx tests/unit/v7/practice-void-topic-version.test.tsx",
+        "exit": 1,
+        "failed": 3,
+        "passed": 4,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/practice-refresh-outcome.test.tsx tests/unit/v7/practice-void-topic-version.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 7,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/practice-refresh-outcome.test.tsx tests/unit/v7/practice-void-topic-version.test.tsx tests/unit/practice-ui/practice.test.tsx tests/unit/agenda/practice-ui.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 20,
+        "skipped": 0
+      },
+      "controls": "An acknowledged write remains saved across a follow-up read outage. A real failed write remains retryable, and a successful refresh restores ordinary state.",
+      "limitations": null
+    },
+    {
+      "id": "B-053",
+      "repository": "lemma",
+      "title": "A tutor-note draft can be saved against a different card after navigation",
+      "test_paths": [
+        "tests/unit/cards/card-tutor-note-target.test.tsx"
+      ],
+      "source_patch": "patches/B-053.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/cards/card-tutor-note-target.test.tsx",
+        "exit": 1,
+        "failed": 1,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/cards/card-tutor-note-target.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 2,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/cards/card-tutor-note-target.test.tsx tests/unit/cards/n239-editor-snapshot.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0
+      },
+      "controls": "A tutor note remains on the selected card during cached navigation. The keyed, default-enabled wide split view remounts the detail and remains a positive control.",
+      "limitations": null
+    },
+    {
+      "id": "B-054",
+      "repository": "lemma",
+      "title": "Review schedules the next attempt from question display instead of the answer",
+      "test_paths": [
+        "tests/unit/v7/review-answer-clock.test.tsx"
+      ],
+      "source_patch": "patches/B-054.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/review-answer-clock.test.tsx",
+        "exit": 1,
+        "failed": 6,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/review-answer-clock.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 7,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/review-answer-clock.test.tsx tests/unit/v7/review-round.test.ts tests/unit/v7/n195-scope-gate.test.tsx tests/unit/review-runs/demo.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 21,
+        "skipped": 0
+      },
+      "controls": "Answer time controls the stored review schedule after a delayed user response. Retries retain the first submitted answer decision, and immediately answered controls preserve their original schedule.",
+      "limitations": null
+    },
+    {
+      "id": "B-055",
+      "repository": "lemma",
+      "title": "A locked path checkpoint names an unrelated neighbor as its prerequisite",
+      "test_paths": [
+        "tests/unit/v7/path-prerequisite-label.test.tsx"
+      ],
+      "source_patch": "patches/B-055.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/path-prerequisite-label.test.tsx",
+        "exit": 1,
+        "failed": 2,
+        "passed": 1,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/path-prerequisite-label.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 3,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/v7/path-prerequisite-label.test.tsx tests/unit/v7/calendar-path.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 15,
+        "skipped": 0
+      },
+      "controls": "Branching and multiple prerequisite edges use their real checkpoint identities, including a later-position parent; older cached summaries without edges show a generic locked state.",
+      "limitations": null
+    },
+    {
+      "id": "B-056",
+      "repository": "lemma",
+      "title": "Restored reviews reuse the old card version after Again or Undo",
+      "test_paths": [
+        "tests/unit/v7/restored-review-version.test.tsx"
+      ],
+      "source_patch": "patches/B-056.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/restored-review-version.test.tsx",
+        "exit": 1,
+        "failed": 4,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/restored-review-version.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 7,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=20000 tests/unit/v7/restored-review-version.test.tsx tests/unit/review-runs/demo.test.ts tests/unit/review-run-v6/undo-last.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 15,
+        "skipped": 0
+      },
+      "controls": "The original grade, repeated Again, Results missed-card retry, successful undo and re-grade, unversioned legacy snapshots, and legitimate concurrent changes exercise the restored queue version contract.",
+      "limitations": null
+    },
+    {
+      "id": "B-057",
+      "repository": "lemma",
+      "title": "Completed paths still forecast a finish at a future target date",
+      "test_paths": [
+        "tests/unit/home/completed-finish-date.test.tsx"
+      ],
+      "source_patch": "patches/B-057.patch",
+      "clean_baseline_apply_check": true,
+      "baseline": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/home/completed-finish-date.test.tsx",
+        "exit": 1,
+        "failed": 1,
+        "passed": 3,
+        "skipped": 0
+      },
+      "patched": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/home/completed-finish-date.test.tsx",
+        "exit": 0,
+        "failed": 0,
+        "passed": 4,
+        "skipped": 0
+      },
+      "affected": {
+        "command": "node_modules/.bin/vitest run --maxWorkers=1 tests/unit/home/completed-finish-date.test.tsx tests/unit/timeline/stage-labels.test.tsx tests/unit/timeline/mini-route.test.ts",
+        "exit": 0,
+        "failed": 0,
+        "passed": 16,
+        "skipped": 0
+      },
+      "controls": "Complete projects at 14, 15 and 40 checkpoints report completion now. Incomplete projects preserve the future forecast and share the existing timeline calculation.",
+      "limitations": null
+    }
+  ]
+}

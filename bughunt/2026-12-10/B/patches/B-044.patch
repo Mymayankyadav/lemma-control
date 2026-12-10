@@ -1,0 +1,31 @@
+diff --git a/src/features/calendar/block-sheet/BlockSheet.tsx b/src/features/calendar/block-sheet/BlockSheet.tsx
+index 7f5ecab..f5b6532 100644
+--- a/src/features/calendar/block-sheet/BlockSheet.tsx
++++ b/src/features/calendar/block-sheet/BlockSheet.tsx
+@@ -24,6 +24,7 @@ import {Link} from 'react-router';
+ import {useTravelCalendarLink} from '../../../data/money/travelCalendar';
+ import type {CalendarBlockDraft} from './blockDraft';
+ import {instantInZone,suggestedBlockStart,zonedInput} from './blockTime';
++import {shiftDay,validDayKey} from '../model';
+ export {instantInZone,suggestedBlockStart,zonedInput} from './blockTime';
+ 
+ /** N220: the block lengths offered as one-tap presets. */
+@@ -256,12 +257,15 @@ export default function BlockSheet({block,date,zone:pageZone,initialStart,onClos
+ const day=start.slice(0,10);
+  const eyebrow='CALENDAR · '+(/^\d{4}-\d\d-\d\d$/.test(day)?new Intl.DateTimeFormat('en',{timeZone:'UTC',month:'short',day:'numeric'})
+   .format(new Date(day+'T12:00:00Z')).toUpperCase():'');
++ const civilDayOffset=useRef(0);
+  const setPart=(part:'day'|'start'|'end',value:string)=>{
+   if(part==='day'){
+    setStart(value+'T'+start.slice(11,16));
+-   // An end on the same day moves with the date; an overnight end keeps its offset.
+-   const sameDay=end.slice(0,10)===start.slice(0,10);
+-   setEnd((sameDay?value:end.slice(0,10))+'T'+end.slice(11,16));
++   // Remember the civil-day span even while a native date input is temporarily empty.
++   const lastDay=end.slice(0,10);
++   if(validDayKey(day)&&validDayKey(lastDay))civilDayOffset.current=(Date.parse(lastDay)-Date.parse(day))/86_400_000;
++   const movedEnd=validDayKey(value)?shiftDay(value,civilDayOffset.current):value;
++   setEnd(movedEnd+'T'+end.slice(11,16));
+   }else if(part==='start')setStart(day+'T'+value);
+   else{
+    // A block that already runs past midnight keeps its next-day end; otherwise a

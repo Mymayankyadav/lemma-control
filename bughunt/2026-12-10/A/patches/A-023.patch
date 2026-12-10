@@ -1,0 +1,73 @@
+diff --git a/supabase/functions/reader-import/markdown.ts b/supabase/functions/reader-import/markdown.ts
+index 3d10a8ab..1a487f8f 100644
+--- a/supabase/functions/reader-import/markdown.ts
++++ b/supabase/functions/reader-import/markdown.ts
+@@ -32,7 +32,53 @@ function sectionBody(lines: string[]): string {
+ }
+ 
+ const setext = (line: string) => /^ {0,3}(=+|-+)[\t ]*$/.exec(line);
+-const paragraphLine = (line: string, first: boolean) => line.trim() !== '' &&
++const rawTag = /^ {0,3}<(pre|script|style|textarea)(?=[\t >]|$)/i;
++const blockTag = /^ {0,3}<\/?(?:address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul)(?=[\t ]|\/?>|$)/i;
++const standaloneTag = /^ {0,3}(?:<[a-z][a-z0-9-]*(?:[\t ]+[a-z_:][\w.:-]*(?:[\t ]*=[\t ]*(?:"[^"]*"|'[^']*'|[^\s"'=<>`]+))?)*[\t ]*\/?>|<\/[a-z][a-z0-9-]*[\t ]*>)[\t ]*$/i;
++const mathOpener = /^ {0,3}\$\$/;
++function htmlEnd(line: string): RegExp | undefined {
++  const tag = rawTag.exec(line);
++  if (tag) return new RegExp('</' + tag[1] + '>', 'i');
++  if (/^ {0,3}<!--/.test(line)) return /-->/;
++  if (/^ {0,3}<\?/.test(line)) return /\?>/;
++  if (/^ {0,3}<!\[CDATA\[/.test(line)) return /\]\]>/;
++  if (/^ {0,3}<![a-z]/i.test(line)) return />/;
++}
++const blankTerminated = (line: string, blockStart: boolean) =>
++  blockTag.test(line) || (blockStart && standaloneTag.test(line));
++const opensLiteral = (line: string, blockStart: boolean) =>
++  !!htmlEnd(line) || blankTerminated(line, blockStart) || mathOpener.test(line);
++
++function literalEnd(lines: string[], start: number, blockStart: boolean): number | undefined {
++  const line = lines[start], close = htmlEnd(line);
++  if (close) {
++    let end = start;
++    while (end < lines.length - 1 && !close.test(lines[end])) end++;
++    return end;
++  }
++  if (blankTerminated(line, blockStart)) {
++    let end = start;
++    while (end + 1 < lines.length && lines[end + 1].trim() !== '') end++;
++    return end;
++  }
++  const opening = mathOpener.exec(line);
++  if (!opening) return undefined;
++  // Match the Reader's block-level $$ delimiter, ignoring escaped dollars.
++  let hasContent = false;
++  for (let index = start; index < lines.length; index++) {
++    const text = lines[index];
++    for (let offset = index === start ? opening[0].length : 0; offset < text.length; offset++) {
++      if (text[offset] === '\\') { hasContent = true; offset++; continue; }
++      if (text.startsWith('$$', offset)) {
++        return hasContent && !text.slice(offset + 2).trim() ? index : undefined;
++      }
++      if (text[offset].trim()) hasContent = true;
++    }
++  }
++  return undefined;
++}
++
++const paragraphLine = (line: string, first: boolean) => line.trim() !== '' && !opensLiteral(line, first) &&
+   !(first && /^(?: {4}|\t)/.test(line)) &&
+   !/^ {0,3}(?:#{1,6}(?:[\t ]|$)|`{3,}|~{3,}|>|[-+*][\t ]|\d+[.)][\t ])/.test(line) &&
+   !/^ {0,3}(?:(?:\*[\t ]*){3,}|(?:_[\t ]*){3,}|(?:-[\t ]*){3,})$/.test(line);
+@@ -97,6 +143,13 @@ export async function markdownSections(markdown: string, title = 'Research repor
+       fence = { marker: marker[1][0], width: marker[1].length };
+       continue;
+     }
++    const literal = literalEnd(lines, index, index > paragraphThrough);
++    if (literal !== undefined) {
++      if (!current) begin(0, title);
++      while (index <= literal) current!.lines.push(lines[index++]);
++      index--;
++      continue;
++    }
+     const heading = /^ {0,3}(#{1,6})(?:[\t ]+|$)(.*)$/.exec(line);
+     if (heading) {
+       begin(heading[1].length, heading[2].replace(/[\t ]+#+[\t ]*$/, ''));

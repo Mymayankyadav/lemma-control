@@ -1,0 +1,21 @@
+diff --git a/supabase/functions/mcp/reader-pdf.ts b/supabase/functions/mcp/reader-pdf.ts
+index e4d48773..e52e3911 100644
+--- a/supabase/functions/mcp/reader-pdf.ts
++++ b/supabase/functions/mcp/reader-pdf.ts
+@@ -95,7 +95,7 @@ export async function readerPageImages(
+   let task
+   try {
+     installPdfGeometry()
+-    const { getDocument, AnnotationMode, PDFDataRangeTransport } = await import('../_shared/vendor/pdfjs-6.4.299/pdf.min.mjs')
++    const { getDocument, PDFDataRangeTransport } = await import('../_shared/vendor/pdfjs-6.4.299/pdf.min.mjs')
+     // Include only the runtime worker in the Edge bundle and run it in-thread.
+     ;(globalThis as typeof globalThis & { pdfjsWorker: typeof workerModule }).pdfjsWorker = workerModule
+     const initial = await storagePdfBytes(signedUrl, 0, PDF_RANGE_BYTES, download.signal)
+@@ -146,7 +146,6 @@ export async function readerPageImages(
+           canvas: canvas.canvas as unknown as RenderInput['canvas'],
+           canvasContext: canvas.context as RenderInput['canvasContext'],
+           viewport,
+-          annotationMode: AnnotationMode.DISABLE,
+         }).promise)
+         const bytes = await pdfPng(canvas.canvas)
+         if (bytes.byteLength > remaining) throw Error('Page image exceeds media budget.')

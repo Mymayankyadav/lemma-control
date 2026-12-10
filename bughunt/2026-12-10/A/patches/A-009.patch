@@ -1,0 +1,50 @@
+diff --git a/supabase/migrations/20261224000009_kite_missing_holdings.sql b/supabase/migrations/20261224000009_kite_missing_holdings.sql
+new file mode 100644
+index 00000000..ba53b05b
+--- /dev/null
++++ b/supabase/migrations/20261224000009_kite_missing_holdings.sql
+@@ -0,0 +1,44 @@
++-- A broker snapshot can omit an unpriced instrument. Keep the last quantity
++-- and any lot history, but surface the missing current evidence for review.
++create function lemma_money.reconcile_missing_kite_holdings() returns trigger
++language plpgsql security definer set search_path = '' as $$
++declare
++  account uuid := (new.payload->>'accountId')::uuid;
++  reported text[];
++begin
++  if account is null or jsonb_typeof(new.cursor->'rows') is distinct from 'array'
++      or new.cursor->>'holdingsSuperseded' = 'true' then return new; end if;
++  perform pg_advisory_xact_lock(hashtextextended('lemma-money:' || new.user_id,0));
++  if not exists(select from public.money_accounts a where a.id=account and a.user_id=new.user_id
++    and a.status='active' and a.kind in ('demat','mf_folio')) then return new; end if;
++
++  select coalesce(array_agg('kite:' || (r->>'instrumentKind') || ':' || (r->>'reference')),'{}'::text[])
++  into reported from jsonb_array_elements(new.cursor->'rows') r
++  where r->>'kind'='api_holding' and r->>'instrumentKind' in ('equity','fund') and r->>'reference' is not null;
++
++  with missing as (
++    update public.invest_holdings h set grade='missing',version=version+1,updated_at=now()
++    where h.user_id=new.user_id and h.account_id=account and h.provider_key like 'kite:%'
++      and h.grade<>'missing' and h.units>0 and not (h.provider_key=any(reported))
++    returning h.id
++  )
++  insert into public.money_review_items(user_id,kind,ref_id,origin_key,label,detail,priority)
++    select new.user_id,'reconcile_difference',m.id,'kite:missing:'||m.id,'Check missing broker holding',
++      'The latest broker snapshot contains no holding for this instrument. Check the last known units and recorded lots.',25
++    from missing m
++    on conflict(user_id,origin_key) do update set status='open',due_on=null,
++      version=money_review_items.version+1,updated_at=now();
++
++  update public.money_review_items r set status='done',version=r.version+1,updated_at=now()
++  from public.invest_holdings h
++  where h.user_id=new.user_id and h.account_id=account and h.provider_key=any(reported) and h.grade='confirmed'
++    and r.user_id=h.user_id and r.ref_id=h.id and r.origin_key='kite:missing:'||h.id
++    and r.status in ('open','snoozed');
++  return new;
++end
++$$;
++revoke all on function lemma_money.reconcile_missing_kite_holdings() from public,anon,authenticated,service_role;
++-- The existing money_kite_completed_holdings trigger materializes valid rows first.
++create trigger money_kite_missing_holdings after update on public.money_jobs
++  for each row when (new.kind='kite_sync' and old.status='running' and new.status='done')
++  execute function lemma_money.reconcile_missing_kite_holdings();

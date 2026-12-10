@@ -1,0 +1,90 @@
+diff --git a/supabase/functions/mcp/tools/calendar-read.ts b/supabase/functions/mcp/tools/calendar-read.ts
+index 1c5547c8..61ae8a4d 100644
+--- a/supabase/functions/mcp/tools/calendar-read.ts
++++ b/supabase/functions/mcp/tools/calendar-read.ts
+@@ -47,10 +47,12 @@ export async function readCalendarOverlaps(c:Context,a:CalendarOverlapArgs):Prom
+  const range=parseOverlapRange(a);
+  const blocks=await c.db.from('calendar_blocks')
+   .select('id,title,kind,status,starts_at,ends_at,version')
+-  .eq('user_id',c.userId).neq('status','cancelled')
++  .eq('user_id',c.userId).neq('status','cancelled').is('weekly_rule',null)
+   .lt('starts_at',range.end).gt('ends_at',range.start)
+   .order('starts_at',{ascending:true}).limit(MAX_ROWS+1);
+  if(blocks.error)throw new Error(blocks.error.message);
++ const recurring=await c.db.rpc('mcp_recurring_overlap_blocks',{p_user:c.userId,p_start:range.start,p_end:range.end});
++ if(recurring.error)throw new Error(recurring.error.message);
+  const intervals=await c.db.from('study_intervals')
+   .select('id,entry_id,kind,started_at,ended_at')
+   .eq('user_id',c.userId).eq('kind','focus')
+@@ -61,7 +63,7 @@ export async function readCalendarOverlaps(c:Context,a:CalendarOverlapArgs):Prom
+   .select('id,participants,starts_at,ends_at,disposition,version')
+   .eq('user_id',c.userId).lt('starts_at',range.end).gt('ends_at',range.start).limit(MAX_ROWS+1);
+  if(acks.error)throw new Error(acks.error.message);
+- const b=(blocks.data??[]),i=(intervals.data??[]),k=(acks.data??[]);
++ const b=[...(blocks.data??[]),...(recurring.data??[])].sort((left,right)=>Date.parse(left.starts_at)-Date.parse(right.starts_at)),i=(intervals.data??[]),k=(acks.data??[]);
+  if(b.length>MAX_ROWS||i.length>MAX_ROWS||k.length>MAX_ROWS)
+   throw new Error('Too many records in this range; narrow start and end');
+  const spans:Span[]=[
+diff --git a/supabase/migrations/20261224000045_mcp_recurring_overlap_blocks.sql b/supabase/migrations/20261224000045_mcp_recurring_overlap_blocks.sql
+new file mode 100644
+index 00000000..625b0c82
+--- /dev/null
++++ b/supabase/migrations/20261224000045_mcp_recurring_overlap_blocks.sql
+@@ -0,0 +1,45 @@
++-- Use the same civil-time and occurrence exception projection as calendar planning.
++create function public.mcp_recurring_overlap_blocks(p_user uuid,p_start timestamptz,p_end timestamptz)
++returns table(id uuid,title text,kind text,status text,starts_at timestamptz,ends_at timestamptz,version integer)
++language plpgsql stable security definer set search_path='' as $$
++declare
++  series public.calendar_blocks%rowtype;
++  changes jsonb;
++  chunk_start timestamptz;
++  chunk_end timestamptz;
++  occurrences jsonb;
++  occurrence jsonb;
++  emitted integer := 0;
++  seen text[];
++begin
++  if p_user is null or p_start is null or p_end is null or p_end <= p_start
++    or p_end - p_start > interval '366 days' then raise exception 'Invalid overlap range'; end if;
++  for series in select b.* from public.calendar_blocks b
++    where b.user_id=p_user and b.status<>'cancelled' and b.weekly_rule is not null order by b.id
++  loop
++    select coalesce(jsonb_agg(to_jsonb(c)),'[]'::jsonb) into changes
++      from public.calendar_occurrence_changes c where c.user_id=p_user and c.series_id=series.id;
++    chunk_start:=p_start;
++    seen:='{}';
++    while chunk_start<p_end loop
++      chunk_end:=least(chunk_start+interval '365 days',p_end);
++      occurrences:=public.lemma_calendar_occurrences(series.id::text,to_jsonb(series),changes,chunk_start,chunk_end);
++      if occurrences is null then raise exception 'Unresolvable recurring calendar block %',series.id; end if;
++      for occurrence in select value from jsonb_array_elements(occurrences) loop
++        starts_at:=(occurrence->>'startsAt')::timestamptz;
++        ends_at:=(occurrence->>'endsAt')::timestamptz;
++        if starts_at<p_end and ends_at>p_start and not (occurrence->>'id'=any(seen)) then
++          seen:=array_append(seen,occurrence->>'id');
++          id:=series.id; title:=series.title; kind:=series.kind; status:=series.status; version:=series.version;
++          return next;
++          emitted:=emitted+1;
++          if emitted>=301 then return; end if;
++        end if;
++      end loop;
++      chunk_start:=chunk_end;
++    end loop;
++  end loop;
++end
++$$;
++revoke all on function public.mcp_recurring_overlap_blocks(uuid,timestamptz,timestamptz) from public,anon,authenticated;
++grant execute on function public.mcp_recurring_overlap_blocks(uuid,timestamptz,timestamptz) to service_role;
+diff --git a/tests/unit/mcp/calendar-overlaps.test.ts b/tests/unit/mcp/calendar-overlaps.test.ts
+index b1ccc9ce..10e866b6 100644
+--- a/tests/unit/mcp/calendar-overlaps.test.ts
++++ b/tests/unit/mcp/calendar-overlaps.test.ts
+@@ -13,6 +13,7 @@ function fake(tables:Record<string,Row[]>){
+   const q:any={
+    select:()=>q,
+    eq:(c:string,v:unknown)=>{calls.push(table+':eq:'+c);tests.push(r=>r[c]===v);return q},
++   is:(c:string,v:unknown)=>{tests.push(r=>(r[c]??null)===v);return q},
+    neq:(c:string,v:unknown)=>{tests.push(r=>r[c]!==v);return q},
+    lt:(c:string,v:string)=>{tests.push(r=>r[c]<v);return q},
+    gt:(c:string,v:string)=>{tests.push(r=>r[c]>v);return q},
