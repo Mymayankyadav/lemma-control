@@ -390,7 +390,7 @@
   "C-BUG1798": 2,
   "C-BUG1812": 3,
   "C-BUG1816": 1,
-  "C-BUG2088": 3,
+  "C-BUG2088": 4,
   "C-BUG2093": 1,
   "C-BUG2094": 2,
   "C-N239": 4,
@@ -823,7 +823,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 45,
+  "count": 46,
   "date": "2026-12-10"
  },
  "digest": {
@@ -871,7 +871,7 @@
   }
  },
  "hashes": {
-  "board": "bf74cd7769495ae8",
+  "board": "ebc7ef886bbd64d3",
   "prompts": "bdbe2b8642940d43"
  },
  "main_red_since": {
@@ -4580,6 +4580,7 @@
    "task": "BUG2088"
   },
   "C-BUG2088-3": {
+   "closed": "2026-12-10T02:25:38.293530+00:00",
    "filed": "2026-12-10T01:30:18.849879+00:00",
    "head": "6d36ac9dbee7ab8ab02253c6068954a414db82d7",
    "issue": 1077,
@@ -4587,6 +4588,15 @@
    "launched": "2026-12-10T01:40:17+00:00",
    "ready_only": false,
    "refile_of": null,
+   "task": "BUG2088"
+  },
+  "C-BUG2088-4": {
+   "filed": "2026-12-10T02:25:38.293530+00:00",
+   "head": "6d36ac9dbee7ab8ab02253c6068954a414db82d7",
+   "issue": 1078,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-BUG2088-3",
    "task": "BUG2088"
   },
   "C-BUG2093-1": {
