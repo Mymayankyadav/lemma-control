@@ -490,6 +490,14 @@ class StackedStarts(unittest.TestCase):
         views = run_plan(world(self._ts(), self._prs()))[3]
         self.assertEqual(views["BF3"].state, "waiting")
 
+    def test_a_bug_lane_task_stacks_like_a_roadmap_task(self):
+        # Mayank, 10 Dec 2026: browser Harden BB52-BB62 stack on BF6's open PR.
+        ts = tasks(task("B2"), task("B6", needs=["B2"]), task("BB52", needs=["B6"], lane="bugs"),
+                   task("BB53", needs=["B6"], lane="control"))
+        views = run_plan(world(ts, self._prs(), stacked_starts=True))[3]
+        self.assertEqual((views["BB52"].state, views["BB52"].stack), ("early", [("B6", 3, "task/3")]))
+        self.assertEqual(views["BB53"].state, "control")
+
     def test_a_task_whose_need_is_an_open_pr_starts_stacked_at_once(self):
         acts, _, _, views = run_plan(world(self._ts(), self._prs(), stacked_starts=True))
         self.assertEqual(views["BF3"].state, "early")

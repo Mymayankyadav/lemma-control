@@ -136,13 +136,14 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
         return next((p for p in world.prs.get(tid, []) if p.state == "open"), None)
 
     def stack_bases(tid: str, t: dict, depth: int | None = None) -> list[tuple[str, int, str]] | None:
-        """Stacked start (Mayank, 5 Dec 2026, for the 8 Dec beta): a roadmap task whose every unmet need is in
+        """Stacked start (Mayank, 5 Dec 2026, for the 8 Dec beta): a roadmap or bug task whose every unmet need is in
         flight in the same repo (an open PR on a task that itself waits for nothing) starts on that PR's branch
         instead of waiting for the merge. None when it cannot stack.
         `stack_depth` (Mayank, 9 Dec 2026: start every waiting task now) sets how deep: 1 is one level only. Above 1
         a base may itself be stacked, and a need with no PR yet that could start stacked is built against its spec
         on that need's own bases (the order says so; the PR waits for that need to merge)."""
-        if not s.get("stacked_starts") or t.get("lane") != "roadmap":
+        # Mayank, 10 Dec 2026: bug-lane tasks stack too (browser Harden BB52-BB62 on BF6).
+        if not s.get("stacked_starts") or t.get("lane") not in ("roadmap", "bugs"):
             return None
         if depth is None:
             depth = int(s.get("stack_depth", 1) or 1)
