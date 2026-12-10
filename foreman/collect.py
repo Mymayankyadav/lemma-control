@@ -20,7 +20,11 @@ REVERT = re.compile(r"^revert #(\d+)\b", re.IGNORECASE)
 # they must not reset the stall clock.
 CI_LOGINS = {"lemma-ci", "github-actions[bot]"}
 CI_COMMIT = re.compile(r"^ci: merge main\b", re.IGNORECASE)
-CACHE_VERSION = 2  # bump when what fetch_details derives changes, so cached PR details are fetched again
+CACHE_VERSION = 3  # bump when what fetch_details derives changes, so cached PR details are fetched again
+# Repos whose merge bot ignores an edited Ready or verdict comment (scripts/ci/lib.mjs `unedited`). The foreman must
+# count the same signals, or it reads a PR as merging while the bot waits for an approval nobody will post (BF5,
+# 10 Dec 2026: one of two approvals was edited 6 seconds after posting). Core's CI counts edited comments.
+IGNORE_EDITED_SIGNALS = {"lemma-android", "lemma-browser"}
 
 
 def is_ci_commit(c: dict) -> bool:
@@ -81,6 +85,8 @@ def fetch_details(gh: GitHub, full: str, pr: PR, trusted: set[str]) -> None:
     for c in gh.list(f"repos/{full}/issues/{pr.number}/comments"):
         author = (c.get("user") or {}).get("login", "")
         if author not in trusted:
+            continue
+        if pr.repo in IGNORE_EDITED_SIGNALS and c.get("updated_at") and c["updated_at"] != c["created_at"]:
             continue
         at = parse.ts(c["created_at"])
         body = c.get("body") or ""

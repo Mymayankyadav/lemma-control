@@ -96,6 +96,24 @@ class Collection(unittest.TestCase):
         self.assertEqual(p.checks, {"scope": "success", "fast-gate": "success"})  # newest run per name wins
         self.assertEqual(p.last_push, ago(20).replace(microsecond=0))
 
+    def test_edited_signals_count_only_where_the_merge_bot_counts_them(self):
+        # BF5, 10 Dec 2026: the browser bot ignored an approval edited 6 s after posting while the foreman counted it,
+        # so the board read "merging" and ordered no new review. Core's CI counts edited comments.
+        from foreman.collect import fetch_details
+        from foreman.model import PR
+        h = sha(1)
+        o1, o2 = f"R-BF5-{h[:7]}-1", f"R-BF5-{h[:7]}-2"
+        edited = api_comment(f"Approve\nOrder: {o1} · Head: {h} · Agent: codex-{o1}", 10)
+        edited["updated_at"] = ago(9.9).strftime("%Y-%m-%dT%H:%M:%SZ")
+        plain = api_comment(f"Approve\nOrder: {o2} · Head: {h} · Agent: codex-{o2}", 9)
+        same = dict(plain, updated_at=plain["created_at"])
+        for repo, want in (("lemma-browser", [o2]), ("lemma-android", [o2]), ("lemma", [o1, o2])):
+            gh = FakeGitHub({f"repos/Mymayankyadav/{repo}/issues/51/comments": [edited, same],
+                             f"repos/Mymayankyadav/{repo}/pulls/51/commits": [api_commit(h, 20)]})
+            pr = PR(repo, 51, "BF5 x", "", "open", False, h, "b", [], ago(30), ago(1))
+            fetch_details(gh, f"Mymayankyadav/{repo}", pr, {CREW})
+            self.assertEqual([v.order_id for v in pr.verdicts], want, repo)
+
     def test_scope_failing_only_on_the_open_pr_limit_reads_as_full(self):
         h = sha(1)
         comments = [api_comment(f"Ready · Head: {h}\nAgent: chat-9#zz11", 15)]
@@ -158,7 +176,8 @@ class Collection(unittest.TestCase):
         gh = FakeGitHub(self.routes())
         collect(gh, settings(), self.board_tasks(), cache, NOW)
         self.assertGreater(sum(1 for g in gh.gets if g.endswith("/1943/comments")), 0)
-        self.assertEqual(cache["prs"]["lemma#1943"]["v"], 2)
+        from foreman.collect import CACHE_VERSION
+        self.assertEqual(cache["prs"]["lemma#1943"]["v"], CACHE_VERSION)
 
     def test_main_red_uses_the_latest_completed_run_per_workflow(self):
         r = self.routes()
