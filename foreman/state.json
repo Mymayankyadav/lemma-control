@@ -1,6 +1,10 @@
 {
- "blocked": {},
- "blocked_at": {},
+ "blocked": {
+  "BUG2088|build": "red:6d36ac9dbee7ab8ab02253c6068954a414db82d7"
+ },
+ "blocked_at": {
+  "BUG2088|build": "2026-12-10T03:00:56.726676+00:00"
+ },
  "builder_slots": 73,
  "chat_claims": {
   "A18": {
@@ -871,7 +875,7 @@
   }
  },
  "hashes": {
-  "board": "ebc7ef886bbd64d3",
+  "board": "255b10b6acce4f93",
   "prompts": "bdbe2b8642940d43"
  },
  "main_red_since": {
@@ -4591,6 +4595,7 @@
    "task": "BUG2088"
   },
   "C-BUG2088-4": {
+   "closed": "2026-12-10T03:00:56.726676+00:00",
    "filed": "2026-12-10T02:25:38.293530+00:00",
    "head": "6d36ac9dbee7ab8ab02253c6068954a414db82d7",
    "issue": 1078,
