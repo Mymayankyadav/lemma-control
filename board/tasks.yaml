@@ -1207,6 +1207,24 @@ tasks:
     lane: "roadmap"
     crew: "claude"   # Control, 10 Dec 2026: Dot is out of capacity; Control files the reviewer orders and Claude sessions review. A chat builds.
     owner_after_merge: "Install the next Lemma Canary and run the Beta 2 list in BETA-TESTS.md"
+  - id: A26
+    repo: "lemma-android"
+    title: "Beta 2 browser features in the app"
+    wave: 9
+    needs: [A25]   # Control, 10 Dec 2026: the Kit's Beta 2 features need the host app to install them (specs/A26.md)
+    lock: true
+    lane: "roadmap"
+    crew: "claude"   # built by chats from Control's prompt; Control merges, builds and files Claude reviewer orders
+    owner_after_merge: "Install the next Lemma Canary: Make a card, Open in mini browser, Save video file and the Companion sheet"
+  - id: A27
+    repo: "lemma-android"
+    title: "Companion connection, B37 and capture routes in the app"
+    wave: 9
+    needs: [A26, OS-L59]
+    lock: true
+    lane: "roadmap"
+    crew: "claude"
+    owner_after_merge: "Install the next Lemma Canary: attach a chat, ask about a table with Hand-off and Live; find where a news photo comes from"
   - id: B28
     repo: "lemma-browser"
     title: "Toolbar and omnibox overlay"
@@ -1322,6 +1340,15 @@ tasks:
     lane: "roadmap"
     owner_after_merge: "Start a Drive task, check the band and Stop, approve a step with the countdown, and compare with v8-reference/screens/native-drive-phone-*.png"
   # Beta 2 redesign (Control, 8 Dec 2026): the v9 plan's RC0 to RC8 as OS-L50 to OS-L58 under REDESIGN-1, behind `v8Look`.
+  - id: B41
+    repo: "lemma-browser"
+    title: "Companion hand-off entry for shared text and photo"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "roadmap"
+    crew: "claude"
+    owner_after_merge: "After A27 is in a Canary: share text and a photo from another app to Ask Claude and check the preview"
   - id: OS-L50
     repo: "lemma"
     title: "The v8 look in core: roles, type, Quiet Grounds without the grid, the dock, and the shared components"
@@ -1401,6 +1428,15 @@ tasks:
     lane: "roadmap"
     owner_after_merge: "Walk the app in the beta on the POCO in day and night: nothing hidden under the dock, no sample or preview screens"
     review_rounds_cap: 5   # Control triage, 9 Dec 2026, 08:23 UTC: merge bar bounded to five items (specs/OS-L58.md)
+  - id: OS-L59
+    repo: "lemma"
+    title: "Companion relay and capture prefill in core"
+    wave: 9
+    needs: []   # Control, 10 Dec 2026: the core half of the Companion connection deferred by the 9 Dec notes (specs/A24.md, specs/B34.md)
+    lock: true
+    lane: "roadmap"
+    crew: "claude"
+    owner_after_merge: "After A27 is in a Canary: attach a chat to the Companion and send it a message"
   - id: BB43
     repo: "lemma-browser"
     title: "Fix browser bug #43: B30 bookmark star and snackbar Edit act on stale state"
