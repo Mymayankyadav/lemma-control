@@ -654,10 +654,16 @@
   "R-BB48-286dd92": 1,
   "R-BB52-4fd7d39": 2,
   "R-BB52-83c4dd1": 2,
+  "R-BB53-bb7e26c": 2,
   "R-BB53-dfe12d0": 2,
   "R-BB54-0365d1b": 1,
+  "R-BB54-a9df792": 1,
+  "R-BB55-bfa1654": 1,
+  "R-BB56-16671d4": 2,
   "R-BB57-95d59d3": 1,
+  "R-BB58-2faed58": 2,
   "R-BB61-2b20e05": 2,
+  "R-BB61-6234e47": 2,
   "R-BF1-1691ae0": 1,
   "R-BF1-3ec4eab": 1,
   "R-BF1-51d9c84": 1,
@@ -750,7 +756,7 @@
   "R-BUG2085-3efe0c5": 1,
   "R-BUG2086-1e66fa9": 1,
   "R-BUG2087-e11377c": 1,
-  "R-BUG2088-4a6c030": 2,
+  "R-BUG2088-4a6c030": 4,
   "R-BUG2088-8deb945": 2,
   "R-BUG2089-23bd887": 1,
   "R-BUG2090-117b92b": 1,
@@ -774,8 +780,10 @@
   "R-BUG2096-dd2f216": 1,
   "R-BUG2097-1583197": 2,
   "R-BUG2098-f9b1744": 1,
-  "R-BUG2133-627fac8": 2,
+  "R-BUG2133-627fac8": 3,
+  "R-BUG2134-5f4de28": 1,
   "R-BUG2135-fa7f716": 1,
+  "R-BUG2136-2a4eafd": 1,
   "R-BUG2140-12c4079": 2,
   "R-BUG2143-569d724": 2,
   "R-N239-0f8e7fa": 1,
@@ -927,7 +935,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 126,
+  "count": 141,
   "date": "2026-12-10"
  },
  "digest": {
@@ -969,7 +977,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "2a01570bcd174490",
+  "board": "b24745166a638d4d",
   "prompts": "06151da63a3994fa"
  },
  "main_red_since": {},
@@ -9432,6 +9440,7 @@
    "task": "BB48"
   },
   "R-BB52-4fd7d39-1": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T09:59:27.313690+00:00",
    "head": "4fd7d394a9bceb9ec4f2e4adc1e54db3644dbe93",
    "issue": 1149,
@@ -9442,10 +9451,12 @@
    "task": "BB52"
   },
   "R-BB52-4fd7d39-2": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T09:59:27.313690+00:00",
    "head": "4fd7d394a9bceb9ec4f2e4adc1e54db3644dbe93",
    "issue": 1150,
    "kind": "reviewer",
+   "launched": "2026-12-10T10:10:50+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BB52"
@@ -9470,7 +9481,26 @@
    "refile_of": null,
    "task": "BB52"
   },
+  "R-BB53-bb7e26c-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "bb7e26c62b5ba147a46931cb9835e1ea895e1190",
+   "issue": 1162,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB53"
+  },
+  "R-BB53-bb7e26c-2": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "bb7e26c62b5ba147a46931cb9835e1ea895e1190",
+   "issue": 1163,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB53"
+  },
   "R-BB53-dfe12d0-1": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T10:10:12.736227+00:00",
    "head": "dfe12d0bb703af56ea82dbd4cb9f5b07f1f0b7b0",
    "issue": 1154,
@@ -9480,6 +9510,7 @@
    "task": "BB53"
   },
   "R-BB53-dfe12d0-2": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T10:10:12.736227+00:00",
    "head": "dfe12d0bb703af56ea82dbd4cb9f5b07f1f0b7b0",
    "issue": 1155,
@@ -9489,6 +9520,7 @@
    "task": "BB53"
   },
   "R-BB54-0365d1b-1": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T10:04:59.408562+00:00",
    "head": "0365d1b914e1ec56c633ef74f40975730f84b5e3",
    "issue": 1153,
@@ -9496,6 +9528,42 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BB54"
+  },
+  "R-BB54-a9df792-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "a9df792d228b743215e65549adf89089193bc48d",
+   "issue": 1172,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB54"
+  },
+  "R-BB55-bfa1654-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "bfa165431a937aadadead01672ba05b983769ac8",
+   "issue": 1173,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB55"
+  },
+  "R-BB56-16671d4-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "16671d4e8ec7546e8b3004d6aab7b59b84cee799",
+   "issue": 1164,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB56"
+  },
+  "R-BB56-16671d4-2": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "16671d4e8ec7546e8b3004d6aab7b59b84cee799",
+   "issue": 1165,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB56"
   },
   "R-BB57-95d59d3-1": {
    "filed": "2026-12-10T10:10:12.736227+00:00",
@@ -9506,7 +9574,26 @@
    "refile_of": null,
    "task": "BB57"
   },
+  "R-BB58-2faed58-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "2faed58e87a5d797290e6d1fecd2507e35cb63ba",
+   "issue": 1166,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB58"
+  },
+  "R-BB58-2faed58-2": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "2faed58e87a5d797290e6d1fecd2507e35cb63ba",
+   "issue": 1167,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB58"
+  },
   "R-BB61-2b20e05-1": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T10:10:12.736227+00:00",
    "head": "2b20e0577dc397110b73723977309d0d5875504a",
    "issue": 1156,
@@ -9516,9 +9603,28 @@
    "task": "BB61"
   },
   "R-BB61-2b20e05-2": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T10:10:12.736227+00:00",
    "head": "2b20e0577dc397110b73723977309d0d5875504a",
    "issue": 1157,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB61"
+  },
+  "R-BB61-6234e47-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "6234e4735553baa6d2402bd17a6b7182a8e68f34",
+   "issue": 1168,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB61"
+  },
+  "R-BB61-6234e47-2": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "6234e4735553baa6d2402bd17a6b7182a8e68f34",
+   "issue": 1169,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
@@ -10959,6 +11065,7 @@
    "task": "BUG2087"
   },
   "R-BUG2088-4a6c030-1": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T08:08:36.645301+00:00",
    "head": "4a6c0309046bf2d01005504c1e84df63807df8f9",
    "issue": 1132,
@@ -10969,6 +11076,7 @@
    "task": "BUG2088"
   },
   "R-BUG2088-4a6c030-2": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T08:08:36.645301+00:00",
    "head": "4a6c0309046bf2d01005504c1e84df63807df8f9",
    "issue": 1133,
@@ -10976,6 +11084,24 @@
    "launched": "2026-12-10T08:11:53+00:00",
    "ready_only": false,
    "refile_of": null,
+   "task": "BUG2088"
+  },
+  "R-BUG2088-4a6c030-3": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "4a6c0309046bf2d01005504c1e84df63807df8f9",
+   "issue": 1160,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-BUG2088-4a6c030-2",
+   "task": "BUG2088"
+  },
+  "R-BUG2088-4a6c030-4": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "4a6c0309046bf2d01005504c1e84df63807df8f9",
+   "issue": 1161,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-BUG2088-4a6c030-1",
    "task": "BUG2088"
   },
   "R-BUG2088-8deb945-1": {
@@ -11409,11 +11535,13 @@
    "head": "627fac81395275b97da778fcee8d165e28beded3",
    "issue": 1151,
    "kind": "reviewer",
+   "launched": "2026-12-10T10:11:11+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2133"
   },
   "R-BUG2133-627fac8-2": {
+   "closed": "2026-12-10T10:15:15.698516+00:00",
    "filed": "2026-12-10T10:04:59.408562+00:00",
    "head": "627fac81395275b97da778fcee8d165e28beded3",
    "issue": 1152,
@@ -11421,6 +11549,24 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2133"
+  },
+  "R-BUG2133-627fac8-3": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "627fac81395275b97da778fcee8d165e28beded3",
+   "issue": 1159,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-BUG2133-627fac8-2",
+   "task": "BUG2133"
+  },
+  "R-BUG2134-5f4de28-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "5f4de2860eed36e0e65ddcecd8d01b62010f895d",
+   "issue": 1170,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2134"
   },
   "R-BUG2135-fa7f716-1": {
    "filed": "2026-12-10T09:54:31.829746+00:00",
@@ -11431,6 +11577,15 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2135"
+  },
+  "R-BUG2136-2a4eafd-1": {
+   "filed": "2026-12-10T10:15:15.698516+00:00",
+   "head": "2a4eafdd59fbc4d8c866d646bbbf0a1e911f4fb4",
+   "issue": 1171,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2136"
   },
   "R-BUG2140-12c4079-1": {
    "filed": "2026-12-10T09:54:31.829746+00:00",
@@ -13897,8 +14052,8 @@
    "state": "merging"
   },
   "BB52": {
-   "since": "2026-12-10T09:49:27.308357+00:00",
-   "state": "review"
+   "since": "2026-12-10T10:15:15.698516+00:00",
+   "state": "waiting"
   },
   "BB53": {
    "since": "2026-12-10T09:59:27.313690+00:00",
@@ -14145,8 +14300,8 @@
    "state": "done"
   },
   "BUG2099": {
-   "since": "2026-12-10T09:59:27.313690+00:00",
-   "state": "building"
+   "since": "2026-12-10T10:15:15.698516+00:00",
+   "state": "review"
   },
   "BUG2100": {
    "since": "2026-12-09T22:19:07.927385+00:00",
@@ -14197,24 +14352,24 @@
    "state": "review"
   },
   "BUG2134": {
-   "since": "2026-12-10T09:18:29.025039+00:00",
-   "state": "building"
+   "since": "2026-12-10T10:15:15.698516+00:00",
+   "state": "review"
   },
   "BUG2135": {
    "since": "2026-12-10T09:54:31.829746+00:00",
    "state": "review"
   },
   "BUG2136": {
-   "since": "2026-12-10T09:23:23.960711+00:00",
-   "state": "building"
+   "since": "2026-12-10T10:15:15.698516+00:00",
+   "state": "review"
   },
   "BUG2137": {
    "since": "2026-12-10T09:43:45.107954+00:00",
    "state": "building"
   },
   "BUG2138": {
-   "since": "2026-12-10T09:49:27.308357+00:00",
-   "state": "building"
+   "since": "2026-12-10T10:15:15.698516+00:00",
+   "state": "review"
   },
   "BUG2139": {
    "since": "2026-12-10T09:18:29.025039+00:00",
