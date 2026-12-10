@@ -391,6 +391,7 @@
   "C-BUG1798": 2,
   "C-BUG1812": 3,
   "C-BUG1816": 1,
+  "C-BUG2087": 1,
   "C-BUG2088": 5,
   "C-BUG2093": 4,
   "C-BUG2094": 3,
@@ -830,7 +831,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 68,
+  "count": 69,
   "date": "2026-12-10"
  },
  "digest": {
@@ -872,7 +873,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "fe1e90a00a565370",
+  "board": "e76202ea2f82ad33",
   "prompts": "8ad6f3f1cd4ebf70"
  },
  "main_red_since": {},
@@ -4651,6 +4652,15 @@
    "kind": "continue",
    "refile_of": null,
    "task": "BUG1816"
+  },
+  "C-BUG2087-1": {
+   "filed": "2026-12-10T07:02:32.195135+00:00",
+   "head": "fcd6243a5133b6f336a02113ab6250ff51ae758e",
+   "issue": 1101,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2087"
   },
   "C-BUG2088-1": {
    "closed": "2026-12-09T23:49:40.475250+00:00",
@@ -9618,6 +9628,7 @@
    "head": "9e4fb6697a1739d7ff0c8287e79de5ca023f8e3f",
    "issue": 1098,
    "kind": "reviewer",
+   "launched": "2026-12-10T07:00:22+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BF5"
@@ -10426,19 +10437,23 @@
    "task": "BUG2091"
   },
   "R-BUG2093-223ad38-1": {
+   "closed": "2026-12-10T07:02:32.195135+00:00",
    "filed": "2026-12-10T06:57:28.725173+00:00",
    "head": "223ad3807acd967e62567b97404f7937b4234d1b",
    "issue": 1099,
    "kind": "reviewer",
+   "launched": "2026-12-10T07:00:37+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2093"
   },
   "R-BUG2093-223ad38-2": {
+   "closed": "2026-12-10T07:02:32.195135+00:00",
    "filed": "2026-12-10T06:57:28.725173+00:00",
    "head": "223ad3807acd967e62567b97404f7937b4234d1b",
    "issue": 1100,
    "kind": "reviewer",
+   "launched": "2026-12-10T07:00:52+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2093"
@@ -13283,8 +13298,8 @@
    "state": "done"
   },
   "BUG2087": {
-   "since": "2026-12-10T05:52:51.766281+00:00",
-   "state": "building"
+   "since": "2026-12-10T07:02:32.195135+00:00",
+   "state": "stalled"
   },
   "BUG2088": {
    "since": "2026-12-10T06:17:16.474712+00:00",
@@ -13307,8 +13322,8 @@
    "state": "building"
   },
   "BUG2093": {
-   "since": "2026-12-10T06:57:28.725173+00:00",
-   "state": "review"
+   "since": "2026-12-10T07:02:32.195135+00:00",
+   "state": "building"
   },
   "BUG2094": {
    "since": "2026-12-10T06:22:15.735518+00:00",
