@@ -3276,6 +3276,24 @@
    ],
    "title": "Harden OS-L30: reviewers' notes from #2003 (lemma issue #2110)"
   },
+  "BUG2133": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "supabase/migrations/**",
+    "tests/mcp/sql/**",
+    "docs/current/bug-2133.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "tests/unit/** for the contract"
+   ],
+   "title": "Accept a signed phone result after Pause for a released owner-wait call (lemma issue #2133) 🔒"
+  },
   "N239": {
    "dependencies": [],
    "done": true,
