@@ -7,7 +7,8 @@ from datetime import datetime, timezone
 SHA = r"[0-9a-f]{40}"
 _TASK_LINE = re.compile(r"\bTask:\s*([A-Za-z0-9][A-Za-z0-9.\-]*)")
 _BUG_TITLE = re.compile(r"^bug #(\d+)\b", re.IGNORECASE)
-_HEAD = re.compile(r"Head:\s*(" + SHA + r")\b")
+_READY_V4 = re.compile(r"Ready\s*·\s*Head:\s*(" + SHA + r")\s*\r?\nAgent:\s*(\S+)")
+_READY_LEGACY = re.compile(r"Ready\s*·\s*Agent:\s*(\S+)")
 _AGENT = re.compile(r"\bAgent:\s*([^\s·|]+)")
 _VERDICT_KINDS = {
     "approve": "approve",
@@ -59,14 +60,20 @@ def task_for_pr(title: str, body: str | None, repo: str, tasks: dict[str, dict],
 
 def parse_ready(body: str) -> tuple[str, str | None] | None:
     """`Ready · Head: <sha>` (new) or `Ready · Agent: x` + `Head: <sha>` footer (core legacy)."""
-    line = first_line(body)
-    if not line.startswith("Ready"):
+    text = (body or "").strip()
+    match = _READY_V4.fullmatch(text)
+    if match:
+        return match.group(1), match.group(2)
+    # The legacy signal's footer binds it to exactly one immutable head (core verdicts.forHead).
+    lines = text.splitlines()
+    heads = [line for line in lines if line.lower().startswith("head:")]
+    if len(heads) != 1:
         return None
-    m = _HEAD.search(body)
-    if not m:
+    footer = re.search(r"\n---\r?\nHead: (" + SHA + r")(?:\r?\n|$)", text)
+    if not footer:
         return None
-    a = _AGENT.search(body)
-    return m.group(1), (a.group(1) if a else None)
+    agent = _READY_LEGACY.fullmatch(text[:footer.start()].strip())
+    return (footer.group(1), agent.group(1)) if agent else None
 
 
 def parse_verdict(body: str) -> tuple[str, str, str, str] | None:
@@ -109,6 +116,13 @@ def order_title(title: str) -> tuple[str, str, str] | None:
     if not m:
         return None
     return m.group("id"), m.group("role").lower(), m.group("task")
+
+
+def order_head(body: str, order_id: str) -> str | None:
+    """The full head in a generated reviewer order, not its abbreviated ID."""
+    m = re.search(r"^Order " + re.escape(order_id) + r": [^\n]*\bat head (" + SHA + r")\.\s*$",
+                  body or "", re.MULTILINE)
+    return m.group(1) if m else None
 
 
 def parse_need(need: str) -> tuple[str, int]:

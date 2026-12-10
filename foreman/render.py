@@ -175,9 +175,9 @@ def board(views: dict[str, TaskView], world: World, open_orders: list[Order], es
                   "The gate cannot read these phrases, so it reports out-of-scope paths to the reviewer instead of "
                   "failing for these tasks.", ""]
         lines += [f"- {x}" for x in scope_todo]
-    red = [r for r, is_red in world.main_red.items() if is_red]
+    health = {True: "**red**", False: "green", None: "unavailable"}
     lines += ["", "## `main` health", ""]
-    lines += [f"- {r}: " + ("**red**" if r in red else "green") for r in sorted(world.main_red)]
+    lines += [f"- {r}: {health[world.main_red[r]]}" for r in sorted(world.main_red)]
     if planned is not None and world.settings["mode"] != "live":
         lines += ["", "## Shadow mode: orders live mode would file now", ""]
         files = [a for a in planned if a.op == "file"]

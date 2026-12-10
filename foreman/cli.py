@@ -96,7 +96,7 @@ def digest_posts(views, world: World, state: dict, escalations, picks, oq_keys: 
                                            urgent=f"{text}. Revert or incident fix needed."))
                 urgent[repo] = k
     for repo in list(urgent):
-        if not world.main_red.get(repo):
+        if world.main_red.get(repo) is False or repo not in world.main_red:
             del urgent[repo]
     slot = digest_slot(world.now, world.settings["digest"]["times_ist"])
     if slot and d.get("last_slot") != slot.isoformat():

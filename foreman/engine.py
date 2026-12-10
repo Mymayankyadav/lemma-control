@@ -66,9 +66,12 @@ def chat_crew(t: dict) -> bool:
 
 
 def count_approvals(pr: PR, known_orders: set[str]) -> int:
-    ids = {v.order_id for v in pr.verdicts
+    # Like core's gate, only a reviewer's latest verdict on this head stands.
+    latest = {v.agent.lower(): v for v in sorted(pr.verdicts, key=lambda v: v.at) if v.head == pr.head}
+    ids = {v.order_id for v in latest.values()
            if v.kind == "approve" and v.head == pr.head and v.order_id in known_orders
-           and v.order_id.startswith("R-") and v.agent not in pr.trailers}
+           and v.order_id.startswith("R-") and v.agent not in pr.trailers
+           and v.agent in (f"codex-{v.order_id}", f"claude-{v.order_id}")}
     return len(ids)
 
 
@@ -109,6 +112,8 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
         if b in merged_mem:
             return parse.ts(merged_mem[b]["at"])
         d = tasks.get(tid, {}).get("done_at")
+        if not d and b and tasks.get(b, {}).get("done"):
+            d = tasks[b].get("done_at")
         return parse.ts(str(d) + ("T00:00:00+00:00" if len(str(d)) == 10 else "")) if d else None
 
     def is_done(tid: str) -> bool:
@@ -205,7 +210,9 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
                 known = _known(known_orders, tid, t, pr)
                 st = _pr_state(v, pr, world, known, timing, now)
                 waiting_for_base = "waiting for base" in (pr.body or "").lower()
-                if waiting_for_base and s.get("prereview_stacked"):
+                if st == "spec-question":
+                    v.state = st
+                elif waiting_for_base and s.get("prereview_stacked"):
                     # Mayank, 9 Dec 2026: a finished stacked PR is reviewed while its base is still open, so after
                     # the base merges only the take-main merge needs a second look. No Ready until the base merges.
                     v.needs_ready = False
@@ -233,6 +240,12 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             mem = stacked_mem[tid]
             mem.setdefault("unstacked_at", _iso(now))
             last = (pr.last_push or pr.created_at) if pr else None
+            if v.needs_ready and pr and last and last < parse.ts(mem["unstacked_at"]):
+                # The approval is for the stacked head. Its builder must take main and push,
+                # and that new head needs its own review.
+                v.needs_ready = False
+                v.approvals = 0
+                v.state = "stalled" if now - last > timedelta(minutes=timing["stall_minutes"]) else "building"
             if pr is None or v.state not in ("building", "stalled") or (last and last >= parse.ts(mem["unstacked_at"])):
                 del stacked_mem[tid]  # merged, Ready, or the builder already pushed after the bases merged
             elif now - last > timedelta(minutes=int(timing.get("rebase_quiet_minutes", 20))):
@@ -270,6 +283,14 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
                 # Ready within minutes and then waited over an hour for a review behind their own claim).
                 if since - v.pr.created_at < timedelta(minutes=30):
                     moved = moved or any(r.at > v.pr.created_at for r in v.pr.readies if r.head == v.pr.head)
+                # A continuation can claim an existing PR, push and post its Ready
+                # between two polls. The same chat's post on its current reviewable
+                # head ends that round even if we first observed the name later.
+                if v.state == "review" and v.pr.last_push:
+                    moved = moved or any(
+                        r.agent == agent and r.head == v.pr.head and r.at >= v.pr.last_push
+                        for r in v.pr.readies
+                    )
                 if not moved and now - since < timedelta(minutes=int(timing.get("chat_claim_minutes", 120))):
                     v.chat_claim = agent
             elif mem:
@@ -313,7 +334,7 @@ def compute(world: World, state: dict) -> tuple[dict[str, TaskView], list[tuple[
             since = parse.ts(red_since[repo])
             if now - since > timedelta(minutes=timing["main_red_alert_minutes"]):
                 escalations.append((f"main:{repo}:{red_since[repo]}", f"{repo}: `main` red since {red_since[repo][:16]}Z"))
-        else:
+        elif red is False:
             red_since.pop(repo, None)
 
     return views, escalations

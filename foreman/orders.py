@@ -67,7 +67,8 @@ def purpose_met(o: Order, meta: dict, v: TaskView | None) -> str | None:
         if v.needs_ready:
             if not meta.get("ready_only"):
                 return "approved without Ready: an order that only posts Ready replaces it"
-        elif v.state not in ("stalled", "rework", "red"):
+        elif v.state not in ("stalled", "rework", "red") and not (
+                o.kind == "continue" and v.rebase_due and not meta.get("ready_only")):
             return f"task is now {v.state}"
         if meta.get("head") and v.head and v.head != meta["head"]:
             return f"PR head moved to {v.head[:7]}"
@@ -401,6 +402,13 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
     for o in [o for o in world.orders if o.open]:
         if o.task == "incident":  # Control, 7 Dec 2026: Control files S0-fix reviewer orders by hand; Control closes them
             continue
+        # An issue creation can survive a failed tick before state.json is saved.
+        # Rebuild its identity from the durable issue before counting/closing it.
+        if o.kind == "reviewer" and o.head:
+            recovered = meta_all.setdefault(o.order_id, {})
+            for key, value in {"task": o.task, "kind": o.kind, "head": o.head,
+                               "issue": o.issue, "filed": o.created_at.isoformat()}.items():
+                recovered.setdefault(key, value)
         meta = meta_all.get(o.order_id, {})
         if o.launched_at and o.order_id in meta_all and not meta.get("launched"):
             meta["launched"] = o.launched_at.isoformat()  # its work task can take a later continuation
@@ -418,8 +426,10 @@ def plan(views: dict[str, TaskView], world: World, state: dict) -> tuple[list[Ac
         miss = _missed(o, v, timing, now)
         if miss:
             actions.append(Action("close", o.kind, o.task, o.order_id, issue=o.issue, reason=miss))
-            if s.get("chats_only") and o.kind in BUILD_KINDS:
-                continue  # the task is on the Prompts issue for a chat
+            if v and v.chat_claim:
+                continue  # new orders wait until the claimed round finishes
+            if o.kind in BUILD_KINDS and (s.get("chats_only") or (v and chat_crew(v.task))):
+                continue  # the builder round now belongs to a chat
             to_chat = (bool(s.get("missed_builds_to_chats")) and o.kind in BUILD_KINDS and o.launched_at is not None
                        and not (v and v.needs_ready))  # posting Ready is no chat prompt: re-file it once
             if meta.get("refile_of") or to_chat:
@@ -590,10 +600,10 @@ def chat_prompt_list(views: dict[str, TaskView], world: World, open_orders: list
     def wants_chat(v: TaskView) -> bool:
         if v.id in covered or v.capped or v.chat_claim or claude_crew(v.task) or chat_crew(v.task):
             return False
-        if v.state == "ready":
+        if v.state == "ready" or (chats_only and v.state == "early"):
             return v.repo not in full
-        if v.stack:  # a stacked PR waits for its base; a stacked start goes to a chat only when Codex builds nothing
-            return chats_only and v.state == "early"
+        if v.stack:
+            return chats_only and v.state in ("rework", "stalled", "red")
         return v.state == "stalled" or (chats_only and (v.needs_ready or v.rebase_due or v.state in ("rework", "red")))
 
     # Closest to merging first: Ready on an approved head, then fixes, then stalled PRs, then new tasks.

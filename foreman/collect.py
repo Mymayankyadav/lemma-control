@@ -20,7 +20,7 @@ REVERT = re.compile(r"^revert #(\d+)\b", re.IGNORECASE)
 # they must not reset the stall clock.
 CI_LOGINS = {"lemma-ci", "github-actions[bot]"}
 CI_COMMIT = re.compile(r"^ci: merge main\b", re.IGNORECASE)
-CACHE_VERSION = 3  # bump when what fetch_details derives changes, so cached PR details are fetched again
+CACHE_VERSION = 4  # bump when what fetch_details derives changes, so cached PR details are fetched again
 # Repos whose merge bot ignores an edited Ready or verdict comment (scripts/ci/lib.mjs `unedited`). The foreman must
 # count the same signals, or it reads a PR as merging while the bot waits for an approval nobody will post (BF5,
 # 10 Dec 2026: one of two approvals was edited 6 seconds after posting). Core's CI counts edited comments.
@@ -50,6 +50,21 @@ def slim_prs(data: list) -> list:
         "branch": p["head"]["ref"], "labels": [l["name"] for l in p.get("labels", [])],
         "created_at": p["created_at"], "updated_at": p["updated_at"], "merged_at": p.get("merged_at"),
     } for p in (data or [])]
+
+
+def pr_inventory(gh: GitHub, full: str, state: str, cutoff: datetime | None = None) -> list:
+    """Read every relevant page; an older closed page ends the recent updated window."""
+    out = []
+    page = 1
+    while True:
+        params = {"state": state, "per_page": 100, "page": page}
+        if state == "closed":
+            params.update(sort="updated", direction="desc")
+        batch = gh.get_cached(f"repos/{full}/pulls", params, slim=slim_prs)
+        out.extend(batch)
+        if len(batch) < 100 or (cutoff and parse.ts(batch[-1]["updated_at"]) < cutoff):
+            return out
+        page += 1
 
 
 def trusted_logins(settings: dict) -> set[str]:
@@ -86,16 +101,18 @@ def fetch_details(gh: GitHub, full: str, pr: PR, trusted: set[str]) -> None:
         author = (c.get("user") or {}).get("login", "")
         if author not in trusted:
             continue
-        if pr.repo in IGNORE_EDITED_SIGNALS and c.get("updated_at") and c["updated_at"] != c["created_at"]:
-            continue
+        edited = bool(c.get("updated_at") and c["updated_at"] != c["created_at"])
+        if edited and pr.repo in IGNORE_EDITED_SIGNALS:
+            continue  # the android and browser merge bots ignore every edited signal
         at = parse.ts(c["created_at"])
         body = c.get("body") or ""
         r = parse.parse_ready(body)
         if r:
-            pr.readies.append(Ready(r[0], r[1], author, at))
+            if not edited:  # B-016: core's forHead accepts only unedited Ready and Approve
+                pr.readies.append(Ready(r[0], r[1], author, at))
             continue
         v = parse.parse_verdict(body)
-        if v:
+        if v and not (edited and v[0] == "approve"):  # an edited Rework still blocks
             pr.verdicts.append(Verdict(v[0], v[1], v[2], v[3], author, at))
     commits = gh.list(f"repos/{full}/pulls/{pr.number}/commits", max_pages=3)
     for c in commits:
@@ -172,15 +189,38 @@ def reverted_numbers(title: str) -> list[int]:
 def main_is_red(gh: GitHub, full: str, workflows: list[str] | None) -> bool:
     # Any event on main: core's full suite (CI) runs on main by workflow_dispatch after each merge, not on push
     # (incident #2012, 6 Dec 2026, went unseen while this asked for push runs only).
-    data = gh.get(f"repos/{full}/actions/runs", {"branch": "main", "per_page": 100}) or {}
+    if workflows == ["none"]:
+        return False
+    endpoint = f"repos/{full}/actions"
+    data = gh.get(f"{endpoint}/runs", {"branch": "main", "per_page": 100}) or {}
+    runs = data.get("workflow_runs", [])
     latest: dict[str, dict] = {}
-    for run in data.get("workflow_runs", []):  # newest first
-        if run.get("status") != "completed":
-            continue
-        if workflows and run["name"] not in workflows:
-            continue
-        latest.setdefault(run["name"], run)
-    return any(r.get("conclusion") in FAILED for r in latest.values())
+    for run in runs:  # newest first
+        if run.get("status") == "completed" and (not workflows or run["name"] in workflows):
+            latest.setdefault(run["name"], run)
+    if any(run.get("conclusion") in FAILED for run in latest.values()):
+        return True
+    if len(runs) < 100 or workflows and all(name in latest for name in workflows):
+        return False
+
+    # Busy repositories can have over 1,000 unrelated main runs between deployments. Look up only the
+    # workflows absent from the recent feed, then ask for each one's latest completed main run directly.
+    page = 1
+    while True:
+        listed = gh.get(f"{endpoint}/workflows", {"per_page": 100, "page": page}) or {}
+        entries = listed.get("workflows", [])
+        for workflow in entries:
+            name = workflow["name"]
+            if name in latest or workflows and name not in workflows:
+                continue
+            result = gh.get(f"{endpoint}/workflows/{workflow['id']}/runs",
+                            {"branch": "main", "status": "completed", "per_page": 1}) or {}
+            completed = result.get("workflow_runs", [])
+            if completed and completed[0].get("conclusion") in FAILED:
+                return True
+        if len(entries) < 100:
+            return False
+        page += 1
 
 
 def collect_orders(gh: GitHub, control: str, crew: str, owner: str = "") -> list[Order]:
@@ -197,7 +237,7 @@ def collect_orders(gh: GitHub, control: str, crew: str, owner: str = "") -> list
         if not t:
             continue
         o = Order(issue=issue["number"], order_id=t[0], kind=t[1], task=t[2], open=True,
-                  created_at=parse.ts(issue["created_at"]))
+                  created_at=parse.ts(issue["created_at"]), head=parse.order_head(issue.get("body") or "", t[0]))
         if issue.get("comments"):
             for c in gh.list(f"repos/{control}/issues/{issue['number']}/comments"):
                 if (c.get("user") or {}).get("login") not in trusted:
@@ -217,7 +257,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
     cache = cache_store.setdefault("prs", {})
     seen_keys: set[str] = set()
     prs: dict[str, list[PR]] = defaultdict(list)
-    main_red: dict[str, bool] = {}
+    main_red: dict[str, bool | None] = {}
     notes: list[str] = []
     reverted: set[tuple[str, int]] = set()
     open_counts: dict[str, int] = {}
@@ -228,14 +268,10 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
     for short, full in settings.get("repos", {}).items():
         if short == "lemma-private":
             continue  # private: Control-lane tasks only; state comes from tasks.yaml
-        try:
-            open_prs = gh.get_cached(f"repos/{full}/pulls", {"state": "open", "per_page": 100}, slim=slim_prs)
-            closed = gh.get_cached(f"repos/{full}/pulls",
-                                   {"state": "closed", "sort": "updated", "direction": "desc", "per_page": 100},
-                                   slim=slim_prs)
-        except GitHubError as e:
-            notes.append(f"{short}: could not list PRs ({e})")
-            continue
+        # B-001: a partial PR list would read a task with a PR as unstarted and order a second builder.
+        # Let the tick fail instead; the next tick reads the full list.
+        open_prs = pr_inventory(gh, full, "open")
+        closed = pr_inventory(gh, full, "closed", cutoff)
         open_counts[short] = sum(1 for p in open_prs if (parse.line1_agent(p["body"]) or "").lower() != "ci")
         merged = [p for p in closed if p.get("merged_at") and parse.ts(p["merged_at"]) >= cutoff]
         for p in merged:
@@ -269,7 +305,7 @@ def collect(gh: GitHub, settings: dict, tasks: dict[str, dict], cache_store: dic
             main_red[short] = main_is_red(gh, full, settings.get("main_workflows", {}).get(short))
         except GitHubError as e:
             notes.append(f"{short}: could not read main status ({e})")
-            main_red[short] = False
+            main_red[short] = None
     for key in list(cache):
         if key not in seen_keys:
             del cache[key]

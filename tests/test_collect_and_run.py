@@ -98,7 +98,8 @@ class Collection(unittest.TestCase):
 
     def test_edited_signals_count_only_where_the_merge_bot_counts_them(self):
         # BF5, 10 Dec 2026: the browser bot ignored an approval edited 6 s after posting while the foreman counted it,
-        # so the board read "merging" and ordered no new review. Core's CI counts edited comments.
+        # so the board read "merging" and ordered no new review. Core's gate (verdicts.forHead) ignores an edited
+        # Ready or Approve too, but keeps an edited Rework (bug hunt B-016); the android and browser bots ignore all.
         from foreman.collect import fetch_details
         from foreman.model import PR
         h = sha(1)
@@ -107,7 +108,7 @@ class Collection(unittest.TestCase):
         edited["updated_at"] = ago(9.9).strftime("%Y-%m-%dT%H:%M:%SZ")
         plain = api_comment(f"Approve\nOrder: {o2} · Head: {h} · Agent: codex-{o2}", 9)
         same = dict(plain, updated_at=plain["created_at"])
-        for repo, want in (("lemma-browser", [o2]), ("lemma-android", [o2]), ("lemma", [o1, o2])):
+        for repo, want in (("lemma-browser", [o2]), ("lemma-android", [o2]), ("lemma", [o2])):
             gh = FakeGitHub({f"repos/Mymayankyadav/{repo}/issues/51/comments": [edited, same],
                              f"repos/Mymayankyadav/{repo}/pulls/51/commits": [api_commit(h, 20)]})
             pr = PR(repo, 51, "BF5 x", "", "open", False, h, "b", [], ago(30), ago(1))

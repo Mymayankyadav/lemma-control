@@ -64,6 +64,7 @@ class Order:
     launch_url: str | None = None
     failed_at: datetime | None = None
     failed_reason: str | None = None
+    head: str | None = None  # full review head retained in the durable order body
 
 
 @dataclass
@@ -72,7 +73,7 @@ class World:
     tasks: dict[str, dict]  # id -> task dict from tasks.yaml, in file order
     settings: dict
     prs: dict[str, list[PR]]  # task id -> PRs (open, and merged in the last 7 days)
-    main_red: dict[str, bool]  # repo short name -> True if main is red now
+    main_red: dict[str, bool | None]  # None when the status read is unavailable
     orders: list[Order]
     spec_changed: dict[str, datetime] = field(default_factory=dict)  # task -> last commit to specs/<id>.md
     notes: list[str] = field(default_factory=list)  # collection warnings, shown on the board
