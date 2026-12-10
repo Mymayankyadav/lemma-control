@@ -1,7 +1,7 @@
 {
  "blocked": {},
  "blocked_at": {},
- "builder_slots": 79,
+ "builder_slots": 84,
  "chat_claims": {
   "A18": {
    "agent": "chat-114120#xozm",
@@ -189,62 +189,6 @@
   }
  },
  "ci_failures": {
-  "B31": {
-   "full-e2e": [
-    "71c11f3f6cec589161cac07c53fc686846dc192d"
-   ],
-   "gate": [
-    "f9ec199f24dd755e5766d4e8a0850b742e9d9053"
-   ],
-   "merge-conflict": [
-    "f9ec199f24dd755e5766d4e8a0850b742e9d9053"
-   ]
-  },
-  "B32": {
-   "full-e2e": [
-    "fce0ddcb8e54662f5e8fa3a23db77f09ec4b38b6"
-   ],
-   "merge-conflict": [
-    "4eec2cd5ef8725e3956e051dde00c3f3da92265b",
-    "68759e357a1086084240004a7deb2d1e82bca93a"
-   ]
-  },
-  "B36": {
-   "merge-conflict": [
-    "0c7b78b24b74190466c4303b26026d1e4a307573"
-   ],
-   "pr-gate": [
-    "aeb0b79d9198e4b3b5e41545250acb96849635f1",
-    "a9c5bf91053086c8cdf987f4f6dfc79817ad5611"
-   ]
-  },
-  "B37": {
-   "gate": [
-    "a23dc977f33689293456be0df66c3418ae37076b"
-   ],
-   "merge-conflict": [
-    "a23dc977f33689293456be0df66c3418ae37076b"
-   ],
-   "pr-gate": [
-    "3ff8540835c4aa5459b321a5d7c06c4b9892421a"
-   ]
-  },
-  "B39": {
-   "merge-conflict": [
-    "cae8c85520bdc7aa1d8f11c11c3aead8e7b31ef7",
-    "517ddf45aeb269a1d7fe3f96271b0d346e50eada"
-   ]
-  },
-  "BB42": {
-   "full-e2e": [
-    "6b34def56f3e873b2c7c8f1e38d09ae5b5498289"
-   ]
-  },
-  "BB43": {
-   "full-e2e": [
-    "0a76d1e3f192920ed6610d31a8efebb36dc526a5"
-   ]
-  },
   "BUG2088": {
    "fast-gate": [
     "6d36ac9dbee7ab8ab02253c6068954a414db82d7"
@@ -270,6 +214,11 @@
   "B-A24": 1,
   "B-A3": 1,
   "B-A7": 1,
+  "B-AB30": 1,
+  "B-AB31": 1,
+  "B-AB32": 1,
+  "B-AB33": 1,
+  "B-AB34": 1,
   "B-AF1": 1,
   "B-AF2": 1,
   "B-B22": 1,
@@ -380,11 +329,13 @@
   "C-B40": 12,
   "C-B6": 12,
   "C-B7": 9,
+  "C-BB48": 1,
   "C-BF1": 9,
   "C-BF2": 10,
   "C-BF3": 10,
   "C-BF4": 8,
   "C-BF5": 2,
+  "C-BF6": 1,
   "C-BUG1770": 2,
   "C-BUG1778": 1,
   "C-BUG1791": 2,
@@ -832,7 +783,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 71,
+  "count": 78,
   "date": "2026-12-10"
  },
  "digest": {
@@ -874,7 +825,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "db30bf9ab696c46e",
+  "board": "8beb4c01b7852f39",
   "prompts": "8ad6f3f1cd4ebf70"
  },
  "main_red_since": {},
@@ -1072,6 +1023,11 @@
   "BF4": {
    "at": "2026-12-07T22:42:07+00:00",
    "pr": 15,
+   "repo": "lemma-browser"
+  },
+  "BF5": {
+   "at": "2026-12-10T07:10:08+00:00",
+   "pr": 51,
    "repo": "lemma-browser"
   },
   "BUG1747": {
@@ -1487,6 +1443,51 @@
    "launched": "2026-12-06T01:00:24+00:00",
    "refile_of": null,
    "task": "A7"
+  },
+  "B-AB30-1": {
+   "filed": "2026-12-10T07:12:37.010278+00:00",
+   "head": null,
+   "issue": 1106,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AB30"
+  },
+  "B-AB31-1": {
+   "filed": "2026-12-10T07:12:37.010278+00:00",
+   "head": null,
+   "issue": 1110,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AB31"
+  },
+  "B-AB32-1": {
+   "filed": "2026-12-10T07:12:37.010278+00:00",
+   "head": null,
+   "issue": 1107,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AB32"
+  },
+  "B-AB33-1": {
+   "filed": "2026-12-10T07:12:37.010278+00:00",
+   "head": null,
+   "issue": 1108,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AB33"
+  },
+  "B-AB34-1": {
+   "filed": "2026-12-10T07:12:37.010278+00:00",
+   "head": null,
+   "issue": 1109,
+   "kind": "builder",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "AB34"
   },
   "B-AF1-1": {
    "closed": "2026-12-07T00:56:15.421937+00:00",
@@ -4153,6 +4154,15 @@
    "refile_of": null,
    "task": "B7"
   },
+  "C-BB48-1": {
+   "filed": "2026-12-10T07:12:37.010278+00:00",
+   "head": "6540d93a750854e947b251bcfe74ea828ca48f94",
+   "issue": 1105,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB48"
+  },
   "C-BF1-1": {
    "closed": "2026-12-05T20:07:41.336576+00:00",
    "filed": "2026-12-05T19:47:23.105246+00:00",
@@ -4544,6 +4554,15 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BF5"
+  },
+  "C-BF6-1": {
+   "filed": "2026-12-10T07:12:37.010278+00:00",
+   "head": "1ee2d12c43882c9b25defea997304c0144356525",
+   "issue": 1104,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF6"
   },
   "C-BUG1770-1": {
    "closed": "2026-12-05T05:10:35.392138+00:00",
@@ -9626,6 +9645,7 @@
    "task": "BF5"
   },
   "R-BF5-9e4fb66-3": {
+   "closed": "2026-12-10T07:12:37.010278+00:00",
    "filed": "2026-12-10T06:57:28.725173+00:00",
    "head": "9e4fb6697a1739d7ff0c8287e79de5ca023f8e3f",
    "issue": 1098,
@@ -10410,6 +10430,7 @@
    "head": "8deb945bd1df70d6a2f6d73bd51c965efe958612",
    "issue": 1102,
    "kind": "reviewer",
+   "launched": "2026-12-10T07:10:48+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2088"
@@ -10419,6 +10440,7 @@
    "head": "8deb945bd1df70d6a2f6d73bd51c965efe958612",
    "issue": 1103,
    "kind": "reviewer",
+   "launched": "2026-12-10T07:11:03+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2088"
@@ -12910,24 +12932,24 @@
    "state": "done"
   },
   "AB30": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "waiting"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "ready"
   },
   "AB31": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "waiting"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "ready"
   },
   "AB32": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "waiting"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "ready"
   },
   "AB33": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "waiting"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "ready"
   },
   "AB34": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "waiting"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "ready"
   },
   "AF1": {
    "since": "2026-12-07T16:21:46.557346+00:00",
@@ -13038,12 +13060,12 @@
    "state": "done"
   },
   "B31": {
-   "since": "2026-12-09T18:17:36.194260+00:00",
-   "state": "bundled"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "B32": {
-   "since": "2026-12-09T18:17:36.194260+00:00",
-   "state": "bundled"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "B33": {
    "since": "2026-12-09T12:25:18.338185+00:00",
@@ -13058,20 +13080,20 @@
    "state": "bundled"
   },
   "B36": {
-   "since": "2026-12-09T18:17:36.194260+00:00",
-   "state": "bundled"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "B37": {
-   "since": "2026-12-09T18:17:36.194260+00:00",
-   "state": "bundled"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "B38": {
    "since": "2026-12-09T11:35:00.011537+00:00",
    "state": "done"
   },
   "B39": {
-   "since": "2026-12-09T18:17:36.194260+00:00",
-   "state": "bundled"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "B4": {
    "since": "2026-12-05T04:35:25.938847+00:00",
@@ -13102,20 +13124,20 @@
    "state": "done"
   },
   "BB42": {
-   "since": "2026-12-09T18:17:36.194260+00:00",
-   "state": "bundled"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "BB43": {
-   "since": "2026-12-09T18:17:36.194260+00:00",
-   "state": "bundled"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "BB45": {
    "since": "2026-12-09T18:06:11.756129+00:00",
    "state": "done"
   },
   "BB48": {
-   "since": "2026-12-09T22:14:16.413525+00:00",
-   "state": "waiting"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "stalled"
   },
   "BB52": {
    "since": "2026-12-09T22:19:07.927385+00:00",
@@ -13178,12 +13200,12 @@
    "state": "done"
   },
   "BF5": {
-   "since": "2026-12-10T06:57:28.725173+00:00",
-   "state": "review"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "done"
   },
   "BF6": {
-   "since": "2026-12-09T22:14:16.413525+00:00",
-   "state": "waiting"
+   "since": "2026-12-10T07:12:37.010278+00:00",
+   "state": "stalled"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",

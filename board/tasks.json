@@ -1395,7 +1395,7 @@
    "dependencies": [
     "Android Components `feature-readerview` and `feature-pwa` at the version of the release train already pinned for the other Android Components (B2); GeckoView Translations from the pinned GeckoView; `com.google.zxing:core` (encoder only; D30). Pre-name transitive artefacts in verification-metadata.xml (as BF1 did for Room and Guava): run `./gradlew --write-verification-metadata sha256 help :browser-shell:javaPreCompileDebug` and list the resulting additions in `docs/current/B31.md`. D29 and D30 are in `09-roadmap-tasks.md` §1"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -1435,7 +1435,7 @@
   "B32": {
    "bundle": "BF5",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -1576,7 +1576,7 @@
   "B36": {
    "bundle": "BF5",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -1612,7 +1612,7 @@
   "B37": {
    "bundle": "BF5",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -1680,7 +1680,7 @@
   "B39": {
    "bundle": "BF5",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": null,
@@ -1888,7 +1888,7 @@
   "BB42": {
    "bundle": "BF5",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -1905,7 +1905,7 @@
   "BB43": {
    "bundle": "BF5",
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -2310,7 +2310,7 @@
    "dependencies": [
     "Android Components `feature-readerview` and `feature-pwa` at the version of the release train already pinned for the other Android Components (B2); GeckoView Translations from the pinned GeckoView; `com.google.zxing:core` (encoder only; D30). Pre-name transitive artefacts in verification-metadata.xml (as BF1 did for Room and Guava): run `./gradlew --write-verification-metadata sha256 help :browser-shell:javaPreCompileDebug` and list the resulting additions in `docs/current/B31.md`. D29 and D30 are in `09-roadmap-tasks.md` §1"
    ],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": true,
    "members": [
