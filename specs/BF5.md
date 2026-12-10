@@ -18,6 +18,18 @@ A landing bundle (Mayank, 9 Dec 2026). Seven PRs are built and mostly reviewed, 
 
 Control test-merged the heads onto main 84d1985. BB42, BB43 and B39 merge cleanly. `browser-shell/tabs/src/main/java/org/lemma/browser/shell/B29TabView.kt` conflicts for B32, B31 and B37. `sample/src/androidTest/java/org/lemma/browser/sample/B30MenuFixture.kt` conflicts for B36.
 
+### Latest full-e2e (Control, 10 Dec 2026 01:40 UTC)
+
+Head 0253c5a, run 48441512779: 44 of 190 tests finished, then the 45-minute step limit stopped the job.
+- `FixtureTest#testB31NarrationControlsUseTheB9ServiceWithTheScreenOff` failed at FixtureTest.java:750, "Restore the browser window after screen-off narration". The keyguard was unlocked, but the narration window did not get focus back within 15 seconds. It passes alone in e2e-check, so state left by the 43 earlier tests matters.
+- The next test, `testB31PinnedShortcutIntentsTargetTheBrowser`, then blocked for 37 minutes. Its unbounded calls are `getActivity()` (a synchronous start with no timeout) and `runOnMainSync`.
+- Same shape on earlier heads: the next test blocks after one failure until the limit. On 8741f5a it was after the same narration test. On an earlier BF5 head, and in B31's own run 48338529767, it was after B31's two B29 private-tab tests.
+
+So one broken test hides the other 145, and each try costs about an hour. Required before the next Ready:
+1. Find why focus does not return, and fix it. Put `fixtureWindowState(...)` in the line 750 assertion message. Make the narration test's cleanup finish both narration tasks and wait for the catalogue window, even when an assertion fails.
+2. Make sure a failed test cannot block the next one. A guard that fails a hung fixture test within a few minutes and reports `fixtureWindowState` is allowed. It shortens, not lengthens, a wait, so it is not a loosened test. It must live in the test sources, not in CI files.
+3. Before Ready, run e2e-check with no `Emulator tests:` line (a full run) and post Ready only on a head whose run finished.
+
 ## Specification
 
 Done:
