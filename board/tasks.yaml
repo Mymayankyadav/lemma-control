@@ -1639,6 +1639,14 @@ tasks:
     lock: false
     lane: "bugs"
     priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
+  - id: BUG2133
+    repo: "lemma"
+    title: "Accept a signed phone result after Pause for a released owner-wait call (lemma issue #2133) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Control, 10 Dec 2026 09:25 UTC: split from AB34 (lemma-android #38) by R-AB34-806b64b-2's B1; a Core contract change outside the Android task
   - id: AB30
     repo: "lemma-android"
     title: "Harden A18: reviewers' notes from #17 (lemma-android issue #30) 🔒"
