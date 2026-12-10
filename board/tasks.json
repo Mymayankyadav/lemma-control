@@ -380,7 +380,8 @@
     "org.mozilla.components:browser-state 145.0.2",
     "org.mozilla.components:concept-engine 145.0.2",
     "com.google.zxing:core 3.5.4",
-    "their transitive artifacts exactly as lemma-browser main's verification-metadata.xml verifies them (B31; Control note of 10 Dec 12:55 UTC)"
+    "their transitive artifacts exactly as lemma-browser main's verification-metadata.xml verifies them (B31; Control note of 10 Dec 12:55 UTC)",
+    "org.jetbrains.kotlinx:kotlinx-coroutines-guava 1.10.2 and org.jetbrains.kotlinx:kotlinx-coroutines-play-services 1.10.2 (Control note of 10 Dec 13:45 UTC)"
    ],
    "done": false,
    "lane": "roadmap",
@@ -413,6 +414,64 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Beta 2 in the app: move the browser Kit pin to lemma-browser main"
+  },
+  "A26": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/MainActivity.java",
+    "android/app/src/canary/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/A26-*.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Beta 2 browser features in the app"
+  },
+  "A27": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/canary/**",
+    "android/app/src/main/java/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/A27-*.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Companion connection, B37 and capture routes in the app"
   },
   "A3": {
    "dependencies": [],
@@ -1798,6 +1857,22 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "The v8 look for the existing browser surfaces: tokens, Drive band, approval and payment sheets, memories, fullscreen, PiP and Send to devices"
+  },
+  "B41": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "testing/**",
+    "docs/current/B41.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Companion hand-off entry for shared text and photo"
   },
   "B5": {
    "dependencies": [],
@@ -5500,6 +5575,45 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Every non-frozen screen: 48 px targets, the dock clear of content, no scaffolding, immediate toggles and consistent headers"
+  },
+  "OS-L59": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/manifest.json",
+    "contracts/v2/owner-message.*",
+    "src/contracts/index.ts",
+    "supabase/functions/mcp/browser-cobrowse-wire.ts",
+    "supabase/functions/mcp/life-device-cobrowse.ts",
+    "supabase/functions/mcp/browser-relay.ts",
+    "supabase/functions/mcp/browser-wire.ts",
+    "supabase/migrations/*_os_l59_*.sql",
+    "supabase/tests/cobrowse_01.sql",
+    "src/app/App.tsx",
+    "src/app/v7/QuickCaptureSheet.tsx",
+    "src/features/capture/**",
+    "src/features/cards/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/current/OS-L59*.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Companion relay and capture prefill in core"
   },
   "OS-L6": {
    "dependencies": [],
