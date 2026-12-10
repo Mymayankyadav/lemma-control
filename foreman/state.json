@@ -675,6 +675,7 @@
   "R-BB60-9cd3ab5": 1,
   "R-BB61-2b20e05": 2,
   "R-BB61-6234e47": 2,
+  "R-BB62-97532b5": 1,
   "R-BB62-cc67211": 1,
   "R-BF1-1691ae0": 1,
   "R-BF1-3ec4eab": 1,
@@ -800,6 +801,7 @@
   "R-BUG2136-2a4eafd": 1,
   "R-BUG2138-a5ada69": 1,
   "R-BUG2140-12c4079": 2,
+  "R-BUG2141-5a9cd0c": 1,
   "R-BUG2143-569d724": 2,
   "R-N239-0f8e7fa": 1,
   "R-N239-2c0d2db": 1,
@@ -950,7 +952,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 161,
+  "count": 163,
   "date": "2026-12-10"
  },
  "digest": {
@@ -992,8 +994,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "140a0260b981fb39",
-  "prompts": "2b2f4c84b6674836"
+  "board": "0468a033ec13f9ac",
+  "prompts": "e92da4cef855c4cf"
  },
  "main_red_since": {},
  "merged": {
@@ -9601,6 +9603,7 @@
    "task": "BB54"
   },
   "R-BB55-bfa1654-1": {
+   "closed": "2026-12-10T10:39:46.223541+00:00",
    "filed": "2026-12-10T10:15:15.698516+00:00",
    "head": "bfa165431a937aadadead01672ba05b983769ac8",
    "issue": 1173,
@@ -9815,7 +9818,17 @@
    "refile_of": null,
    "task": "BB61"
   },
+  "R-BB62-97532b5-1": {
+   "filed": "2026-12-10T10:39:46.223541+00:00",
+   "head": "97532b50a5a541e288c0a922260b956ae22d4168",
+   "issue": 1194,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB62"
+  },
   "R-BB62-cc67211-1": {
+   "closed": "2026-12-10T10:39:46.223541+00:00",
    "filed": "2026-12-10T10:37:16.130671+00:00",
    "head": "cc67211c22a2ce9fb45a4bc94a914ff0ca1f8879",
    "issue": 1193,
@@ -11837,6 +11850,15 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2140"
+  },
+  "R-BUG2141-5a9cd0c-1": {
+   "filed": "2026-12-10T10:39:46.223541+00:00",
+   "head": "5a9cd0c5cb091f97fe353db5b2bd48a7f6e2a2a1",
+   "issue": 1195,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2141"
   },
   "R-BUG2143-569d724-1": {
    "closed": "2026-12-10T09:59:27.313690+00:00",
@@ -14295,8 +14317,8 @@
    "state": "review"
   },
   "BB55": {
-   "since": "2026-12-10T09:59:27.313690+00:00",
-   "state": "review"
+   "since": "2026-12-10T10:39:46.223541+00:00",
+   "state": "rework"
   },
   "BB56": {
    "since": "2026-12-10T10:04:59.408562+00:00",
