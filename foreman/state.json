@@ -257,7 +257,8 @@
   "BUG2093": {
    "merge-conflict": [
     "77f01c1ee03e390b691e310d970cf29ad8668cc6",
-    "626885d999a353a8cf40721caad5a6ef32ac77a9"
+    "626885d999a353a8cf40721caad5a6ef32ac77a9",
+    "c2f48900b66c9d941f3b8b5b7fcda8f9afb5929a"
    ]
   }
  },
@@ -389,7 +390,7 @@
   "C-BUG1812": 3,
   "C-BUG1816": 1,
   "C-BUG2088": 5,
-  "C-BUG2093": 2,
+  "C-BUG2093": 3,
   "C-BUG2094": 3,
   "C-N239": 4,
   "C-OS-F1": 9,
@@ -826,7 +827,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 61,
+  "count": 62,
   "date": "2026-12-10"
  },
  "digest": {
@@ -868,7 +869,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "fe8916bc129b8cb0",
+  "board": "8985a01b114b0d28",
   "prompts": "ebe150be5e1d69c4"
  },
  "main_red_since": {},
@@ -4686,6 +4687,15 @@
    "issue": 1079,
    "kind": "continue",
    "launched": "2026-12-10T05:20:47+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2093"
+  },
+  "C-BUG2093-3": {
+   "filed": "2026-12-10T06:27:19.052828+00:00",
+   "head": "c2f48900b66c9d941f3b8b5b7fcda8f9afb5929a",
+   "issue": 1094,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2093"
@@ -10406,6 +10416,7 @@
    "task": "BUG2093"
   },
   "R-BUG2093-c2f4890-2": {
+   "closed": "2026-12-10T06:27:19.052828+00:00",
    "filed": "2026-12-10T05:52:51.766281+00:00",
    "head": "c2f48900b66c9d941f3b8b5b7fcda8f9afb5929a",
    "issue": 1085,
@@ -13213,8 +13224,8 @@
    "state": "ready"
   },
   "BUG2093": {
-   "since": "2026-12-10T05:52:51.766281+00:00",
-   "state": "review"
+   "since": "2026-12-10T06:27:19.052828+00:00",
+   "state": "red"
   },
   "BUG2094": {
    "since": "2026-12-10T06:22:15.735518+00:00",
