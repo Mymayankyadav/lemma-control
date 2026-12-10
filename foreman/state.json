@@ -187,7 +187,8 @@
    ],
    "merge-conflict": [
     "10942c93d7c0500a5fc879a6425c3fd1fb6a2157",
-    "6d36ac9dbee7ab8ab02253c6068954a414db82d7"
+    "6d36ac9dbee7ab8ab02253c6068954a414db82d7",
+    "8deb945bd1df70d6a2f6d73bd51c965efe958612"
    ]
   }
  },
@@ -329,7 +330,7 @@
   "C-BUG1812": 3,
   "C-BUG1816": 1,
   "C-BUG2087": 1,
-  "C-BUG2088": 5,
+  "C-BUG2088": 6,
   "C-BUG2093": 4,
   "C-BUG2094": 3,
   "C-N239": 4,
@@ -771,7 +772,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 81,
+  "count": 82,
   "date": "2026-12-10"
  },
  "digest": {
@@ -813,7 +814,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "1be63af566aae03a",
+  "board": "1a98bb85389dafa9",
   "prompts": "ac4a2b53ca09a3fe"
  },
  "main_red_since": {},
@@ -2030,10 +2031,12 @@
    "task": "BUG2097"
   },
   "B-BUG2098-1": {
+   "closed": "2026-12-10T07:32:41.482140+00:00",
    "filed": "2026-12-10T07:27:40.769621+00:00",
    "head": null,
    "issue": 1113,
    "kind": "builder",
+   "launched": "2026-12-10T07:30:23+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2098"
@@ -4749,6 +4752,15 @@
    "issue": 1089,
    "kind": "continue",
    "launched": "2026-12-10T06:10:41+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2088"
+  },
+  "C-BUG2088-6": {
+   "filed": "2026-12-10T07:32:41.482140+00:00",
+   "head": "8deb945bd1df70d6a2f6d73bd51c965efe958612",
+   "issue": 1114,
+   "kind": "continue",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2088"
@@ -10442,6 +10454,7 @@
    "task": "BUG2086"
   },
   "R-BUG2088-8deb945-1": {
+   "closed": "2026-12-10T07:32:41.482140+00:00",
    "filed": "2026-12-10T07:07:32.446590+00:00",
    "head": "8deb945bd1df70d6a2f6d73bd51c965efe958612",
    "issue": 1102,
@@ -10452,6 +10465,7 @@
    "task": "BUG2088"
   },
   "R-BUG2088-8deb945-2": {
+   "closed": "2026-12-10T07:32:41.482140+00:00",
    "filed": "2026-12-10T07:07:32.446590+00:00",
    "head": "8deb945bd1df70d6a2f6d73bd51c965efe958612",
    "issue": 1103,
@@ -13380,8 +13394,8 @@
    "state": "building"
   },
   "BUG2088": {
-   "since": "2026-12-10T07:07:32.446590+00:00",
-   "state": "review"
+   "since": "2026-12-10T07:32:41.482140+00:00",
+   "state": "red"
   },
   "BUG2089": {
    "since": "2026-12-10T06:37:22.849678+00:00",
@@ -13420,8 +13434,8 @@
    "state": "done"
   },
   "BUG2098": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-10T07:32:41.482140+00:00",
+   "state": "building"
   },
   "BUG2099": {
    "since": "2026-12-09T22:19:07.927385+00:00",
