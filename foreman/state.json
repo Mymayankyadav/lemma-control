@@ -309,6 +309,11 @@
   }
  },
  "ci_failures": {
+  "BF6": {
+   "full-e2e": [
+    "cd94e0c8dc7fe58b8f748bad574ae83054fd05c7"
+   ]
+  },
   "BUG2088": {
    "fast-gate": [
     "6d36ac9dbee7ab8ab02253c6068954a414db82d7"
@@ -1051,8 +1056,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "65f5bf9864f4d37b",
-  "prompts": "64446cd6ea95eb08"
+  "board": "2455817ca7e00243",
+  "prompts": "fd501c3210b4e270"
  },
  "main_red_since": {},
  "merged": {
@@ -11990,6 +11995,7 @@
    "head": "037f9ddb1208b702b929f0e14779a95957df947b",
    "issue": 1222,
    "kind": "reviewer",
+   "launched": "2026-12-10T12:00:24+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2100"
@@ -12092,6 +12098,7 @@
    "task": "BUG2138"
   },
   "R-BUG2139-031e2dd-1": {
+   "closed": "2026-12-10T12:00:00.681466+00:00",
    "filed": "2026-12-10T11:43:00.882852+00:00",
    "head": "031e2dd7b72e7a7a235ddeff19d7e3d7f61cd1d9",
    "issue": 1219,
@@ -14740,8 +14747,8 @@
    "state": "done"
   },
   "BF6": {
-   "since": "2026-12-10T11:46:59.558913+00:00",
-   "state": "fixing"
+   "since": "2026-12-10T12:00:00.681466+00:00",
+   "state": "red"
   },
   "BUG1747": {
    "since": "2026-12-04T19:57:28.367011+00:00",
@@ -14996,8 +15003,8 @@
    "state": "red"
   },
   "BUG2139": {
-   "since": "2026-12-10T11:43:00.882852+00:00",
-   "state": "review"
+   "since": "2026-12-10T12:00:00.681466+00:00",
+   "state": "rework"
   },
   "BUG2140": {
    "since": "2026-12-10T10:28:35.926526+00:00",
