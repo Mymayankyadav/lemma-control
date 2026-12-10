@@ -866,10 +866,12 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b61c7bb351297904",
+  "board": "cb596cc4b8bc05b0",
   "prompts": "bdbe2b8642940d43"
  },
- "main_red_since": {},
+ "main_red_since": {
+  "lemma": "2026-12-10T00:57:57.903091+00:00"
+ },
  "merged": {
   "A15": {
    "at": "2026-12-05T05:08:41+00:00",
@@ -4562,10 +4564,12 @@
    "task": "BUG2088"
   },
   "C-BUG2088-2": {
+   "closed": "2026-12-10T00:57:57.903091+00:00",
    "filed": "2026-12-10T00:45:00.780532+00:00",
    "head": "0a1064d01c913f6732dc0415ec6270bc1b48a76b",
    "issue": 1076,
    "kind": "continue",
+   "launched": "2026-12-10T00:50:29+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2088"
@@ -12988,8 +12992,8 @@
    "state": "ready"
   },
   "BUG2088": {
-   "since": "2026-12-10T00:45:00.780532+00:00",
-   "state": "stalled"
+   "since": "2026-12-10T00:57:57.903091+00:00",
+   "state": "building"
   },
   "BUG2089": {
    "since": "2026-12-09T22:19:07.927385+00:00",
