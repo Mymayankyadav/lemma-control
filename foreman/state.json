@@ -676,6 +676,8 @@
   "R-BUG2091-3bc078d": 2,
   "R-BUG2093-626885d": 2,
   "R-BUG2093-77f01c1": 2,
+  "R-BUG2093-c2f4890": 2,
+  "R-BUG2094-16f97cb": 2,
   "R-BUG2094-1873bdd": 2,
   "R-BUG2094-8d4edf2": 2,
   "R-BUG2094-c08877a": 3,
@@ -833,7 +835,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 51,
+  "count": 55,
   "date": "2026-12-10"
  },
  "digest": {
@@ -875,7 +877,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "c9506c1fc91a047c",
+  "board": "cac931254c95330d",
   "prompts": "bb0c79169d43b648"
  },
  "main_red_since": {},
@@ -1880,19 +1882,23 @@
    "task": "BUG2085"
   },
   "B-BUG2086-1": {
+   "closed": "2026-12-10T05:52:51.766281+00:00",
    "filed": "2026-12-10T05:47:20.422943+00:00",
    "head": null,
    "issue": 1081,
    "kind": "builder",
+   "launched": "2026-12-10T05:50:23+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2086"
   },
   "B-BUG2087-1": {
+   "closed": "2026-12-10T05:52:51.766281+00:00",
    "filed": "2026-12-10T05:47:20.422943+00:00",
    "head": null,
    "issue": 1082,
    "kind": "builder",
+   "launched": "2026-12-10T05:50:37+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2087"
@@ -1909,10 +1915,12 @@
    "task": "BUG2088"
   },
   "B-BUG2089-1": {
+   "closed": "2026-12-10T05:52:51.766281+00:00",
    "filed": "2026-12-10T05:47:20.422943+00:00",
    "head": null,
    "issue": 1083,
    "kind": "builder",
+   "launched": "2026-12-10T05:50:52+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2089"
@@ -4688,6 +4696,7 @@
    "task": "BUG2094"
   },
   "C-BUG2094-3": {
+   "closed": "2026-12-10T05:52:51.766281+00:00",
    "filed": "2026-12-10T05:11:50.623534+00:00",
    "head": "8d4edf23a6636cd8c09a8469a7e18ad0be51967e",
    "issue": 1080,
@@ -10331,6 +10340,42 @@
    "refile_of": null,
    "task": "BUG2093"
   },
+  "R-BUG2093-c2f4890-1": {
+   "filed": "2026-12-10T05:52:51.766281+00:00",
+   "head": "c2f48900b66c9d941f3b8b5b7fcda8f9afb5929a",
+   "issue": 1084,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2093"
+  },
+  "R-BUG2093-c2f4890-2": {
+   "filed": "2026-12-10T05:52:51.766281+00:00",
+   "head": "c2f48900b66c9d941f3b8b5b7fcda8f9afb5929a",
+   "issue": 1085,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2093"
+  },
+  "R-BUG2094-16f97cb-1": {
+   "filed": "2026-12-10T05:52:51.766281+00:00",
+   "head": "16f97cb783b499c7c7a7129136f68755346bb945",
+   "issue": 1086,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2094"
+  },
+  "R-BUG2094-16f97cb-2": {
+   "filed": "2026-12-10T05:52:51.766281+00:00",
+   "head": "16f97cb783b499c7c7a7129136f68755346bb945",
+   "issue": 1087,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2094"
+  },
   "R-BUG2094-1873bdd-1": {
    "closed": "2026-12-09T23:09:59.265973+00:00",
    "filed": "2026-12-09T22:44:14.047128+00:00",
@@ -13079,20 +13124,20 @@
    "state": "done"
   },
   "BUG2086": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-10T05:52:51.766281+00:00",
+   "state": "building"
   },
   "BUG2087": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-10T05:52:51.766281+00:00",
+   "state": "building"
   },
   "BUG2088": {
    "since": "2026-12-10T01:30:18.849879+00:00",
    "state": "red"
   },
   "BUG2089": {
-   "since": "2026-12-09T22:19:07.927385+00:00",
-   "state": "ready"
+   "since": "2026-12-10T05:52:51.766281+00:00",
+   "state": "building"
   },
   "BUG2090": {
    "since": "2026-12-09T22:19:07.927385+00:00",
@@ -13107,12 +13152,12 @@
    "state": "ready"
   },
   "BUG2093": {
-   "since": "2026-12-10T05:47:20.422943+00:00",
-   "state": "building"
+   "since": "2026-12-10T05:52:51.766281+00:00",
+   "state": "review"
   },
   "BUG2094": {
-   "since": "2026-12-10T05:11:50.623534+00:00",
-   "state": "red"
+   "since": "2026-12-10T05:52:51.766281+00:00",
+   "state": "review"
   },
   "BUG2095": {
    "since": "2026-12-10T05:47:20.422943+00:00",
