@@ -607,7 +607,7 @@
   "R-BF4-5443382": 2,
   "R-BF4-9726740": 2,
   "R-BF5-4e43603": 2,
-  "R-BF5-9e4fb66": 2,
+  "R-BF5-9e4fb66": 3,
   "R-BF5-a2949b0": 2,
   "R-BUG1747-da3b981": 1,
   "R-BUG1749-4d1f485": 1,
@@ -668,6 +668,7 @@
   "R-BUG2086-1e66fa9": 1,
   "R-BUG2089-23bd887": 1,
   "R-BUG2091-3bc078d": 2,
+  "R-BUG2093-223ad38": 2,
   "R-BUG2093-626885d": 2,
   "R-BUG2093-77f01c1": 2,
   "R-BUG2093-c2f4890": 2,
@@ -829,7 +830,7 @@
   "R-OS-L6-937d9f7": 2
  },
  "daily": {
-  "count": 65,
+  "count": 68,
   "date": "2026-12-10"
  },
  "digest": {
@@ -871,7 +872,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "559724500783c6ac",
+  "board": "fe1e90a00a565370",
   "prompts": "8ad6f3f1cd4ebf70"
  },
  "main_red_since": {},
@@ -4739,6 +4740,7 @@
    "task": "BUG2093"
   },
   "C-BUG2093-4": {
+   "closed": "2026-12-10T06:57:28.725173+00:00",
    "filed": "2026-12-10T06:42:32.549437+00:00",
    "head": "c2f48900b66c9d941f3b8b5b7fcda8f9afb5929a",
    "issue": 1097,
@@ -9611,6 +9613,15 @@
    "refile_of": null,
    "task": "BF5"
   },
+  "R-BF5-9e4fb66-3": {
+   "filed": "2026-12-10T06:57:28.725173+00:00",
+   "head": "9e4fb6697a1739d7ff0c8287e79de5ca023f8e3f",
+   "issue": 1098,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BF5"
+  },
   "R-BF5-a2949b0-1": {
    "closed": "2026-12-09T20:18:18.251086+00:00",
    "filed": "2026-12-09T20:08:16.102578+00:00",
@@ -10413,6 +10424,24 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BUG2091"
+  },
+  "R-BUG2093-223ad38-1": {
+   "filed": "2026-12-10T06:57:28.725173+00:00",
+   "head": "223ad3807acd967e62567b97404f7937b4234d1b",
+   "issue": 1099,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2093"
+  },
+  "R-BUG2093-223ad38-2": {
+   "filed": "2026-12-10T06:57:28.725173+00:00",
+   "head": "223ad3807acd967e62567b97404f7937b4234d1b",
+   "issue": 1100,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BUG2093"
   },
   "R-BUG2093-626885d-1": {
    "closed": "2026-12-10T01:05:12.533244+00:00",
@@ -13114,8 +13143,8 @@
    "state": "done"
   },
   "BF5": {
-   "since": "2026-12-10T06:37:22.849678+00:00",
-   "state": "merging"
+   "since": "2026-12-10T06:57:28.725173+00:00",
+   "state": "review"
   },
   "BF6": {
    "since": "2026-12-09T22:14:16.413525+00:00",
@@ -13278,8 +13307,8 @@
    "state": "building"
   },
   "BUG2093": {
-   "since": "2026-12-10T06:42:32.549437+00:00",
-   "state": "red"
+   "since": "2026-12-10T06:57:28.725173+00:00",
+   "state": "review"
   },
   "BUG2094": {
    "since": "2026-12-10T06:22:15.735518+00:00",
