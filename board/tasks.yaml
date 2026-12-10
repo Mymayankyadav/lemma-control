@@ -1198,6 +1198,15 @@ tasks:
     lock: false
     lane: "roadmap"
     owner_after_merge: "Open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore"
+  - id: A25
+    repo: "lemma-android"
+    title: "Beta 2 in the app: move the browser Kit pin to lemma-browser main"
+    wave: 8
+    needs: []   # Control, 10 Dec 2026 (Mayank: "Ok let's start working on releasing beta"): B28-B40 and BF1-BF6 have merged (BF6 03b8c58); A23/A24's continuation that moves kit.sha
+    lock: true
+    lane: "roadmap"
+    crew: "claude"   # Control, 10 Dec 2026: Dot is out of capacity; Control files the reviewer orders and Claude sessions review. A chat builds.
+    owner_after_merge: "Install the next Lemma Canary and run the Beta 2 list in BETA-TESTS.md"
   - id: B28
     repo: "lemma-browser"
     title: "Toolbar and omnibox overlay"
