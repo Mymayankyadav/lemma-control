@@ -1647,6 +1647,110 @@ tasks:
     lock: true
     lane: "bugs"
     priority: 1   # Control, 10 Dec 2026 09:25 UTC: split from AB34 (lemma-android #38) by R-AB34-806b64b-2's B1; a Core contract change outside the Android task
+  - id: BUG2134
+    repo: "lemma"
+    title: "Keep unsaved editor input across save receipts, refreshes and conflicts (lemma issue #2134)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt W1 (5 findings: 3 Critical, 2 High), bughunt/2026-12-10
+  - id: BUG2135
+    repo: "lemma"
+    title: "Close Day keeps drafts, saves the chosen items and counts the right day (lemma issue #2135)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt W2 (6 findings: 1 Critical, 5 High), bughunt/2026-12-10
+  - id: BUG2136
+    repo: "lemma"
+    title: "Review rounds use the answer time, the current round and the current card version (lemma issue #2136)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt W3 (6 findings: 6 High), bughunt/2026-12-10
+  - id: BUG2137
+    repo: "lemma"
+    title: "Calendar and time log keep owner-zone times, DST folds and saved exclusions (lemma issue #2137)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt W4 (10 findings: 7 High, 3 Medium), bughunt/2026-12-10
+  - id: BUG2138
+    repo: "lemma"
+    title: "Today, Progress and goals count saved exclusions, full windows and owner dates (lemma issue #2138)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt W5 (5 findings: 4 High, 1 Medium), bughunt/2026-12-10
+  - id: BUG2139
+    repo: "lemma"
+    title: "Reader web: LaTeX dollars, 200% text layout and canonical Hindi search (lemma issue #2139)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt W6 (3 findings: 3 Medium), bughunt/2026-12-10
+  - id: BUG2140
+    repo: "lemma"
+    title: "MCP card, review and checkpoint edits apply to the right cards and order (lemma issue #2140) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt K1 (13 findings: 8 High, 5 Medium), bughunt/2026-12-10
+  - id: BUG2141
+    repo: "lemma"
+    title: "MCP sessions, proposals, transcription and generated names stay consistent (lemma issue #2141) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt K2 (9 findings: 1 Critical, 2 High, 5 Medium, 1 Low), bughunt/2026-12-10
+  - id: BUG2142
+    repo: "lemma"
+    title: "MCP reads and searches return complete, current results (lemma issue #2142) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt K3 (10 findings: 6 High, 4 Medium), bughunt/2026-12-10
+  - id: BUG2143
+    repo: "lemma"
+    title: "Notifications: owner rotation, repeats, leases and timer-stop retries (lemma issue #2143) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt K4 (8 findings: 5 High, 3 Medium), bughunt/2026-12-10
+  - id: BUG2144
+    repo: "lemma"
+    title: "Money broker sync: empty and older snapshots, forecasts, market dates and owner batches (lemma issue #2144) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt K5 (6 findings: 4 High, 2 Medium), bughunt/2026-12-10
+  - id: BUG2145
+    repo: "lemma"
+    title: "Money insights and supplies: snoozes, reversals, recurring series and stock estimates (lemma issue #2145) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt K6 (7 findings: 3 High, 3 Medium, 1 Low), bughunt/2026-12-10
+  - id: BUG2146
+    repo: "lemma"
+    title: "Reader import, capture replay, Gmail sync continuation and account deletion (lemma issue #2146) 🔒"
+    wave: 9
+    needs: []
+    lock: true
+    lane: "bugs"
+    priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt K7 (7 findings: 7 Medium), bughunt/2026-12-10
   - id: AB30
     repo: "lemma-android"
     title: "Harden A18: reviewers' notes from #17 (lemma-android issue #30) 🔒"
