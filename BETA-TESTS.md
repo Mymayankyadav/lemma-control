@@ -35,8 +35,8 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] B31: translate a Hindi page; open Reader view and Listen; save a page as PDF; share a page as a QR code. (Merged 10 Dec in BF5, lemma-browser #51; needs a browser build with it.)
 - [ ] B32: turn the camera off for a site in Site information; change Address bar to Top. (Merged 10 Dec in BF5, lemma-browser #51.)
 - [ ] B33: delete the last hour of browsing; pause and resume a download. (B33 merged 9 Dec, lemma-browser #27.)
-- [ ] B34: ask about a table with Hand-off, then attach Live and ask again.
-- [ ] B35: circle a button and ask; ask Claude to show where, and clear the marks.
+- [ ] B34: ask about a table with Hand-off, then attach Live and ask again. (Merged 10 Dec in BF6, lemma-browser #50, by Mayank's decision before its last full device run; needs a browser build with it.)
+- [ ] B35: circle a button and ask; ask Claude to show where, and clear the marks. (Merged 10 Dec in BF6, lemma-browser #50.)
 - [ ] B36: open an Internet Archive video › Save options › Save video file; a streaming site says why it can't. (Merged 10 Dec in BF5, lemma-browser #51.)
 - [ ] B37: ask where a news photo comes from. (Merged 10 Dec in BF5, lemma-browser #51.)
 - [ ] B38 and OS-L47: run a Quick research and open the report in the Reader. (OS-L47 merged 9 Dec, #2054; B38 merged 9 Dec, lemma-browser #31.)
