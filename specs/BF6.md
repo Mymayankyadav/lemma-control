@@ -10,6 +10,14 @@ A landing bundle (Mayank, 9 Dec 2026). B35 (#36, head 33d695e) is stacked on an 
 - **Fixed elsewhere, 5:** the B40 trio (BB45, on main), the B24 payment flake (BB42, in BF5), and `testFullscreenRotationWithThePersonalBrowser`. That last one is new: check it.
 B35 was approved twice on an earlier head; its last review rounds were about the docked Companion (specs/B35.md).
 
+### Control note (10 Dec 2026 08:20 UTC)
+
+BF5 has merged. On head eb1ef32 (main merged in), full-e2e run 48497275667 attempt 2 ran all 211 tests; 3 failed:
+- `FixtureTest#testB18AnswerArrivingInFullscreenAppearsAfterExit` (failed before BF5 too)
+- `FixtureTest#testB35DrawnCaptureRedactsBeforeEncoding` (failed before BF5 too)
+- `FixtureTest#testB39MiniDownloadUsesPickerAndSharedLibrary` (new since BF5: B39's mini download now runs through BF5's shared picker and Library flow)
+Fix the cause of each one, run e2e-check on those three, then one full run, and post Ready on the head whose full run finished green.
+
 ## Specification
 
 Done:
