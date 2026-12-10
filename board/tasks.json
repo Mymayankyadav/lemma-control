@@ -540,7 +540,7 @@
   },
   "AB30": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": true,
    "pr": null,
@@ -555,7 +555,7 @@
   },
   "AB31": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -2963,7 +2963,7 @@
   },
   "BUG2090": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
