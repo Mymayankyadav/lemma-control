@@ -5979,7 +5979,98 @@
    "scope_unreadable": [],
    "title": "Runbooks"
   },
+  "V11": {
+   "dependencies": [
+    "none (no new npm package)"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "members": [
+    "V11-01",
+    "V11-02",
+    "V11-03",
+    "V11-05",
+    "V11-04a",
+    "V11-04b",
+    "V11-04c",
+    "V11-04d",
+    "V11-06",
+    "V11-07",
+    "V11-08",
+    "V11-09"
+   ],
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "docs/current/V11.md",
+    "src/flags.ts",
+    "src/ui/**",
+    "src/styles/**",
+    "scripts/v7/**",
+    "tests/**",
+    "test/**",
+    "testing/**",
+    "**/tests/**",
+    "**/test/**",
+    "**/src/test/**",
+    "**/src/androidTest/**",
+    "**/src/fixtureTest/**",
+    "**/androidTest/**",
+    "**/fixtures/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "docs/v7/golden-candidates/v11/**",
+    "docs/current/V11-01.md",
+    "src/app/**",
+    "src/features/kit/**",
+    "src/features/tutor/TutorMark.tsx",
+    "public/**",
+    "docs/current/V11-02.md",
+    "docs/current/V11-03.md",
+    "src/features/life/**",
+    "src/features/money/**",
+    "docs/current/V11-05.md",
+    "src/features/home/**",
+    "src/features/review/**",
+    "src/features/project/**",
+    "src/features/projects/**",
+    "src/features/calendar/**",
+    "src/features/progress-v6/**",
+    "src/features/insights/**",
+    "docs/current/V11-04a.md",
+    "src/features/settings/**",
+    "docs/current/V11-04b.md",
+    "src/features/**",
+    "docs/current/V11-04c.md",
+    "src/features/tutor/**",
+    "src/features/checkpoint/**",
+    "src/features/focus/**",
+    "src/features/review-run/**",
+    "src/features/review-done/**",
+    "src/features/ritual/**",
+    "src/features/session/**",
+    "src/features/security/**",
+    "src/features/sign-in/**",
+    "src/features/oauth-consent/**",
+    "src/features/browser-hub/**",
+    "docs/current/V11-04d.md",
+    "src/features/week/**",
+    "src/features/planner/**",
+    "src/features/tasks/**",
+    "docs/current/V11-06.md",
+    "docs/current/V11-07.md",
+    "public/artwork/**",
+    "docs/current/V11-08.md",
+    "src/**",
+    "docs/current/V11-09.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The v11 look: tokens, mark, one AppBar, tabs, screens, calendar, rail and artwork"
+  },
   "V11-01": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6013,6 +6104,7 @@
    "title": "Tokens and the v11Look flag"
   },
   "V11-02": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6047,6 +6139,7 @@
    "title": "The Lemma mark and lockup"
   },
   "V11-03": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6078,6 +6171,7 @@
    "title": "One AppBar in four tiers"
   },
   "V11-04a": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6117,6 +6211,7 @@
    "title": "Hub screens on the hub tier"
   },
   "V11-04b": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6150,6 +6245,7 @@
    "title": "Money and Settings on the detail tier"
   },
   "V11-04c": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6182,6 +6278,7 @@
    "title": "Remaining product screens to hub or detail"
   },
   "V11-04d": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6224,6 +6321,7 @@
    "title": "Focus tier and headerless screens"
   },
   "V11-05": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6257,6 +6355,7 @@
    "title": "One tab style"
   },
   "V11-06": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6292,6 +6391,7 @@
    "title": "Calendar: one control strip and the five views"
   },
   "V11-07": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6324,6 +6424,7 @@
    "title": "Tablet and desktop rail"
   },
   "V11-08": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
@@ -6357,6 +6458,7 @@
    "title": "Artwork"
   },
   "V11-09": {
+   "bundle": "V11",
    "dependencies": [
     "none (no new npm package)"
    ],
