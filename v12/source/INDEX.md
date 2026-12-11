@@ -23,6 +23,7 @@ Sources, downloaded in full from the Owner's Drive links: `lemma-v9.4-complete-2
 | `calendar-v10/recommended/` | Renders of the 40 recommended picks (phone day and night at 2x, tablet and web day) and four contact sheets. |
 | `artwork/` | The artwork collection: all 1,000 SVGs in 40 collections (`artwork/artwork/<collection>/`), `manifest.json` with alt text, `screen-coverage.json` (suggested art for each of the 343 v9.4 families), the gallery, the atlas PDF and the docs. |
 | `expansion-2000/` | The artwork expansion: 1,000 more scenes (L1001 to L2000) and 1,000 compact icons (I0001 to I1000) in `scenes/<collection>/` and `icons/<collection>/`, with screen pairings (`START-HERE.md`, `placement-picks.json`), manifests, the gallery, the atlas PDF and QA. |
+| `icons/` | A guide to the 1,000 icons (from `lemma-icons-1000.zip`, the same files as `expansion-2000/icons/`): contact sheets of every icon on the day and night page, which collections suit which section (`icons-by-section.csv`), and how to use them. |
 | `v11/` | v11 for reference: `plan/` (plan, result summary, Control notes), `screens/` (16 PNGs), `lemma-mark.svg`, `specs/` (V11-01 to V11-09). |
 
 **Open a frame:** open it straight from disk in a browser, or serve the folder (for example `npx serve v12/source`, then `/v9.4/frames/day/money-overview-phone.html` or the atlas `/v9.4/frames/index.html`). Keep each `frames/` folder whole: pages load `../styles/` (and calendar pages `../scripts/calendar.js`). A frame's render has the same name: `v9.4/frames/day/<frame>.html` ↔ `v9.4/renders/<section>/<frame>-day.webp`.
@@ -1909,7 +1910,7 @@ Folder `artwork/artwork/40-environments-seasons/`
 
 ## Artwork expansion: scenes and icons
 
-`lemma-expansion-2000.zip` from the same Drive folder (not in the brief; added because it was made for these screens): 1,000 more scenes (L1001 to L2000, 4:3) and 1,000 compact icons (I0001 to I1000, 32 × 32 viewBox, shown at 24 px inside a larger labelled target), including shared controls such as navigation. `lemma-icons-1000.zip` in the Drive folder is the icons part of this package, file for file, so it is not repeated. Start with `expansion-2000/START-HERE.md` (scene and icon pairs for Android, core and Browser screens; also `placement-picks.json`), then `DESIGN-AND-INTEGRATION.md` and `SOURCE-AND-GAP-GUIDE.md`. `manifest.json` covers all 2,000 (`scene-manifest.json` and `icon-manifest.json` split them); `asset-index.ts` is a typed index. Browse them in `lemma-expansion-gallery.html` or `previews/lemma-expansion-atlas.pdf`.
+`lemma-expansion-2000.zip` from the same Drive folder (not in the brief; added because it was made for these screens): 1,000 more scenes (L1001 to L2000, 4:3) and 1,000 compact icons (I0001 to I1000, 32 × 32 viewBox, shown at 24 px inside a larger labelled target), including shared controls such as navigation. `lemma-icons-1000.zip` in the Drive folder is the icons part of this package, file for file, so it is not repeated; the Owner marked these icons for use across Lemma to enhance the visuals, and `icons/README.md` is the guide to them (contact sheets in `icons/sheets/`, suggested collections for each section in `icons/icons-by-section.csv`). Start with `expansion-2000/START-HERE.md` (scene and icon pairs for Android, core and Browser screens; also `placement-picks.json`), then `DESIGN-AND-INTEGRATION.md` and `SOURCE-AND-GAP-GUIDE.md`. `manifest.json` covers all 2,000 (`scene-manifest.json` and `icon-manifest.json` split them); `asset-index.ts` is a typed index. Browse them in `lemma-expansion-gallery.html` or `previews/lemma-expansion-atlas.pdf`.
 
 **Scenes**
 
@@ -4627,5 +4628,5 @@ The artwork subset and the calendar v10 copy on `assets-v11` are not repeated he
 ## Not included
 
 - `source-v9.4/source/` from the v9.4 zip (the frozen v9.3 deck and the original v9 HTML, 45 MB) and `source-v10/input/` from the calendar zip (another v9.3 deck copy, 23.9 MB): build inputs only. Ask Control if one is needed.
-- `lemma-icons-1000.zip` from the Drive folder: the same 1,000 icons and manifest as `expansion-2000/icons/` (checked file by file).
+- `lemma-icons-1000.zip` from the Drive folder: the same 1,000 icons and manifest as `expansion-2000/icons/` (checked file by file), so the zip is not copied; `icons/` is the guide to them.
 - Nothing else was left out of the four packages.

@@ -44739,5 +44739,21 @@
    "file": "expansion-2000/icons/i40-gestures-interaction/I1000-gesture-help.svg",
    "alt": "A fingertip sits beside a small question bubble."
   }
- ]
+ ],
+ "icons": {
+  "readme": "icons/README.md",
+  "svgs": "expansion-2000/icons/<collection>/",
+  "manifest": "expansion-2000/icon-manifest.json",
+  "bySection": "icons/icons-by-section.csv",
+  "sheets": [
+   "icons/sheets/icons-01-i01-i05.webp",
+   "icons/sheets/icons-02-i06-i10.webp",
+   "icons/sheets/icons-03-i11-i15.webp",
+   "icons/sheets/icons-04-i16-i20.webp",
+   "icons/sheets/icons-05-i21-i25.webp",
+   "icons/sheets/icons-06-i26-i30.webp",
+   "icons/sheets/icons-07-i31-i35.webp",
+   "icons/sheets/icons-08-i36-i40.webp"
+  ]
+ }
 }

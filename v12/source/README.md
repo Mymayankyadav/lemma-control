@@ -6,5 +6,6 @@ Source material for the v12 redesign, prepared by Control on 11 December 2026. *
 - `calendar-v10/`: the recommended route (one pick for each of 40 concepts), all 200 variants, renders of the picks.
 - `artwork/`: all 1,000 artwork SVGs with the manifest and the suggested art for each v9.4 family.
 - `expansion-2000/`: 1,000 more scenes and 1,000 compact icons, with screen pairings.
+- `icons/`: a guide to the 1,000 icons for use across Lemma: contact sheets and which collections suit which section.
 - `v11/`: the v11 plan, screens, mark and specs, for reference.
 - `v12-coverage-checklist.csv`: one row per v9.4 family; the v12 Drive folder is checked against it.
