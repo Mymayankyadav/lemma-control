@@ -325,6 +325,11 @@
   }
  },
  "ci_failures": {
+  "B41": {
+   "full-e2e": [
+    "2ab1cdcb77e4634529822f36a8d800e2cdcc8c1a"
+   ]
+  },
   "BB52": {
    "merge-conflict": [
     "4fd7d394a9bceb9ec4f2e4adc1e54db3644dbe93"
@@ -1149,7 +1154,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6e9fb8d03b579b76",
+  "board": "1d2921ae576fb492",
   "prompts": "47aa1e5f0a96fb73"
  },
  "main_red_since": {},
@@ -14787,8 +14792,8 @@
    "state": "done"
   },
   "B41": {
-   "since": "2026-12-10T15:11:37.731486+00:00",
-   "state": "fixing"
+   "since": "2026-12-11T08:08:01.191314+00:00",
+   "state": "red"
   },
   "B5": {
    "since": "2026-12-04T11:37:24.793483+00:00",
