@@ -32,7 +32,7 @@ Done =
   - `groups` is the owner's `life_site_groups` as `[{id, sites}]`, ordered by id;
   - `grants` is the owner's `life_site_grants` rows for `p_phone` with `revoked_at is null`, with the columns the owner can already select, ordered by id.
 
-  Register `contracts/v2/site-access-lease.schema.json` with a valid and an invalid fixture in `contracts/manifest.json`.
+  Add `contracts/v2/site-access-lease.schema.json` with valid and invalid fixtures, validated directly by the contract test. Control decision (11 Dec 2026): do not register it in `contracts/manifest.json`. Every manifest entry is generated into `src/contracts/index.ts` and Kotlin, and `contracts/generate.mjs` cannot express the bigint epoch or the camelCase policy snapshot; registering it fails the existing generator tests. Generator support is a later task.
 - **Broadcast.** `lemma_life.advance_site_access_epoch` also calls `realtime.send(jsonb_build_object('epoch', <new epoch>), 'site_access_epoch', lemma_life.life_command_topic(<owner>, k.id), true)` for each of the owner's `device` keys with `revoked_at is null`. It calls this only when `to_regprocedure('realtime.send(jsonb,text,text,boolean)')` is not null, so the PGlite harness without Realtime still advances the epoch.
   - The existing `life_command_wake_*` policies already limit that topic to the owning phone.
   - The epoch table is not added to any publication.
