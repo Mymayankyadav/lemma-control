@@ -2075,3 +2075,10 @@ tasks:
     lock: false
     lane: "roadmap"
     owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11
+    repo: "lemma"
+    title: "The v11 look: tokens, mark, one AppBar, tabs, screens, calendar, rail and artwork"
+    wave: 10
+    members: [V11-01, V11-02, V11-03, V11-05, V11-04a, V11-04b, V11-04c, V11-04d, V11-06, V11-07, V11-08, V11-09]   # Mayank, 11 Dec 2026 17:58 UTC: "start working on the new ui look fix everything in one pr per repo"; Control builds it
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, walk Today, Study, Calendar, Money, Settings and a checkpoint against assets-v11/v11/screens; approve or reject the v11 golden candidates"
