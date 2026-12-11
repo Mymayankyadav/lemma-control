@@ -325,11 +325,6 @@
   }
  },
  "ci_failures": {
-  "B41": {
-   "full-e2e": [
-    "2ab1cdcb77e4634529822f36a8d800e2cdcc8c1a"
-   ]
-  },
   "BB52": {
    "merge-conflict": [
     "4fd7d394a9bceb9ec4f2e4adc1e54db3644dbe93"
@@ -1154,8 +1149,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6715127b6add0374",
-  "prompts": "47aa1e5f0a96fb73"
+  "board": "fa6e64432ad9e327",
+  "prompts": "a6bece4808b622fd"
  },
  "main_red_since": {},
  "merged": {
@@ -1347,6 +1342,11 @@
   "B40": {
    "at": "2026-12-09T13:07:25+00:00",
    "pr": 28,
+   "repo": "lemma-browser"
+  },
+  "B41": {
+   "at": "2026-12-11T09:39:22+00:00",
+   "pr": 75,
    "repo": "lemma-browser"
   },
   "B5": {
@@ -14797,8 +14797,8 @@
    "state": "done"
   },
   "B41": {
-   "since": "2026-12-11T08:53:18.015149+00:00",
-   "state": "fixing"
+   "since": "2026-12-11T09:43:47.341175+00:00",
+   "state": "done"
   },
   "B5": {
    "since": "2026-12-04T11:37:24.793483+00:00",
@@ -14837,8 +14837,8 @@
    "state": "done"
   },
   "BB52": {
-   "since": "2026-12-11T07:32:50.365609+00:00",
-   "state": "red"
+   "since": "2026-12-11T09:43:47.341175+00:00",
+   "state": "fixing"
   },
   "BB53": {
    "since": "2026-12-10T12:10:42.212282+00:00",
