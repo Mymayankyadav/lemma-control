@@ -1,0 +1,33 @@
+{
+  "concepts": 40,
+  "variants": 200,
+  "deviceFrames": 600,
+  "sourceFramesPreserved": 943,
+  "sourceSha256": "fff06e07ad959cefad8089a6c396445edef86dbbc583abb5f54729968610eb1c",
+  "fixtureDate": "2026-11-09",
+  "defaultTimeZone": "Asia/Kolkata",
+  "totalDeviceFrames": 1543,
+  "mainHtmlBytes": 24687628,
+  "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+  "partial": false,
+  "modules": {
+    "atlas.css": "8a6338b6e9a8844e33af322b1bed8b5c807870a96e5161efbfff34a5de4e1ca5",
+    "atlas.js": "a39af97289871f42005fe0a1defa653667177146a7d7b5823c63284485116d59",
+    "build.py": "f95c3350c27959a50992838b7a9d77b6b0c7770ac22f03a1fb8ce2a31ba58295",
+    "collect.cjs": "04be2ee5c3e831aa12974c9e7fc0c68e560b0329bb140fc8afd80d9c9851c3be",
+    "connections.css": "be94640d8c2b05aff53337f3611b22aaf8df1322281355362e8b1bd24449f0c8",
+    "connections.js": "dc857a8b87d79abecae72a4be888752232a52ea58a67af4c5851a6a4f3d4159a",
+    "core.css": "53cbf74672e5e3046787836d9d011e1c1bb867723c9f219b3f93e0796267ec2b",
+    "core.js": "b75015f45d55d4fc6752bb37a3a95c4d566fb7e9e89fe49dfda700e5ec84594c",
+    "export.py": "baaa3f163c4fdda34db933931002ae550e93853e2cc89d739726c31d0e11947e",
+    "fonts.css": "89fc96ecd7996dd8784efdf6785fc99295dc2107b617ffbe836522597c6a80ee",
+    "foundation.css": "1feb023bee652a41643b4bb20f200bc55b49104685623d03b407c176cbba86db",
+    "foundation.js": "4459cbdd23691114b71cfc825cfae026f09da1deeda897a1dfdd4bbc82f5769c",
+    "integration.js": "5cbc5547ef169e78ca6e6a7b7779846fd81939e87c857192157326aa9f8ccec5",
+    "planning.css": "83a284cf2be2085a1b3b30bcfdd77bd6bc0317760d7c3c15950234e6355646f3",
+    "planning.js": "5c9691ac39338fbf84c3fb60b149f69bd362742da81a54a62f45279ed0470b41",
+    "recommendations.json": "869cc7067b303a28ed3dbba56c62d1724e52aba939910c59caa92347dcb375b3",
+    "source-foundation.css": "194786d6dc8f0393372c88e460d498382bf1ece8c3e5bf9da9824f926f755e6a",
+    "viewer.css": "ad3520bcdf8eb6e8304627e21e3ead654d3c8b15287e14a138eed5e303d6263e"
+  }
+}

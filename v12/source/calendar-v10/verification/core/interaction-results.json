@@ -1,0 +1,638 @@
+{
+  "timestamp": "2026-12-10T06:24:38.250Z",
+  "errors": [],
+  "checks": [
+    {
+      "name": "Month keyboard and focus retention",
+      "status": "pass"
+    },
+    {
+      "name": "Gap placement and Undo",
+      "status": "pass"
+    },
+    {
+      "name": "Create by upward drag",
+      "status": "pass"
+    },
+    {
+      "name": "Create and Escape cancel",
+      "status": "pass"
+    },
+    {
+      "name": "Create pointer cancellation",
+      "status": "pass"
+    },
+    {
+      "name": "Move, commit, move saved occurrence again and undo",
+      "status": "pass"
+    },
+    {
+      "name": "Resize end then start on the unsaved preview",
+      "status": "pass"
+    },
+    {
+      "name": "Move maintains a non-default saved duration",
+      "status": "pass"
+    },
+    {
+      "name": "Natural language capture and parsed range",
+      "status": "pass"
+    },
+    {
+      "name": "Duplicate to two exact dates; preserve source",
+      "status": "pass"
+    },
+    {
+      "name": "Remove, cancel, confirm, undo, inspect history",
+      "status": "pass"
+    },
+    {
+      "name": "Repeat weekly and select multi-week interval",
+      "status": "pass"
+    },
+    {
+      "name": "Scope future affects exactly four dates",
+      "status": "pass"
+    },
+    {
+      "name": "Block details linked fields and status",
+      "status": "pass"
+    },
+    {
+      "name": "Week grid drag move and Undo with selection context",
+      "status": "pass"
+    },
+    {
+      "name": "Day grid drag create opens editable draft and commits range",
+      "status": "pass"
+    },
+    {
+      "name": "Browse date and edits survive changing view inside the same variant",
+      "status": "pass"
+    },
+    {
+      "name": "Browse date switch on mobile native selector",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/a/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/b/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/c/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/d/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/e/web",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 1/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 2/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 3/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 4/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 5/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 6/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 7/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 8/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 9/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 10/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 11/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 12/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 13/e/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/a/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/b/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/c/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/d/phone",
+      "status": "pass"
+    },
+    {
+      "name": "Action reachability 14/e/phone",
+      "status": "pass"
+    }
+  ]
+}

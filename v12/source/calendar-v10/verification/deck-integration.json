@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "name": "200 variants and 600 new device frames",
+      "pass": true
+    },
+    {
+      "name": "Default is current calendar concept",
+      "pass": true
+    },
+    {
+      "name": "Variant control opens B",
+      "pass": true
+    },
+    {
+      "name": "Five-variant comparison renders and opens chosen alternative",
+      "pass": true
+    },
+    {
+      "name": "Concept selector preserves variant",
+      "pass": true
+    },
+    {
+      "name": "Phone switch preserves concept and variant",
+      "pass": true
+    },
+    {
+      "name": "Night palette updates actual canvas",
+      "pass": true
+    },
+    {
+      "name": "Design rationale contains linked sources",
+      "pass": true
+    },
+    {
+      "name": "Index exposes 40 concepts and 200 choices",
+      "pass": true
+    },
+    {
+      "name": "Reset restores local state without route change",
+      "pass": true
+    },
+    {
+      "name": "Original 943 frames remain reachable",
+      "pass": true
+    },
+    {
+      "name": "Deep link resolves a new variant",
+      "pass": true
+    },
+    {
+      "name": "All 6 source palettes map to new screen",
+      "pass": true
+    },
+    {
+      "name": "Narrow viewer controls stay inside viewport",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

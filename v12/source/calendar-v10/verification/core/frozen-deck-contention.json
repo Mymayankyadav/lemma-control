@@ -1,0 +1,38 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "name": "Frozen main HTML opens the all-day editor through its ordinary 07C control",
+      "status": "pass"
+    },
+    {
+      "name": "Frozen day and month share the selected range, including edit, cancel and undo",
+      "status": "fail",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#review-stage iframe').contentFrame().locator('[data-cc=go-day]')\u001b[22m\n"
+    },
+    {
+      "name": "Main-deck comparison preserves unsaved all-day edits on the original alternative",
+      "status": "fail",
+      "error": "page.waitForFunction: Timeout 30000ms exceeded."
+    },
+    {
+      "name": "An active 24B study timer continues through comparison without state mutation",
+      "status": "fail",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#review-stage iframe').contentFrame().locator('[data-p-action=timer-main]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-p-value=\"\" data-p-action=\"timer-main\" class=\"lc-button is-primary p10-btn\">Start focus</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n"
+    },
+    {
+      "name": "The timer and proof checks persist across the ordinary device control",
+      "status": "fail",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#device-switch [data-device=phone]')\u001b[22m\n\u001b[2m    - locator resolved to <button aria-label=\"Phone\" data-device=\"phone\" aria-pressed=\"false\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"calendar10-dialog-head\">…</div> from <dialog open=\"\" data-device=\"web\" id=\"calendar10-comparison\" aria-labelledby=\"calendar10-comparison-title\" class=\"calendar10-dialog calendar10-comparison\">…</dialog> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"calendar10-dialog-head\">…</div> from <dialog open=\"\" data-device=\"web\" id=\"calendar10-comparison\" aria-labelledby=\"calendar10-comparison-title\" class=\"calendar1"
+    },
+    {
+      "name": "Opening another 24 alternative leaves the paused B record independent",
+      "status": "fail",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#calendar10-compare')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"calendar10-compare\" title=\"Compare all five variants\" aria-label=\"Compare all five variants\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n"
+    },
+    {
+      "name": "Embedded CSS and JavaScript sources have the frozen module identities",
+      "status": "pass"
+    }
+  ]
+}

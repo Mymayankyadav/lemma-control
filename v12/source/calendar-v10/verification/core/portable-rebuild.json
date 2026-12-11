@@ -1,0 +1,37 @@
+{
+  "scope": "Rebuild from the editable modules and immutable source HTML included in the assembled release folder, using an isolated output directory. Original release assets were read only. Includes the final reference stylesheet.",
+  "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+  "identicalArtifacts": 6,
+  "files": {
+    "lemma-calendar-design-review-v10.html": {
+      "sha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+      "rebuildSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+      "identical": true
+    },
+    "screen-preview.html": {
+      "sha256": "62b247a8e8656e35ae4f30a08698b8030c7d4c42610c3e8345b5ad7fee055e7a",
+      "rebuildSha256": "62b247a8e8656e35ae4f30a08698b8030c7d4c42610c3e8345b5ad7fee055e7a",
+      "identical": true
+    },
+    "CONCEPTS.json": {
+      "sha256": "8d46c6a03fbcce167f2253cc7e52f14fe3c1b15e8e6c103096ccb21d74aa0dc3",
+      "rebuildSha256": "8d46c6a03fbcce167f2253cc7e52f14fe3c1b15e8e6c103096ccb21d74aa0dc3",
+      "identical": true
+    },
+    "RECOMMENDED-ROUTE.json": {
+      "sha256": "869cc7067b303a28ed3dbba56c62d1724e52aba939910c59caa92347dcb375b3",
+      "rebuildSha256": "869cc7067b303a28ed3dbba56c62d1724e52aba939910c59caa92347dcb375b3",
+      "identical": true
+    },
+    "SCREEN-COVERAGE.csv": {
+      "sha256": "da285e29dedc3f1fb41e763d1ee17b3a2371d2666104f7b98fb9989fcc620fd2",
+      "rebuildSha256": "da285e29dedc3f1fb41e763d1ee17b3a2371d2666104f7b98fb9989fcc620fd2",
+      "identical": true
+    },
+    "build-manifest.json": {
+      "sha256": "eb61ccc95fdeccbf80df97d96e2b66d8af2f138e3ccebca70e1ed85782bb390f",
+      "rebuildSha256": "eb61ccc95fdeccbf80df97d96e2b66d8af2f138e3ccebca70e1ed85782bb390f",
+      "identical": true
+    }
+  }
+}

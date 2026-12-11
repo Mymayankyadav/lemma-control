@@ -1,0 +1,106 @@
+{
+  "timestamp": "2026-12-10T06:25:37.196Z",
+  "errors": [],
+  "checks": [
+    {
+      "name": "Day dial exposes a labeled time scale and keyboard-operable arcs",
+      "status": "pass"
+    },
+    {
+      "name": "Week phone rail can return from Friday to Monday within the same week",
+      "status": "pass"
+    },
+    {
+      "name": "No simulated openings appear on a fully occupied three-day span",
+      "status": "pass"
+    },
+    {
+      "name": "Empty day does not show an unrelated selected Monday block",
+      "status": "pass"
+    },
+    {
+      "name": "Relative date preview shows the actual destination agenda",
+      "status": "pass"
+    },
+    {
+      "name": "Template selection and timing agree on first render and reset",
+      "status": "pass"
+    },
+    {
+      "name": "Date-only move carries the original start and duration",
+      "status": "pass"
+    },
+    {
+      "name": "Move destination list does not invent a slot in a full calendar",
+      "status": "pass"
+    },
+    {
+      "name": "Generic editor validates ordered times and preserves Busy classification",
+      "status": "pass"
+    },
+    {
+      "name": "Create form can reserve Busy time and save at the day boundary",
+      "status": "pass"
+    },
+    {
+      "name": "Delete preview and undo preserve the full chronological action trail",
+      "status": "pass"
+    },
+    {
+      "name": "Deleting one overlapping event only releases previously exclusive minutes",
+      "status": "pass"
+    },
+    {
+      "name": "Weekly pattern time cells retain integral duration after changing start",
+      "status": "pass"
+    },
+    {
+      "name": "Monthly anchor controls ordinal and calendar-day recurrences",
+      "status": "pass"
+    },
+    {
+      "name": "Term canvas supports exclusions and ordinary reinstatement",
+      "status": "pass"
+    },
+    {
+      "name": "Extended term continues past a year and six-week paging advances",
+      "status": "pass"
+    },
+    {
+      "name": "An entirely excluded short term never commits false occurrences",
+      "status": "pass"
+    },
+    {
+      "name": "Propagation retains previously edited times outside a second scope",
+      "status": "pass"
+    },
+    {
+      "name": "Repeated save is idempotent for the exact same duplicate",
+      "status": "pass"
+    },
+    {
+      "name": "Dossier type and status update both the visible receipt and record",
+      "status": "pass"
+    },
+    {
+      "name": "Exact date/month/day selectors keep data isolated across A–E",
+      "status": "pass"
+    },
+    {
+      "name": "All-day date-range creation uses inclusive UI and exclusive storage",
+      "status": "pass"
+    },
+    {
+      "name": "All-day range survives day, month and details routes",
+      "status": "pass"
+    },
+    {
+      "name": "Busy all-day closes timed openings while free date range leaves them available",
+      "status": "pass"
+    },
+    {
+      "name": "All-day strip ends before exclusive boundary and opens from week grid",
+      "status": "pass"
+    }
+  ]
+}

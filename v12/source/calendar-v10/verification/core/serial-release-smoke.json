@@ -1,0 +1,22 @@
+{
+  "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+  "sourceSha256": "b75015f45d55d4fc6752bb37a3a95c4d566fb7e9e89fe49dfda700e5ec84594c",
+  "styleSha256": "53cbf74672e5e3046787836d9d011e1c1bb867723c9f219b3f93e0796267ec2b",
+  "passed": 3,
+  "total": 3,
+  "errors": [],
+  "checks": [
+    {
+      "name": "The phone cross-date move initially selects its Wednesday destination and accepts a new date",
+      "status": "pass"
+    },
+    {
+      "name": "Returning to an open all-day creation draft from another date keeps its inclusive three-day span",
+      "status": "pass"
+    },
+    {
+      "name": "The saved range opens from the day, permits a date-only edit and restores that edit with Undo",
+      "status": "pass"
+    }
+  ]
+}

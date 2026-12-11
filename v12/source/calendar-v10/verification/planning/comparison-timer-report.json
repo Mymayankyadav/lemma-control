@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "name": "Opening comparison preserves the running start, proof steps and live record",
+      "pass": true
+    },
+    {
+      "name": "Closing comparison preserves active timer and selected proof step",
+      "pass": true
+    },
+    {
+      "name": "Natural expiry while comparison is open emits exactly one completed entry",
+      "pass": true,
+      "details": {
+        "ended": 1,
+        "log": [
+          {
+            "what": "Started",
+            "at": 0
+          },
+          {
+            "what": "Interval elapsed",
+            "at": 1500
+          }
+        ]
+      }
+    },
+    {
+      "name": "Completion and closing comparison preserve proof progress",
+      "pass": true
+    },
+    {
+      "name": "No page errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": []
+}

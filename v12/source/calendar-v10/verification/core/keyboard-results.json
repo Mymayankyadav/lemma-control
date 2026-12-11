@@ -1,0 +1,29 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "name": "Keyboard-only natural-language creation, confirmation focus, and Undo",
+      "status": "pass"
+    },
+    {
+      "name": "Keyboard-only move nudge with saved original duration",
+      "status": "pass"
+    },
+    {
+      "name": "Keyboard-only duration selection and saved endpoints",
+      "status": "pass"
+    },
+    {
+      "name": "Keyboard-only recurrence includes a selected weekday and excludes one occurrence",
+      "status": "pass"
+    },
+    {
+      "name": "Date-range dialog Escape preserves the record and returns to its opener",
+      "status": "pass"
+    },
+    {
+      "name": "Timed editor Escape returns to the exact selected item",
+      "status": "pass"
+    }
+  ]
+}

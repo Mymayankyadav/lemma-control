@@ -1,0 +1,1748 @@
+[
+  {
+    "id": 1,
+    "slug": "day-plan",
+    "title": "Day plan",
+    "group": "Calendar essentials",
+    "route": "/calendar?view=day",
+    "summary": "Read the commitments and free time in one study day.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37034?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "Time marks",
+        "layout": "Vertical timeline",
+        "idea": "Vertical hour ruler with blocks proportionate to duration, an open interval selected and a next action beside it.",
+        "tradeoff": "Precise time placement on a familiar grid."
+      },
+      {
+        "name": "Study dial",
+        "layout": "Radial time dial",
+        "idea": "Select a labeled event arc or its matching list item to inspect the date and nearby openings.",
+        "tradeoff": "Day shape is easy to perceive; exact ranges appear in the detail."
+      },
+      {
+        "name": "Daybook",
+        "layout": "Ruled ledger",
+        "idea": "Chronological entries in a ruled two-column ledger; select an entry to open its time and links.",
+        "tradeoff": "Readable for sequential review; spatial gaps need a printed duration."
+      },
+      {
+        "name": "Dayparts",
+        "layout": "Daypart panels",
+        "idea": "Morning, afternoon and evening panels with occupied minutes and open windows; select a segment.",
+        "tradeoff": "Broad dayparts aid planning at the cost of minute-level position."
+      },
+      {
+        "name": "Next up",
+        "layout": "Upcoming block stack",
+        "idea": "One large upcoming block with a compact day strip, a previous entry and the item after it; step through blocks.",
+        "tradeoff": "The next commitment leads while the rest stays one action away."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "rolling-three-days",
+    "title": "Rolling three days",
+    "group": "Calendar essentials",
+    "route": "/calendar?view=three-days",
+    "summary": "Find room for study in a three-day window.",
+    "sources": [
+      "https://www.morgen.so/guides/how-to-navigate-your-calendar-in-morgen"
+    ],
+    "variants": [
+      {
+        "name": "Three columns",
+        "layout": "Aligned three-day grid",
+        "idea": "Three aligned day columns on one time grid; pick a day/time directly.",
+        "tradeoff": "Aligned axes reveal collisions across nearby dates."
+      },
+      {
+        "name": "Contact sheet",
+        "layout": "Selectable small multiples",
+        "idea": "Three small multiples with identical axes and one enlarged selection; promote a miniature.",
+        "tradeoff": "Small multiples aid comparison while reserving detail for one day."
+      },
+      {
+        "name": "Rolling strip",
+        "layout": "Continuous time ribbon",
+        "idea": "A continuous 72-hour ribbon with midnight breaks and a movable day window.",
+        "tradeoff": "A continuous strip makes transitions across midnight clear."
+      },
+      {
+        "name": "Day index",
+        "layout": "Indexed daily agenda",
+        "idea": "Three dated tabs and a full-width selected agenda; switch focus without horizontal scrolling.",
+        "tradeoff": "One full-width agenda remains readable on a narrow phone."
+      },
+      {
+        "name": "Gaps",
+        "layout": "Free-window comparison",
+        "idea": "Three day cards ranked by their longest free interval, with comparable minute bars; choose a suitable gap.",
+        "tradeoff": "Free-time comparison takes precedence over full event details."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "week-board",
+    "title": "Week board",
+    "group": "Calendar essentials",
+    "route": "/calendar?view=week",
+    "summary": "Compare study paths and commitments across a week.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37034?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "Weekly grid",
+        "layout": "Seven-day schedule grid",
+        "idea": "Move or resize blocks on a seven-day grid. On phone, the date rail opens a precise three-day window.",
+        "tradeoff": "A familiar grid supports time-of-day comparison."
+      },
+      {
+        "name": "Week ledger",
+        "layout": "Day-by-day ledger",
+        "idea": "Days as rows, an occupancy sparkbar for each, and time-ordered event text.",
+        "tradeoff": "Rows give long activity titles room to breathe."
+      },
+      {
+        "name": "Subject lanes",
+        "layout": "Subject-by-day matrix",
+        "idea": "Real Analysis, Topology and Linear Algebra as rows against day columns; choose a path.",
+        "tradeoff": "Study-path grouping highlights subject balance."
+      },
+      {
+        "name": "Week foldout",
+        "layout": "Weekday and weekend columns",
+        "idea": "Five workdays dominate, Saturday and Sunday share a condensed weekend panel; expand a weekend day.",
+        "tradeoff": "Weekdays gain width while weekend detail is disclosed on demand."
+      },
+      {
+        "name": "Week ribbon",
+        "layout": "Horizontal occupancy bands",
+        "idea": "Seven equally sized occupancy strips with a draggable focus window; inspect one date in a panel below.",
+        "tradeoff": "Compact strips make week occupancy easy to compare."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "month-overview",
+    "title": "Month overview",
+    "group": "Calendar essentials",
+    "route": "/calendar?view=month",
+    "summary": "Find a date by study load, commitments or upcoming deadlines.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37034?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "Month pages",
+        "layout": "Monthly event grid",
+        "idea": "Full month with named events in large cells and a selected date's action strip.",
+        "tradeoff": "Named dates support recognition, with limited room in dense cells."
+      },
+      {
+        "name": "Monthly index",
+        "layout": "Date index with page detail",
+        "idea": "Numbered dates in a narrow continuous list and wider active-week details; jump via list.",
+        "tradeoff": "A narrow date index preserves generous space for one selected schedule."
+      },
+      {
+        "name": "Study heatmap",
+        "layout": "Weighted date matrix",
+        "idea": "Month matrix filled by planned minutes; choose a cell to see its components.",
+        "tradeoff": "The relative density reads quickly; exact minutes require selection."
+      },
+      {
+        "name": "Week bands",
+        "layout": "Weekly bands",
+        "idea": "One wide row per calendar week with daily block markers and a common selected-day line.",
+        "tradeoff": "Whole-week bands facilitate workload comparison."
+      },
+      {
+        "name": "Deadline map",
+        "layout": "Chronological deadline spine",
+        "idea": "Month divided into weekly columns, significant deadlines anchored on a central day axis; select a due marker.",
+        "tradeoff": "The deadline sequence leads while ordinary commitments stay in date details."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "agenda",
+    "title": "Agenda",
+    "group": "Calendar essentials",
+    "route": "/calendar?view=agenda",
+    "summary": "Read an ordered plan or identify an available interval.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37034?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "Date spine",
+        "layout": "Dated timeline",
+        "idea": "Sequential entries grouped by date, with adjacent time range and path.",
+        "tradeoff": "Chronology reads naturally from top to bottom."
+      },
+      {
+        "name": "Time ledger",
+        "layout": "Agenda table",
+        "idea": "Row columns for date, start, title, path and duration; select a row for more.",
+        "tradeoff": "Aligned columns support exact comparison across dates."
+      },
+      {
+        "name": "Free intervals",
+        "layout": "Gap-first agenda",
+        "idea": "Interleave named commitments with open gaps and a direct “Use this time” action.",
+        "tradeoff": "Explicit gaps make booking time easy and lengthen the agenda."
+      },
+      {
+        "name": "Path index",
+        "layout": "Grouped path index",
+        "idea": "Collapsible subject sections, with chronology inside each and a date filter.",
+        "tradeoff": "Path grouping supports subject work across different dates."
+      },
+      {
+        "name": "Day cards",
+        "layout": "One-day card deck",
+        "idea": "Horizontal date navigator and one compact sheet per day; switch one day at a time.",
+        "tradeoff": "One date stays prominent with simple next-day navigation."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "jump-to-date",
+    "title": "Jump to date",
+    "group": "Calendar essentials",
+    "route": "/calendar/date",
+    "summary": "Choose a precise civil date and inspect its schedule.",
+    "sources": [
+      "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/"
+    ],
+    "variants": [
+      {
+        "name": "Month picker",
+        "layout": "Civil date grid",
+        "idea": "Monday-first grid with current and selected date differentiated.",
+        "tradeoff": "Direct date selection uses a familiar month surface."
+      },
+      {
+        "name": "Year index",
+        "layout": "Twelve-month index",
+        "idea": "Twelve month miniatures with selected month enlarged beneath; select month, then day.",
+        "tradeoff": "A year can be scanned in one view with smaller date marks."
+      },
+      {
+        "name": "Type a date",
+        "layout": "Typed date command",
+        "idea": "Date command input with a validated absolute date and small contextual week; accept result.",
+        "tradeoff": "An explicit date field is quickest for a known destination."
+      },
+      {
+        "name": "Week navigator",
+        "layout": "Calendar week list",
+        "idea": "List of calendar weeks with their date ranges; select a week and then a weekday.",
+        "tradeoff": "Week ranges suit term planning and require a second day choice."
+      },
+      {
+        "name": "Offset ruler",
+        "layout": "Relative date ruler",
+        "idea": "Relative jumps of one day, a week and a month; show exact destination before opening.",
+        "tradeoff": "Relative jumps are quick when the destination month is unfamiliar."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "create-block",
+    "title": "Create a time block",
+    "group": "Calendar essentials",
+    "route": "/calendar/blocks/new",
+    "summary": "Place a named study or personal block into the calendar.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/adding-events-and-tasks"
+    ],
+    "variants": [
+      {
+        "name": "Paint time",
+        "layout": "Direct interval selection",
+        "idea": "Drag an empty time range; the draft carries exact times and duration.",
+        "tradeoff": "An interval can be chosen in one gesture with an equivalent form."
+      },
+      {
+        "name": "Quick capture",
+        "layout": "Parsed capture form",
+        "idea": "Interpret a sentence about a study session; correct the parsed date/time/path before saving.",
+        "tradeoff": "Natural phrasing is fast when the interpreted fields are reviewed."
+      },
+      {
+        "name": "Time form",
+        "layout": "Timed or all-day event form",
+        "idea": "Choose clock times or an inclusive civil-date range, then save its availability and study details.",
+        "tradeoff": "Exact inputs support both date ranges and timed events, with little spatial context during entry."
+      },
+      {
+        "name": "Use a gap",
+        "layout": "Available-window chooser",
+        "idea": "Choose an available interval, fit a preset length inside it, then name the time block.",
+        "tradeoff": "Available windows reduce overlap risk."
+      },
+      {
+        "name": "From a template",
+        "layout": "Study template shelf",
+        "idea": "Pick a review, proof or reading session with a duration and path; choose its date/time.",
+        "tradeoff": "Reusable study starters reduce repeated entry."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "move-block",
+    "title": "Move a block",
+    "group": "Calendar essentials",
+    "route": "/calendar/blocks/move",
+    "summary": "Change a block’s date or start while preserving its duration.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/editing-events-and-tasks"
+    ],
+    "variants": [
+      {
+        "name": "Ghost and drop",
+        "layout": "Ghost placement grid",
+        "idea": "The original remains faint while the destination range snaps to a new slot, preserving length.",
+        "tradeoff": "The source and destination stay spatially connected."
+      },
+      {
+        "name": "Destination list",
+        "layout": "Ranked destination list",
+        "idea": "Select a free candidate by date and range, with the source shown just above the list.",
+        "tradeoff": "A candidate list reduces searching for viable free time."
+      },
+      {
+        "name": "Time nudge",
+        "layout": "Time and date steppers",
+        "idea": "Explicit day and quarter-hour controls, corresponding updated range, and an Apply action.",
+        "tradeoff": "Small adjustments can be made without pointing precisely."
+      },
+      {
+        "name": "Across dates",
+        "layout": "Destination month picker",
+        "idea": "Select a destination in a small month grid, retain the start time, then confirm.",
+        "tradeoff": "A long jump preserves the existing clock time."
+      },
+      {
+        "name": "Before/after",
+        "layout": "Before-and-after schedules",
+        "idea": "Compare source and draft in aligned day schedules beside a date/time editor.",
+        "tradeoff": "Side-by-side schedules expose the consequences of a move."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "resize-duration",
+    "title": "Resize duration",
+    "group": "Calendar essentials",
+    "route": "/calendar/blocks/resize",
+    "summary": "Adjust a time boundary and inspect the resulting duration.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/editing-events-and-tasks"
+    ],
+    "variants": [
+      {
+        "name": "Edge handles",
+        "layout": "Two-endpoint time grid",
+        "idea": "Show both handles and move the end independently on a vertical time ribbon.",
+        "tradeoff": "Independent handles give fine control of either boundary."
+      },
+      {
+        "name": "Duration presets",
+        "layout": "Duration preset sheet",
+        "idea": "Select a duration chip; end time updates with the fixed start shown.",
+        "tradeoff": "Common study lengths are available in one selection."
+      },
+      {
+        "name": "Endpoint form",
+        "layout": "Paired time fields",
+        "idea": "Start and end fields flank a printed duration; select and edit just one endpoint.",
+        "tradeoff": "An exact start and end remain editable without dragging."
+      },
+      {
+        "name": "Boundary ruler",
+        "layout": "Horizontal boundary ruler",
+        "idea": "Select an end time on a horizontal marked scale while the start is pinned.",
+        "tradeoff": "A fixed origin makes a changed end easy to inspect."
+      },
+      {
+        "name": "Fit the gap",
+        "layout": "Available-time window",
+        "idea": "Offer remaining continuous time before a known following commitment and preview the result.",
+        "tradeoff": "The next commitment determines the usable upper bound."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "duplicate-block",
+    "title": "Duplicate a block",
+    "group": "Calendar essentials",
+    "route": "/calendar/blocks/duplicate",
+    "summary": "Schedule an independent copy of a study commitment.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/keyboard-shortcuts"
+    ],
+    "variants": [
+      {
+        "name": "Place a copy",
+        "layout": "Copy placement grid",
+        "idea": "Visible source and new destination; embedded copy symbol distinguishes copy from move.",
+        "tradeoff": "Placement makes the additional block visible before committing."
+      },
+      {
+        "name": "Copy to dates",
+        "layout": "Multi-date calendar",
+        "idea": "Select exact dates on a month sheet and preview each separate duplicate before applying.",
+        "tradeoff": "Batch duplication can target nonconsecutive dates."
+      },
+      {
+        "name": "Copy and adjust",
+        "layout": "Editable copy sheet",
+        "idea": "Form seeded with source title, material and length; edit only the new block.",
+        "tradeoff": "The original metadata is available in an editable copy."
+      },
+      {
+        "name": "One-week offset",
+        "layout": "Two-week comparison",
+        "idea": "Compare this and next week, preserving weekday/time and confirming the additional entry.",
+        "tradeoff": "Keeping the same weekday is efficient for a one-off repeat."
+      },
+      {
+        "name": "Linked material",
+        "layout": "Study-link checklist",
+        "idea": "Select which optional task/checkpoint links to carry; review the copy and source separately.",
+        "tradeoff": "Choosing copied study links takes an extra explicit step."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "delete-undo",
+    "title": "Delete and undo",
+    "group": "Calendar essentials",
+    "route": "/calendar/blocks/delete",
+    "summary": "Remove one planned block and restore it through local Undo.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37034?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "Review sheet",
+        "layout": "Removal confirmation",
+        "idea": "Review the selected item and its exact date before confirming removal.",
+        "tradeoff": "A concise review makes the affected block identifiable."
+      },
+      {
+        "name": "Before and after",
+        "layout": "Occupancy comparison",
+        "idea": "Two occupancy strips show the 50-minute interval the removal releases.",
+        "tradeoff": "A visual comparison shows exactly which time becomes free."
+      },
+      {
+        "name": "Agenda removal",
+        "layout": "Agenda row action",
+        "idea": "Select a named block from a dated list, remove it in place, and restore it with Undo.",
+        "tradeoff": "In-place removal preserves chronology and nearby context."
+      },
+      {
+        "name": "Link impact",
+        "layout": "Study link impact diagram",
+        "idea": "Review the original task, path and the calendar allocation before removing only the block.",
+        "tradeoff": "Linked study material remains identifiable during removal."
+      },
+      {
+        "name": "Activity history",
+        "layout": "Local activity ledger",
+        "idea": "Remove the selected item and restore it through a dated local history entry.",
+        "tradeoff": "A reversible history entry makes recovery discoverable."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "repeat-pattern",
+    "title": "Repeat pattern",
+    "group": "Calendar essentials",
+    "route": "/calendar/blocks/repeat",
+    "summary": "Define the cadence of a recurring study commitment.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37115?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "Weekly rhythm",
+        "layout": "Seven-day pattern grid",
+        "idea": "Toggle weekdays on an hour grid and adjust the start and end shared by the selected occurrences.",
+        "tradeoff": "Weekday toggles map directly to a recurring study habit."
+      },
+      {
+        "name": "Rule sentence",
+        "layout": "Inline recurrence sentence",
+        "idea": "Compose frequency, weekday and end condition with inline controls and examples.",
+        "tradeoff": "A readable sentence exposes rule components in sequence."
+      },
+      {
+        "name": "Month positions",
+        "layout": "Monthly rule grid",
+        "idea": "Choose an ordinal weekday or a date number in a month with matched future cells.",
+        "tradeoff": "A monthly ordinal can be distinguished from a fixed day number."
+      },
+      {
+        "name": "Term planner",
+        "layout": "Term-wide occurrence calendar",
+        "idea": "Set the term boundaries and skip or reinstate an individual date on the six-week calendar.",
+        "tradeoff": "Term boundaries provide a finite, reviewable series."
+      },
+      {
+        "name": "Interval weeks",
+        "layout": "Alternating-week strip",
+        "idea": "Select every one, two or three weeks and preview one cadence on a multi-week rail.",
+        "tradeoff": "Alternating weeks are explicit on a multi-week axis."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "recurring-edit-scope",
+    "title": "Recurring edit scope",
+    "group": "Calendar essentials",
+    "route": "/calendar/series/edit",
+    "summary": "Choose which occurrences receive the revised start time.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37115?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "Scope list",
+        "layout": "Occurrence scope choices",
+        "idea": "Radio choices accompanied by concrete affected dates or counts.",
+        "tradeoff": "The three scopes are quick to compare."
+      },
+      {
+        "name": "Series timeline",
+        "layout": "Per-date impact diagram",
+        "idea": "Select an occurrence and see the calendar and proposed times for every date under the chosen scope.",
+        "tradeoff": "Affected dates are visible together on one axis."
+      },
+      {
+        "name": "Date ledger",
+        "layout": "Per-date change table",
+        "idea": "Preview a table of original and updated start times, with a scope control above.",
+        "tradeoff": "A table exposes the time of each changed occurrence."
+      },
+      {
+        "name": "Change from here",
+        "layout": "Effective date selection",
+        "idea": "Choose first affected occurrence on a date list and inspect the resulting series split.",
+        "tradeoff": "A dated boundary helps people reason about future changes."
+      },
+      {
+        "name": "Exception sheet",
+        "layout": "Occurrence exception sheet",
+        "idea": "Edit a single exception in context; select remaining actions for future/all dates in a second panel.",
+        "tradeoff": "A single exception stays connected to its parent series."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "block-details",
+    "title": "Block details",
+    "group": "Calendar essentials",
+    "route": "/calendar/blocks/detail",
+    "summary": "Review and edit the time, identity, status and study links of a block.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/editing-events-and-tasks"
+    ],
+    "variants": [
+      {
+        "name": "Anchored detail",
+        "layout": "Contextual block inspector",
+        "idea": "Select the block in context and edit title/time/path inline.",
+        "tradeoff": "A small inspector keeps its surrounding day in view."
+      },
+      {
+        "name": "Study dossier",
+        "layout": "Study dossier",
+        "idea": "Edit the block identity, timing, type, status, path, checkpoint and task within one study dossier.",
+        "tradeoff": "Linked materials can be reviewed alongside the time."
+      },
+      {
+        "name": "Quick edit rows",
+        "layout": "Inline editable rows",
+        "idea": "One field per row with compact inline modification and a shared save operation.",
+        "tradeoff": "Field-level editing keeps long details readable."
+      },
+      {
+        "name": "Status board",
+        "layout": "Status decision board",
+        "idea": "Planned, completed and missed states show the selected block's current status and timing.",
+        "tradeoff": "The state transition is prominent and easy to verify."
+      },
+      {
+        "name": "Linked work",
+        "layout": "Linked study diagram",
+        "idea": "A graph of block, path, checkpoint and task supports selecting or replacing its study links.",
+        "tradeoff": "The study hierarchy is visible before links are changed."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "task-inbox-placement",
+    "title": "Task inbox placement",
+    "summary": "Place an unscheduled study task in a real opening.",
+    "group": "Study planning",
+    "route": "/calendar?view=task-inbox-placement",
+    "sources": [
+      "https://product.akiflow.com/en/help/articles/5284502-your-inbox",
+      "https://help.sunsama.com/docs/usage-guides/timeboxing/"
+    ],
+    "variants": [
+      {
+        "name": "Dock and drop",
+        "layout": "Task tray and daily schedule",
+        "idea": "Drag a selected task into an opening, or place it with the time picker.",
+        "tradeoff": "Spatial placement makes gaps clear. The tray takes room during editing."
+      },
+      {
+        "name": "Opening first",
+        "layout": "Available interval list",
+        "idea": "Choose a free interval, then pick a task that fits its length.",
+        "tradeoff": "Useful when meetings shape the day. The backlog is one step away."
+      },
+      {
+        "name": "Inbox ledger",
+        "layout": "Source-grouped table",
+        "idea": "Compare task estimates and select where the highlighted row should land.",
+        "tradeoff": "Fast for triage across subjects, with less spatial time context."
+      },
+      {
+        "name": "Single task",
+        "layout": "One-task scheduling folio",
+        "idea": "Read one task and choose among named openings.",
+        "tradeoff": "Keeps a small screen calm but hides other tasks until selected."
+      },
+      {
+        "name": "Time ruler",
+        "layout": "Horizontal day strip",
+        "idea": "Select a candidate against fixed appointments on a proportional ruler.",
+        "tradeoff": "Shows fragmentation immediately. Labels need more room on narrow screens."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "morning-planning",
+    "title": "Morning planning ritual",
+    "summary": "Choose a realistic study plan before the first session.",
+    "group": "Study planning",
+    "route": "/calendar?view=morning-planning",
+    "sources": [
+      "https://help.sunsama.com/docs/getting-started/basics/daily-planning-the-basics/",
+      "https://help.sunsama.com/docs/usage-guides/weekly-objectives/weekly-planning/"
+    ],
+    "variants": [
+      {
+        "name": "Guided journal",
+        "layout": "One decision at a time",
+        "idea": "Step through intentions, capacity and the resulting plan.",
+        "tradeoff": "Reduces day-start choices, with more navigation for experienced planners."
+      },
+      {
+        "name": "Working sheet",
+        "layout": "Checklist and capacity sum",
+        "idea": "See tasks and their collective cost on one page.",
+        "tradeoff": "Makes tradeoffs quick. Longer lists require scanning."
+      },
+      {
+        "name": "Day sketch",
+        "layout": "Chronological plan",
+        "idea": "Start from the fixed study block and choose nearby study work.",
+        "tradeoff": "Makes sequence tangible while giving the goal less emphasis."
+      },
+      {
+        "name": "Time budget",
+        "layout": "Allocation ledger",
+        "idea": "Build a plan by spending an explicit study allowance.",
+        "tradeoff": "Useful on a busy day. Estimates matter more than task order."
+      },
+      {
+        "name": "First move",
+        "layout": "First-session choice",
+        "idea": "Pick the first study outcome, then review the rest of the day.",
+        "tradeoff": "Gives a clear starting point but summarizes lower priorities."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "provisional-timeboxing",
+    "title": "Provisional timeboxing",
+    "summary": "Preview a working session before pinning it to the calendar.",
+    "group": "Study planning",
+    "route": "/calendar?view=provisional-timeboxing",
+    "sources": [
+      "https://help.sunsama.com/docs/usage-guides/timeboxing/",
+      "https://help.sunsama.com/docs/getting-started/basics/daily-planning-the-basics/"
+    ],
+    "variants": [
+      {
+        "name": "Tracing paper",
+        "layout": "Overlaid daily agenda",
+        "idea": "Place a patterned proposal between fixed commitments.",
+        "tradeoff": "The ghost exposes calendar impact but adds visual layers."
+      },
+      {
+        "name": "Candidate times",
+        "layout": "Ranked time picker",
+        "idea": "Choose one feasible placement with its neighboring commitments visible.",
+        "tradeoff": "Precise keyboard control with less of the whole day in view."
+      },
+      {
+        "name": "Before and after",
+        "layout": "Change proof",
+        "idea": "Review the single added session and confirm its calendar destination.",
+        "tradeoff": "Makes commitment explicit while using more space per change."
+      },
+      {
+        "name": "Rolling playlist",
+        "layout": "Ordered task queue",
+        "idea": "See how a task projects from its position in the study sequence.",
+        "tradeoff": "Helpful when start times remain flexible."
+      },
+      {
+        "name": "Session record",
+        "layout": "Working-session details",
+        "idea": "Edit a task reservation in the context of its path and checkpoint.",
+        "tradeoff": "Shows task identity clearly. Other events are summarized."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "batch-study-slot",
+    "title": "Batch study slot",
+    "summary": "Fit related study tasks inside one reserved hour.",
+    "group": "Study planning",
+    "route": "/calendar?view=batch-study-slot",
+    "sources": [
+      "https://product.akiflow.com/en/help/articles/3089241-time-slots"
+    ],
+    "variants": [
+      {
+        "name": "Study tray",
+        "layout": "Reservation and task group",
+        "idea": "Add tasks to a single 60-minute work period.",
+        "tradeoff": "Conveys the outer reservation clearly, with a compact task list."
+      },
+      {
+        "name": "Minute ledger",
+        "layout": "Running duration account",
+        "idea": "Inspect each estimate and the time remaining in the reservation.",
+        "tradeoff": "Precise for overload, less expressive about sequence."
+      },
+      {
+        "name": "Sequence ribbon",
+        "layout": "Ordered time segments",
+        "idea": "Read the relative durations of every task in the block.",
+        "tradeoff": "Easy to compare length, harder to read very short segments."
+      },
+      {
+        "name": "Slot notebook",
+        "layout": "Two-page study folio",
+        "idea": "Keep source material and the active batch together.",
+        "tradeoff": "Suited to one subject with a little more reading."
+      },
+      {
+        "name": "Finish line",
+        "layout": "Next-action queue",
+        "idea": "Pick the next small addition by how well it fits the remaining time.",
+        "tradeoff": "Reduces overfill but requires deliberate task selection."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "split-long-task",
+    "title": "Split a long task",
+    "summary": "Divide a two-hour task across available study sessions.",
+    "group": "Study planning",
+    "route": "/calendar?view=split-long-task",
+    "sources": [
+      "https://www.usemotion.com/help/time-management/auto-scheduling/reference-auto-scheduling",
+      "https://help.sunsama.com/docs/usage-guides/timeboxing/"
+    ],
+    "variants": [
+      {
+        "name": "Session strips",
+        "layout": "Editable stacked sessions",
+        "idea": "Choose two working sessions and inspect the remaining total.",
+        "tradeoff": "Easy to compare portions, with one date per row."
+      },
+      {
+        "name": "Folded week",
+        "layout": "Day-by-day calendar",
+        "idea": "Place the components across a compact week.",
+        "tradeoff": "Strong date context but compact on small screens."
+      },
+      {
+        "name": "Plan comparison",
+        "layout": "Two feasible schedules",
+        "idea": "Compare an even pair with a shorter first session.",
+        "tradeoff": "Exposes a meaningful choice while using additional space."
+      },
+      {
+        "name": "Task account",
+        "layout": "Task-first breakdown",
+        "idea": "Start at total effort and inspect how each reservation covers it.",
+        "tradeoff": "Emphasizes the shared task identity over openings."
+      },
+      {
+        "name": "Piece by piece",
+        "layout": "Adjustable session divider",
+        "idea": "Pick a split strategy and confirm the resulting pair.",
+        "tradeoff": "Reduces the initial decision to a single control."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "weekly-objective-allocation",
+    "title": "Weekly objective allocation",
+    "summary": "Distribute a four-hour study target across the week.",
+    "group": "Study planning",
+    "route": "/calendar?view=weekly-objective-allocation",
+    "sources": [
+      "https://help.sunsama.com/docs/usage-guides/weekly-objectives/weekly-planning/",
+      "https://help.reclaim.ai/en/articles/17125004-focus-time-agent-overview-protect-deep-work"
+    ],
+    "variants": [
+      {
+        "name": "Week canvas",
+        "layout": "Seven-day allocation columns",
+        "idea": "Choose a workday and add a 30-minute session.",
+        "tradeoff": "Makes distribution visible, with reduced day detail."
+      },
+      {
+        "name": "Objective ledger",
+        "layout": "Target and progress account",
+        "idea": "Allocate time from a remaining weekly balance.",
+        "tradeoff": "Exact numbers are easy to scan but visual rhythm is subtler."
+      },
+      {
+        "name": "Milestone book",
+        "layout": "Goal-first folio",
+        "idea": "Keep CP4 Compactness and its weekly study blocks side by side.",
+        "tradeoff": "Keeps the outcome close to time commitments."
+      },
+      {
+        "name": "Day weights",
+        "layout": "Proportional daily bars",
+        "idea": "Spot heavy and light days before placing another session.",
+        "tradeoff": "Good for load balancing, less suited to exact times."
+      },
+      {
+        "name": "Allocation queue",
+        "layout": "Ranked day candidates",
+        "idea": "Choose a candidate based on its current study allocation.",
+        "tradeoff": "Quick for filling a target, with less weekday context."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "energy-budget",
+    "title": "Energy budget",
+    "summary": "Compare the effort of planned study with a personal daily allowance.",
+    "group": "Study capacity",
+    "route": "/calendar?view=energy-budget",
+    "sources": [
+      "https://help.structured.app/en/articles/998530",
+      "https://help.sunsama.com/docs/getting-started/basics/daily-planning-the-basics/"
+    ],
+    "variants": [
+      {
+        "name": "Effort account",
+        "layout": "Allowance and task costs",
+        "idea": "Choose a study task and compare its self-rated effort against today’s balance.",
+        "tradeoff": "Transparent arithmetic, with limited chronology."
+      },
+      {
+        "name": "Day rhythm",
+        "layout": "Chronological effort bands",
+        "idea": "Read task effort alongside time in the day.",
+        "tradeoff": "Shows when effort clusters but needs explicit units."
+      },
+      {
+        "name": "Choose by effort",
+        "layout": "Task comparison",
+        "idea": "Compare a lighter reading session and a harder proof before adding either.",
+        "tradeoff": "Supports a quick contextual choice."
+      },
+      {
+        "name": "Capacity dial",
+        "layout": "Allowance instrument",
+        "idea": "See the effort remaining and the task that changes it.",
+        "tradeoff": "A strong summary paired with a numeric value and task list."
+      },
+      {
+        "name": "Study and recovery",
+        "layout": "Effort plan with a protected break",
+        "idea": "Reserve a recovery period in the day and check optional study against it.",
+        "tradeoff": "Surfaces restorative gaps without assuming automatic recovery."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "protect-recurring-focus",
+    "title": "Protect recurring focus",
+    "summary": "Set a weekly target and preview the focus reservations it creates.",
+    "group": "Focus planning",
+    "route": "/calendar?view=protect-recurring-focus",
+    "sources": [
+      "https://help.reclaim.ai/en/articles/17125004-focus-time-agent-overview-protect-deep-work"
+    ],
+    "variants": [
+      {
+        "name": "Weekly footprint",
+        "layout": "Weekly focus placement",
+        "idea": "Preview proposed work periods by weekday.",
+        "tradeoff": "Good for assessing repetition, less detailed about one session."
+      },
+      {
+        "name": "Rule card",
+        "layout": "Plain-language rule editor",
+        "idea": "Choose a target and inspect the rule’s effect on next week.",
+        "tradeoff": "Quick to edit. Exact weekday shape sits below the rule."
+      },
+      {
+        "name": "Protection ledger",
+        "layout": "Per-occurrence list",
+        "idea": "Inspect each proposed reservation and its lock status.",
+        "tradeoff": "A clear audit of individual sessions, with more rows."
+      },
+      {
+        "name": "Target meter",
+        "layout": "Capacity-first preview",
+        "idea": "Read scheduled focus against the target before applying the rule.",
+        "tradeoff": "Makes a shortfall obvious. It summarizes time-of-day detail."
+      },
+      {
+        "name": "Change proof",
+        "layout": "Rule impact review",
+        "idea": "Compare the current week with the proposed recurring protection.",
+        "tradeoff": "Deliberate review for a rule that can move multiple sessions."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "replan-interruption",
+    "title": "Replan after interruption",
+    "summary": "Recover a study session after a meeting takes part of its time.",
+    "group": "Study recovery",
+    "route": "/calendar?view=replan-interruption",
+    "sources": [
+      "https://www.usemotion.com/help/time-management/auto-scheduling/reference-auto-scheduling/how-auto-scheduling-works-behind-the-scenes",
+      "https://help.sunsama.com/docs/usage-guides/timeboxing/"
+    ],
+    "variants": [
+      {
+        "name": "Interrupted agenda",
+        "layout": "In-place revised schedule",
+        "idea": "Inspect the unavailable portion and choose the replacement window.",
+        "tradeoff": "Strong context at the precise interruption."
+      },
+      {
+        "name": "Recovery options",
+        "layout": "Alternative plan comparison",
+        "idea": "Compare finishing today with carrying the remainder into tomorrow.",
+        "tradeoff": "Shows the consequence of each choice side by side."
+      },
+      {
+        "name": "Recovery note",
+        "layout": "Task-focused resumption record",
+        "idea": "Keep the last completed step and the remaining minutes together.",
+        "tradeoff": "Good for resuming a proof after a gap."
+      },
+      {
+        "name": "Change ledger",
+        "layout": "Old and new reservations",
+        "idea": "Review which session shrinks and where its remainder goes.",
+        "tradeoff": "Exact changes are easy to audit, with less day overview."
+      },
+      {
+        "name": "Find room",
+        "layout": "Candidate interval chooser",
+        "idea": "Start from the remaining duration and select a feasible opening.",
+        "tradeoff": "Useful for time pressure, assumes the remaining estimate is credible."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "live-focus-session",
+    "title": "Live focus session",
+    "summary": "Work through one study session and preserve the next action.",
+    "group": "Focus",
+    "route": "/calendar?view=live-focus-session",
+    "sources": [
+      "https://help.sunsama.com/docs/usage-guides/focus-mode/",
+      "https://help.structured.app/en/articles/331010"
+    ],
+    "variants": [
+      {
+        "name": "Desk clock",
+        "layout": "Centered session clock",
+        "idea": "Start and pause the timer above the current study step.",
+        "tradeoff": "Keeps clock and next action prominent."
+      },
+      {
+        "name": "Problem sheet",
+        "layout": "Proof-work checklist",
+        "idea": "Track the steps of a proof while the timer stays visible.",
+        "tradeoff": "Best when the work has an explicit sequence."
+      },
+      {
+        "name": "Time strip",
+        "layout": "Progress across a session",
+        "idea": "Read elapsed and remaining time on a proportional horizontal strip.",
+        "tradeoff": "Makes the finish relative to progress easy to judge."
+      },
+      {
+        "name": "Reading stand",
+        "layout": "Distraction-light study card",
+        "idea": "Open one study prompt with its clock and source reference.",
+        "tradeoff": "Favors attention over calendar context."
+      },
+      {
+        "name": "Session record",
+        "layout": "Live timing ledger",
+        "idea": "See timer state, steps and scheduled session metadata together.",
+        "tradeoff": "A complete working record at the cost of higher density."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "shutdown-carryover",
+    "title": "Shutdown and carryover",
+    "summary": "Resolve unfinished study work before closing the day.",
+    "group": "Daily review",
+    "route": "/calendar?view=shutdown-carryover",
+    "sources": [
+      "https://help.structured.app/en/articles/4511874",
+      "https://help.sunsama.com/docs/usage-guides/weekly-objectives/weekly-planning/"
+    ],
+    "variants": [
+      {
+        "name": "Evening desk",
+        "layout": "Single-task decision card",
+        "idea": "Choose tomorrow, inbox or completed for each open task.",
+        "tradeoff": "Encourages one deliberate decision at a time."
+      },
+      {
+        "name": "Carryover ledger",
+        "layout": "Editable disposition table",
+        "idea": "Review all pending work and route the selected task.",
+        "tradeoff": "Fast for multiple items but denser on a phone."
+      },
+      {
+        "name": "Tomorrow preview",
+        "layout": "Next-day landing list",
+        "idea": "See exactly what tomorrow inherits from today.",
+        "tradeoff": "Shows future impact while requiring a little more space."
+      },
+      {
+        "name": "Close the loop",
+        "layout": "Sequential closeout",
+        "idea": "Settle the current unfinished item before advancing.",
+        "tradeoff": "Predictable for a short end-of-day ritual."
+      },
+      {
+        "name": "Study log",
+        "layout": "Completion record",
+        "idea": "Build the evening record with an explicit disposition for each task.",
+        "tradeoff": "Retains the reasons for carryover while emphasizing history."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "estimate-actual-review",
+    "title": "Estimate vs actual review",
+    "summary": "Compare study estimates with recorded minutes and identify an adjustment.",
+    "group": "Weekly review",
+    "route": "/calendar?view=estimate-actual-review",
+    "sources": [
+      "https://help.sunsama.com/docs/usage-guides/analytics/"
+    ],
+    "variants": [
+      {
+        "name": "Paired measures",
+        "layout": "Paired horizontal bars",
+        "idea": "Compare plans and recorded study time for each task.",
+        "tradeoff": "Good for reading differences across a small group."
+      },
+      {
+        "name": "Variance ledger",
+        "layout": "Sortable timing table",
+        "idea": "Sort records by absolute time difference or planned duration.",
+        "tradeoff": "Precise for review while giving up a visual trend."
+      },
+      {
+        "name": "Task spotlight",
+        "layout": "Single-task comparison",
+        "idea": "Inspect the estimate, actual time and sample revision for one task.",
+        "tradeoff": "Gives each discrepancy context, with fewer tasks at once."
+      },
+      {
+        "name": "Calibration plot",
+        "layout": "Planned versus actual scatterplot",
+        "idea": "Locate each recorded session against the equal-time line.",
+        "tradeoff": "Highlights over- and underestimates, with axes to interpret."
+      },
+      {
+        "name": "Review journal",
+        "layout": "Narrative with evidence",
+        "idea": "Read one grounded observation and save an estimate adjustment.",
+        "tradeoff": "Best for reflection when the sample is small."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "exam-study-cadence",
+    "title": "Exam study cadence",
+    "summary": "Prepare for a Friday checkpoint with distinct study and recall sessions.",
+    "group": "Exam planning",
+    "route": "/calendar?view=exam-study-cadence",
+    "sources": [
+      "https://help.ticktick.com/articles/7055782331050622976",
+      "https://help.sunsama.com/docs/usage-guides/weekly-objectives/weekly-planning/"
+    ],
+    "variants": [
+      {
+        "name": "Practice calendar",
+        "layout": "Dated study sequence",
+        "idea": "Place study, recall and rehearsal sessions earlier in the exam week.",
+        "tradeoff": "Makes spacing visible while compressing task detail."
+      },
+      {
+        "name": "Countdown list",
+        "layout": "Reverse chronological checklist",
+        "idea": "Work back from the exam to see which session must happen next.",
+        "tradeoff": "Good for an immovable deadline, less familiar than forward time."
+      },
+      {
+        "name": "Course notebook",
+        "layout": "Exam and study materials",
+        "idea": "Keep the real analysis checkpoint close to the session plan.",
+        "tradeoff": "Supports subject context at the cost of extra reading."
+      },
+      {
+        "name": "Cadence strips",
+        "layout": "Weekly session marks",
+        "idea": "Compare a spaced plan with a shorter late-week plan.",
+        "tradeoff": "Shows distribution without implying a predictive learning score."
+      },
+      {
+        "name": "Rehearsal route",
+        "layout": "Milestone sequence",
+        "idea": "Follow setup, recall and rehearsal towards the fixed exam.",
+        "tradeoff": "Useful for following the sequence, with summarized calendar context."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "resolve-conflicts",
+    "title": "Resolve conflicts",
+    "group": "Calendar connections",
+    "route": "/calendar/resolve-conflicts",
+    "summary": "Choose which Tuesday block moves and inspect the resulting schedule.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/editing-events-and-tasks",
+      "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements",
+      "https://www.notion.com/help/availability-blocking-and-time-zones"
+    ],
+    "variants": [
+      {
+        "name": "Overlap ruler",
+        "layout": "Two timed lanes",
+        "idea": "Read both blocks against a common time scale and choose where to move one.",
+        "tradeoff": "Precise when start times are close. The two lanes take vertical space."
+      },
+      {
+        "name": "Block comparison",
+        "layout": "Side-by-side event briefs",
+        "idea": "Read the obligations and pick which one can move.",
+        "tradeoff": "Preserves each title and duration, with less emphasis on the whole day."
+      },
+      {
+        "name": "Replacement windows",
+        "layout": "Original-to-proposed interval ledger",
+        "idea": "Compare the old and new times for three compatible moves, then select one.",
+        "tradeoff": "Fast when the proposed moves fit."
+      },
+      {
+        "name": "Before and after",
+        "layout": "Paired timeline",
+        "idea": "Compare the current and proposed sequence before applying a change.",
+        "tradeoff": "Makes the change explicit and repeats the two source events."
+      },
+      {
+        "name": "Constraint worksheet",
+        "layout": "Protection choices and revised schedule",
+        "idea": "Choose a block or break to protect, then inspect and apply the resulting schedule.",
+        "tradeoff": "Useful for a first conflict and slower for experienced planners."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "find-shared-time",
+    "title": "Find shared time",
+    "group": "Calendar connections",
+    "route": "/calendar/find-shared-time",
+    "summary": "Compare the study group’s overlapping availability for a 50-minute session.",
+    "sources": [
+      "https://support.google.com/calendar/answer/6294878?hl=en",
+      "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook"
+    ],
+    "variants": [
+      {
+        "name": "Availability matrix",
+        "layout": "People by proposal",
+        "idea": "Inspect each member’s availability for four candidate intervals.",
+        "tradeoff": "Exposes missing availability and requires horizontal comparison."
+      },
+      {
+        "name": "Compatible openings",
+        "layout": "Ranked interval list",
+        "idea": "Start with intervals everyone can attend, then inspect exceptions.",
+        "tradeoff": "Best for a quick shortlist."
+      },
+      {
+        "name": "Week sweep",
+        "layout": "Date-first day selector",
+        "idea": "Choose a day, then inspect that day’s group availability.",
+        "tradeoff": "Suitable when one day is flexible and preferred."
+      },
+      {
+        "name": "Attendee lanes",
+        "layout": "Required participants and time tracks",
+        "idea": "Mark study partners as required or optional and find the next candidate that fits the required group.",
+        "tradeoff": "Shows whose attendance affects the choice."
+      },
+      {
+        "name": "Slot dossier",
+        "layout": "Candidate briefing card",
+        "idea": "Step through one proposal at a time and inspect the participants.",
+        "tradeoff": "Keeps the mobile view focused and serializes comparison."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "scheduling-poll",
+    "title": "Scheduling poll",
+    "group": "Calendar connections",
+    "route": "/calendar/scheduling-poll",
+    "summary": "Compare proposed seminar times and record a local ballot.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/proposals",
+      "https://support.microsoft.com/en-us/outlook/scheduling-poll-voting"
+    ],
+    "variants": [
+      {
+        "name": "Group ballot",
+        "layout": "Vote matrix",
+        "idea": "Compare every participant’s response across three proposed times.",
+        "tradeoff": "Works best with a small seminar group."
+      },
+      {
+        "name": "Ballot cards",
+        "layout": "Option cards",
+        "idea": "Choose a response for each candidate directly on its card.",
+        "tradeoff": "Larger targets take more room."
+      },
+      {
+        "name": "Candidate inspector",
+        "layout": "Selected proposal and votes",
+        "idea": "Select one candidate and review people’s replies.",
+        "tradeoff": "Good for understanding low availability."
+      },
+      {
+        "name": "Live ranking",
+        "layout": "Ranked vote bars",
+        "idea": "See how each reply changes the leading choice.",
+        "tradeoff": "Prioritizes the group preference over the calendar context."
+      },
+      {
+        "name": "One vote at a time",
+        "layout": "Sequential voting",
+        "idea": "Respond to one date at a time and move through the ballot.",
+        "tradeoff": "Fits narrow screens; users inspect options serially."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "booking-availability",
+    "title": "Booking availability",
+    "group": "Calendar connections",
+    "route": "/calendar/booking-availability",
+    "summary": "Preview the study booking page and reserve an example interval locally.",
+    "sources": [
+      "https://www.notion.com/help/availability-blocking-and-time-zones",
+      "https://support.google.com/calendar/answer/11423292?hl=en",
+      "https://m3.material.io/components/date-pickers/"
+    ],
+    "variants": [
+      {
+        "name": "Appointment picker",
+        "layout": "Day ribbon and available starting times",
+        "idea": "Choose a date and appointment length, then reserve a locally available time.",
+        "tradeoff": "Simple for a visitor who knows their desired day."
+      },
+      {
+        "name": "Week of openings",
+        "layout": "Weekday appointment inventory",
+        "idea": "Compare exact start and end times across five days. Occupied slots show existing local reservations.",
+        "tradeoff": "Surfaces many dates at once."
+      },
+      {
+        "name": "Session menu",
+        "layout": "Duration-led service cards",
+        "idea": "Select an appointment type before choosing a compatible opening.",
+        "tradeoff": "Shows what a visitor can book."
+      },
+      {
+        "name": "Page preview",
+        "layout": "Host restrictions and visitor preview",
+        "idea": "Change the appointment type or daily limit and inspect which openings remain reservable in the visitor view.",
+        "tradeoff": "Helps an organizer verify the offering."
+      },
+      {
+        "name": "Booking slip",
+        "layout": "One booking summary",
+        "idea": "Assemble the service, date and starting time on a ticket.",
+        "tradeoff": "Keeps the proposed booking visible as inputs change."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "time-zones",
+    "title": "Time-zone comparison",
+    "group": "Calendar connections",
+    "route": "/calendar/time-zones",
+    "summary": "Compare one study session across three local clocks.",
+    "sources": [
+      "https://www.morgen.so/guides/manage-multiple-time-zones-in-your-calendar",
+      "https://support.google.com/calendar/answer/37064?hl=en"
+    ],
+    "variants": [
+      {
+        "name": "City time cards",
+        "layout": "Local clock cards",
+        "idea": "Read a simultaneous local date and time for each city.",
+        "tradeoff": "Quick to scan across a few cities."
+      },
+      {
+        "name": "Workday overlap",
+        "layout": "Local-day timeline",
+        "idea": "Align local working periods and the selected moment on three 24-hour strips.",
+        "tradeoff": "Clarifies comfort and working hours."
+      },
+      {
+        "name": "Candidate table",
+        "layout": "Times by city",
+        "idea": "Compare multiple potential starts in one table.",
+        "tradeoff": "Good for recurring international study sessions."
+      },
+      {
+        "name": "Time converter",
+        "layout": "Date-aware source-time editor",
+        "idea": "Set the source date and time and inspect each city’s civil date and daylight-saving offset.",
+        "tradeoff": "Useful when a weekly study session crosses a seasonal clock change."
+      },
+      {
+        "name": "Meridian atlas",
+        "layout": "Interactive city map and local-date inspector",
+        "idea": "Select a city on the itinerary to inspect its local date, time and relation to the source day.",
+        "tradeoff": "Reveals date changes across distant time zones."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "travel-buffers",
+    "title": "Travel and buffers",
+    "group": "Calendar connections",
+    "route": "/calendar/travel-buffers",
+    "summary": "Choose a route and reserve enough time to reach the library.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/travel-time",
+      "https://support.apple.com/guide/calendar/add-modify-or-delete-events-icalwr13-events/27.0/mac/27"
+    ],
+    "variants": [
+      {
+        "name": "Campus route",
+        "layout": "Illustrated route and departure",
+        "idea": "Compare travel modes along a schematic campus route.",
+        "tradeoff": "Adds spatial context to a simple timing decision."
+      },
+      {
+        "name": "Leave-by strip",
+        "layout": "Countdown timeline",
+        "idea": "Read departure, arrival, buffer and seminar in chronological order.",
+        "tradeoff": "Best when the appointment is fixed."
+      },
+      {
+        "name": "Mode comparison",
+        "layout": "Transport alternatives",
+        "idea": "Compare each mode by journey time and leave-by time.",
+        "tradeoff": "Fast when duration determines transport choice."
+      },
+      {
+        "name": "Schedule insertion",
+        "layout": "Before and after insertion",
+        "idea": "Inspect the day before and after travel time is reserved.",
+        "tradeoff": "Shows how buffers occupy the calendar."
+      },
+      {
+        "name": "Arrival worksheet",
+        "layout": "Backward planner",
+        "idea": "Set the buffer and mode, then read the calculated departure.",
+        "tradeoff": "Makes the calculation explicit."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "sources-sharing",
+    "title": "Calendar sources and sharing",
+    "group": "Calendar connections",
+    "route": "/calendar/sources-sharing",
+    "summary": "Choose visible calendars and preview what a study partner can see.",
+    "sources": [
+      "https://www.notion.com/help/blocking",
+      "https://developers.google.com/workspace/calendar/api/concepts/sharing"
+    ],
+    "variants": [
+      {
+        "name": "Source directory",
+        "layout": "Named calendar list",
+        "idea": "Toggle individual calendars and inspect the access policy.",
+        "tradeoff": "Suitable for fine-grained visibility."
+      },
+      {
+        "name": "Overlay preview",
+        "layout": "Live schedule overlay",
+        "idea": "Show or hide event layers over a common time ruler.",
+        "tradeoff": "Makes the consequences of a visibility filter clear."
+      },
+      {
+        "name": "Permission matrix",
+        "layout": "Calendar-by-role table",
+        "idea": "Compare sharing policies across all source calendars.",
+        "tradeoff": "Emphasizes access review over scheduling."
+      },
+      {
+        "name": "Partner preview",
+        "layout": "Viewer perspective",
+        "idea": "See what detail a study partner receives under the selected role.",
+        "tradeoff": "Useful for checking privacy before sharing."
+      },
+      {
+        "name": "Visibility presets",
+        "layout": "Saved source combinations",
+        "idea": "Compare study-only, personal and combined calendar views.",
+        "tradeoff": "Fast when switching roles repeatedly."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "sync-recovery",
+    "title": "Sync recovery",
+    "group": "Calendar connections",
+    "route": "/calendar/sync-recovery",
+    "summary": "Resolve differences between a local study block and its calendar copy.",
+    "sources": [
+      "https://developers.google.com/workspace/calendar/api/guides/sync",
+      "https://support.apple.com/en-us/102543"
+    ],
+    "variants": [
+      {
+        "name": "Recovery queue",
+        "layout": "Status-based queue",
+        "idea": "Open the one conflicting item and choose the version to keep.",
+        "tradeoff": "Gives a compact overview of multiple updates."
+      },
+      {
+        "name": "Field comparison",
+        "layout": "Local and calendar diff",
+        "idea": "Inspect the three fields and pick the desired value per field.",
+        "tradeoff": "Precise for partial merges."
+      },
+      {
+        "name": "Change journal",
+        "layout": "Timestamped audit trail",
+        "idea": "Read the order of changes before resolving the two copies.",
+        "tradeoff": "Explains how the conflict arose."
+      },
+      {
+        "name": "Calendar context",
+        "layout": "Time block comparison",
+        "idea": "Compare both versions as timed blocks against one ruler.",
+        "tradeoff": "Shows the scheduling consequences quickly."
+      },
+      {
+        "name": "Merge worksheet",
+        "layout": "Focused field review and live calendar preview",
+        "idea": "Inspect one changed field at a time and see the resulting meeting interval against the Tuesday schedule.",
+        "tradeoff": "Helpful when edits from both copies matter."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "calendar-search",
+    "title": "Calendar search",
+    "group": "Calendar connections",
+    "route": "/calendar/calendar-search",
+    "summary": "Retrieve a study block by title, path, date or kind.",
+    "sources": [
+      "https://flexibits.com/fantastical/help/editing-events-and-tasks",
+      "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/"
+    ],
+    "variants": [
+      {
+        "name": "Date results",
+        "layout": "Date ledger with event details",
+        "idea": "Search titles, dates and paths. Choose a dated match to open its event details.",
+        "tradeoff": "Efficient for a known phrase."
+      },
+      {
+        "name": "Faceted results",
+        "layout": "Filter and result table",
+        "idea": "Limit results by calendar path or item kind.",
+        "tradeoff": "Useful with larger search results."
+      },
+      {
+        "name": "Date strip",
+        "layout": "Match-count date strip and block inspector",
+        "idea": "Compare the number of results on each date, then select a day and open a matching study block.",
+        "tradeoff": "Helps when a date is more memorable than a title."
+      },
+      {
+        "name": "Path index",
+        "layout": "Path-grouped matches",
+        "idea": "Browse matching items grouped by study path.",
+        "tradeoff": "Keeps academic context visible."
+      },
+      {
+        "name": "Search inspector",
+        "layout": "Indexed event dossier",
+        "idea": "Step between matching dates to inspect one event’s time, path and kind in detail.",
+        "tradeoff": "Best when similar titles need disambiguation."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "working-hours",
+    "title": "Working hours and preferences",
+    "group": "Calendar connections",
+    "route": "/calendar/working-hours",
+    "summary": "Set regular study availability and inspect its effect on the week.",
+    "sources": [
+      "https://support.google.com/calendar/answer/11423292?hl=en",
+      "https://www.notion.com/help/availability-blocking-and-time-zones"
+    ],
+    "variants": [
+      {
+        "name": "Weekly timetable",
+        "layout": "Weekly hour bands",
+        "idea": "Set each day’s active range and inspect the resulting week.",
+        "tradeoff": "Directly shows variations across days."
+      },
+      {
+        "name": "Day editor",
+        "layout": "One-day form",
+        "idea": "Edit one weekday at a time using explicit start and end inputs.",
+        "tradeoff": "Comfortable on a phone."
+      },
+      {
+        "name": "Schedule presets",
+        "layout": "Work-pattern chooser",
+        "idea": "Apply a study, early or evening schedule and inspect its hours.",
+        "tradeoff": "Fast when all weekdays share similar hours."
+      },
+      {
+        "name": "Exception preview",
+        "layout": "Regular hours and one-date override",
+        "idea": "Select a date and compare its exception with the regular weekday schedule.",
+        "tradeoff": "Highlights nonstandard schedules."
+      },
+      {
+        "name": "Week digest",
+        "layout": "Weekly ledger with inline day editing",
+        "idea": "Review a readable work-hour digest and adjust the selected weekday directly in its own row.",
+        "tradeoff": "Provides accessible text for the full week."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "invitation-rsvp",
+    "title": "Invitation RSVP",
+    "group": "Calendar connections",
+    "route": "/calendar/invitation-rsvp",
+    "summary": "Review a study invitation, see its scheduling context and draft a reply.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37135?hl=en",
+      "https://flexibits.com/fantastical/help/invitations"
+    ],
+    "variants": [
+      {
+        "name": "Invitation inbox",
+        "layout": "Selected invitation and replies",
+        "idea": "Switch invitations while retaining each draft response.",
+        "tradeoff": "Convenient for triage."
+      },
+      {
+        "name": "Invitation letter",
+        "layout": "Organizer’s invitation card",
+        "idea": "Read meeting details together, then choose a response.",
+        "tradeoff": "Gives context priority over speed."
+      },
+      {
+        "name": "Time check",
+        "layout": "Conflict ruler with a replacement-time editor",
+        "idea": "Inspect the proposed interval beside existing commitments, then reply or suggest a conflict-free time.",
+        "tradeoff": "Essential when commitments overlap."
+      },
+      {
+        "name": "Response board",
+        "layout": "Reply-state groups",
+        "idea": "Group the invitations by their current draft response.",
+        "tradeoff": "Makes outstanding decisions visible."
+      },
+      {
+        "name": "Triage queue",
+        "layout": "Sequential review",
+        "idea": "Review one invitation, record a reply and advance.",
+        "tradeoff": "Designed for a compact or keyboard-driven review."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "calendar-reminders",
+    "title": "Reminders",
+    "group": "Calendar connections",
+    "route": "/calendar/calendar-reminders",
+    "summary": "Set a reminder for the 15:00 Real Analysis block and preview when it appears.",
+    "sources": [
+      "https://support.google.com/calendar/answer/37242?hl=en",
+      "https://www.notion.com/help/guides/getting-started-with-notion-calendar"
+    ],
+    "variants": [
+      {
+        "name": "Reminder timeline",
+        "layout": "Event-relative notification line",
+        "idea": "Locate the reminder along a countdown to the study block.",
+        "tradeoff": "Emphasizes timing."
+      },
+      {
+        "name": "Delivery card",
+        "layout": "In-app or email notification preview",
+        "idea": "Inspect the notice as an in-app notification or a local email preview while editing its delivery time.",
+        "tradeoff": "Helpful for checking the user-facing message."
+      },
+      {
+        "name": "Lead-time presets",
+        "layout": "Time-offset chooser and alert preview",
+        "idea": "Compare exact local alert times for every preset and open the resulting notification preview.",
+        "tradeoff": "Fast for a known lead time."
+      },
+      {
+        "name": "Quiet-hour check",
+        "layout": "Policy and delivery comparison",
+        "idea": "Inspect how the chosen time falls inside or outside a quiet period.",
+        "tradeoff": "Clarifies why an alert may be held."
+      },
+      {
+        "name": "Reminder ledger",
+        "layout": "Ordered notification list",
+        "idea": "Manage a primary and optional second alert for the same block.",
+        "tradeoff": "Useful for two-stage preparation."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "empty-calendar",
+    "title": "First-use and empty calendar",
+    "group": "Calendar connections",
+    "route": "/calendar/empty-calendar",
+    "summary": "Recover from a blank view by creating, showing, scheduling or importing relevant blocks.",
+    "sources": [
+      "https://www.notion.com/help/guides/getting-started-with-notion-calendar",
+      "https://support.apple.com/guide/calendar/add-modify-or-delete-events-icalwr13-events/27.0/mac/27",
+      "https://www.rfc-editor.org/rfc/rfc5545.html"
+    ],
+    "variants": [
+      {
+        "name": "First block",
+        "layout": "Editable first-block form",
+        "idea": "Enter a block title, choose its duration and place it on the empty calendar.",
+        "tradeoff": "Good for a newly empty calendar."
+      },
+      {
+        "name": "Filtered calendar",
+        "layout": "Hidden-source recovery",
+        "idea": "Recover existing records by selecting previously hidden sources.",
+        "tradeoff": "Explains an apparently empty calendar."
+      },
+      {
+        "name": "Free afternoon",
+        "layout": "Open-interval picker with nearby commitments",
+        "idea": "Read the available Wednesday gaps beside existing study and personal events and reserve a new 50-minute interval.",
+        "tradeoff": "Turns unallocated time into a scheduling decision."
+      },
+      {
+        "name": "First-week setup",
+        "layout": "Day and template selection",
+        "idea": "Select study days and fill the first week with sample blocks.",
+        "tradeoff": "Useful when a routine is the goal."
+      },
+      {
+        "name": "Import preview",
+        "layout": "Selectable sample records",
+        "idea": "Review sample events and add only the desired rows.",
+        "tradeoff": "Supports a calendar with existing external records."
+      }
+    ]
+  }
+]

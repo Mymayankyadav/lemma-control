@@ -1,0 +1,936 @@
+{
+  "total": 210,
+  "changes": [
+    {
+      "id": 2,
+      "variant": "A",
+      "device": "web",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 417,
+            "y": 409.515625,
+            "width": 24.25,
+            "height": 9,
+            "top": 409.515625,
+            "right": 441.25,
+            "bottom": 418.515625,
+            "left": 417
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 686,
+            "y": 592.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 592.3125,
+            "right": 709.171875,
+            "bottom": 601.3125,
+            "left": 686
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "A",
+      "device": "web",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 263.28125,
+            "y": 462.953125,
+            "width": 24.25,
+            "height": 9,
+            "top": 462.953125,
+            "right": 287.53125,
+            "bottom": 471.953125,
+            "left": 263.28125
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 378.5625,
+            "y": 645.75,
+            "width": 23.171875,
+            "height": 9,
+            "top": 645.75,
+            "right": 401.734375,
+            "bottom": 654.75,
+            "left": 378.5625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:30",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 609.140625,
+            "y": 672.5,
+            "width": 22.140625,
+            "height": 9,
+            "top": 672.5,
+            "right": 631.28125,
+            "bottom": 681.5,
+            "left": 609.140625
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "C",
+      "device": "web",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 340.453125,
+            "y": 556.921875,
+            "width": 29.640625,
+            "height": 14.296875,
+            "top": 556.921875,
+            "right": 370.09375,
+            "bottom": 571.21875,
+            "left": 340.453125
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Matrix factorization",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 340.453125,
+            "y": 575.21875,
+            "width": 87.421875,
+            "height": 24.375,
+            "top": 575.21875,
+            "right": 427.875,
+            "bottom": 599.59375,
+            "left": 340.453125
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 438.875,
+            "y": 556.921875,
+            "width": 28.3125,
+            "height": 14.296875,
+            "top": 556.921875,
+            "right": 467.1875,
+            "bottom": 571.21875,
+            "left": 438.875
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Work on eigenvectors",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 438.875,
+            "y": 575.21875,
+            "width": 87.421875,
+            "height": 24.375,
+            "top": 575.21875,
+            "right": 526.296875,
+            "bottom": 599.59375,
+            "left": 438.875
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:30",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 635.71875,
+            "y": 556.921875,
+            "width": 27.0625,
+            "height": 14.296875,
+            "top": 556.921875,
+            "right": 662.78125,
+            "bottom": 571.21875,
+            "left": 635.71875
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Problem set review",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 635.71875,
+            "y": 575.21875,
+            "width": 87.421875,
+            "height": 24.375,
+            "top": 575.21875,
+            "right": 723.140625,
+            "bottom": 599.59375,
+            "left": 635.71875
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "D",
+      "device": "web",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 309.390625,
+            "y": 399.484375,
+            "width": 24.25,
+            "height": 9,
+            "top": 399.484375,
+            "right": 333.640625,
+            "bottom": 408.484375,
+            "left": 309.390625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 470.796875,
+            "y": 602.578125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 602.578125,
+            "right": 493.96875,
+            "bottom": 611.578125,
+            "left": 470.796875
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:30",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 793.59375,
+            "y": 632.3125,
+            "width": 22.140625,
+            "height": 9,
+            "top": 632.3125,
+            "right": 815.734375,
+            "bottom": 641.3125,
+            "left": 793.59375
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "variant": "A",
+      "device": "web",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 686,
+            "y": 325.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 325.3125,
+            "right": 709.171875,
+            "bottom": 334.3125,
+            "left": 686
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "variant": "A",
+      "device": "web",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 686,
+            "y": 325.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 325.3125,
+            "right": 709.171875,
+            "bottom": 334.3125,
+            "left": 686
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "variant": "A",
+      "device": "web",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 686,
+            "y": 325.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 325.3125,
+            "right": 709.171875,
+            "bottom": 334.3125,
+            "left": 686
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "variant": "A",
+      "device": "ipad",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 392,
+            "y": 409.515625,
+            "width": 24.25,
+            "height": 9,
+            "top": 409.515625,
+            "right": 416.25,
+            "bottom": 418.515625,
+            "left": 392
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 636,
+            "y": 592.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 592.3125,
+            "right": 659.171875,
+            "bottom": 601.3125,
+            "left": 636
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "A",
+      "device": "ipad",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 252.5625,
+            "y": 462.953125,
+            "width": 24.25,
+            "height": 9,
+            "top": 462.953125,
+            "right": 276.8125,
+            "bottom": 471.953125,
+            "left": 252.5625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 357.140625,
+            "y": 645.75,
+            "width": 23.171875,
+            "height": 9,
+            "top": 645.75,
+            "right": 380.3125,
+            "bottom": 654.75,
+            "left": 357.140625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:30",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 566.28125,
+            "y": 672.5,
+            "width": 22.140625,
+            "height": 9,
+            "top": 672.5,
+            "right": 588.421875,
+            "bottom": 681.5,
+            "left": 566.28125
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "C",
+      "device": "ipad",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 320,
+            "y": 568.703125,
+            "width": 29.640625,
+            "height": 14.296875,
+            "top": 568.703125,
+            "right": 349.640625,
+            "bottom": 583,
+            "left": 320
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Matrix factorization",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 320,
+            "y": 587,
+            "width": 78.328125,
+            "height": 24.375,
+            "top": 587,
+            "right": 398.328125,
+            "bottom": 611.375,
+            "left": 320
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 409.328125,
+            "y": 568.703125,
+            "width": 28.3125,
+            "height": 14.296875,
+            "top": 568.703125,
+            "right": 437.640625,
+            "bottom": 583,
+            "left": 409.328125
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Work on eigenvectors",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 409.328125,
+            "y": 587,
+            "width": 78.328125,
+            "height": 24.375,
+            "top": 587,
+            "right": 487.65625,
+            "bottom": 611.375,
+            "left": 409.328125
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:30",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 588,
+            "y": 568.703125,
+            "width": 27.0625,
+            "height": 14.296875,
+            "top": 568.703125,
+            "right": 615.0625,
+            "bottom": 583,
+            "left": 588
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Problem set review",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 588,
+            "y": 587,
+            "width": 78.328125,
+            "height": 24.375,
+            "top": 587,
+            "right": 666.328125,
+            "bottom": 611.375,
+            "left": 588
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "D",
+      "device": "ipad",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 294.390625,
+            "y": 409.484375,
+            "width": 24.25,
+            "height": 9,
+            "top": 409.484375,
+            "right": 318.640625,
+            "bottom": 418.484375,
+            "left": 294.390625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 440.796875,
+            "y": 612.578125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 612.578125,
+            "right": 463.96875,
+            "bottom": 621.578125,
+            "left": 440.796875
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:30",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 733.59375,
+            "y": 642.3125,
+            "width": 22.140625,
+            "height": 9,
+            "top": 642.3125,
+            "right": 755.734375,
+            "bottom": 651.3125,
+            "left": 733.59375
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "variant": "A",
+      "device": "ipad",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 636,
+            "y": 325.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 325.3125,
+            "right": 659.171875,
+            "bottom": 334.3125,
+            "left": 636
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "variant": "A",
+      "device": "ipad",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 636,
+            "y": 325.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 325.3125,
+            "right": 659.171875,
+            "bottom": 334.3125,
+            "left": 636
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "variant": "A",
+      "device": "ipad",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 636,
+            "y": 325.3125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 325.3125,
+            "right": 659.171875,
+            "bottom": 334.3125,
+            "left": 636
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "variant": "A",
+      "device": "phone",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 169.65625,
+            "y": 361,
+            "width": 24.25,
+            "height": 9,
+            "top": 361,
+            "right": 193.90625,
+            "bottom": 370,
+            "left": 169.65625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 276.328125,
+            "y": 494.25,
+            "width": 23.171875,
+            "height": 9,
+            "top": 494.25,
+            "right": 299.5,
+            "bottom": 503.25,
+            "left": 276.328125
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "A",
+      "device": "phone",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 169.65625,
+            "y": 422.4375,
+            "width": 24.25,
+            "height": 9,
+            "top": 422.4375,
+            "right": 193.90625,
+            "bottom": 431.4375,
+            "left": 169.65625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 276.328125,
+            "y": 555.6875,
+            "width": 23.171875,
+            "height": 9,
+            "top": 555.6875,
+            "right": 299.5,
+            "bottom": 564.6875,
+            "left": 276.328125
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "C",
+      "device": "phone",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 209,
+            "y": 550.734375,
+            "width": 29.640625,
+            "height": 14.296875,
+            "top": 550.734375,
+            "right": 238.640625,
+            "bottom": 565.03125,
+            "left": 209
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Matrix factorization",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 209,
+            "y": 569.03125,
+            "width": 60,
+            "height": 24.375,
+            "top": 569.03125,
+            "right": 269,
+            "bottom": 593.40625,
+            "left": 209
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 280,
+            "y": 544.640625,
+            "width": 28.3125,
+            "height": 14.296875,
+            "top": 544.640625,
+            "right": 308.3125,
+            "bottom": 558.9375,
+            "left": 280
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "Work on eigenvectors",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 280,
+            "y": 562.9375,
+            "width": 60,
+            "height": 36.5625,
+            "top": 562.9375,
+            "right": 340,
+            "bottom": 599.5,
+            "left": 280
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:30",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 422,
+            "y": 550.734375,
+            "width": 27.0625,
+            "height": 14.296875,
+            "top": 550.734375,
+            "right": 449.0625,
+            "bottom": 565.03125,
+            "left": 422
+          },
+          "inInitialViewport": false
+        },
+        {
+          "text": "Problem set review",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 422,
+            "y": 569.03125,
+            "width": 60,
+            "height": 24.375,
+            "top": 569.03125,
+            "right": 482,
+            "bottom": 593.40625,
+            "left": 422
+          },
+          "inInitialViewport": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "variant": "D",
+      "device": "phone",
+      "delta": [
+        {
+          "text": "09:35",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 169.65625,
+            "y": 382.515625,
+            "width": 24.25,
+            "height": 9,
+            "top": 382.515625,
+            "right": 193.90625,
+            "bottom": 391.515625,
+            "left": 169.65625
+          },
+          "inInitialViewport": true
+        },
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 276.328125,
+            "y": 530.578125,
+            "width": 23.171875,
+            "height": 9,
+            "top": 530.578125,
+            "right": 299.5,
+            "bottom": 539.578125,
+            "left": 276.328125
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "variant": "A",
+      "device": "phone",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 276.328125,
+            "y": 339.90625,
+            "width": 23.171875,
+            "height": 9,
+            "top": 339.90625,
+            "right": 299.5,
+            "bottom": 348.90625,
+            "left": 276.328125
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "variant": "A",
+      "device": "phone",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 276.328125,
+            "y": 339.90625,
+            "width": 23.171875,
+            "height": 9,
+            "top": 339.90625,
+            "right": 299.5,
+            "bottom": 348.90625,
+            "left": 276.328125
+          },
+          "inInitialViewport": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "variant": "A",
+      "device": "phone",
+      "delta": [
+        {
+          "text": "13:00",
+          "prior": "rgb(121, 91, 146)",
+          "current": "rgb(212, 183, 236)",
+          "rect": {
+            "x": 276.328125,
+            "y": 339.90625,
+            "width": 23.171875,
+            "height": 9,
+            "top": 339.90625,
+            "right": 299.5,
+            "bottom": 348.90625,
+            "left": 276.328125
+          },
+          "inInitialViewport": true
+        }
+      ]
+    }
+  ]
+}

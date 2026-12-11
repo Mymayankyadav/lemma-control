@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "svgFiles": 130,
+    "standalonePages": 390,
+    "coverageRows": 195,
+    "recommendedRecords": 13,
+    "mainDeckFrameRecords": 195
+  },
+  "distinctSvgCompositions": 65,
+  "sourceSha256": "5c9691ac39338fbf84c3fb60b149f69bd362742da81a54a62f45279ed0470b41",
+  "standaloneScriptsContainCurrentModule": true,
+  "sourceParity": {
+    "planning.js": {
+      "packagedEditableSourceMatches": true,
+      "buildManifestMatches": true,
+      "mainDeckContainsExactSource": true,
+      "standaloneRuntimeContainsExactSource": true
+    },
+    "planning.css": {
+      "packagedEditableSourceMatches": true,
+      "buildManifestMatches": true,
+      "mainDeckContainsExactSource": true,
+      "standaloneRuntimeContainsExactSource": true
+    }
+  },
+  "problems": [],
+  "atlasThumbnails": {
+    "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+    "method": "Regenerated each authored planning preview in memory from its final PNG using the published export dimensions and WebP settings. Compared file bytes to the packaged atlas thumbnail.",
+    "sourceImages": 390,
+    "matchedByAppearance": {
+      "day": 195,
+      "night": 195
+    },
+    "mismatches": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "inboxReachableSchedules": 55,
+    "placementsChecked": 88,
+    "releasesChecked": 108,
+    "invalidPlacementsChecked": 47,
+    "focusRuleAndLockCombinations": 2184,
+    "acceptedLockedRuleEdits": 994,
+    "incompatibleLockedRuleEdits": 1190,
+    "authoredScenarioIntervals": 31
+  },
+  "evidence": [
+    "Every available minute is partitioned exactly once into reserved or free time. Every valid placement and release across the reachable inbox schedules preserves all unrelated reservations.",
+    "All supported weekly targets and session lengths were checked against every subset of locked occurrences in the original six rule configurations. Valid changes preserve each lock and fit all calendar blocks."
+  ],
+  "method": "Pure JavaScript checks on the delivered implementation using a test-only VM export. Browser workflows are reported separately."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Mobile keyboard alternative places exact 25-minute task, then a second into its residual",
+    "status": "pass"
+  },
+  {
+    "name": "Touch hold and drop puts one event into the chosen exact interval",
+    "status": "pass"
+  },
+  {
+    "name": "An outside drop leaves all three tasks and openings intact",
+    "status": "pass"
+  },
+  {
+    "name": "Touch cancellation preserves unallocated task state",
+    "status": "pass"
+  },
+  {
+    "name": "HTML drag/drop on desktop preserves the 25-minute residual",
+    "status": "pass"
+  }
+]

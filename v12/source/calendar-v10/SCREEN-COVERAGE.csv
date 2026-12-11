@@ -1,0 +1,601 @@
+concept,title,variant,variantName,layout,frame,device,width,height,route
+1,Day plan,A,Time marks,Vertical timeline,cal10-01-day-plan-a-phone,phone,390,844,/calendar?view=day&concept=1&variant=a
+1,Day plan,A,Time marks,Vertical timeline,cal10-01-day-plan-a-ipad,ipad,1180,820,/calendar?view=day&concept=1&variant=a
+1,Day plan,A,Time marks,Vertical timeline,cal10-01-day-plan-a-web,web,1280,800,/calendar?view=day&concept=1&variant=a
+1,Day plan,B,Study dial,Radial time dial,cal10-01-day-plan-b-phone,phone,390,844,/calendar?view=day&concept=1&variant=b
+1,Day plan,B,Study dial,Radial time dial,cal10-01-day-plan-b-ipad,ipad,1180,820,/calendar?view=day&concept=1&variant=b
+1,Day plan,B,Study dial,Radial time dial,cal10-01-day-plan-b-web,web,1280,800,/calendar?view=day&concept=1&variant=b
+1,Day plan,C,Daybook,Ruled ledger,cal10-01-day-plan-c-phone,phone,390,844,/calendar?view=day&concept=1&variant=c
+1,Day plan,C,Daybook,Ruled ledger,cal10-01-day-plan-c-ipad,ipad,1180,820,/calendar?view=day&concept=1&variant=c
+1,Day plan,C,Daybook,Ruled ledger,cal10-01-day-plan-c-web,web,1280,800,/calendar?view=day&concept=1&variant=c
+1,Day plan,D,Dayparts,Daypart panels,cal10-01-day-plan-d-phone,phone,390,844,/calendar?view=day&concept=1&variant=d
+1,Day plan,D,Dayparts,Daypart panels,cal10-01-day-plan-d-ipad,ipad,1180,820,/calendar?view=day&concept=1&variant=d
+1,Day plan,D,Dayparts,Daypart panels,cal10-01-day-plan-d-web,web,1280,800,/calendar?view=day&concept=1&variant=d
+1,Day plan,E,Next up,Upcoming block stack,cal10-01-day-plan-e-phone,phone,390,844,/calendar?view=day&concept=1&variant=e
+1,Day plan,E,Next up,Upcoming block stack,cal10-01-day-plan-e-ipad,ipad,1180,820,/calendar?view=day&concept=1&variant=e
+1,Day plan,E,Next up,Upcoming block stack,cal10-01-day-plan-e-web,web,1280,800,/calendar?view=day&concept=1&variant=e
+2,Rolling three days,A,Three columns,Aligned three-day grid,cal10-02-rolling-three-days-a-phone,phone,390,844,/calendar?view=three-days&concept=2&variant=a
+2,Rolling three days,A,Three columns,Aligned three-day grid,cal10-02-rolling-three-days-a-ipad,ipad,1180,820,/calendar?view=three-days&concept=2&variant=a
+2,Rolling three days,A,Three columns,Aligned three-day grid,cal10-02-rolling-three-days-a-web,web,1280,800,/calendar?view=three-days&concept=2&variant=a
+2,Rolling three days,B,Contact sheet,Selectable small multiples,cal10-02-rolling-three-days-b-phone,phone,390,844,/calendar?view=three-days&concept=2&variant=b
+2,Rolling three days,B,Contact sheet,Selectable small multiples,cal10-02-rolling-three-days-b-ipad,ipad,1180,820,/calendar?view=three-days&concept=2&variant=b
+2,Rolling three days,B,Contact sheet,Selectable small multiples,cal10-02-rolling-three-days-b-web,web,1280,800,/calendar?view=three-days&concept=2&variant=b
+2,Rolling three days,C,Rolling strip,Continuous time ribbon,cal10-02-rolling-three-days-c-phone,phone,390,844,/calendar?view=three-days&concept=2&variant=c
+2,Rolling three days,C,Rolling strip,Continuous time ribbon,cal10-02-rolling-three-days-c-ipad,ipad,1180,820,/calendar?view=three-days&concept=2&variant=c
+2,Rolling three days,C,Rolling strip,Continuous time ribbon,cal10-02-rolling-three-days-c-web,web,1280,800,/calendar?view=three-days&concept=2&variant=c
+2,Rolling three days,D,Day index,Indexed daily agenda,cal10-02-rolling-three-days-d-phone,phone,390,844,/calendar?view=three-days&concept=2&variant=d
+2,Rolling three days,D,Day index,Indexed daily agenda,cal10-02-rolling-three-days-d-ipad,ipad,1180,820,/calendar?view=three-days&concept=2&variant=d
+2,Rolling three days,D,Day index,Indexed daily agenda,cal10-02-rolling-three-days-d-web,web,1280,800,/calendar?view=three-days&concept=2&variant=d
+2,Rolling three days,E,Gaps,Free-window comparison,cal10-02-rolling-three-days-e-phone,phone,390,844,/calendar?view=three-days&concept=2&variant=e
+2,Rolling three days,E,Gaps,Free-window comparison,cal10-02-rolling-three-days-e-ipad,ipad,1180,820,/calendar?view=three-days&concept=2&variant=e
+2,Rolling three days,E,Gaps,Free-window comparison,cal10-02-rolling-three-days-e-web,web,1280,800,/calendar?view=three-days&concept=2&variant=e
+3,Week board,A,Weekly grid,Seven-day schedule grid,cal10-03-week-board-a-phone,phone,390,844,/calendar?view=week&concept=3&variant=a
+3,Week board,A,Weekly grid,Seven-day schedule grid,cal10-03-week-board-a-ipad,ipad,1180,820,/calendar?view=week&concept=3&variant=a
+3,Week board,A,Weekly grid,Seven-day schedule grid,cal10-03-week-board-a-web,web,1280,800,/calendar?view=week&concept=3&variant=a
+3,Week board,B,Week ledger,Day-by-day ledger,cal10-03-week-board-b-phone,phone,390,844,/calendar?view=week&concept=3&variant=b
+3,Week board,B,Week ledger,Day-by-day ledger,cal10-03-week-board-b-ipad,ipad,1180,820,/calendar?view=week&concept=3&variant=b
+3,Week board,B,Week ledger,Day-by-day ledger,cal10-03-week-board-b-web,web,1280,800,/calendar?view=week&concept=3&variant=b
+3,Week board,C,Subject lanes,Subject-by-day matrix,cal10-03-week-board-c-phone,phone,390,844,/calendar?view=week&concept=3&variant=c
+3,Week board,C,Subject lanes,Subject-by-day matrix,cal10-03-week-board-c-ipad,ipad,1180,820,/calendar?view=week&concept=3&variant=c
+3,Week board,C,Subject lanes,Subject-by-day matrix,cal10-03-week-board-c-web,web,1280,800,/calendar?view=week&concept=3&variant=c
+3,Week board,D,Week foldout,Weekday and weekend columns,cal10-03-week-board-d-phone,phone,390,844,/calendar?view=week&concept=3&variant=d
+3,Week board,D,Week foldout,Weekday and weekend columns,cal10-03-week-board-d-ipad,ipad,1180,820,/calendar?view=week&concept=3&variant=d
+3,Week board,D,Week foldout,Weekday and weekend columns,cal10-03-week-board-d-web,web,1280,800,/calendar?view=week&concept=3&variant=d
+3,Week board,E,Week ribbon,Horizontal occupancy bands,cal10-03-week-board-e-phone,phone,390,844,/calendar?view=week&concept=3&variant=e
+3,Week board,E,Week ribbon,Horizontal occupancy bands,cal10-03-week-board-e-ipad,ipad,1180,820,/calendar?view=week&concept=3&variant=e
+3,Week board,E,Week ribbon,Horizontal occupancy bands,cal10-03-week-board-e-web,web,1280,800,/calendar?view=week&concept=3&variant=e
+4,Month overview,A,Month pages,Monthly event grid,cal10-04-month-overview-a-phone,phone,390,844,/calendar?view=month&concept=4&variant=a
+4,Month overview,A,Month pages,Monthly event grid,cal10-04-month-overview-a-ipad,ipad,1180,820,/calendar?view=month&concept=4&variant=a
+4,Month overview,A,Month pages,Monthly event grid,cal10-04-month-overview-a-web,web,1280,800,/calendar?view=month&concept=4&variant=a
+4,Month overview,B,Monthly index,Date index with page detail,cal10-04-month-overview-b-phone,phone,390,844,/calendar?view=month&concept=4&variant=b
+4,Month overview,B,Monthly index,Date index with page detail,cal10-04-month-overview-b-ipad,ipad,1180,820,/calendar?view=month&concept=4&variant=b
+4,Month overview,B,Monthly index,Date index with page detail,cal10-04-month-overview-b-web,web,1280,800,/calendar?view=month&concept=4&variant=b
+4,Month overview,C,Study heatmap,Weighted date matrix,cal10-04-month-overview-c-phone,phone,390,844,/calendar?view=month&concept=4&variant=c
+4,Month overview,C,Study heatmap,Weighted date matrix,cal10-04-month-overview-c-ipad,ipad,1180,820,/calendar?view=month&concept=4&variant=c
+4,Month overview,C,Study heatmap,Weighted date matrix,cal10-04-month-overview-c-web,web,1280,800,/calendar?view=month&concept=4&variant=c
+4,Month overview,D,Week bands,Weekly bands,cal10-04-month-overview-d-phone,phone,390,844,/calendar?view=month&concept=4&variant=d
+4,Month overview,D,Week bands,Weekly bands,cal10-04-month-overview-d-ipad,ipad,1180,820,/calendar?view=month&concept=4&variant=d
+4,Month overview,D,Week bands,Weekly bands,cal10-04-month-overview-d-web,web,1280,800,/calendar?view=month&concept=4&variant=d
+4,Month overview,E,Deadline map,Chronological deadline spine,cal10-04-month-overview-e-phone,phone,390,844,/calendar?view=month&concept=4&variant=e
+4,Month overview,E,Deadline map,Chronological deadline spine,cal10-04-month-overview-e-ipad,ipad,1180,820,/calendar?view=month&concept=4&variant=e
+4,Month overview,E,Deadline map,Chronological deadline spine,cal10-04-month-overview-e-web,web,1280,800,/calendar?view=month&concept=4&variant=e
+5,Agenda,A,Date spine,Dated timeline,cal10-05-agenda-a-phone,phone,390,844,/calendar?view=agenda&concept=5&variant=a
+5,Agenda,A,Date spine,Dated timeline,cal10-05-agenda-a-ipad,ipad,1180,820,/calendar?view=agenda&concept=5&variant=a
+5,Agenda,A,Date spine,Dated timeline,cal10-05-agenda-a-web,web,1280,800,/calendar?view=agenda&concept=5&variant=a
+5,Agenda,B,Time ledger,Agenda table,cal10-05-agenda-b-phone,phone,390,844,/calendar?view=agenda&concept=5&variant=b
+5,Agenda,B,Time ledger,Agenda table,cal10-05-agenda-b-ipad,ipad,1180,820,/calendar?view=agenda&concept=5&variant=b
+5,Agenda,B,Time ledger,Agenda table,cal10-05-agenda-b-web,web,1280,800,/calendar?view=agenda&concept=5&variant=b
+5,Agenda,C,Free intervals,Gap-first agenda,cal10-05-agenda-c-phone,phone,390,844,/calendar?view=agenda&concept=5&variant=c
+5,Agenda,C,Free intervals,Gap-first agenda,cal10-05-agenda-c-ipad,ipad,1180,820,/calendar?view=agenda&concept=5&variant=c
+5,Agenda,C,Free intervals,Gap-first agenda,cal10-05-agenda-c-web,web,1280,800,/calendar?view=agenda&concept=5&variant=c
+5,Agenda,D,Path index,Grouped path index,cal10-05-agenda-d-phone,phone,390,844,/calendar?view=agenda&concept=5&variant=d
+5,Agenda,D,Path index,Grouped path index,cal10-05-agenda-d-ipad,ipad,1180,820,/calendar?view=agenda&concept=5&variant=d
+5,Agenda,D,Path index,Grouped path index,cal10-05-agenda-d-web,web,1280,800,/calendar?view=agenda&concept=5&variant=d
+5,Agenda,E,Day cards,One-day card deck,cal10-05-agenda-e-phone,phone,390,844,/calendar?view=agenda&concept=5&variant=e
+5,Agenda,E,Day cards,One-day card deck,cal10-05-agenda-e-ipad,ipad,1180,820,/calendar?view=agenda&concept=5&variant=e
+5,Agenda,E,Day cards,One-day card deck,cal10-05-agenda-e-web,web,1280,800,/calendar?view=agenda&concept=5&variant=e
+6,Jump to date,A,Month picker,Civil date grid,cal10-06-jump-to-date-a-phone,phone,390,844,/calendar/date?concept=6&variant=a
+6,Jump to date,A,Month picker,Civil date grid,cal10-06-jump-to-date-a-ipad,ipad,1180,820,/calendar/date?concept=6&variant=a
+6,Jump to date,A,Month picker,Civil date grid,cal10-06-jump-to-date-a-web,web,1280,800,/calendar/date?concept=6&variant=a
+6,Jump to date,B,Year index,Twelve-month index,cal10-06-jump-to-date-b-phone,phone,390,844,/calendar/date?concept=6&variant=b
+6,Jump to date,B,Year index,Twelve-month index,cal10-06-jump-to-date-b-ipad,ipad,1180,820,/calendar/date?concept=6&variant=b
+6,Jump to date,B,Year index,Twelve-month index,cal10-06-jump-to-date-b-web,web,1280,800,/calendar/date?concept=6&variant=b
+6,Jump to date,C,Type a date,Typed date command,cal10-06-jump-to-date-c-phone,phone,390,844,/calendar/date?concept=6&variant=c
+6,Jump to date,C,Type a date,Typed date command,cal10-06-jump-to-date-c-ipad,ipad,1180,820,/calendar/date?concept=6&variant=c
+6,Jump to date,C,Type a date,Typed date command,cal10-06-jump-to-date-c-web,web,1280,800,/calendar/date?concept=6&variant=c
+6,Jump to date,D,Week navigator,Calendar week list,cal10-06-jump-to-date-d-phone,phone,390,844,/calendar/date?concept=6&variant=d
+6,Jump to date,D,Week navigator,Calendar week list,cal10-06-jump-to-date-d-ipad,ipad,1180,820,/calendar/date?concept=6&variant=d
+6,Jump to date,D,Week navigator,Calendar week list,cal10-06-jump-to-date-d-web,web,1280,800,/calendar/date?concept=6&variant=d
+6,Jump to date,E,Offset ruler,Relative date ruler,cal10-06-jump-to-date-e-phone,phone,390,844,/calendar/date?concept=6&variant=e
+6,Jump to date,E,Offset ruler,Relative date ruler,cal10-06-jump-to-date-e-ipad,ipad,1180,820,/calendar/date?concept=6&variant=e
+6,Jump to date,E,Offset ruler,Relative date ruler,cal10-06-jump-to-date-e-web,web,1280,800,/calendar/date?concept=6&variant=e
+7,Create a time block,A,Paint time,Direct interval selection,cal10-07-create-block-a-phone,phone,390,844,/calendar/blocks/new?concept=7&variant=a
+7,Create a time block,A,Paint time,Direct interval selection,cal10-07-create-block-a-ipad,ipad,1180,820,/calendar/blocks/new?concept=7&variant=a
+7,Create a time block,A,Paint time,Direct interval selection,cal10-07-create-block-a-web,web,1280,800,/calendar/blocks/new?concept=7&variant=a
+7,Create a time block,B,Quick capture,Parsed capture form,cal10-07-create-block-b-phone,phone,390,844,/calendar/blocks/new?concept=7&variant=b
+7,Create a time block,B,Quick capture,Parsed capture form,cal10-07-create-block-b-ipad,ipad,1180,820,/calendar/blocks/new?concept=7&variant=b
+7,Create a time block,B,Quick capture,Parsed capture form,cal10-07-create-block-b-web,web,1280,800,/calendar/blocks/new?concept=7&variant=b
+7,Create a time block,C,Time form,Timed or all-day event form,cal10-07-create-block-c-phone,phone,390,844,/calendar/blocks/new?concept=7&variant=c
+7,Create a time block,C,Time form,Timed or all-day event form,cal10-07-create-block-c-ipad,ipad,1180,820,/calendar/blocks/new?concept=7&variant=c
+7,Create a time block,C,Time form,Timed or all-day event form,cal10-07-create-block-c-web,web,1280,800,/calendar/blocks/new?concept=7&variant=c
+7,Create a time block,D,Use a gap,Available-window chooser,cal10-07-create-block-d-phone,phone,390,844,/calendar/blocks/new?concept=7&variant=d
+7,Create a time block,D,Use a gap,Available-window chooser,cal10-07-create-block-d-ipad,ipad,1180,820,/calendar/blocks/new?concept=7&variant=d
+7,Create a time block,D,Use a gap,Available-window chooser,cal10-07-create-block-d-web,web,1280,800,/calendar/blocks/new?concept=7&variant=d
+7,Create a time block,E,From a template,Study template shelf,cal10-07-create-block-e-phone,phone,390,844,/calendar/blocks/new?concept=7&variant=e
+7,Create a time block,E,From a template,Study template shelf,cal10-07-create-block-e-ipad,ipad,1180,820,/calendar/blocks/new?concept=7&variant=e
+7,Create a time block,E,From a template,Study template shelf,cal10-07-create-block-e-web,web,1280,800,/calendar/blocks/new?concept=7&variant=e
+8,Move a block,A,Ghost and drop,Ghost placement grid,cal10-08-move-block-a-phone,phone,390,844,/calendar/blocks/move?concept=8&variant=a
+8,Move a block,A,Ghost and drop,Ghost placement grid,cal10-08-move-block-a-ipad,ipad,1180,820,/calendar/blocks/move?concept=8&variant=a
+8,Move a block,A,Ghost and drop,Ghost placement grid,cal10-08-move-block-a-web,web,1280,800,/calendar/blocks/move?concept=8&variant=a
+8,Move a block,B,Destination list,Ranked destination list,cal10-08-move-block-b-phone,phone,390,844,/calendar/blocks/move?concept=8&variant=b
+8,Move a block,B,Destination list,Ranked destination list,cal10-08-move-block-b-ipad,ipad,1180,820,/calendar/blocks/move?concept=8&variant=b
+8,Move a block,B,Destination list,Ranked destination list,cal10-08-move-block-b-web,web,1280,800,/calendar/blocks/move?concept=8&variant=b
+8,Move a block,C,Time nudge,Time and date steppers,cal10-08-move-block-c-phone,phone,390,844,/calendar/blocks/move?concept=8&variant=c
+8,Move a block,C,Time nudge,Time and date steppers,cal10-08-move-block-c-ipad,ipad,1180,820,/calendar/blocks/move?concept=8&variant=c
+8,Move a block,C,Time nudge,Time and date steppers,cal10-08-move-block-c-web,web,1280,800,/calendar/blocks/move?concept=8&variant=c
+8,Move a block,D,Across dates,Destination month picker,cal10-08-move-block-d-phone,phone,390,844,/calendar/blocks/move?concept=8&variant=d
+8,Move a block,D,Across dates,Destination month picker,cal10-08-move-block-d-ipad,ipad,1180,820,/calendar/blocks/move?concept=8&variant=d
+8,Move a block,D,Across dates,Destination month picker,cal10-08-move-block-d-web,web,1280,800,/calendar/blocks/move?concept=8&variant=d
+8,Move a block,E,Before/after,Before-and-after schedules,cal10-08-move-block-e-phone,phone,390,844,/calendar/blocks/move?concept=8&variant=e
+8,Move a block,E,Before/after,Before-and-after schedules,cal10-08-move-block-e-ipad,ipad,1180,820,/calendar/blocks/move?concept=8&variant=e
+8,Move a block,E,Before/after,Before-and-after schedules,cal10-08-move-block-e-web,web,1280,800,/calendar/blocks/move?concept=8&variant=e
+9,Resize duration,A,Edge handles,Two-endpoint time grid,cal10-09-resize-duration-a-phone,phone,390,844,/calendar/blocks/resize?concept=9&variant=a
+9,Resize duration,A,Edge handles,Two-endpoint time grid,cal10-09-resize-duration-a-ipad,ipad,1180,820,/calendar/blocks/resize?concept=9&variant=a
+9,Resize duration,A,Edge handles,Two-endpoint time grid,cal10-09-resize-duration-a-web,web,1280,800,/calendar/blocks/resize?concept=9&variant=a
+9,Resize duration,B,Duration presets,Duration preset sheet,cal10-09-resize-duration-b-phone,phone,390,844,/calendar/blocks/resize?concept=9&variant=b
+9,Resize duration,B,Duration presets,Duration preset sheet,cal10-09-resize-duration-b-ipad,ipad,1180,820,/calendar/blocks/resize?concept=9&variant=b
+9,Resize duration,B,Duration presets,Duration preset sheet,cal10-09-resize-duration-b-web,web,1280,800,/calendar/blocks/resize?concept=9&variant=b
+9,Resize duration,C,Endpoint form,Paired time fields,cal10-09-resize-duration-c-phone,phone,390,844,/calendar/blocks/resize?concept=9&variant=c
+9,Resize duration,C,Endpoint form,Paired time fields,cal10-09-resize-duration-c-ipad,ipad,1180,820,/calendar/blocks/resize?concept=9&variant=c
+9,Resize duration,C,Endpoint form,Paired time fields,cal10-09-resize-duration-c-web,web,1280,800,/calendar/blocks/resize?concept=9&variant=c
+9,Resize duration,D,Boundary ruler,Horizontal boundary ruler,cal10-09-resize-duration-d-phone,phone,390,844,/calendar/blocks/resize?concept=9&variant=d
+9,Resize duration,D,Boundary ruler,Horizontal boundary ruler,cal10-09-resize-duration-d-ipad,ipad,1180,820,/calendar/blocks/resize?concept=9&variant=d
+9,Resize duration,D,Boundary ruler,Horizontal boundary ruler,cal10-09-resize-duration-d-web,web,1280,800,/calendar/blocks/resize?concept=9&variant=d
+9,Resize duration,E,Fit the gap,Available-time window,cal10-09-resize-duration-e-phone,phone,390,844,/calendar/blocks/resize?concept=9&variant=e
+9,Resize duration,E,Fit the gap,Available-time window,cal10-09-resize-duration-e-ipad,ipad,1180,820,/calendar/blocks/resize?concept=9&variant=e
+9,Resize duration,E,Fit the gap,Available-time window,cal10-09-resize-duration-e-web,web,1280,800,/calendar/blocks/resize?concept=9&variant=e
+10,Duplicate a block,A,Place a copy,Copy placement grid,cal10-10-duplicate-block-a-phone,phone,390,844,/calendar/blocks/duplicate?concept=10&variant=a
+10,Duplicate a block,A,Place a copy,Copy placement grid,cal10-10-duplicate-block-a-ipad,ipad,1180,820,/calendar/blocks/duplicate?concept=10&variant=a
+10,Duplicate a block,A,Place a copy,Copy placement grid,cal10-10-duplicate-block-a-web,web,1280,800,/calendar/blocks/duplicate?concept=10&variant=a
+10,Duplicate a block,B,Copy to dates,Multi-date calendar,cal10-10-duplicate-block-b-phone,phone,390,844,/calendar/blocks/duplicate?concept=10&variant=b
+10,Duplicate a block,B,Copy to dates,Multi-date calendar,cal10-10-duplicate-block-b-ipad,ipad,1180,820,/calendar/blocks/duplicate?concept=10&variant=b
+10,Duplicate a block,B,Copy to dates,Multi-date calendar,cal10-10-duplicate-block-b-web,web,1280,800,/calendar/blocks/duplicate?concept=10&variant=b
+10,Duplicate a block,C,Copy and adjust,Editable copy sheet,cal10-10-duplicate-block-c-phone,phone,390,844,/calendar/blocks/duplicate?concept=10&variant=c
+10,Duplicate a block,C,Copy and adjust,Editable copy sheet,cal10-10-duplicate-block-c-ipad,ipad,1180,820,/calendar/blocks/duplicate?concept=10&variant=c
+10,Duplicate a block,C,Copy and adjust,Editable copy sheet,cal10-10-duplicate-block-c-web,web,1280,800,/calendar/blocks/duplicate?concept=10&variant=c
+10,Duplicate a block,D,One-week offset,Two-week comparison,cal10-10-duplicate-block-d-phone,phone,390,844,/calendar/blocks/duplicate?concept=10&variant=d
+10,Duplicate a block,D,One-week offset,Two-week comparison,cal10-10-duplicate-block-d-ipad,ipad,1180,820,/calendar/blocks/duplicate?concept=10&variant=d
+10,Duplicate a block,D,One-week offset,Two-week comparison,cal10-10-duplicate-block-d-web,web,1280,800,/calendar/blocks/duplicate?concept=10&variant=d
+10,Duplicate a block,E,Linked material,Study-link checklist,cal10-10-duplicate-block-e-phone,phone,390,844,/calendar/blocks/duplicate?concept=10&variant=e
+10,Duplicate a block,E,Linked material,Study-link checklist,cal10-10-duplicate-block-e-ipad,ipad,1180,820,/calendar/blocks/duplicate?concept=10&variant=e
+10,Duplicate a block,E,Linked material,Study-link checklist,cal10-10-duplicate-block-e-web,web,1280,800,/calendar/blocks/duplicate?concept=10&variant=e
+11,Delete and undo,A,Review sheet,Removal confirmation,cal10-11-delete-undo-a-phone,phone,390,844,/calendar/blocks/delete?concept=11&variant=a
+11,Delete and undo,A,Review sheet,Removal confirmation,cal10-11-delete-undo-a-ipad,ipad,1180,820,/calendar/blocks/delete?concept=11&variant=a
+11,Delete and undo,A,Review sheet,Removal confirmation,cal10-11-delete-undo-a-web,web,1280,800,/calendar/blocks/delete?concept=11&variant=a
+11,Delete and undo,B,Before and after,Occupancy comparison,cal10-11-delete-undo-b-phone,phone,390,844,/calendar/blocks/delete?concept=11&variant=b
+11,Delete and undo,B,Before and after,Occupancy comparison,cal10-11-delete-undo-b-ipad,ipad,1180,820,/calendar/blocks/delete?concept=11&variant=b
+11,Delete and undo,B,Before and after,Occupancy comparison,cal10-11-delete-undo-b-web,web,1280,800,/calendar/blocks/delete?concept=11&variant=b
+11,Delete and undo,C,Agenda removal,Agenda row action,cal10-11-delete-undo-c-phone,phone,390,844,/calendar/blocks/delete?concept=11&variant=c
+11,Delete and undo,C,Agenda removal,Agenda row action,cal10-11-delete-undo-c-ipad,ipad,1180,820,/calendar/blocks/delete?concept=11&variant=c
+11,Delete and undo,C,Agenda removal,Agenda row action,cal10-11-delete-undo-c-web,web,1280,800,/calendar/blocks/delete?concept=11&variant=c
+11,Delete and undo,D,Link impact,Study link impact diagram,cal10-11-delete-undo-d-phone,phone,390,844,/calendar/blocks/delete?concept=11&variant=d
+11,Delete and undo,D,Link impact,Study link impact diagram,cal10-11-delete-undo-d-ipad,ipad,1180,820,/calendar/blocks/delete?concept=11&variant=d
+11,Delete and undo,D,Link impact,Study link impact diagram,cal10-11-delete-undo-d-web,web,1280,800,/calendar/blocks/delete?concept=11&variant=d
+11,Delete and undo,E,Activity history,Local activity ledger,cal10-11-delete-undo-e-phone,phone,390,844,/calendar/blocks/delete?concept=11&variant=e
+11,Delete and undo,E,Activity history,Local activity ledger,cal10-11-delete-undo-e-ipad,ipad,1180,820,/calendar/blocks/delete?concept=11&variant=e
+11,Delete and undo,E,Activity history,Local activity ledger,cal10-11-delete-undo-e-web,web,1280,800,/calendar/blocks/delete?concept=11&variant=e
+12,Repeat pattern,A,Weekly rhythm,Seven-day pattern grid,cal10-12-repeat-pattern-a-phone,phone,390,844,/calendar/blocks/repeat?concept=12&variant=a
+12,Repeat pattern,A,Weekly rhythm,Seven-day pattern grid,cal10-12-repeat-pattern-a-ipad,ipad,1180,820,/calendar/blocks/repeat?concept=12&variant=a
+12,Repeat pattern,A,Weekly rhythm,Seven-day pattern grid,cal10-12-repeat-pattern-a-web,web,1280,800,/calendar/blocks/repeat?concept=12&variant=a
+12,Repeat pattern,B,Rule sentence,Inline recurrence sentence,cal10-12-repeat-pattern-b-phone,phone,390,844,/calendar/blocks/repeat?concept=12&variant=b
+12,Repeat pattern,B,Rule sentence,Inline recurrence sentence,cal10-12-repeat-pattern-b-ipad,ipad,1180,820,/calendar/blocks/repeat?concept=12&variant=b
+12,Repeat pattern,B,Rule sentence,Inline recurrence sentence,cal10-12-repeat-pattern-b-web,web,1280,800,/calendar/blocks/repeat?concept=12&variant=b
+12,Repeat pattern,C,Month positions,Monthly rule grid,cal10-12-repeat-pattern-c-phone,phone,390,844,/calendar/blocks/repeat?concept=12&variant=c
+12,Repeat pattern,C,Month positions,Monthly rule grid,cal10-12-repeat-pattern-c-ipad,ipad,1180,820,/calendar/blocks/repeat?concept=12&variant=c
+12,Repeat pattern,C,Month positions,Monthly rule grid,cal10-12-repeat-pattern-c-web,web,1280,800,/calendar/blocks/repeat?concept=12&variant=c
+12,Repeat pattern,D,Term planner,Term-wide occurrence calendar,cal10-12-repeat-pattern-d-phone,phone,390,844,/calendar/blocks/repeat?concept=12&variant=d
+12,Repeat pattern,D,Term planner,Term-wide occurrence calendar,cal10-12-repeat-pattern-d-ipad,ipad,1180,820,/calendar/blocks/repeat?concept=12&variant=d
+12,Repeat pattern,D,Term planner,Term-wide occurrence calendar,cal10-12-repeat-pattern-d-web,web,1280,800,/calendar/blocks/repeat?concept=12&variant=d
+12,Repeat pattern,E,Interval weeks,Alternating-week strip,cal10-12-repeat-pattern-e-phone,phone,390,844,/calendar/blocks/repeat?concept=12&variant=e
+12,Repeat pattern,E,Interval weeks,Alternating-week strip,cal10-12-repeat-pattern-e-ipad,ipad,1180,820,/calendar/blocks/repeat?concept=12&variant=e
+12,Repeat pattern,E,Interval weeks,Alternating-week strip,cal10-12-repeat-pattern-e-web,web,1280,800,/calendar/blocks/repeat?concept=12&variant=e
+13,Recurring edit scope,A,Scope list,Occurrence scope choices,cal10-13-recurring-edit-scope-a-phone,phone,390,844,/calendar/series/edit?concept=13&variant=a
+13,Recurring edit scope,A,Scope list,Occurrence scope choices,cal10-13-recurring-edit-scope-a-ipad,ipad,1180,820,/calendar/series/edit?concept=13&variant=a
+13,Recurring edit scope,A,Scope list,Occurrence scope choices,cal10-13-recurring-edit-scope-a-web,web,1280,800,/calendar/series/edit?concept=13&variant=a
+13,Recurring edit scope,B,Series timeline,Per-date impact diagram,cal10-13-recurring-edit-scope-b-phone,phone,390,844,/calendar/series/edit?concept=13&variant=b
+13,Recurring edit scope,B,Series timeline,Per-date impact diagram,cal10-13-recurring-edit-scope-b-ipad,ipad,1180,820,/calendar/series/edit?concept=13&variant=b
+13,Recurring edit scope,B,Series timeline,Per-date impact diagram,cal10-13-recurring-edit-scope-b-web,web,1280,800,/calendar/series/edit?concept=13&variant=b
+13,Recurring edit scope,C,Date ledger,Per-date change table,cal10-13-recurring-edit-scope-c-phone,phone,390,844,/calendar/series/edit?concept=13&variant=c
+13,Recurring edit scope,C,Date ledger,Per-date change table,cal10-13-recurring-edit-scope-c-ipad,ipad,1180,820,/calendar/series/edit?concept=13&variant=c
+13,Recurring edit scope,C,Date ledger,Per-date change table,cal10-13-recurring-edit-scope-c-web,web,1280,800,/calendar/series/edit?concept=13&variant=c
+13,Recurring edit scope,D,Change from here,Effective date selection,cal10-13-recurring-edit-scope-d-phone,phone,390,844,/calendar/series/edit?concept=13&variant=d
+13,Recurring edit scope,D,Change from here,Effective date selection,cal10-13-recurring-edit-scope-d-ipad,ipad,1180,820,/calendar/series/edit?concept=13&variant=d
+13,Recurring edit scope,D,Change from here,Effective date selection,cal10-13-recurring-edit-scope-d-web,web,1280,800,/calendar/series/edit?concept=13&variant=d
+13,Recurring edit scope,E,Exception sheet,Occurrence exception sheet,cal10-13-recurring-edit-scope-e-phone,phone,390,844,/calendar/series/edit?concept=13&variant=e
+13,Recurring edit scope,E,Exception sheet,Occurrence exception sheet,cal10-13-recurring-edit-scope-e-ipad,ipad,1180,820,/calendar/series/edit?concept=13&variant=e
+13,Recurring edit scope,E,Exception sheet,Occurrence exception sheet,cal10-13-recurring-edit-scope-e-web,web,1280,800,/calendar/series/edit?concept=13&variant=e
+14,Block details,A,Anchored detail,Contextual block inspector,cal10-14-block-details-a-phone,phone,390,844,/calendar/blocks/detail?concept=14&variant=a
+14,Block details,A,Anchored detail,Contextual block inspector,cal10-14-block-details-a-ipad,ipad,1180,820,/calendar/blocks/detail?concept=14&variant=a
+14,Block details,A,Anchored detail,Contextual block inspector,cal10-14-block-details-a-web,web,1280,800,/calendar/blocks/detail?concept=14&variant=a
+14,Block details,B,Study dossier,Study dossier,cal10-14-block-details-b-phone,phone,390,844,/calendar/blocks/detail?concept=14&variant=b
+14,Block details,B,Study dossier,Study dossier,cal10-14-block-details-b-ipad,ipad,1180,820,/calendar/blocks/detail?concept=14&variant=b
+14,Block details,B,Study dossier,Study dossier,cal10-14-block-details-b-web,web,1280,800,/calendar/blocks/detail?concept=14&variant=b
+14,Block details,C,Quick edit rows,Inline editable rows,cal10-14-block-details-c-phone,phone,390,844,/calendar/blocks/detail?concept=14&variant=c
+14,Block details,C,Quick edit rows,Inline editable rows,cal10-14-block-details-c-ipad,ipad,1180,820,/calendar/blocks/detail?concept=14&variant=c
+14,Block details,C,Quick edit rows,Inline editable rows,cal10-14-block-details-c-web,web,1280,800,/calendar/blocks/detail?concept=14&variant=c
+14,Block details,D,Status board,Status decision board,cal10-14-block-details-d-phone,phone,390,844,/calendar/blocks/detail?concept=14&variant=d
+14,Block details,D,Status board,Status decision board,cal10-14-block-details-d-ipad,ipad,1180,820,/calendar/blocks/detail?concept=14&variant=d
+14,Block details,D,Status board,Status decision board,cal10-14-block-details-d-web,web,1280,800,/calendar/blocks/detail?concept=14&variant=d
+14,Block details,E,Linked work,Linked study diagram,cal10-14-block-details-e-phone,phone,390,844,/calendar/blocks/detail?concept=14&variant=e
+14,Block details,E,Linked work,Linked study diagram,cal10-14-block-details-e-ipad,ipad,1180,820,/calendar/blocks/detail?concept=14&variant=e
+14,Block details,E,Linked work,Linked study diagram,cal10-14-block-details-e-web,web,1280,800,/calendar/blocks/detail?concept=14&variant=e
+15,Task inbox placement,A,Dock and drop,Task tray and daily schedule,cal10-15-task-inbox-placement-a-phone,phone,390,844,/calendar?view=task-inbox-placement&concept=15&variant=a
+15,Task inbox placement,A,Dock and drop,Task tray and daily schedule,cal10-15-task-inbox-placement-a-ipad,ipad,1180,820,/calendar?view=task-inbox-placement&concept=15&variant=a
+15,Task inbox placement,A,Dock and drop,Task tray and daily schedule,cal10-15-task-inbox-placement-a-web,web,1280,800,/calendar?view=task-inbox-placement&concept=15&variant=a
+15,Task inbox placement,B,Opening first,Available interval list,cal10-15-task-inbox-placement-b-phone,phone,390,844,/calendar?view=task-inbox-placement&concept=15&variant=b
+15,Task inbox placement,B,Opening first,Available interval list,cal10-15-task-inbox-placement-b-ipad,ipad,1180,820,/calendar?view=task-inbox-placement&concept=15&variant=b
+15,Task inbox placement,B,Opening first,Available interval list,cal10-15-task-inbox-placement-b-web,web,1280,800,/calendar?view=task-inbox-placement&concept=15&variant=b
+15,Task inbox placement,C,Inbox ledger,Source-grouped table,cal10-15-task-inbox-placement-c-phone,phone,390,844,/calendar?view=task-inbox-placement&concept=15&variant=c
+15,Task inbox placement,C,Inbox ledger,Source-grouped table,cal10-15-task-inbox-placement-c-ipad,ipad,1180,820,/calendar?view=task-inbox-placement&concept=15&variant=c
+15,Task inbox placement,C,Inbox ledger,Source-grouped table,cal10-15-task-inbox-placement-c-web,web,1280,800,/calendar?view=task-inbox-placement&concept=15&variant=c
+15,Task inbox placement,D,Single task,One-task scheduling folio,cal10-15-task-inbox-placement-d-phone,phone,390,844,/calendar?view=task-inbox-placement&concept=15&variant=d
+15,Task inbox placement,D,Single task,One-task scheduling folio,cal10-15-task-inbox-placement-d-ipad,ipad,1180,820,/calendar?view=task-inbox-placement&concept=15&variant=d
+15,Task inbox placement,D,Single task,One-task scheduling folio,cal10-15-task-inbox-placement-d-web,web,1280,800,/calendar?view=task-inbox-placement&concept=15&variant=d
+15,Task inbox placement,E,Time ruler,Horizontal day strip,cal10-15-task-inbox-placement-e-phone,phone,390,844,/calendar?view=task-inbox-placement&concept=15&variant=e
+15,Task inbox placement,E,Time ruler,Horizontal day strip,cal10-15-task-inbox-placement-e-ipad,ipad,1180,820,/calendar?view=task-inbox-placement&concept=15&variant=e
+15,Task inbox placement,E,Time ruler,Horizontal day strip,cal10-15-task-inbox-placement-e-web,web,1280,800,/calendar?view=task-inbox-placement&concept=15&variant=e
+16,Morning planning ritual,A,Guided journal,One decision at a time,cal10-16-morning-planning-a-phone,phone,390,844,/calendar?view=morning-planning&concept=16&variant=a
+16,Morning planning ritual,A,Guided journal,One decision at a time,cal10-16-morning-planning-a-ipad,ipad,1180,820,/calendar?view=morning-planning&concept=16&variant=a
+16,Morning planning ritual,A,Guided journal,One decision at a time,cal10-16-morning-planning-a-web,web,1280,800,/calendar?view=morning-planning&concept=16&variant=a
+16,Morning planning ritual,B,Working sheet,Checklist and capacity sum,cal10-16-morning-planning-b-phone,phone,390,844,/calendar?view=morning-planning&concept=16&variant=b
+16,Morning planning ritual,B,Working sheet,Checklist and capacity sum,cal10-16-morning-planning-b-ipad,ipad,1180,820,/calendar?view=morning-planning&concept=16&variant=b
+16,Morning planning ritual,B,Working sheet,Checklist and capacity sum,cal10-16-morning-planning-b-web,web,1280,800,/calendar?view=morning-planning&concept=16&variant=b
+16,Morning planning ritual,C,Day sketch,Chronological plan,cal10-16-morning-planning-c-phone,phone,390,844,/calendar?view=morning-planning&concept=16&variant=c
+16,Morning planning ritual,C,Day sketch,Chronological plan,cal10-16-morning-planning-c-ipad,ipad,1180,820,/calendar?view=morning-planning&concept=16&variant=c
+16,Morning planning ritual,C,Day sketch,Chronological plan,cal10-16-morning-planning-c-web,web,1280,800,/calendar?view=morning-planning&concept=16&variant=c
+16,Morning planning ritual,D,Time budget,Allocation ledger,cal10-16-morning-planning-d-phone,phone,390,844,/calendar?view=morning-planning&concept=16&variant=d
+16,Morning planning ritual,D,Time budget,Allocation ledger,cal10-16-morning-planning-d-ipad,ipad,1180,820,/calendar?view=morning-planning&concept=16&variant=d
+16,Morning planning ritual,D,Time budget,Allocation ledger,cal10-16-morning-planning-d-web,web,1280,800,/calendar?view=morning-planning&concept=16&variant=d
+16,Morning planning ritual,E,First move,First-session choice,cal10-16-morning-planning-e-phone,phone,390,844,/calendar?view=morning-planning&concept=16&variant=e
+16,Morning planning ritual,E,First move,First-session choice,cal10-16-morning-planning-e-ipad,ipad,1180,820,/calendar?view=morning-planning&concept=16&variant=e
+16,Morning planning ritual,E,First move,First-session choice,cal10-16-morning-planning-e-web,web,1280,800,/calendar?view=morning-planning&concept=16&variant=e
+17,Provisional timeboxing,A,Tracing paper,Overlaid daily agenda,cal10-17-provisional-timeboxing-a-phone,phone,390,844,/calendar?view=provisional-timeboxing&concept=17&variant=a
+17,Provisional timeboxing,A,Tracing paper,Overlaid daily agenda,cal10-17-provisional-timeboxing-a-ipad,ipad,1180,820,/calendar?view=provisional-timeboxing&concept=17&variant=a
+17,Provisional timeboxing,A,Tracing paper,Overlaid daily agenda,cal10-17-provisional-timeboxing-a-web,web,1280,800,/calendar?view=provisional-timeboxing&concept=17&variant=a
+17,Provisional timeboxing,B,Candidate times,Ranked time picker,cal10-17-provisional-timeboxing-b-phone,phone,390,844,/calendar?view=provisional-timeboxing&concept=17&variant=b
+17,Provisional timeboxing,B,Candidate times,Ranked time picker,cal10-17-provisional-timeboxing-b-ipad,ipad,1180,820,/calendar?view=provisional-timeboxing&concept=17&variant=b
+17,Provisional timeboxing,B,Candidate times,Ranked time picker,cal10-17-provisional-timeboxing-b-web,web,1280,800,/calendar?view=provisional-timeboxing&concept=17&variant=b
+17,Provisional timeboxing,C,Before and after,Change proof,cal10-17-provisional-timeboxing-c-phone,phone,390,844,/calendar?view=provisional-timeboxing&concept=17&variant=c
+17,Provisional timeboxing,C,Before and after,Change proof,cal10-17-provisional-timeboxing-c-ipad,ipad,1180,820,/calendar?view=provisional-timeboxing&concept=17&variant=c
+17,Provisional timeboxing,C,Before and after,Change proof,cal10-17-provisional-timeboxing-c-web,web,1280,800,/calendar?view=provisional-timeboxing&concept=17&variant=c
+17,Provisional timeboxing,D,Rolling playlist,Ordered task queue,cal10-17-provisional-timeboxing-d-phone,phone,390,844,/calendar?view=provisional-timeboxing&concept=17&variant=d
+17,Provisional timeboxing,D,Rolling playlist,Ordered task queue,cal10-17-provisional-timeboxing-d-ipad,ipad,1180,820,/calendar?view=provisional-timeboxing&concept=17&variant=d
+17,Provisional timeboxing,D,Rolling playlist,Ordered task queue,cal10-17-provisional-timeboxing-d-web,web,1280,800,/calendar?view=provisional-timeboxing&concept=17&variant=d
+17,Provisional timeboxing,E,Session record,Working-session details,cal10-17-provisional-timeboxing-e-phone,phone,390,844,/calendar?view=provisional-timeboxing&concept=17&variant=e
+17,Provisional timeboxing,E,Session record,Working-session details,cal10-17-provisional-timeboxing-e-ipad,ipad,1180,820,/calendar?view=provisional-timeboxing&concept=17&variant=e
+17,Provisional timeboxing,E,Session record,Working-session details,cal10-17-provisional-timeboxing-e-web,web,1280,800,/calendar?view=provisional-timeboxing&concept=17&variant=e
+18,Batch study slot,A,Study tray,Reservation and task group,cal10-18-batch-study-slot-a-phone,phone,390,844,/calendar?view=batch-study-slot&concept=18&variant=a
+18,Batch study slot,A,Study tray,Reservation and task group,cal10-18-batch-study-slot-a-ipad,ipad,1180,820,/calendar?view=batch-study-slot&concept=18&variant=a
+18,Batch study slot,A,Study tray,Reservation and task group,cal10-18-batch-study-slot-a-web,web,1280,800,/calendar?view=batch-study-slot&concept=18&variant=a
+18,Batch study slot,B,Minute ledger,Running duration account,cal10-18-batch-study-slot-b-phone,phone,390,844,/calendar?view=batch-study-slot&concept=18&variant=b
+18,Batch study slot,B,Minute ledger,Running duration account,cal10-18-batch-study-slot-b-ipad,ipad,1180,820,/calendar?view=batch-study-slot&concept=18&variant=b
+18,Batch study slot,B,Minute ledger,Running duration account,cal10-18-batch-study-slot-b-web,web,1280,800,/calendar?view=batch-study-slot&concept=18&variant=b
+18,Batch study slot,C,Sequence ribbon,Ordered time segments,cal10-18-batch-study-slot-c-phone,phone,390,844,/calendar?view=batch-study-slot&concept=18&variant=c
+18,Batch study slot,C,Sequence ribbon,Ordered time segments,cal10-18-batch-study-slot-c-ipad,ipad,1180,820,/calendar?view=batch-study-slot&concept=18&variant=c
+18,Batch study slot,C,Sequence ribbon,Ordered time segments,cal10-18-batch-study-slot-c-web,web,1280,800,/calendar?view=batch-study-slot&concept=18&variant=c
+18,Batch study slot,D,Slot notebook,Two-page study folio,cal10-18-batch-study-slot-d-phone,phone,390,844,/calendar?view=batch-study-slot&concept=18&variant=d
+18,Batch study slot,D,Slot notebook,Two-page study folio,cal10-18-batch-study-slot-d-ipad,ipad,1180,820,/calendar?view=batch-study-slot&concept=18&variant=d
+18,Batch study slot,D,Slot notebook,Two-page study folio,cal10-18-batch-study-slot-d-web,web,1280,800,/calendar?view=batch-study-slot&concept=18&variant=d
+18,Batch study slot,E,Finish line,Next-action queue,cal10-18-batch-study-slot-e-phone,phone,390,844,/calendar?view=batch-study-slot&concept=18&variant=e
+18,Batch study slot,E,Finish line,Next-action queue,cal10-18-batch-study-slot-e-ipad,ipad,1180,820,/calendar?view=batch-study-slot&concept=18&variant=e
+18,Batch study slot,E,Finish line,Next-action queue,cal10-18-batch-study-slot-e-web,web,1280,800,/calendar?view=batch-study-slot&concept=18&variant=e
+19,Split a long task,A,Session strips,Editable stacked sessions,cal10-19-split-long-task-a-phone,phone,390,844,/calendar?view=split-long-task&concept=19&variant=a
+19,Split a long task,A,Session strips,Editable stacked sessions,cal10-19-split-long-task-a-ipad,ipad,1180,820,/calendar?view=split-long-task&concept=19&variant=a
+19,Split a long task,A,Session strips,Editable stacked sessions,cal10-19-split-long-task-a-web,web,1280,800,/calendar?view=split-long-task&concept=19&variant=a
+19,Split a long task,B,Folded week,Day-by-day calendar,cal10-19-split-long-task-b-phone,phone,390,844,/calendar?view=split-long-task&concept=19&variant=b
+19,Split a long task,B,Folded week,Day-by-day calendar,cal10-19-split-long-task-b-ipad,ipad,1180,820,/calendar?view=split-long-task&concept=19&variant=b
+19,Split a long task,B,Folded week,Day-by-day calendar,cal10-19-split-long-task-b-web,web,1280,800,/calendar?view=split-long-task&concept=19&variant=b
+19,Split a long task,C,Plan comparison,Two feasible schedules,cal10-19-split-long-task-c-phone,phone,390,844,/calendar?view=split-long-task&concept=19&variant=c
+19,Split a long task,C,Plan comparison,Two feasible schedules,cal10-19-split-long-task-c-ipad,ipad,1180,820,/calendar?view=split-long-task&concept=19&variant=c
+19,Split a long task,C,Plan comparison,Two feasible schedules,cal10-19-split-long-task-c-web,web,1280,800,/calendar?view=split-long-task&concept=19&variant=c
+19,Split a long task,D,Task account,Task-first breakdown,cal10-19-split-long-task-d-phone,phone,390,844,/calendar?view=split-long-task&concept=19&variant=d
+19,Split a long task,D,Task account,Task-first breakdown,cal10-19-split-long-task-d-ipad,ipad,1180,820,/calendar?view=split-long-task&concept=19&variant=d
+19,Split a long task,D,Task account,Task-first breakdown,cal10-19-split-long-task-d-web,web,1280,800,/calendar?view=split-long-task&concept=19&variant=d
+19,Split a long task,E,Piece by piece,Adjustable session divider,cal10-19-split-long-task-e-phone,phone,390,844,/calendar?view=split-long-task&concept=19&variant=e
+19,Split a long task,E,Piece by piece,Adjustable session divider,cal10-19-split-long-task-e-ipad,ipad,1180,820,/calendar?view=split-long-task&concept=19&variant=e
+19,Split a long task,E,Piece by piece,Adjustable session divider,cal10-19-split-long-task-e-web,web,1280,800,/calendar?view=split-long-task&concept=19&variant=e
+20,Weekly objective allocation,A,Week canvas,Seven-day allocation columns,cal10-20-weekly-objective-allocation-a-phone,phone,390,844,/calendar?view=weekly-objective-allocation&concept=20&variant=a
+20,Weekly objective allocation,A,Week canvas,Seven-day allocation columns,cal10-20-weekly-objective-allocation-a-ipad,ipad,1180,820,/calendar?view=weekly-objective-allocation&concept=20&variant=a
+20,Weekly objective allocation,A,Week canvas,Seven-day allocation columns,cal10-20-weekly-objective-allocation-a-web,web,1280,800,/calendar?view=weekly-objective-allocation&concept=20&variant=a
+20,Weekly objective allocation,B,Objective ledger,Target and progress account,cal10-20-weekly-objective-allocation-b-phone,phone,390,844,/calendar?view=weekly-objective-allocation&concept=20&variant=b
+20,Weekly objective allocation,B,Objective ledger,Target and progress account,cal10-20-weekly-objective-allocation-b-ipad,ipad,1180,820,/calendar?view=weekly-objective-allocation&concept=20&variant=b
+20,Weekly objective allocation,B,Objective ledger,Target and progress account,cal10-20-weekly-objective-allocation-b-web,web,1280,800,/calendar?view=weekly-objective-allocation&concept=20&variant=b
+20,Weekly objective allocation,C,Milestone book,Goal-first folio,cal10-20-weekly-objective-allocation-c-phone,phone,390,844,/calendar?view=weekly-objective-allocation&concept=20&variant=c
+20,Weekly objective allocation,C,Milestone book,Goal-first folio,cal10-20-weekly-objective-allocation-c-ipad,ipad,1180,820,/calendar?view=weekly-objective-allocation&concept=20&variant=c
+20,Weekly objective allocation,C,Milestone book,Goal-first folio,cal10-20-weekly-objective-allocation-c-web,web,1280,800,/calendar?view=weekly-objective-allocation&concept=20&variant=c
+20,Weekly objective allocation,D,Day weights,Proportional daily bars,cal10-20-weekly-objective-allocation-d-phone,phone,390,844,/calendar?view=weekly-objective-allocation&concept=20&variant=d
+20,Weekly objective allocation,D,Day weights,Proportional daily bars,cal10-20-weekly-objective-allocation-d-ipad,ipad,1180,820,/calendar?view=weekly-objective-allocation&concept=20&variant=d
+20,Weekly objective allocation,D,Day weights,Proportional daily bars,cal10-20-weekly-objective-allocation-d-web,web,1280,800,/calendar?view=weekly-objective-allocation&concept=20&variant=d
+20,Weekly objective allocation,E,Allocation queue,Ranked day candidates,cal10-20-weekly-objective-allocation-e-phone,phone,390,844,/calendar?view=weekly-objective-allocation&concept=20&variant=e
+20,Weekly objective allocation,E,Allocation queue,Ranked day candidates,cal10-20-weekly-objective-allocation-e-ipad,ipad,1180,820,/calendar?view=weekly-objective-allocation&concept=20&variant=e
+20,Weekly objective allocation,E,Allocation queue,Ranked day candidates,cal10-20-weekly-objective-allocation-e-web,web,1280,800,/calendar?view=weekly-objective-allocation&concept=20&variant=e
+21,Energy budget,A,Effort account,Allowance and task costs,cal10-21-energy-budget-a-phone,phone,390,844,/calendar?view=energy-budget&concept=21&variant=a
+21,Energy budget,A,Effort account,Allowance and task costs,cal10-21-energy-budget-a-ipad,ipad,1180,820,/calendar?view=energy-budget&concept=21&variant=a
+21,Energy budget,A,Effort account,Allowance and task costs,cal10-21-energy-budget-a-web,web,1280,800,/calendar?view=energy-budget&concept=21&variant=a
+21,Energy budget,B,Day rhythm,Chronological effort bands,cal10-21-energy-budget-b-phone,phone,390,844,/calendar?view=energy-budget&concept=21&variant=b
+21,Energy budget,B,Day rhythm,Chronological effort bands,cal10-21-energy-budget-b-ipad,ipad,1180,820,/calendar?view=energy-budget&concept=21&variant=b
+21,Energy budget,B,Day rhythm,Chronological effort bands,cal10-21-energy-budget-b-web,web,1280,800,/calendar?view=energy-budget&concept=21&variant=b
+21,Energy budget,C,Choose by effort,Task comparison,cal10-21-energy-budget-c-phone,phone,390,844,/calendar?view=energy-budget&concept=21&variant=c
+21,Energy budget,C,Choose by effort,Task comparison,cal10-21-energy-budget-c-ipad,ipad,1180,820,/calendar?view=energy-budget&concept=21&variant=c
+21,Energy budget,C,Choose by effort,Task comparison,cal10-21-energy-budget-c-web,web,1280,800,/calendar?view=energy-budget&concept=21&variant=c
+21,Energy budget,D,Capacity dial,Allowance instrument,cal10-21-energy-budget-d-phone,phone,390,844,/calendar?view=energy-budget&concept=21&variant=d
+21,Energy budget,D,Capacity dial,Allowance instrument,cal10-21-energy-budget-d-ipad,ipad,1180,820,/calendar?view=energy-budget&concept=21&variant=d
+21,Energy budget,D,Capacity dial,Allowance instrument,cal10-21-energy-budget-d-web,web,1280,800,/calendar?view=energy-budget&concept=21&variant=d
+21,Energy budget,E,Study and recovery,Effort plan with a protected break,cal10-21-energy-budget-e-phone,phone,390,844,/calendar?view=energy-budget&concept=21&variant=e
+21,Energy budget,E,Study and recovery,Effort plan with a protected break,cal10-21-energy-budget-e-ipad,ipad,1180,820,/calendar?view=energy-budget&concept=21&variant=e
+21,Energy budget,E,Study and recovery,Effort plan with a protected break,cal10-21-energy-budget-e-web,web,1280,800,/calendar?view=energy-budget&concept=21&variant=e
+22,Protect recurring focus,A,Weekly footprint,Weekly focus placement,cal10-22-protect-recurring-focus-a-phone,phone,390,844,/calendar?view=protect-recurring-focus&concept=22&variant=a
+22,Protect recurring focus,A,Weekly footprint,Weekly focus placement,cal10-22-protect-recurring-focus-a-ipad,ipad,1180,820,/calendar?view=protect-recurring-focus&concept=22&variant=a
+22,Protect recurring focus,A,Weekly footprint,Weekly focus placement,cal10-22-protect-recurring-focus-a-web,web,1280,800,/calendar?view=protect-recurring-focus&concept=22&variant=a
+22,Protect recurring focus,B,Rule card,Plain-language rule editor,cal10-22-protect-recurring-focus-b-phone,phone,390,844,/calendar?view=protect-recurring-focus&concept=22&variant=b
+22,Protect recurring focus,B,Rule card,Plain-language rule editor,cal10-22-protect-recurring-focus-b-ipad,ipad,1180,820,/calendar?view=protect-recurring-focus&concept=22&variant=b
+22,Protect recurring focus,B,Rule card,Plain-language rule editor,cal10-22-protect-recurring-focus-b-web,web,1280,800,/calendar?view=protect-recurring-focus&concept=22&variant=b
+22,Protect recurring focus,C,Protection ledger,Per-occurrence list,cal10-22-protect-recurring-focus-c-phone,phone,390,844,/calendar?view=protect-recurring-focus&concept=22&variant=c
+22,Protect recurring focus,C,Protection ledger,Per-occurrence list,cal10-22-protect-recurring-focus-c-ipad,ipad,1180,820,/calendar?view=protect-recurring-focus&concept=22&variant=c
+22,Protect recurring focus,C,Protection ledger,Per-occurrence list,cal10-22-protect-recurring-focus-c-web,web,1280,800,/calendar?view=protect-recurring-focus&concept=22&variant=c
+22,Protect recurring focus,D,Target meter,Capacity-first preview,cal10-22-protect-recurring-focus-d-phone,phone,390,844,/calendar?view=protect-recurring-focus&concept=22&variant=d
+22,Protect recurring focus,D,Target meter,Capacity-first preview,cal10-22-protect-recurring-focus-d-ipad,ipad,1180,820,/calendar?view=protect-recurring-focus&concept=22&variant=d
+22,Protect recurring focus,D,Target meter,Capacity-first preview,cal10-22-protect-recurring-focus-d-web,web,1280,800,/calendar?view=protect-recurring-focus&concept=22&variant=d
+22,Protect recurring focus,E,Change proof,Rule impact review,cal10-22-protect-recurring-focus-e-phone,phone,390,844,/calendar?view=protect-recurring-focus&concept=22&variant=e
+22,Protect recurring focus,E,Change proof,Rule impact review,cal10-22-protect-recurring-focus-e-ipad,ipad,1180,820,/calendar?view=protect-recurring-focus&concept=22&variant=e
+22,Protect recurring focus,E,Change proof,Rule impact review,cal10-22-protect-recurring-focus-e-web,web,1280,800,/calendar?view=protect-recurring-focus&concept=22&variant=e
+23,Replan after interruption,A,Interrupted agenda,In-place revised schedule,cal10-23-replan-interruption-a-phone,phone,390,844,/calendar?view=replan-interruption&concept=23&variant=a
+23,Replan after interruption,A,Interrupted agenda,In-place revised schedule,cal10-23-replan-interruption-a-ipad,ipad,1180,820,/calendar?view=replan-interruption&concept=23&variant=a
+23,Replan after interruption,A,Interrupted agenda,In-place revised schedule,cal10-23-replan-interruption-a-web,web,1280,800,/calendar?view=replan-interruption&concept=23&variant=a
+23,Replan after interruption,B,Recovery options,Alternative plan comparison,cal10-23-replan-interruption-b-phone,phone,390,844,/calendar?view=replan-interruption&concept=23&variant=b
+23,Replan after interruption,B,Recovery options,Alternative plan comparison,cal10-23-replan-interruption-b-ipad,ipad,1180,820,/calendar?view=replan-interruption&concept=23&variant=b
+23,Replan after interruption,B,Recovery options,Alternative plan comparison,cal10-23-replan-interruption-b-web,web,1280,800,/calendar?view=replan-interruption&concept=23&variant=b
+23,Replan after interruption,C,Recovery note,Task-focused resumption record,cal10-23-replan-interruption-c-phone,phone,390,844,/calendar?view=replan-interruption&concept=23&variant=c
+23,Replan after interruption,C,Recovery note,Task-focused resumption record,cal10-23-replan-interruption-c-ipad,ipad,1180,820,/calendar?view=replan-interruption&concept=23&variant=c
+23,Replan after interruption,C,Recovery note,Task-focused resumption record,cal10-23-replan-interruption-c-web,web,1280,800,/calendar?view=replan-interruption&concept=23&variant=c
+23,Replan after interruption,D,Change ledger,Old and new reservations,cal10-23-replan-interruption-d-phone,phone,390,844,/calendar?view=replan-interruption&concept=23&variant=d
+23,Replan after interruption,D,Change ledger,Old and new reservations,cal10-23-replan-interruption-d-ipad,ipad,1180,820,/calendar?view=replan-interruption&concept=23&variant=d
+23,Replan after interruption,D,Change ledger,Old and new reservations,cal10-23-replan-interruption-d-web,web,1280,800,/calendar?view=replan-interruption&concept=23&variant=d
+23,Replan after interruption,E,Find room,Candidate interval chooser,cal10-23-replan-interruption-e-phone,phone,390,844,/calendar?view=replan-interruption&concept=23&variant=e
+23,Replan after interruption,E,Find room,Candidate interval chooser,cal10-23-replan-interruption-e-ipad,ipad,1180,820,/calendar?view=replan-interruption&concept=23&variant=e
+23,Replan after interruption,E,Find room,Candidate interval chooser,cal10-23-replan-interruption-e-web,web,1280,800,/calendar?view=replan-interruption&concept=23&variant=e
+24,Live focus session,A,Desk clock,Centered session clock,cal10-24-live-focus-session-a-phone,phone,390,844,/calendar?view=live-focus-session&concept=24&variant=a
+24,Live focus session,A,Desk clock,Centered session clock,cal10-24-live-focus-session-a-ipad,ipad,1180,820,/calendar?view=live-focus-session&concept=24&variant=a
+24,Live focus session,A,Desk clock,Centered session clock,cal10-24-live-focus-session-a-web,web,1280,800,/calendar?view=live-focus-session&concept=24&variant=a
+24,Live focus session,B,Problem sheet,Proof-work checklist,cal10-24-live-focus-session-b-phone,phone,390,844,/calendar?view=live-focus-session&concept=24&variant=b
+24,Live focus session,B,Problem sheet,Proof-work checklist,cal10-24-live-focus-session-b-ipad,ipad,1180,820,/calendar?view=live-focus-session&concept=24&variant=b
+24,Live focus session,B,Problem sheet,Proof-work checklist,cal10-24-live-focus-session-b-web,web,1280,800,/calendar?view=live-focus-session&concept=24&variant=b
+24,Live focus session,C,Time strip,Progress across a session,cal10-24-live-focus-session-c-phone,phone,390,844,/calendar?view=live-focus-session&concept=24&variant=c
+24,Live focus session,C,Time strip,Progress across a session,cal10-24-live-focus-session-c-ipad,ipad,1180,820,/calendar?view=live-focus-session&concept=24&variant=c
+24,Live focus session,C,Time strip,Progress across a session,cal10-24-live-focus-session-c-web,web,1280,800,/calendar?view=live-focus-session&concept=24&variant=c
+24,Live focus session,D,Reading stand,Distraction-light study card,cal10-24-live-focus-session-d-phone,phone,390,844,/calendar?view=live-focus-session&concept=24&variant=d
+24,Live focus session,D,Reading stand,Distraction-light study card,cal10-24-live-focus-session-d-ipad,ipad,1180,820,/calendar?view=live-focus-session&concept=24&variant=d
+24,Live focus session,D,Reading stand,Distraction-light study card,cal10-24-live-focus-session-d-web,web,1280,800,/calendar?view=live-focus-session&concept=24&variant=d
+24,Live focus session,E,Session record,Live timing ledger,cal10-24-live-focus-session-e-phone,phone,390,844,/calendar?view=live-focus-session&concept=24&variant=e
+24,Live focus session,E,Session record,Live timing ledger,cal10-24-live-focus-session-e-ipad,ipad,1180,820,/calendar?view=live-focus-session&concept=24&variant=e
+24,Live focus session,E,Session record,Live timing ledger,cal10-24-live-focus-session-e-web,web,1280,800,/calendar?view=live-focus-session&concept=24&variant=e
+25,Shutdown and carryover,A,Evening desk,Single-task decision card,cal10-25-shutdown-carryover-a-phone,phone,390,844,/calendar?view=shutdown-carryover&concept=25&variant=a
+25,Shutdown and carryover,A,Evening desk,Single-task decision card,cal10-25-shutdown-carryover-a-ipad,ipad,1180,820,/calendar?view=shutdown-carryover&concept=25&variant=a
+25,Shutdown and carryover,A,Evening desk,Single-task decision card,cal10-25-shutdown-carryover-a-web,web,1280,800,/calendar?view=shutdown-carryover&concept=25&variant=a
+25,Shutdown and carryover,B,Carryover ledger,Editable disposition table,cal10-25-shutdown-carryover-b-phone,phone,390,844,/calendar?view=shutdown-carryover&concept=25&variant=b
+25,Shutdown and carryover,B,Carryover ledger,Editable disposition table,cal10-25-shutdown-carryover-b-ipad,ipad,1180,820,/calendar?view=shutdown-carryover&concept=25&variant=b
+25,Shutdown and carryover,B,Carryover ledger,Editable disposition table,cal10-25-shutdown-carryover-b-web,web,1280,800,/calendar?view=shutdown-carryover&concept=25&variant=b
+25,Shutdown and carryover,C,Tomorrow preview,Next-day landing list,cal10-25-shutdown-carryover-c-phone,phone,390,844,/calendar?view=shutdown-carryover&concept=25&variant=c
+25,Shutdown and carryover,C,Tomorrow preview,Next-day landing list,cal10-25-shutdown-carryover-c-ipad,ipad,1180,820,/calendar?view=shutdown-carryover&concept=25&variant=c
+25,Shutdown and carryover,C,Tomorrow preview,Next-day landing list,cal10-25-shutdown-carryover-c-web,web,1280,800,/calendar?view=shutdown-carryover&concept=25&variant=c
+25,Shutdown and carryover,D,Close the loop,Sequential closeout,cal10-25-shutdown-carryover-d-phone,phone,390,844,/calendar?view=shutdown-carryover&concept=25&variant=d
+25,Shutdown and carryover,D,Close the loop,Sequential closeout,cal10-25-shutdown-carryover-d-ipad,ipad,1180,820,/calendar?view=shutdown-carryover&concept=25&variant=d
+25,Shutdown and carryover,D,Close the loop,Sequential closeout,cal10-25-shutdown-carryover-d-web,web,1280,800,/calendar?view=shutdown-carryover&concept=25&variant=d
+25,Shutdown and carryover,E,Study log,Completion record,cal10-25-shutdown-carryover-e-phone,phone,390,844,/calendar?view=shutdown-carryover&concept=25&variant=e
+25,Shutdown and carryover,E,Study log,Completion record,cal10-25-shutdown-carryover-e-ipad,ipad,1180,820,/calendar?view=shutdown-carryover&concept=25&variant=e
+25,Shutdown and carryover,E,Study log,Completion record,cal10-25-shutdown-carryover-e-web,web,1280,800,/calendar?view=shutdown-carryover&concept=25&variant=e
+26,Estimate vs actual review,A,Paired measures,Paired horizontal bars,cal10-26-estimate-actual-review-a-phone,phone,390,844,/calendar?view=estimate-actual-review&concept=26&variant=a
+26,Estimate vs actual review,A,Paired measures,Paired horizontal bars,cal10-26-estimate-actual-review-a-ipad,ipad,1180,820,/calendar?view=estimate-actual-review&concept=26&variant=a
+26,Estimate vs actual review,A,Paired measures,Paired horizontal bars,cal10-26-estimate-actual-review-a-web,web,1280,800,/calendar?view=estimate-actual-review&concept=26&variant=a
+26,Estimate vs actual review,B,Variance ledger,Sortable timing table,cal10-26-estimate-actual-review-b-phone,phone,390,844,/calendar?view=estimate-actual-review&concept=26&variant=b
+26,Estimate vs actual review,B,Variance ledger,Sortable timing table,cal10-26-estimate-actual-review-b-ipad,ipad,1180,820,/calendar?view=estimate-actual-review&concept=26&variant=b
+26,Estimate vs actual review,B,Variance ledger,Sortable timing table,cal10-26-estimate-actual-review-b-web,web,1280,800,/calendar?view=estimate-actual-review&concept=26&variant=b
+26,Estimate vs actual review,C,Task spotlight,Single-task comparison,cal10-26-estimate-actual-review-c-phone,phone,390,844,/calendar?view=estimate-actual-review&concept=26&variant=c
+26,Estimate vs actual review,C,Task spotlight,Single-task comparison,cal10-26-estimate-actual-review-c-ipad,ipad,1180,820,/calendar?view=estimate-actual-review&concept=26&variant=c
+26,Estimate vs actual review,C,Task spotlight,Single-task comparison,cal10-26-estimate-actual-review-c-web,web,1280,800,/calendar?view=estimate-actual-review&concept=26&variant=c
+26,Estimate vs actual review,D,Calibration plot,Planned versus actual scatterplot,cal10-26-estimate-actual-review-d-phone,phone,390,844,/calendar?view=estimate-actual-review&concept=26&variant=d
+26,Estimate vs actual review,D,Calibration plot,Planned versus actual scatterplot,cal10-26-estimate-actual-review-d-ipad,ipad,1180,820,/calendar?view=estimate-actual-review&concept=26&variant=d
+26,Estimate vs actual review,D,Calibration plot,Planned versus actual scatterplot,cal10-26-estimate-actual-review-d-web,web,1280,800,/calendar?view=estimate-actual-review&concept=26&variant=d
+26,Estimate vs actual review,E,Review journal,Narrative with evidence,cal10-26-estimate-actual-review-e-phone,phone,390,844,/calendar?view=estimate-actual-review&concept=26&variant=e
+26,Estimate vs actual review,E,Review journal,Narrative with evidence,cal10-26-estimate-actual-review-e-ipad,ipad,1180,820,/calendar?view=estimate-actual-review&concept=26&variant=e
+26,Estimate vs actual review,E,Review journal,Narrative with evidence,cal10-26-estimate-actual-review-e-web,web,1280,800,/calendar?view=estimate-actual-review&concept=26&variant=e
+27,Exam study cadence,A,Practice calendar,Dated study sequence,cal10-27-exam-study-cadence-a-phone,phone,390,844,/calendar?view=exam-study-cadence&concept=27&variant=a
+27,Exam study cadence,A,Practice calendar,Dated study sequence,cal10-27-exam-study-cadence-a-ipad,ipad,1180,820,/calendar?view=exam-study-cadence&concept=27&variant=a
+27,Exam study cadence,A,Practice calendar,Dated study sequence,cal10-27-exam-study-cadence-a-web,web,1280,800,/calendar?view=exam-study-cadence&concept=27&variant=a
+27,Exam study cadence,B,Countdown list,Reverse chronological checklist,cal10-27-exam-study-cadence-b-phone,phone,390,844,/calendar?view=exam-study-cadence&concept=27&variant=b
+27,Exam study cadence,B,Countdown list,Reverse chronological checklist,cal10-27-exam-study-cadence-b-ipad,ipad,1180,820,/calendar?view=exam-study-cadence&concept=27&variant=b
+27,Exam study cadence,B,Countdown list,Reverse chronological checklist,cal10-27-exam-study-cadence-b-web,web,1280,800,/calendar?view=exam-study-cadence&concept=27&variant=b
+27,Exam study cadence,C,Course notebook,Exam and study materials,cal10-27-exam-study-cadence-c-phone,phone,390,844,/calendar?view=exam-study-cadence&concept=27&variant=c
+27,Exam study cadence,C,Course notebook,Exam and study materials,cal10-27-exam-study-cadence-c-ipad,ipad,1180,820,/calendar?view=exam-study-cadence&concept=27&variant=c
+27,Exam study cadence,C,Course notebook,Exam and study materials,cal10-27-exam-study-cadence-c-web,web,1280,800,/calendar?view=exam-study-cadence&concept=27&variant=c
+27,Exam study cadence,D,Cadence strips,Weekly session marks,cal10-27-exam-study-cadence-d-phone,phone,390,844,/calendar?view=exam-study-cadence&concept=27&variant=d
+27,Exam study cadence,D,Cadence strips,Weekly session marks,cal10-27-exam-study-cadence-d-ipad,ipad,1180,820,/calendar?view=exam-study-cadence&concept=27&variant=d
+27,Exam study cadence,D,Cadence strips,Weekly session marks,cal10-27-exam-study-cadence-d-web,web,1280,800,/calendar?view=exam-study-cadence&concept=27&variant=d
+27,Exam study cadence,E,Rehearsal route,Milestone sequence,cal10-27-exam-study-cadence-e-phone,phone,390,844,/calendar?view=exam-study-cadence&concept=27&variant=e
+27,Exam study cadence,E,Rehearsal route,Milestone sequence,cal10-27-exam-study-cadence-e-ipad,ipad,1180,820,/calendar?view=exam-study-cadence&concept=27&variant=e
+27,Exam study cadence,E,Rehearsal route,Milestone sequence,cal10-27-exam-study-cadence-e-web,web,1280,800,/calendar?view=exam-study-cadence&concept=27&variant=e
+28,Resolve conflicts,A,Overlap ruler,Two timed lanes,cal10-28-resolve-conflicts-a-phone,phone,390,844,/calendar/resolve-conflicts?concept=28&variant=a
+28,Resolve conflicts,A,Overlap ruler,Two timed lanes,cal10-28-resolve-conflicts-a-ipad,ipad,1180,820,/calendar/resolve-conflicts?concept=28&variant=a
+28,Resolve conflicts,A,Overlap ruler,Two timed lanes,cal10-28-resolve-conflicts-a-web,web,1280,800,/calendar/resolve-conflicts?concept=28&variant=a
+28,Resolve conflicts,B,Block comparison,Side-by-side event briefs,cal10-28-resolve-conflicts-b-phone,phone,390,844,/calendar/resolve-conflicts?concept=28&variant=b
+28,Resolve conflicts,B,Block comparison,Side-by-side event briefs,cal10-28-resolve-conflicts-b-ipad,ipad,1180,820,/calendar/resolve-conflicts?concept=28&variant=b
+28,Resolve conflicts,B,Block comparison,Side-by-side event briefs,cal10-28-resolve-conflicts-b-web,web,1280,800,/calendar/resolve-conflicts?concept=28&variant=b
+28,Resolve conflicts,C,Replacement windows,Original-to-proposed interval ledger,cal10-28-resolve-conflicts-c-phone,phone,390,844,/calendar/resolve-conflicts?concept=28&variant=c
+28,Resolve conflicts,C,Replacement windows,Original-to-proposed interval ledger,cal10-28-resolve-conflicts-c-ipad,ipad,1180,820,/calendar/resolve-conflicts?concept=28&variant=c
+28,Resolve conflicts,C,Replacement windows,Original-to-proposed interval ledger,cal10-28-resolve-conflicts-c-web,web,1280,800,/calendar/resolve-conflicts?concept=28&variant=c
+28,Resolve conflicts,D,Before and after,Paired timeline,cal10-28-resolve-conflicts-d-phone,phone,390,844,/calendar/resolve-conflicts?concept=28&variant=d
+28,Resolve conflicts,D,Before and after,Paired timeline,cal10-28-resolve-conflicts-d-ipad,ipad,1180,820,/calendar/resolve-conflicts?concept=28&variant=d
+28,Resolve conflicts,D,Before and after,Paired timeline,cal10-28-resolve-conflicts-d-web,web,1280,800,/calendar/resolve-conflicts?concept=28&variant=d
+28,Resolve conflicts,E,Constraint worksheet,Protection choices and revised schedule,cal10-28-resolve-conflicts-e-phone,phone,390,844,/calendar/resolve-conflicts?concept=28&variant=e
+28,Resolve conflicts,E,Constraint worksheet,Protection choices and revised schedule,cal10-28-resolve-conflicts-e-ipad,ipad,1180,820,/calendar/resolve-conflicts?concept=28&variant=e
+28,Resolve conflicts,E,Constraint worksheet,Protection choices and revised schedule,cal10-28-resolve-conflicts-e-web,web,1280,800,/calendar/resolve-conflicts?concept=28&variant=e
+29,Find shared time,A,Availability matrix,People by proposal,cal10-29-find-shared-time-a-phone,phone,390,844,/calendar/find-shared-time?concept=29&variant=a
+29,Find shared time,A,Availability matrix,People by proposal,cal10-29-find-shared-time-a-ipad,ipad,1180,820,/calendar/find-shared-time?concept=29&variant=a
+29,Find shared time,A,Availability matrix,People by proposal,cal10-29-find-shared-time-a-web,web,1280,800,/calendar/find-shared-time?concept=29&variant=a
+29,Find shared time,B,Compatible openings,Ranked interval list,cal10-29-find-shared-time-b-phone,phone,390,844,/calendar/find-shared-time?concept=29&variant=b
+29,Find shared time,B,Compatible openings,Ranked interval list,cal10-29-find-shared-time-b-ipad,ipad,1180,820,/calendar/find-shared-time?concept=29&variant=b
+29,Find shared time,B,Compatible openings,Ranked interval list,cal10-29-find-shared-time-b-web,web,1280,800,/calendar/find-shared-time?concept=29&variant=b
+29,Find shared time,C,Week sweep,Date-first day selector,cal10-29-find-shared-time-c-phone,phone,390,844,/calendar/find-shared-time?concept=29&variant=c
+29,Find shared time,C,Week sweep,Date-first day selector,cal10-29-find-shared-time-c-ipad,ipad,1180,820,/calendar/find-shared-time?concept=29&variant=c
+29,Find shared time,C,Week sweep,Date-first day selector,cal10-29-find-shared-time-c-web,web,1280,800,/calendar/find-shared-time?concept=29&variant=c
+29,Find shared time,D,Attendee lanes,Required participants and time tracks,cal10-29-find-shared-time-d-phone,phone,390,844,/calendar/find-shared-time?concept=29&variant=d
+29,Find shared time,D,Attendee lanes,Required participants and time tracks,cal10-29-find-shared-time-d-ipad,ipad,1180,820,/calendar/find-shared-time?concept=29&variant=d
+29,Find shared time,D,Attendee lanes,Required participants and time tracks,cal10-29-find-shared-time-d-web,web,1280,800,/calendar/find-shared-time?concept=29&variant=d
+29,Find shared time,E,Slot dossier,Candidate briefing card,cal10-29-find-shared-time-e-phone,phone,390,844,/calendar/find-shared-time?concept=29&variant=e
+29,Find shared time,E,Slot dossier,Candidate briefing card,cal10-29-find-shared-time-e-ipad,ipad,1180,820,/calendar/find-shared-time?concept=29&variant=e
+29,Find shared time,E,Slot dossier,Candidate briefing card,cal10-29-find-shared-time-e-web,web,1280,800,/calendar/find-shared-time?concept=29&variant=e
+30,Scheduling poll,A,Group ballot,Vote matrix,cal10-30-scheduling-poll-a-phone,phone,390,844,/calendar/scheduling-poll?concept=30&variant=a
+30,Scheduling poll,A,Group ballot,Vote matrix,cal10-30-scheduling-poll-a-ipad,ipad,1180,820,/calendar/scheduling-poll?concept=30&variant=a
+30,Scheduling poll,A,Group ballot,Vote matrix,cal10-30-scheduling-poll-a-web,web,1280,800,/calendar/scheduling-poll?concept=30&variant=a
+30,Scheduling poll,B,Ballot cards,Option cards,cal10-30-scheduling-poll-b-phone,phone,390,844,/calendar/scheduling-poll?concept=30&variant=b
+30,Scheduling poll,B,Ballot cards,Option cards,cal10-30-scheduling-poll-b-ipad,ipad,1180,820,/calendar/scheduling-poll?concept=30&variant=b
+30,Scheduling poll,B,Ballot cards,Option cards,cal10-30-scheduling-poll-b-web,web,1280,800,/calendar/scheduling-poll?concept=30&variant=b
+30,Scheduling poll,C,Candidate inspector,Selected proposal and votes,cal10-30-scheduling-poll-c-phone,phone,390,844,/calendar/scheduling-poll?concept=30&variant=c
+30,Scheduling poll,C,Candidate inspector,Selected proposal and votes,cal10-30-scheduling-poll-c-ipad,ipad,1180,820,/calendar/scheduling-poll?concept=30&variant=c
+30,Scheduling poll,C,Candidate inspector,Selected proposal and votes,cal10-30-scheduling-poll-c-web,web,1280,800,/calendar/scheduling-poll?concept=30&variant=c
+30,Scheduling poll,D,Live ranking,Ranked vote bars,cal10-30-scheduling-poll-d-phone,phone,390,844,/calendar/scheduling-poll?concept=30&variant=d
+30,Scheduling poll,D,Live ranking,Ranked vote bars,cal10-30-scheduling-poll-d-ipad,ipad,1180,820,/calendar/scheduling-poll?concept=30&variant=d
+30,Scheduling poll,D,Live ranking,Ranked vote bars,cal10-30-scheduling-poll-d-web,web,1280,800,/calendar/scheduling-poll?concept=30&variant=d
+30,Scheduling poll,E,One vote at a time,Sequential voting,cal10-30-scheduling-poll-e-phone,phone,390,844,/calendar/scheduling-poll?concept=30&variant=e
+30,Scheduling poll,E,One vote at a time,Sequential voting,cal10-30-scheduling-poll-e-ipad,ipad,1180,820,/calendar/scheduling-poll?concept=30&variant=e
+30,Scheduling poll,E,One vote at a time,Sequential voting,cal10-30-scheduling-poll-e-web,web,1280,800,/calendar/scheduling-poll?concept=30&variant=e
+31,Booking availability,A,Appointment picker,Day ribbon and available starting times,cal10-31-booking-availability-a-phone,phone,390,844,/calendar/booking-availability?concept=31&variant=a
+31,Booking availability,A,Appointment picker,Day ribbon and available starting times,cal10-31-booking-availability-a-ipad,ipad,1180,820,/calendar/booking-availability?concept=31&variant=a
+31,Booking availability,A,Appointment picker,Day ribbon and available starting times,cal10-31-booking-availability-a-web,web,1280,800,/calendar/booking-availability?concept=31&variant=a
+31,Booking availability,B,Week of openings,Weekday appointment inventory,cal10-31-booking-availability-b-phone,phone,390,844,/calendar/booking-availability?concept=31&variant=b
+31,Booking availability,B,Week of openings,Weekday appointment inventory,cal10-31-booking-availability-b-ipad,ipad,1180,820,/calendar/booking-availability?concept=31&variant=b
+31,Booking availability,B,Week of openings,Weekday appointment inventory,cal10-31-booking-availability-b-web,web,1280,800,/calendar/booking-availability?concept=31&variant=b
+31,Booking availability,C,Session menu,Duration-led service cards,cal10-31-booking-availability-c-phone,phone,390,844,/calendar/booking-availability?concept=31&variant=c
+31,Booking availability,C,Session menu,Duration-led service cards,cal10-31-booking-availability-c-ipad,ipad,1180,820,/calendar/booking-availability?concept=31&variant=c
+31,Booking availability,C,Session menu,Duration-led service cards,cal10-31-booking-availability-c-web,web,1280,800,/calendar/booking-availability?concept=31&variant=c
+31,Booking availability,D,Page preview,Host restrictions and visitor preview,cal10-31-booking-availability-d-phone,phone,390,844,/calendar/booking-availability?concept=31&variant=d
+31,Booking availability,D,Page preview,Host restrictions and visitor preview,cal10-31-booking-availability-d-ipad,ipad,1180,820,/calendar/booking-availability?concept=31&variant=d
+31,Booking availability,D,Page preview,Host restrictions and visitor preview,cal10-31-booking-availability-d-web,web,1280,800,/calendar/booking-availability?concept=31&variant=d
+31,Booking availability,E,Booking slip,One booking summary,cal10-31-booking-availability-e-phone,phone,390,844,/calendar/booking-availability?concept=31&variant=e
+31,Booking availability,E,Booking slip,One booking summary,cal10-31-booking-availability-e-ipad,ipad,1180,820,/calendar/booking-availability?concept=31&variant=e
+31,Booking availability,E,Booking slip,One booking summary,cal10-31-booking-availability-e-web,web,1280,800,/calendar/booking-availability?concept=31&variant=e
+32,Time-zone comparison,A,City time cards,Local clock cards,cal10-32-time-zones-a-phone,phone,390,844,/calendar/time-zones?concept=32&variant=a
+32,Time-zone comparison,A,City time cards,Local clock cards,cal10-32-time-zones-a-ipad,ipad,1180,820,/calendar/time-zones?concept=32&variant=a
+32,Time-zone comparison,A,City time cards,Local clock cards,cal10-32-time-zones-a-web,web,1280,800,/calendar/time-zones?concept=32&variant=a
+32,Time-zone comparison,B,Workday overlap,Local-day timeline,cal10-32-time-zones-b-phone,phone,390,844,/calendar/time-zones?concept=32&variant=b
+32,Time-zone comparison,B,Workday overlap,Local-day timeline,cal10-32-time-zones-b-ipad,ipad,1180,820,/calendar/time-zones?concept=32&variant=b
+32,Time-zone comparison,B,Workday overlap,Local-day timeline,cal10-32-time-zones-b-web,web,1280,800,/calendar/time-zones?concept=32&variant=b
+32,Time-zone comparison,C,Candidate table,Times by city,cal10-32-time-zones-c-phone,phone,390,844,/calendar/time-zones?concept=32&variant=c
+32,Time-zone comparison,C,Candidate table,Times by city,cal10-32-time-zones-c-ipad,ipad,1180,820,/calendar/time-zones?concept=32&variant=c
+32,Time-zone comparison,C,Candidate table,Times by city,cal10-32-time-zones-c-web,web,1280,800,/calendar/time-zones?concept=32&variant=c
+32,Time-zone comparison,D,Time converter,Date-aware source-time editor,cal10-32-time-zones-d-phone,phone,390,844,/calendar/time-zones?concept=32&variant=d
+32,Time-zone comparison,D,Time converter,Date-aware source-time editor,cal10-32-time-zones-d-ipad,ipad,1180,820,/calendar/time-zones?concept=32&variant=d
+32,Time-zone comparison,D,Time converter,Date-aware source-time editor,cal10-32-time-zones-d-web,web,1280,800,/calendar/time-zones?concept=32&variant=d
+32,Time-zone comparison,E,Meridian atlas,Interactive city map and local-date inspector,cal10-32-time-zones-e-phone,phone,390,844,/calendar/time-zones?concept=32&variant=e
+32,Time-zone comparison,E,Meridian atlas,Interactive city map and local-date inspector,cal10-32-time-zones-e-ipad,ipad,1180,820,/calendar/time-zones?concept=32&variant=e
+32,Time-zone comparison,E,Meridian atlas,Interactive city map and local-date inspector,cal10-32-time-zones-e-web,web,1280,800,/calendar/time-zones?concept=32&variant=e
+33,Travel and buffers,A,Campus route,Illustrated route and departure,cal10-33-travel-buffers-a-phone,phone,390,844,/calendar/travel-buffers?concept=33&variant=a
+33,Travel and buffers,A,Campus route,Illustrated route and departure,cal10-33-travel-buffers-a-ipad,ipad,1180,820,/calendar/travel-buffers?concept=33&variant=a
+33,Travel and buffers,A,Campus route,Illustrated route and departure,cal10-33-travel-buffers-a-web,web,1280,800,/calendar/travel-buffers?concept=33&variant=a
+33,Travel and buffers,B,Leave-by strip,Countdown timeline,cal10-33-travel-buffers-b-phone,phone,390,844,/calendar/travel-buffers?concept=33&variant=b
+33,Travel and buffers,B,Leave-by strip,Countdown timeline,cal10-33-travel-buffers-b-ipad,ipad,1180,820,/calendar/travel-buffers?concept=33&variant=b
+33,Travel and buffers,B,Leave-by strip,Countdown timeline,cal10-33-travel-buffers-b-web,web,1280,800,/calendar/travel-buffers?concept=33&variant=b
+33,Travel and buffers,C,Mode comparison,Transport alternatives,cal10-33-travel-buffers-c-phone,phone,390,844,/calendar/travel-buffers?concept=33&variant=c
+33,Travel and buffers,C,Mode comparison,Transport alternatives,cal10-33-travel-buffers-c-ipad,ipad,1180,820,/calendar/travel-buffers?concept=33&variant=c
+33,Travel and buffers,C,Mode comparison,Transport alternatives,cal10-33-travel-buffers-c-web,web,1280,800,/calendar/travel-buffers?concept=33&variant=c
+33,Travel and buffers,D,Schedule insertion,Before and after insertion,cal10-33-travel-buffers-d-phone,phone,390,844,/calendar/travel-buffers?concept=33&variant=d
+33,Travel and buffers,D,Schedule insertion,Before and after insertion,cal10-33-travel-buffers-d-ipad,ipad,1180,820,/calendar/travel-buffers?concept=33&variant=d
+33,Travel and buffers,D,Schedule insertion,Before and after insertion,cal10-33-travel-buffers-d-web,web,1280,800,/calendar/travel-buffers?concept=33&variant=d
+33,Travel and buffers,E,Arrival worksheet,Backward planner,cal10-33-travel-buffers-e-phone,phone,390,844,/calendar/travel-buffers?concept=33&variant=e
+33,Travel and buffers,E,Arrival worksheet,Backward planner,cal10-33-travel-buffers-e-ipad,ipad,1180,820,/calendar/travel-buffers?concept=33&variant=e
+33,Travel and buffers,E,Arrival worksheet,Backward planner,cal10-33-travel-buffers-e-web,web,1280,800,/calendar/travel-buffers?concept=33&variant=e
+34,Calendar sources and sharing,A,Source directory,Named calendar list,cal10-34-sources-sharing-a-phone,phone,390,844,/calendar/sources-sharing?concept=34&variant=a
+34,Calendar sources and sharing,A,Source directory,Named calendar list,cal10-34-sources-sharing-a-ipad,ipad,1180,820,/calendar/sources-sharing?concept=34&variant=a
+34,Calendar sources and sharing,A,Source directory,Named calendar list,cal10-34-sources-sharing-a-web,web,1280,800,/calendar/sources-sharing?concept=34&variant=a
+34,Calendar sources and sharing,B,Overlay preview,Live schedule overlay,cal10-34-sources-sharing-b-phone,phone,390,844,/calendar/sources-sharing?concept=34&variant=b
+34,Calendar sources and sharing,B,Overlay preview,Live schedule overlay,cal10-34-sources-sharing-b-ipad,ipad,1180,820,/calendar/sources-sharing?concept=34&variant=b
+34,Calendar sources and sharing,B,Overlay preview,Live schedule overlay,cal10-34-sources-sharing-b-web,web,1280,800,/calendar/sources-sharing?concept=34&variant=b
+34,Calendar sources and sharing,C,Permission matrix,Calendar-by-role table,cal10-34-sources-sharing-c-phone,phone,390,844,/calendar/sources-sharing?concept=34&variant=c
+34,Calendar sources and sharing,C,Permission matrix,Calendar-by-role table,cal10-34-sources-sharing-c-ipad,ipad,1180,820,/calendar/sources-sharing?concept=34&variant=c
+34,Calendar sources and sharing,C,Permission matrix,Calendar-by-role table,cal10-34-sources-sharing-c-web,web,1280,800,/calendar/sources-sharing?concept=34&variant=c
+34,Calendar sources and sharing,D,Partner preview,Viewer perspective,cal10-34-sources-sharing-d-phone,phone,390,844,/calendar/sources-sharing?concept=34&variant=d
+34,Calendar sources and sharing,D,Partner preview,Viewer perspective,cal10-34-sources-sharing-d-ipad,ipad,1180,820,/calendar/sources-sharing?concept=34&variant=d
+34,Calendar sources and sharing,D,Partner preview,Viewer perspective,cal10-34-sources-sharing-d-web,web,1280,800,/calendar/sources-sharing?concept=34&variant=d
+34,Calendar sources and sharing,E,Visibility presets,Saved source combinations,cal10-34-sources-sharing-e-phone,phone,390,844,/calendar/sources-sharing?concept=34&variant=e
+34,Calendar sources and sharing,E,Visibility presets,Saved source combinations,cal10-34-sources-sharing-e-ipad,ipad,1180,820,/calendar/sources-sharing?concept=34&variant=e
+34,Calendar sources and sharing,E,Visibility presets,Saved source combinations,cal10-34-sources-sharing-e-web,web,1280,800,/calendar/sources-sharing?concept=34&variant=e
+35,Sync recovery,A,Recovery queue,Status-based queue,cal10-35-sync-recovery-a-phone,phone,390,844,/calendar/sync-recovery?concept=35&variant=a
+35,Sync recovery,A,Recovery queue,Status-based queue,cal10-35-sync-recovery-a-ipad,ipad,1180,820,/calendar/sync-recovery?concept=35&variant=a
+35,Sync recovery,A,Recovery queue,Status-based queue,cal10-35-sync-recovery-a-web,web,1280,800,/calendar/sync-recovery?concept=35&variant=a
+35,Sync recovery,B,Field comparison,Local and calendar diff,cal10-35-sync-recovery-b-phone,phone,390,844,/calendar/sync-recovery?concept=35&variant=b
+35,Sync recovery,B,Field comparison,Local and calendar diff,cal10-35-sync-recovery-b-ipad,ipad,1180,820,/calendar/sync-recovery?concept=35&variant=b
+35,Sync recovery,B,Field comparison,Local and calendar diff,cal10-35-sync-recovery-b-web,web,1280,800,/calendar/sync-recovery?concept=35&variant=b
+35,Sync recovery,C,Change journal,Timestamped audit trail,cal10-35-sync-recovery-c-phone,phone,390,844,/calendar/sync-recovery?concept=35&variant=c
+35,Sync recovery,C,Change journal,Timestamped audit trail,cal10-35-sync-recovery-c-ipad,ipad,1180,820,/calendar/sync-recovery?concept=35&variant=c
+35,Sync recovery,C,Change journal,Timestamped audit trail,cal10-35-sync-recovery-c-web,web,1280,800,/calendar/sync-recovery?concept=35&variant=c
+35,Sync recovery,D,Calendar context,Time block comparison,cal10-35-sync-recovery-d-phone,phone,390,844,/calendar/sync-recovery?concept=35&variant=d
+35,Sync recovery,D,Calendar context,Time block comparison,cal10-35-sync-recovery-d-ipad,ipad,1180,820,/calendar/sync-recovery?concept=35&variant=d
+35,Sync recovery,D,Calendar context,Time block comparison,cal10-35-sync-recovery-d-web,web,1280,800,/calendar/sync-recovery?concept=35&variant=d
+35,Sync recovery,E,Merge worksheet,Focused field review and live calendar preview,cal10-35-sync-recovery-e-phone,phone,390,844,/calendar/sync-recovery?concept=35&variant=e
+35,Sync recovery,E,Merge worksheet,Focused field review and live calendar preview,cal10-35-sync-recovery-e-ipad,ipad,1180,820,/calendar/sync-recovery?concept=35&variant=e
+35,Sync recovery,E,Merge worksheet,Focused field review and live calendar preview,cal10-35-sync-recovery-e-web,web,1280,800,/calendar/sync-recovery?concept=35&variant=e
+36,Calendar search,A,Date results,Date ledger with event details,cal10-36-calendar-search-a-phone,phone,390,844,/calendar/calendar-search?concept=36&variant=a
+36,Calendar search,A,Date results,Date ledger with event details,cal10-36-calendar-search-a-ipad,ipad,1180,820,/calendar/calendar-search?concept=36&variant=a
+36,Calendar search,A,Date results,Date ledger with event details,cal10-36-calendar-search-a-web,web,1280,800,/calendar/calendar-search?concept=36&variant=a
+36,Calendar search,B,Faceted results,Filter and result table,cal10-36-calendar-search-b-phone,phone,390,844,/calendar/calendar-search?concept=36&variant=b
+36,Calendar search,B,Faceted results,Filter and result table,cal10-36-calendar-search-b-ipad,ipad,1180,820,/calendar/calendar-search?concept=36&variant=b
+36,Calendar search,B,Faceted results,Filter and result table,cal10-36-calendar-search-b-web,web,1280,800,/calendar/calendar-search?concept=36&variant=b
+36,Calendar search,C,Date strip,Match-count date strip and block inspector,cal10-36-calendar-search-c-phone,phone,390,844,/calendar/calendar-search?concept=36&variant=c
+36,Calendar search,C,Date strip,Match-count date strip and block inspector,cal10-36-calendar-search-c-ipad,ipad,1180,820,/calendar/calendar-search?concept=36&variant=c
+36,Calendar search,C,Date strip,Match-count date strip and block inspector,cal10-36-calendar-search-c-web,web,1280,800,/calendar/calendar-search?concept=36&variant=c
+36,Calendar search,D,Path index,Path-grouped matches,cal10-36-calendar-search-d-phone,phone,390,844,/calendar/calendar-search?concept=36&variant=d
+36,Calendar search,D,Path index,Path-grouped matches,cal10-36-calendar-search-d-ipad,ipad,1180,820,/calendar/calendar-search?concept=36&variant=d
+36,Calendar search,D,Path index,Path-grouped matches,cal10-36-calendar-search-d-web,web,1280,800,/calendar/calendar-search?concept=36&variant=d
+36,Calendar search,E,Search inspector,Indexed event dossier,cal10-36-calendar-search-e-phone,phone,390,844,/calendar/calendar-search?concept=36&variant=e
+36,Calendar search,E,Search inspector,Indexed event dossier,cal10-36-calendar-search-e-ipad,ipad,1180,820,/calendar/calendar-search?concept=36&variant=e
+36,Calendar search,E,Search inspector,Indexed event dossier,cal10-36-calendar-search-e-web,web,1280,800,/calendar/calendar-search?concept=36&variant=e
+37,Working hours and preferences,A,Weekly timetable,Weekly hour bands,cal10-37-working-hours-a-phone,phone,390,844,/calendar/working-hours?concept=37&variant=a
+37,Working hours and preferences,A,Weekly timetable,Weekly hour bands,cal10-37-working-hours-a-ipad,ipad,1180,820,/calendar/working-hours?concept=37&variant=a
+37,Working hours and preferences,A,Weekly timetable,Weekly hour bands,cal10-37-working-hours-a-web,web,1280,800,/calendar/working-hours?concept=37&variant=a
+37,Working hours and preferences,B,Day editor,One-day form,cal10-37-working-hours-b-phone,phone,390,844,/calendar/working-hours?concept=37&variant=b
+37,Working hours and preferences,B,Day editor,One-day form,cal10-37-working-hours-b-ipad,ipad,1180,820,/calendar/working-hours?concept=37&variant=b
+37,Working hours and preferences,B,Day editor,One-day form,cal10-37-working-hours-b-web,web,1280,800,/calendar/working-hours?concept=37&variant=b
+37,Working hours and preferences,C,Schedule presets,Work-pattern chooser,cal10-37-working-hours-c-phone,phone,390,844,/calendar/working-hours?concept=37&variant=c
+37,Working hours and preferences,C,Schedule presets,Work-pattern chooser,cal10-37-working-hours-c-ipad,ipad,1180,820,/calendar/working-hours?concept=37&variant=c
+37,Working hours and preferences,C,Schedule presets,Work-pattern chooser,cal10-37-working-hours-c-web,web,1280,800,/calendar/working-hours?concept=37&variant=c
+37,Working hours and preferences,D,Exception preview,Regular hours and one-date override,cal10-37-working-hours-d-phone,phone,390,844,/calendar/working-hours?concept=37&variant=d
+37,Working hours and preferences,D,Exception preview,Regular hours and one-date override,cal10-37-working-hours-d-ipad,ipad,1180,820,/calendar/working-hours?concept=37&variant=d
+37,Working hours and preferences,D,Exception preview,Regular hours and one-date override,cal10-37-working-hours-d-web,web,1280,800,/calendar/working-hours?concept=37&variant=d
+37,Working hours and preferences,E,Week digest,Weekly ledger with inline day editing,cal10-37-working-hours-e-phone,phone,390,844,/calendar/working-hours?concept=37&variant=e
+37,Working hours and preferences,E,Week digest,Weekly ledger with inline day editing,cal10-37-working-hours-e-ipad,ipad,1180,820,/calendar/working-hours?concept=37&variant=e
+37,Working hours and preferences,E,Week digest,Weekly ledger with inline day editing,cal10-37-working-hours-e-web,web,1280,800,/calendar/working-hours?concept=37&variant=e
+38,Invitation RSVP,A,Invitation inbox,Selected invitation and replies,cal10-38-invitation-rsvp-a-phone,phone,390,844,/calendar/invitation-rsvp?concept=38&variant=a
+38,Invitation RSVP,A,Invitation inbox,Selected invitation and replies,cal10-38-invitation-rsvp-a-ipad,ipad,1180,820,/calendar/invitation-rsvp?concept=38&variant=a
+38,Invitation RSVP,A,Invitation inbox,Selected invitation and replies,cal10-38-invitation-rsvp-a-web,web,1280,800,/calendar/invitation-rsvp?concept=38&variant=a
+38,Invitation RSVP,B,Invitation letter,Organizer’s invitation card,cal10-38-invitation-rsvp-b-phone,phone,390,844,/calendar/invitation-rsvp?concept=38&variant=b
+38,Invitation RSVP,B,Invitation letter,Organizer’s invitation card,cal10-38-invitation-rsvp-b-ipad,ipad,1180,820,/calendar/invitation-rsvp?concept=38&variant=b
+38,Invitation RSVP,B,Invitation letter,Organizer’s invitation card,cal10-38-invitation-rsvp-b-web,web,1280,800,/calendar/invitation-rsvp?concept=38&variant=b
+38,Invitation RSVP,C,Time check,Conflict ruler with a replacement-time editor,cal10-38-invitation-rsvp-c-phone,phone,390,844,/calendar/invitation-rsvp?concept=38&variant=c
+38,Invitation RSVP,C,Time check,Conflict ruler with a replacement-time editor,cal10-38-invitation-rsvp-c-ipad,ipad,1180,820,/calendar/invitation-rsvp?concept=38&variant=c
+38,Invitation RSVP,C,Time check,Conflict ruler with a replacement-time editor,cal10-38-invitation-rsvp-c-web,web,1280,800,/calendar/invitation-rsvp?concept=38&variant=c
+38,Invitation RSVP,D,Response board,Reply-state groups,cal10-38-invitation-rsvp-d-phone,phone,390,844,/calendar/invitation-rsvp?concept=38&variant=d
+38,Invitation RSVP,D,Response board,Reply-state groups,cal10-38-invitation-rsvp-d-ipad,ipad,1180,820,/calendar/invitation-rsvp?concept=38&variant=d
+38,Invitation RSVP,D,Response board,Reply-state groups,cal10-38-invitation-rsvp-d-web,web,1280,800,/calendar/invitation-rsvp?concept=38&variant=d
+38,Invitation RSVP,E,Triage queue,Sequential review,cal10-38-invitation-rsvp-e-phone,phone,390,844,/calendar/invitation-rsvp?concept=38&variant=e
+38,Invitation RSVP,E,Triage queue,Sequential review,cal10-38-invitation-rsvp-e-ipad,ipad,1180,820,/calendar/invitation-rsvp?concept=38&variant=e
+38,Invitation RSVP,E,Triage queue,Sequential review,cal10-38-invitation-rsvp-e-web,web,1280,800,/calendar/invitation-rsvp?concept=38&variant=e
+39,Reminders,A,Reminder timeline,Event-relative notification line,cal10-39-calendar-reminders-a-phone,phone,390,844,/calendar/calendar-reminders?concept=39&variant=a
+39,Reminders,A,Reminder timeline,Event-relative notification line,cal10-39-calendar-reminders-a-ipad,ipad,1180,820,/calendar/calendar-reminders?concept=39&variant=a
+39,Reminders,A,Reminder timeline,Event-relative notification line,cal10-39-calendar-reminders-a-web,web,1280,800,/calendar/calendar-reminders?concept=39&variant=a
+39,Reminders,B,Delivery card,In-app or email notification preview,cal10-39-calendar-reminders-b-phone,phone,390,844,/calendar/calendar-reminders?concept=39&variant=b
+39,Reminders,B,Delivery card,In-app or email notification preview,cal10-39-calendar-reminders-b-ipad,ipad,1180,820,/calendar/calendar-reminders?concept=39&variant=b
+39,Reminders,B,Delivery card,In-app or email notification preview,cal10-39-calendar-reminders-b-web,web,1280,800,/calendar/calendar-reminders?concept=39&variant=b
+39,Reminders,C,Lead-time presets,Time-offset chooser and alert preview,cal10-39-calendar-reminders-c-phone,phone,390,844,/calendar/calendar-reminders?concept=39&variant=c
+39,Reminders,C,Lead-time presets,Time-offset chooser and alert preview,cal10-39-calendar-reminders-c-ipad,ipad,1180,820,/calendar/calendar-reminders?concept=39&variant=c
+39,Reminders,C,Lead-time presets,Time-offset chooser and alert preview,cal10-39-calendar-reminders-c-web,web,1280,800,/calendar/calendar-reminders?concept=39&variant=c
+39,Reminders,D,Quiet-hour check,Policy and delivery comparison,cal10-39-calendar-reminders-d-phone,phone,390,844,/calendar/calendar-reminders?concept=39&variant=d
+39,Reminders,D,Quiet-hour check,Policy and delivery comparison,cal10-39-calendar-reminders-d-ipad,ipad,1180,820,/calendar/calendar-reminders?concept=39&variant=d
+39,Reminders,D,Quiet-hour check,Policy and delivery comparison,cal10-39-calendar-reminders-d-web,web,1280,800,/calendar/calendar-reminders?concept=39&variant=d
+39,Reminders,E,Reminder ledger,Ordered notification list,cal10-39-calendar-reminders-e-phone,phone,390,844,/calendar/calendar-reminders?concept=39&variant=e
+39,Reminders,E,Reminder ledger,Ordered notification list,cal10-39-calendar-reminders-e-ipad,ipad,1180,820,/calendar/calendar-reminders?concept=39&variant=e
+39,Reminders,E,Reminder ledger,Ordered notification list,cal10-39-calendar-reminders-e-web,web,1280,800,/calendar/calendar-reminders?concept=39&variant=e
+40,First-use and empty calendar,A,First block,Editable first-block form,cal10-40-empty-calendar-a-phone,phone,390,844,/calendar/empty-calendar?concept=40&variant=a
+40,First-use and empty calendar,A,First block,Editable first-block form,cal10-40-empty-calendar-a-ipad,ipad,1180,820,/calendar/empty-calendar?concept=40&variant=a
+40,First-use and empty calendar,A,First block,Editable first-block form,cal10-40-empty-calendar-a-web,web,1280,800,/calendar/empty-calendar?concept=40&variant=a
+40,First-use and empty calendar,B,Filtered calendar,Hidden-source recovery,cal10-40-empty-calendar-b-phone,phone,390,844,/calendar/empty-calendar?concept=40&variant=b
+40,First-use and empty calendar,B,Filtered calendar,Hidden-source recovery,cal10-40-empty-calendar-b-ipad,ipad,1180,820,/calendar/empty-calendar?concept=40&variant=b
+40,First-use and empty calendar,B,Filtered calendar,Hidden-source recovery,cal10-40-empty-calendar-b-web,web,1280,800,/calendar/empty-calendar?concept=40&variant=b
+40,First-use and empty calendar,C,Free afternoon,Open-interval picker with nearby commitments,cal10-40-empty-calendar-c-phone,phone,390,844,/calendar/empty-calendar?concept=40&variant=c
+40,First-use and empty calendar,C,Free afternoon,Open-interval picker with nearby commitments,cal10-40-empty-calendar-c-ipad,ipad,1180,820,/calendar/empty-calendar?concept=40&variant=c
+40,First-use and empty calendar,C,Free afternoon,Open-interval picker with nearby commitments,cal10-40-empty-calendar-c-web,web,1280,800,/calendar/empty-calendar?concept=40&variant=c
+40,First-use and empty calendar,D,First-week setup,Day and template selection,cal10-40-empty-calendar-d-phone,phone,390,844,/calendar/empty-calendar?concept=40&variant=d
+40,First-use and empty calendar,D,First-week setup,Day and template selection,cal10-40-empty-calendar-d-ipad,ipad,1180,820,/calendar/empty-calendar?concept=40&variant=d
+40,First-use and empty calendar,D,First-week setup,Day and template selection,cal10-40-empty-calendar-d-web,web,1280,800,/calendar/empty-calendar?concept=40&variant=d
+40,First-use and empty calendar,E,Import preview,Selectable sample records,cal10-40-empty-calendar-e-phone,phone,390,844,/calendar/empty-calendar?concept=40&variant=e
+40,First-use and empty calendar,E,Import preview,Selectable sample records,cal10-40-empty-calendar-e-ipad,ipad,1180,820,/calendar/empty-calendar?concept=40&variant=e
+40,First-use and empty calendar,E,Import preview,Selectable sample records,cal10-40-empty-calendar-e-web,web,1280,800,/calendar/empty-calendar?concept=40&variant=e

@@ -1,0 +1,43 @@
+{
+  "build": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+  "checks": [
+    {
+      "name": "Frozen artifact matches the final build manifest",
+      "pass": true
+    },
+    {
+      "name": "Deck Ctrl+K opens 36A, selects its query and accepts immediate date search",
+      "pass": true
+    },
+    {
+      "name": "Deck slash opens a selected query and Escape returns from result details",
+      "pass": true
+    },
+    {
+      "name": "Ctrl+K in 36D preserves the active alternative and focuses its existing input",
+      "pass": true
+    },
+    {
+      "name": "Deck Search icon opens the focused query",
+      "pass": true
+    },
+    {
+      "name": "Phone confirmation, focused feedback and Undo are simultaneously visible",
+      "pass": true
+    },
+    {
+      "name": "Standalone OLED calendar navigates to focused search through Ctrl+K",
+      "pass": true
+    },
+    {
+      "name": "Standalone search shortcut keeps its 36B facet view",
+      "pass": true
+    },
+    {
+      "name": "Standalone visitor view distinguishes the learner’s own calendar conflict",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

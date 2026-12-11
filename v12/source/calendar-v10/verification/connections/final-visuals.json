@@ -1,0 +1,205 @@
+{
+  "method": "Manually inspected final phone and desktop PNG captures in both appearances, focusing on map labels and actions, search comparison affordances, and updated booking ownership in day-, week-, duration- and host-led booking layouts.",
+  "checks": [
+    {
+      "capture": "32-e-phone-day.png",
+      "releaseThumbnail": "frames/thumbnails/32-e-phone-day.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "b2662cefd3ef8fe4aa5a81f88c03f71c1e20c03f8a082b6da6c7493d7c62e7e7",
+      "observation": "Five time choices plus the wrapped sixth chip, all three labeled city pins, the city selector, the selected city’s local day/time, and Save time in draft fit above phone navigation. New York 05:30 corresponds to Kolkata 16:00 on 9 November."
+    },
+    {
+      "capture": "32-e-phone-night.png",
+      "releaseThumbnail": "frames/thumbnails/32-e-phone-night.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "3996bb81311e6977621cceeabd16b620fe233610549931bab758f6fa2a445271",
+      "observation": "Five time choices plus the wrapped sixth chip, all three labeled city pins, the city selector, the selected city’s local day/time, and Save time in draft fit above phone navigation. New York 05:30 corresponds to Kolkata 16:00 on 9 November."
+    },
+    {
+      "capture": "36-b-phone-day.png",
+      "releaseThumbnail": "frames/thumbnails/36-b-phone-day.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "0334ae233c2c4f7ff2396e121d34d708f32cd73cbe7996331e48673d337049d3",
+      "observation": "The search box, both labeled facets, eight-match count and explicit sideways-scrolling cue precede the results. The initial view exposes the event-title and date columns and the start of the study-path column. Other columns remain reachable in the horizontally scrollable result region."
+    },
+    {
+      "capture": "36-b-phone-night.png",
+      "releaseThumbnail": "frames/thumbnails/36-b-phone-night.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "c1ca2a5a1875bbe322fce5236a71e2879e26e56739ba72c72148ce585689b447",
+      "observation": "The search box, both labeled facets, eight-match count and explicit sideways-scrolling cue precede the results. The initial view exposes the event-title and date columns and the start of the study-path column. Other columns remain reachable in the horizontally scrollable result region."
+    },
+    {
+      "capture": "31-a-phone-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-a-phone-day.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "af2aca8eea215725aa1647e5401b1a7159410b431f06c892d9009343ef4adf92",
+      "observation": "The day-led picker fits the learner-owned conflict beside two selectable openings."
+    },
+    {
+      "capture": "31-a-phone-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-a-phone-night.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "b1625a7eb5699aa5380f9ab33193e47531936a2e3b3829bd60e92231253a47ec",
+      "observation": "The day-led picker fits the learner-owned conflict beside two selectable openings."
+    },
+    {
+      "capture": "31-a-web-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-a-web-day.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "fc010c1a1d17363022135cb7817586ea37837c53de37455bb3001e22ecc20093",
+      "observation": "The day-led picker fits the learner-owned conflict beside two selectable openings."
+    },
+    {
+      "capture": "31-a-web-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-a-web-night.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "b3f6b8b428df66f619f9309d47959ff43f620db2883b0cc526c4f3b342a52524",
+      "observation": "The day-led picker fits the learner-owned conflict beside two selectable openings."
+    },
+    {
+      "capture": "31-b-phone-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-b-phone-day.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "3a678bb8e8a620b6813d696ecca4ab4701c9de1b0a5609788c09aa10dd9849cd",
+      "observation": "The three learner-owned conflicts remain legible within the five weekday groups. On phone the Reserve action follows the five-day list and is fully exposed by a short vertical scroll."
+    },
+    {
+      "capture": "31-b-phone-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-b-phone-night.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "6bbb77f8e76a94b52b58c150a4c8e2f69bb86e303670a8e2d990c7a7f4a37681",
+      "observation": "The three learner-owned conflicts remain legible within the five weekday groups. On phone the Reserve action follows the five-day list and is fully exposed by a short vertical scroll."
+    },
+    {
+      "capture": "31-b-web-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-b-web-day.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "1da0bce2eaf4828ac42954b0f375ef8f5ea795e5f604f28a77649a61f1b95785",
+      "observation": "The three learner-owned conflicts remain legible within the five weekday groups. On phone the Reserve action follows the five-day list and is fully exposed by a short vertical scroll."
+    },
+    {
+      "capture": "31-b-web-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-b-web-night.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "6d1cf0c2a68ed36bc874a43f74470b9d9e692bb9d63d588f02fb5aa263ab0408",
+      "observation": "The three learner-owned conflicts remain legible within the five weekday groups. On phone the Reserve action follows the five-day list and is fully exposed by a short vertical scroll."
+    },
+    {
+      "capture": "31-c-phone-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-c-phone-day.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "1ad84441a500c635c92d72e5003816c359924469bcb7a410919ae641dca739f2",
+      "observation": "The duration-led service cards remain visually dominant; the learner conflict stays attached to the affected start."
+    },
+    {
+      "capture": "31-c-phone-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-c-phone-night.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "d91aec6a4dc071d534ad5bc8a26db8c2922f42d130d39935d2c51d515e70d9dc",
+      "observation": "The duration-led service cards remain visually dominant; the learner conflict stays attached to the affected start."
+    },
+    {
+      "capture": "31-c-web-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-c-web-day.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "2ebf1d3da73bc558a5dd55f0f6781189af9010967f40d279a565285e441cfbef",
+      "observation": "The duration-led service cards remain visually dominant; the learner conflict stays attached to the affected start."
+    },
+    {
+      "capture": "31-c-web-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-c-web-night.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "48dd5f92df938be244569ae2ac3a9b0e64d0a8830d1bbbb812096e37375793fe",
+      "observation": "The duration-led service cards remain visually dominant; the learner conflict stays attached to the affected start."
+    },
+    {
+      "capture": "31-d-phone-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-d-phone-day.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "2c3df2e2393a172334dc553d43510704e8e36bfbc3fec68072bf803679776bea",
+      "observation": "The visitor selection and host daily-limit settings remain separate. The conflict label explicitly names the learner’s own calendar."
+    },
+    {
+      "capture": "31-d-phone-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-d-phone-night.webp",
+      "dimensions": [
+        390,
+        844
+      ],
+      "captureSha256": "0da2f28ae769e0b7ad24d7290d7b2af6f3d1791bd9c9d9280d31518554a9e6e7",
+      "observation": "The visitor selection and host daily-limit settings remain separate. The conflict label explicitly names the learner’s own calendar."
+    },
+    {
+      "capture": "31-d-web-day.png",
+      "releaseThumbnail": "frames/thumbnails/31-d-web-day.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "fb556e6515450cc5a610fc826b09fc1a3910143a2f8e522edf30a2dcee14e16a",
+      "observation": "The visitor selection and host daily-limit settings remain separate. The conflict label explicitly names the learner’s own calendar."
+    },
+    {
+      "capture": "31-d-web-night.png",
+      "releaseThumbnail": "frames/thumbnails/31-d-web-night.webp",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "captureSha256": "83881d8cb8d902453cfa03be1efe44d7198f51405887cf6faa18e84606a3a6aa",
+      "observation": "The visitor selection and host daily-limit settings remain separate. The conflict label explicitly names the learner’s own calendar."
+    }
+  ]
+}

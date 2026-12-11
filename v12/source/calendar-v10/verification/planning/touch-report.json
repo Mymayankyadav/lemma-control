@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "Canceled touch gesture leaves allocations unchanged",
+    "Releasing outside an opening leaves allocations unchanged",
+    "Touching and dragging a task card reserves 08:00–08:25",
+    "Dragging the duration grip uses the precise 08:25 residual",
+    "Tapping Undo releases the residual",
+    "Tap-only selection and placement also reserve the residual",
+    "Touch preview is removed after the gesture",
+    "No uncaught JavaScript errors"
+  ],
+  "errors": []
+}

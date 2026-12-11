@@ -1,0 +1,118 @@
+{
+  "scope": "Standalone exported illustrations. Geometry excludes text strings, style, IDs, titles and other metadata. Distinct geometry is evidence of different SVG drawings, not a substitute for visual review.",
+  "all": {
+    "implementations": 200,
+    "distinctGeometryFingerprints": 159,
+    "duplicateGeometryGroups": [
+      [
+        "28A",
+        "29A",
+        "29D",
+        "29E",
+        "40C"
+      ],
+      [
+        "28C",
+        "28D",
+        "31B",
+        "37C",
+        "39E",
+        "40D"
+      ],
+      [
+        "28E",
+        "31A",
+        "40A"
+      ],
+      [
+        "29B",
+        "34B"
+      ],
+      [
+        "30A",
+        "30C",
+        "30D",
+        "30E"
+      ],
+      [
+        "31C",
+        "36B",
+        "36E"
+      ],
+      [
+        "31D",
+        "37A",
+        "37B",
+        "37D",
+        "37E"
+      ],
+      [
+        "31E",
+        "38A",
+        "38B",
+        "38C",
+        "38E"
+      ],
+      [
+        "32A",
+        "32B",
+        "32C"
+      ],
+      [
+        "33A",
+        "33B",
+        "33C",
+        "33D",
+        "33E"
+      ],
+      [
+        "34A",
+        "34D",
+        "40B"
+      ],
+      [
+        "34E",
+        "36A",
+        "36C"
+      ],
+      [
+        "35A",
+        "35B",
+        "35D",
+        "35E"
+      ],
+      [
+        "39A",
+        "39B",
+        "39C",
+        "39D"
+      ]
+    ],
+    "drawingElements": {
+      "min": 6,
+      "median": 50.0,
+      "max": 142
+    },
+    "paintColors": {
+      "min": 7,
+      "median": 11.0,
+      "max": 16
+    }
+  },
+  "core": {
+    "implementations": 70,
+    "distinctGeometryFingerprints": 70,
+    "duplicateGeometryGroups": [],
+    "drawingElements": {
+      "min": 29,
+      "median": 48.0,
+      "max": 104
+    },
+    "paintColors": {
+      "min": 7,
+      "median": 10.0,
+      "max": 13
+    }
+  },
+  "dayNightGeometryDifferences": []
+}

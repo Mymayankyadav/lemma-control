@@ -1,0 +1,80 @@
+[
+  {
+    "id": 28,
+    "variant": "D",
+    "name": "Before and after",
+    "reason": "The original 45-minute conflict and the proposed move share a time scale, so the reviewer can verify both durations before applying."
+  },
+  {
+    "id": 29,
+    "variant": "B",
+    "name": "Compatible openings",
+    "reason": "B names the one unavailable participant and separates full from partial attendance. D is the alternative when some partners are optional."
+  },
+  {
+    "id": 30,
+    "variant": "A",
+    "name": "Group ballot",
+    "reason": "The organizer can inspect every participant’s response to each proposed time and see how their own ballot affects the group."
+  },
+  {
+    "id": 31,
+    "variant": "B",
+    "name": "Week of openings",
+    "reason": "The five-day inventory reveals available sessions, calendar conflicts and existing reservations. D is for the organizer who needs to change the daily booking limit."
+  },
+  {
+    "id": 32,
+    "variant": "B",
+    "name": "Workday overlap",
+    "reason": "Local working-hour strips show which cities can meet comfortably and display each city’s local date when a start crosses midnight."
+  },
+  {
+    "id": 33,
+    "variant": "B",
+    "name": "Leave-by strip",
+    "reason": "Departure, arrival and seminar start remain in chronological order while transport and buffer controls recalculate each interval."
+  },
+  {
+    "id": 34,
+    "variant": "D",
+    "name": "Partner preview",
+    "reason": "A side-by-side view shows what a partner sees under each share policy, independently of whether the owner displays the calendar."
+  },
+  {
+    "id": 35,
+    "variant": "B",
+    "name": "Field comparison",
+    "reason": "For each changed field, both versions remain visible while the reviewer chooses the start, end and location to retain."
+  },
+  {
+    "id": 36,
+    "variant": "A",
+    "name": "Date results",
+    "reason": "Dated results preserve time and study path, and opening a result gives event details with keyboard focus returned afterward."
+  },
+  {
+    "id": 37,
+    "variant": "A",
+    "name": "Weekly timetable",
+    "reason": "The weekly timetable shows how an edit affects the entire recurring schedule. The date-exception alternative handles individual overrides."
+  },
+  {
+    "id": 38,
+    "variant": "C",
+    "name": "Time check",
+    "reason": "The timing view shows both Tuesday conflicts and checks any proposed replacement against named calendar commitments."
+  },
+  {
+    "id": 39,
+    "variant": "A",
+    "name": "Reminder timeline",
+    "reason": "The alert and the 15:00 study block share a timeline, so changes to the lead time are immediately visible."
+  },
+  {
+    "id": 40,
+    "variant": "A",
+    "name": "First block",
+    "reason": "A new calendar needs a real first block with a title and duration. Use 40B, Filtered calendar, when existing records are hidden by source filters."
+  }
+]

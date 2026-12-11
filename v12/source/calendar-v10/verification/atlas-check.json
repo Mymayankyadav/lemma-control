@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "name": "Complete 40-concept / 200-alternative atlas",
+      "pass": true
+    },
+    {
+      "name": "Feature search filters actual variant metadata",
+      "pass": true
+    },
+    {
+      "name": "Collection and letter compose correctly",
+      "pass": true
+    },
+    {
+      "name": "Phone preview selects phone frame and thumbnail",
+      "pass": true
+    },
+    {
+      "name": "Empty search has working reset",
+      "pass": true
+    },
+    {
+      "name": "320px controls and cards remain contained",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

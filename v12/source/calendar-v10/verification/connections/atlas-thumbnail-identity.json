@@ -1,0 +1,190 @@
+{
+  "method": "Verified file names and WebP-format headers for every atlas thumbnail; compared 20 visually reviewed output thumbnails to the corresponding final PNG resized with the exporter\u2019s Lanczos settings. Mean absolute difference is measured in 8-bit RGB units.",
+  "expected": 1200,
+  "present": 1200,
+  "missing": [],
+  "unexpected": [],
+  "dimensions": {
+    "ipad": [
+      [
+        720,
+        500
+      ]
+    ],
+    "phone": [
+      [
+        390,
+        844
+      ]
+    ],
+    "web": [
+      [
+        720,
+        450
+      ]
+    ]
+  },
+  "sampleComparisons": [
+    {
+      "thumbnail": "32-e-phone-day.webp",
+      "meanAbsoluteRgbDifference": 0.846,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "32-e-phone-night.webp",
+      "meanAbsoluteRgbDifference": 0.9,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "36-b-phone-day.webp",
+      "meanAbsoluteRgbDifference": 0.647,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "36-b-phone-night.webp",
+      "meanAbsoluteRgbDifference": 0.715,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-a-phone-day.webp",
+      "meanAbsoluteRgbDifference": 0.747,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-a-phone-night.webp",
+      "meanAbsoluteRgbDifference": 0.796,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-a-web-day.webp",
+      "meanAbsoluteRgbDifference": 0.591,
+      "dimensions": [
+        720,
+        450
+      ]
+    },
+    {
+      "thumbnail": "31-a-web-night.webp",
+      "meanAbsoluteRgbDifference": 0.749,
+      "dimensions": [
+        720,
+        450
+      ]
+    },
+    {
+      "thumbnail": "31-b-phone-day.webp",
+      "meanAbsoluteRgbDifference": 0.831,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-b-phone-night.webp",
+      "meanAbsoluteRgbDifference": 0.864,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-b-web-day.webp",
+      "meanAbsoluteRgbDifference": 0.695,
+      "dimensions": [
+        720,
+        450
+      ]
+    },
+    {
+      "thumbnail": "31-b-web-night.webp",
+      "meanAbsoluteRgbDifference": 0.778,
+      "dimensions": [
+        720,
+        450
+      ]
+    },
+    {
+      "thumbnail": "31-c-phone-day.webp",
+      "meanAbsoluteRgbDifference": 0.858,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-c-phone-night.webp",
+      "meanAbsoluteRgbDifference": 0.978,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-c-web-day.webp",
+      "meanAbsoluteRgbDifference": 0.677,
+      "dimensions": [
+        720,
+        450
+      ]
+    },
+    {
+      "thumbnail": "31-c-web-night.webp",
+      "meanAbsoluteRgbDifference": 0.792,
+      "dimensions": [
+        720,
+        450
+      ]
+    },
+    {
+      "thumbnail": "31-d-phone-day.webp",
+      "meanAbsoluteRgbDifference": 0.747,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-d-phone-night.webp",
+      "meanAbsoluteRgbDifference": 0.771,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "thumbnail": "31-d-web-day.webp",
+      "meanAbsoluteRgbDifference": 0.625,
+      "dimensions": [
+        720,
+        450
+      ]
+    },
+    {
+      "thumbnail": "31-d-web-night.webp",
+      "meanAbsoluteRgbDifference": 0.759,
+      "dimensions": [
+        720,
+        450
+      ]
+    }
+  ],
+  "errors": []
+}

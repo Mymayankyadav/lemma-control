@@ -1,0 +1,78 @@
+{
+  "platform": "390×724 Chromium, direct browser clicks, native inputs and keyboard",
+  "checks": [
+    {
+      "name": "28A preserves both source intervals and distinguishes the proposed move",
+      "result": "pass"
+    },
+    {
+      "name": "29D optional attendees change the next fully compatible candidate",
+      "result": "pass"
+    },
+    {
+      "name": "30A attached scroll hint and frozen participant labels work on phone",
+      "result": "pass"
+    },
+    {
+      "name": "30B local ballot Save remains visible after compacting all three response cards",
+      "result": "pass"
+    },
+    {
+      "name": "30B records changed votes once and updates its local ballot history",
+      "result": "pass"
+    },
+    {
+      "name": "31D enforces host capacity, calendar conflicts and released reservations",
+      "result": "pass"
+    },
+    {
+      "name": "32D distinguishes UK and US daylight-saving dates and year rollover",
+      "result": "pass"
+    },
+    {
+      "name": "32E city pins and keyboard controls update the same date inspector",
+      "result": "pass"
+    },
+    {
+      "name": "33 travel receipt identifies both route and reserved buffer",
+      "result": "pass"
+    },
+    {
+      "name": "34D owner visibility and the collaborator’s share policy change independently",
+      "result": "pass"
+    },
+    {
+      "name": "35A opens synchronized records and returns to the actionable conflict",
+      "result": "pass"
+    },
+    {
+      "name": "35E preserves mixed field sources in its actual schedule preview",
+      "result": "pass"
+    },
+    {
+      "name": "36C dated result counts match calendar events and accessible details",
+      "result": "pass"
+    },
+    {
+      "name": "37C and E expose Save within the initial phone viewport",
+      "result": "pass"
+    },
+    {
+      "name": "38A revisits saved per-invitation replies and undoes only the most recent draft",
+      "result": "pass"
+    },
+    {
+      "name": "39B/C preview the selected delivery channel and D honors the block start",
+      "result": "pass"
+    },
+    {
+      "name": "40C uses known neighboring commitments and usable 50-minute gaps",
+      "result": "pass"
+    },
+    {
+      "name": "40E imports exact canonical records for selected rows",
+      "result": "pass"
+    }
+  ],
+  "errors": []
+}

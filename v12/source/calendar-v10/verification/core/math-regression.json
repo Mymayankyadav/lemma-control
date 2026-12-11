@@ -1,0 +1,26 @@
+{
+  "scope": "Deterministic calendar-math checks against the unchanged inner functions of the final core module. These are state-model invariants and do not count as browser journeys.",
+  "sourceSha256": "b75015f45d55d4fc6752bb37a3a95c4d566fb7e9e89fe49dfda700e5ec84594c",
+  "checks": [
+    {
+      "name": "Every month from 2000 through 2399 has a Monday-first, consecutive, six-week calendar containing every civil date in that month",
+      "cases": 4800,
+      "status": "pass"
+    },
+    {
+      "name": "Free minutes match an independent occupancy mask for overlapping, nested, adjacent, empty, cross-boundary and out-of-window intervals",
+      "cases": 2000,
+      "status": "pass"
+    },
+    {
+      "name": "Overlap layout uses the peak simultaneous event count in each connected group and never assigns intersecting events to the same lane",
+      "cases": 1500,
+      "status": "pass"
+    },
+    {
+      "name": "Every minute within a day round-trips through exact-time fields; the exclusive midnight end has a separate display form",
+      "cases": 1441,
+      "status": "pass"
+    }
+  ]
+}

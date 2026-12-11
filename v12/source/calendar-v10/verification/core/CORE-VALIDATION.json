@@ -1,0 +1,182 @@
+{
+  "area": "Calendar essentials 01–14",
+  "coverage": {
+    "concepts": 14,
+    "implementations": 70,
+    "canonicalReferenceWeekRecords": 19,
+    "canonicalAdjacentTimedRecords": 23,
+    "illustrativeAllDayRanges": 1
+  },
+  "build": {
+    "coreJavaScriptSha256": "b75015f45d55d4fc6752bb37a3a95c4d566fb7e9e89fe49dfda700e5ec84594c",
+    "coreStyleSha256": "53cbf74672e5e3046787836d9d011e1c1bb867723c9f219b3f93e0796267ec2b",
+    "mainDeckSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156"
+  },
+  "suites": [
+    {
+      "evidence": "interaction-results.json",
+      "description": "18 calendar interaction checks plus 140 initial desktop and phone render/action checks for all 70 variants.",
+      "checks": 158,
+      "passed": 158,
+      "errors": [],
+      "findings": [],
+      "sha256": "81d55166bb10887e83e56bacd9129f87e26b319028a79da3d65453a3497f95b4"
+    },
+    {
+      "evidence": "scenario-results.json",
+      "description": "25 stateful correctness scenarios including end-of-day timing, residual availability, date-only inclusive/exclusive range storage, Free/Busy effects, multi-year recurrence and individual exceptions.",
+      "checks": 25,
+      "passed": 25,
+      "errors": [],
+      "findings": [],
+      "sha256": "4d6520c7a9a12a3f2b737cc325c520443379433027b24de87b38bc5655f642a3"
+    },
+    {
+      "evidence": "touch-results.json",
+      "description": "8 mobile Chromium checks using actual CDP touch sequences, native scroll, hold movement, direct handles, cancellation, outside release, Escape and repeat movement.",
+      "checks": 8,
+      "passed": 8,
+      "errors": [],
+      "findings": [],
+      "sha256": "44adc7705a913b8a32162a2710f798ecb6147cafc67a2453dc85f6b53b94a4f4"
+    },
+    {
+      "evidence": "keyboard-results.json",
+      "description": "6 keyboard-only workflows, using Tab and native activation, for creation, movement, duration, recurrence and dialog focus return.",
+      "checks": 6,
+      "passed": 6,
+      "errors": [],
+      "findings": [],
+      "sha256": "c8d27e295d5a97d2d2674a7c715558aefca78361b355e2c722525b259437e61b"
+    },
+    {
+      "evidence": "reflow-results.json",
+      "description": "350 baseline layouts spanning 70 alternatives at 320×740, 768×1024, 844×390, 640×400 and 1600×1000; checks geometry, named controls, heading collisions and internal component spill.",
+      "checks": 350,
+      "passed": 350,
+      "errors": [],
+      "findings": [],
+      "sha256": "f2fc2e1f977c93b0fedfed6cb2b614647754d7ba6b199956d21c68ffd7601e23"
+    },
+    {
+      "evidence": "direct-manipulation.json",
+      "description": "5 independent cross-module 15A task placement checks. Two 25-minute reservations occupy the two halves of the same 50-minute opening.",
+      "checks": 5,
+      "passed": 5,
+      "errors": [],
+      "findings": [],
+      "sha256": "64afe08342dc4297ca39a7f70f257cbbbacf652d16020ec1e2a65d9afa5447b3"
+    },
+    {
+      "evidence": "frozen-deck-prior-pass.json",
+      "description": "7 frozen main-deck checks: actual date-range authoring, editing and Undo; comparison draft isolation; running/paused timer and device/alternative preservation; build identity.",
+      "checks": 7,
+      "passed": 7,
+      "errors": [],
+      "findings": [],
+      "sha256": "555446ae7f2e28216418b05077aa1cbdc130b016830ebcf969d0ba389a9d0d37"
+    }
+  ],
+  "totalChecks": 559,
+  "totalPassed": 559,
+  "research": [
+    "../../research/competitor-calendar.md",
+    "../../research/competitor-calendar-index.json",
+    "../../research/calendar-fixtures.json",
+    "../../research/core-interaction-matrix.md",
+    "../../research/calendar-core-recommendations.json"
+  ],
+  "intentionalHorizontalSurfaces": [
+    "03C Subject lanes preserves the seven-date subject matrix at readable widths; a visible cue invites horizontal scrolling on phones.",
+    "A diagram or local table may pan inside its labeled region. The outer calendar screen stays within the viewport."
+  ],
+  "boundaries": [
+    "These checks use Chromium, with emulated touch and several CSS viewports; they do not establish Safari, Firefox, assistive-technology or physical-device compatibility.",
+    "Each alternative keeps local, in-memory demo state. Connected calendar providers, notifications and multi-user synchronization are outside these tests.",
+    "Date-only records store civil dates and an exclusive end. Busy all-day ranges remove advertised timed openings; an explicit manual edit can still create overlap.",
+    "Core editor Undo restores the latest reversible local change within its current screen/session. The review is not a durable multi-level history test.",
+    "Unusual widths and landscape checks allow vertical scrolling and inspect local horizontal scrolling separately from page-level overflow.",
+    "Visual inspection and interaction testing support the prototype; they are not a user study or WCAG certification.",
+    "The all-day Details screen edits its civil dates, title and availability. The separate Move, Resize, Duplicate and Recurrence concepts demonstrate timed records."
+  ],
+  "verificationVersions": {
+    "functionalAndLayoutRuns": {
+      "coreJavaScriptSha256": "0fc2c81cc2cac5c124e2594e989664d5e68c67931367e60019137d92af237565",
+      "coreStyleSha256": "2dfea8e4131d767f14b75434b72861c7b19821b0f40dfcf32dcb920a854fd669",
+      "mainHtmlSha256": "7a020b26b99ede42986a8bed61664179d942ae8e14d0bb4c710de7f1ca74f187"
+    },
+    "finalNightTextAdjustment": {
+      "change": "A single night-only color declaration changes the violet text token to #d4b7ec. Calendar logic, layout metrics, and data are unchanged.",
+      "evidence": "violet-audit.json",
+      "reviewedDeviceFrames": 210,
+      "initialImplementationsWithTextChanges": [
+        "02A",
+        "03A",
+        "03C",
+        "03D",
+        "07A",
+        "08A",
+        "09A"
+      ],
+      "correctedRatios": {
+        "warmGraphite": 6.76,
+        "catppuccinLatteDark": 7.43
+      }
+    },
+    "concurrentRerun": "In a subsequent session Chromium timed out on five interactive checks while the full image capture and other browser audits ran concurrently. This run is retained separately in frozen-deck-contention.json. The serial release check is recorded separately in serial-release-smoke.json.",
+    "finalDateFixes": {
+      "evidence": "static-date-fix-results.json",
+      "sourceSha256": "b75015f45d55d4fc6752bb37a3a95c4d566fb7e9e89fe49dfda700e5ec84594c",
+      "description": "A previously open all-day creation draft keeps its civil-day count when reopened on another date. The 08D month picker marks its actual proposed destination. The only altered initial device DOMs are 08D phone, tablet and desktop."
+    }
+  },
+  "supplemental": [
+    {
+      "evidence": "static-date-fix-results.json",
+      "description": "Four focused state and DOM assertions plus a 210-frame DOM comparison after the final all-day carry/destination selection fixes.",
+      "sha256": "5ec193202966712cbc2b3078e638ff341fc67ed0348f453f592cfa1dc1c644d2"
+    },
+    {
+      "evidence": "violet-audit.json",
+      "description": "210 night-mode device DOMs compared before and after the semantic violet text correction.",
+      "sha256": "fd9c17a8a667b42002769a487f8d51e9dfd6a132b11a32313111bf4fcde076a5"
+    },
+    {
+      "evidence": "final-contact-notes.md",
+      "description": "Manual review of all 70 core initial compositions on phone and desktop, with targeted night appearance and final destination verification.",
+      "sha256": "600377740b80d7d7112bfc7a11d5275c9e769e9f3272d1ce11be46bccc7ce4cc"
+    },
+    {
+      "evidence": "math-regression.json",
+      "description": "Four deterministic model checks cover civil-month alignment, opening arithmetic, concurrent-event lane placement and minute-field round trips.",
+      "sha256": "eee512ad550a28bd81c7e6239bc381175229f69ea891045b674a2e48390f920e"
+    },
+    {
+      "evidence": "illustration-geometry-summary.json",
+      "description": "Independent SVG shape-geometry comparison with labels, paint colors and metadata removed. Every one of the 70 core alternatives has a distinct drawing.",
+      "sha256": "999d2426268ba15a4521bccfc6910b0a46a332c2e6769b61c00b6db5a267bcad"
+    }
+  ],
+  "coreAndCrossModulePassesBeforeFinalCorrections": 559,
+  "supplementalFocusedAssertions": 4,
+  "releaseSmoke": {
+    "evidence": "serial-release-smoke.json",
+    "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+    "passed": 3,
+    "total": 3,
+    "checks": [
+      {
+        "name": "The phone cross-date move initially selects its Wednesday destination and accepts a new date",
+        "status": "pass"
+      },
+      {
+        "name": "Returning to an open all-day creation draft from another date keeps its inclusive three-day span",
+        "status": "pass"
+      },
+      {
+        "name": "The saved range opens from the day, permits a date-only edit and restores that edit with Undo",
+        "status": "pass"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "variant": "A",
+    "name": "Time marks",
+    "reason": "A timed grid shows the length and position of each commitment. Empty-space creation, event movement and an exact-time editor all work from the same day."
+  },
+  {
+    "id": 2,
+    "variant": "A",
+    "name": "Three columns",
+    "reason": "Three aligned dates expose whether a study block fits around fixed commitments. A single scale makes the Tuesday overlap and the next day’s openings comparable."
+  },
+  {
+    "id": 3,
+    "variant": "A",
+    "name": "Weekly grid",
+    "reason": "The week grid retains familiar time geometry and concurrent events. On a phone, the seven-date rail controls an enlarged three-day slice."
+  },
+  {
+    "id": 4,
+    "variant": "A",
+    "name": "Month pages",
+    "reason": "A named-event month offers a quick route from a date to its agenda. The preview keeps the selected date when the reader switches into Day."
+  },
+  {
+    "id": 5,
+    "variant": "C",
+    "name": "Free intervals",
+    "reason": "Scheduled blocks alternate with genuinely available intervals. A learner can place a short study session directly into an opening and undo the change."
+  },
+  {
+    "id": 6,
+    "variant": "A",
+    "name": "Month picker",
+    "reason": "The Monday-first month picker supports arrow keys, Home, End and month paging. Its selected date has an explicit destination preview."
+  },
+  {
+    "id": 7,
+    "variant": "A",
+    "name": "Paint time",
+    "reason": "Dragging a timed interval gives a proportional preview before saving. A short phone tap or typed time fields support precise entry."
+  },
+  {
+    "id": 8,
+    "variant": "A",
+    "name": "Ghost and drop",
+    "reason": "The original and proposed positions share a calendar surface. Moving by touch requires a deliberate hold and the saved change can be undone."
+  },
+  {
+    "id": 9,
+    "variant": "A",
+    "name": "Edge handles",
+    "reason": "Separate start and end handles make duration a spatial decision. Precise time controls retain the opposite endpoint and provide a keyboard route."
+  },
+  {
+    "id": 10,
+    "variant": "B",
+    "name": "Copy to dates",
+    "reason": "A month picker creates independent copies on one or more selected dates. The original block and its optional study links remain visible."
+  },
+  {
+    "id": 11,
+    "variant": "A",
+    "name": "Review sheet",
+    "reason": "A confirmation names the exact occurrence and shows how much time it releases. The linked task remains available and Undo restores the block."
+  },
+  {
+    "id": 12,
+    "variant": "D",
+    "name": "Term planner",
+    "reason": "A term calendar shows actual scheduled dates, boundaries and individually skipped sessions before saving the finite series."
+  },
+  {
+    "id": 13,
+    "variant": "B",
+    "name": "Series timeline",
+    "reason": "A per-date propagation diagram shows current and proposed times for every occurrence as the replacement scope changes."
+  },
+  {
+    "id": 14,
+    "variant": "B",
+    "name": "Study dossier",
+    "reason": "A study dossier presents the block’s timing, path, checkpoint and linked task together. The original study context remains available while editing."
+  }
+]

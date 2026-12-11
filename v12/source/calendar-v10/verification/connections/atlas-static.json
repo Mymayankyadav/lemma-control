@@ -1,0 +1,81 @@
+{
+  "artifact": "delivered export",
+  "mainHash": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+  "atlasHash": "a39af97289871f42005fe0a1defa653667177146a7d7b5823c63284485116d59",
+  "method": "Executed exported atlas.js using a DOM event harness, then read actual emitted markup. No browser or screen-reader certification is implied.",
+  "tests": [
+    {
+      "name": "Forty ordered concept headings and 200 variant articles",
+      "pass": true,
+      "detail": {
+        "concepts": 40,
+        "articles": 200
+      }
+    },
+    {
+      "name": "Each concept has named navigation controls and a named card group",
+      "pass": true
+    },
+    {
+      "name": "Each card image has a contextual link label and device-specific text alternative",
+      "pass": true
+    },
+    {
+      "name": "Each of 400 deck and standalone text links has a unique concept/variant name",
+      "pass": true,
+      "detail": {
+        "contextualLinks": 400
+      }
+    },
+    {
+      "name": "At the beginning of an overflowing rail only Next is enabled",
+      "pass": true
+    },
+    {
+      "name": "At the far end of an overflowing rail only Previous is enabled",
+      "pass": true
+    },
+    {
+      "name": "Connections recommended filter yields 13 cards ordered by concept",
+      "pass": true
+    },
+    {
+      "name": "Recommended rails with one card disable both scroll controls",
+      "pass": true,
+      "detail": {
+        "checkedControls": 26,
+        "enabled": 0
+      }
+    },
+    {
+      "name": "32E map card has matching deep link, standalone link and thumbnail",
+      "pass": true
+    },
+    {
+      "name": "Empty search announces zero matches and offers a reset",
+      "pass": true
+    },
+    {
+      "name": "Reset restores all 200 alternatives and moves focus back to search",
+      "pass": true
+    },
+    {
+      "name": "Slash returns focus to atlas search",
+      "pass": true
+    },
+    {
+      "name": "Filter controls have explicit accessible names and read in source order",
+      "pass": true
+    },
+    {
+      "name": "Atlas JS matches frozen source manifest",
+      "pass": true
+    }
+  ],
+  "notes": {
+    "singleCardSections": 13,
+    "enabledArrowsOnSingleCardSections": 0,
+    "contextuallyNamedSecondaryLinks": 400
+  },
+  "pass": true
+}

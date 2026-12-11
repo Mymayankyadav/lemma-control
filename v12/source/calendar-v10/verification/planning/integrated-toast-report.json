@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "name": "Visible phone toast takes its own space between scroll canvas and bottom navigation",
+      "pass": true,
+      "geometry": {
+        "height": 42,
+        "top": 730,
+        "screenBottom": 722,
+        "navTop": 780,
+        "bottom": 772
+      }
+    },
+    {
+      "name": "Close Monday remains clickable while the last disposition toast is present",
+      "pass": true
+    },
+    {
+      "name": "The final phone receipt includes the saved evening note",
+      "pass": true
+    },
+    {
+      "name": "Mobile Undo brings the closeout back to an editable state",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

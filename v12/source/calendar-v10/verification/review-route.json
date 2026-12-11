@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "name": "Index marks exactly one recommendation per concept",
+      "pass": true
+    },
+    {
+      "name": "Recommended selector selects recommended variant",
+      "pass": true
+    },
+    {
+      "name": "Recommended route next chooses 13B",
+      "pass": true
+    },
+    {
+      "name": "Manual alternate exits recommended mode",
+      "pass": true
+    },
+    {
+      "name": "Phone index exposes reset and controls stay contained",
+      "pass": true
+    },
+    {
+      "name": "Day and night review URLs apply appearance",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

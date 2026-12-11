@@ -1,0 +1,201 @@
+{
+  "scope": {
+    "concepts": "28–40",
+    "variants": 65,
+    "recommendedVariants": 13
+  },
+  "release": {
+    "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+    "connectionsJsSha256": "dc857a8b87d79abecae72a4be888752232a52ea58a67af4c5851a6a4f3d4159a",
+    "connectionsCssSha256": "be94640d8c2b05aff53337f3611b22aaf8df1322281355362e8b1bd24449f0c8"
+  },
+  "checks": [
+    {
+      "name": "Cross-device interactions",
+      "summary": "Each of the 65 advanced variants exercised its main interaction on phone/day and desktop/night. Subsequent exact-date and long-title refinements have dedicated regression evidence.",
+      "counts": {
+        "variants": 65,
+        "journeys": 130,
+        "failures": 0
+      },
+      "file": "variant-interactions.json",
+      "sha256": "9b736be8fa5df3a87ee06d98a030d647f176cb0ea6de683b8c905e9b096c9ef9"
+    },
+    {
+      "name": "Deep reservation and input flows",
+      "summary": "Covered overlapping reservations, release and undo, proposal validation, editable first-use, date terms, keyboard return, and an overnight zone boundary.",
+      "counts": {
+        "flows": 5,
+        "pageErrors": 0
+      },
+      "file": "edge-flows.json",
+      "sha256": "e7011fddc9267cd19dc68d7619ada2ce1dc07428fb3fe4ba2cc0bd8489d91662"
+    },
+    {
+      "name": "Targeted mobile workflows",
+      "summary": "Actual phone-sized browser interactions checked host booking limits, optional attendees, city pins, seasonal date conversion, independent sharing, merged fields, scroll cues, per-invitation reply retention, alert previews and canonical imports.",
+      "counts": {
+        "flows": 18,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "file": "mobile-workflows.json",
+      "sha256": "d817c08092fea6c968c9ae8e5f33297a8e508816092ebb3a84307a52c844839b"
+    },
+    {
+      "name": "Keyboard navigation and focus",
+      "summary": "Recommended starting variants on phone/OLED and desktop/Latte were operated with Tab, Enter, Space, native select keys, Escape and Undo. Inspected focus stops had a visible ring, visible geometry and an unobscured center.",
+      "counts": {
+        "journeys": 26,
+        "focusStops": 62,
+        "focusFindings": 0
+      },
+      "file": "keyboard-and-focus.json",
+      "sha256": "0f35c886bccfa25d4952b6daf26c568d1c096873660629b7a026e419be60d68e"
+    },
+    {
+      "name": "Text contrast",
+      "summary": "Computed contrast against composited opaque backgrounds on the initial alternatives and additional changed states using OLED and Latte. Includes visible labels, card copy, actions and feedback.",
+      "counts": {
+        "renderedStates": 166,
+        "textSamples": 4560,
+        "findings": 0
+      },
+      "file": "text-contrast.json",
+      "sha256": "eba971e0733e1f59dbd045173b517c0956f4b2fecfa95fc237e7fd855414b810"
+    },
+    {
+      "name": "Responsive frame geometry",
+      "summary": "Checked 320px phone/night and 1280px desktop/day geometry across all 65 advanced variants, allowing named, bounded data tables to scroll internally.",
+      "counts": {
+        "renders": 130,
+        "accidentalHorizontalOverflows": 0
+      },
+      "file": "frame-geometry.json",
+      "sha256": "d65ac5f6f1dd40363ec7487cf73bb7110039879c333c1be2861b5ad0ab5fb089"
+    },
+    {
+      "name": "Calendar data combinations",
+      "summary": "Rendered registered variants using independent fixture arithmetic and Python zoneinfo time conversion.",
+      "counts": {
+        "assertions": 914,
+        "failures": 0
+      },
+      "file": "calendar-data-checks.json",
+      "sha256": "b897d89a30a0636364ee4e66564f72fa534e50a92d8436d3f8956818ad0edc32"
+    },
+    {
+      "name": "Date and time parsing",
+      "summary": "Exact-day, month-first, ISO, ordinal, wrong-year, wrong-month, date-plus-title and time-only queries retain their intended meaning.",
+      "counts": {
+        "cases": 11,
+        "failures": 0
+      },
+      "file": "search-date-cases.json",
+      "sha256": "085c10458d22b86c869d10fd31d82e080dc7ff39b870743a7d6ef19248593742"
+    },
+    {
+      "name": "Saved title length and literal content",
+      "summary": "A 100-character unbroken title, normal mathematical title and literal markup remain intact within the 320px surface.",
+      "counts": {
+        "cases": 3,
+        "horizontalOverflows": 0
+      },
+      "file": "long-title-checks.json",
+      "sha256": "8f9d8c5b2677572eaa1b135d247e7dec9941d3a84cb110c2b60a668c4390aada"
+    },
+    {
+      "name": "Booking ownership and availability",
+      "summary": "All five booking variants distinguish a conflict on the learner’s own calendar from the host’s daily limit and an overlapping sample reservation.",
+      "counts": {
+        "variants": 5,
+        "scenarioChecks": 15,
+        "failures": 0
+      },
+      "file": "booking-ownership.json",
+      "sha256": "a530eb93762ecc06d1377aaa4e23656f8efcbd3b821ffa7eb1d956c75aa7cf12"
+    },
+    {
+      "name": "Composition and illustration inventory",
+      "summary": "Inspected desktop and phone render markup. All 65 alternatives contain original illustrative or functional SVGs. Every concept has three or four desktop alternatives with an integrated main surface.",
+      "counts": {
+        "variants": 65,
+        "presentations": 130,
+        "concepts": 13
+      },
+      "file": "composition-and-art.json",
+      "sha256": "74f3b7e6d0900c24ab681a15595581b0eaadead4b0db48b0a903289257ace8dd"
+    },
+    {
+      "name": "Initial markup reading order and native controls",
+      "summary": "Checked the first programmatic heading, one H1, unique IDs, source-order focus and accessible-name sources on the initial desktop and phone markup.",
+      "counts": {
+        "presentations": 130,
+        "controls": 928,
+        "headings": 357,
+        "findings": 0
+      },
+      "file": "headings-and-controls.json",
+      "sha256": "a5227d3f6dc476b570dbe68a7a39747fe2f9291cc76a9d0a79fe85a4096816bc"
+    },
+    {
+      "name": "Final screenshot review",
+      "summary": "Inspected 32E and 36B on phone, plus the four revised 31A–D booking layouts on phone and desktop. Reviewed both appearances for map labels, selected times, filter order, sideways-scrolling cues and learner-versus-host ownership.",
+      "counts": {
+        "screenshots": 20,
+        "variants": 6
+      },
+      "file": "final-visuals.json",
+      "sha256": "7b740198021835e976eaeafc061d0422ddde82f04528df7bff99e2e382a6c327"
+    },
+    {
+      "name": "Portable release and documentation identity",
+      "summary": "Checked all 1,200 HTML routes and focus handoff options, shared assets, source hashes, all 40 research rows, all 13 advanced recommendations and official source domains.",
+      "counts": {
+        "structuralChecks": 3762,
+        "framePages": 1200,
+        "failures": 0
+      },
+      "file": "portable-release.json",
+      "sha256": "26266fb0bb1a74624eed50549932bbcc68d93c57c4facd4db25465064b61ec19"
+    },
+    {
+      "name": "Atlas semantics and filter behavior",
+      "summary": "Executed the exported atlas controller against an event harness and examined emitted headings, article groups, image alternatives, filter names, status announcements, reset focus and destination URLs.",
+      "counts": {
+        "checks": 14,
+        "failed": 0
+      },
+      "file": "atlas-static.json",
+      "sha256": "6a9b50645c17138c7f96f03fb8694c2bd0ed6fe2976e82808faeeac67c4c0f63"
+    },
+    {
+      "name": "Atlas thumbnail identity",
+      "summary": "Verified all 1,200 named atlas images and WebP headers. Compared the 20 visually reviewed booking, map and search thumbnails to their matching final captures after resizing and lossy compression.",
+      "counts": {
+        "thumbnailFiles": 1200,
+        "imagePairComparisons": 20,
+        "findings": 0
+      },
+      "file": "atlas-thumbnail-identity.json",
+      "sha256": "2cb5e6efc6c6e2a5fd4a72fd7a6ea3ff0d55eebb8ce99b65c9d5e5bcc913d031"
+    },
+    {
+      "name": "Delivered browser integrations",
+      "summary": "Verified search and focus handoffs in the main deck and standalone frames, focus return after dialogs, phone confirmation/Undo placement and the learner-owned calendar conflict on the standalone visitor booking page.",
+      "counts": {
+        "checks": 9,
+        "failed": 0,
+        "pageErrors": 0
+      },
+      "file": "release-browser-smoke.json",
+      "sha256": "fd0334d0c3127a27fddaed1cb35774deae6c64735615344ab86ed01dcba6620a"
+    }
+  ],
+  "releaseBrowserSmoke": "complete",
+  "limits": [
+    "Browser interaction checks used headless Chromium. Assistive-technology and real-participant sessions were outside these checks.",
+    "The contrast calculation excludes disabled, transparent, gradient and illustrative surfaces.",
+    "Provider-facing actions operate on the local prototype. Travel durations, appointment capacity, notification delivery and sharing are demonstration scenarios."
+  ]
+}

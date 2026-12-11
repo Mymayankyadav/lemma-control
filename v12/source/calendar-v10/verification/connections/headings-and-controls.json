@@ -1,0 +1,1051 @@
+{
+  "method": "Parsed initial registered application markup for all phone and desktop variants. Checked single primary heading, heading-first order, positive tab indices, duplicate IDs and accessible-name sources on native controls. This does not substitute for a screen-reader session or browser accessibility-tree test.",
+  "presentations": 130,
+  "counts": {
+    "controls": 928,
+    "headings": 357
+  },
+  "issues": [],
+  "results": [
+    {
+      "id": 28,
+      "variant": "A",
+      "device": "phone",
+      "headings": 4,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "A",
+      "device": "web",
+      "headings": 4,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "B",
+      "device": "phone",
+      "headings": 4,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "B",
+      "device": "web",
+      "headings": 4,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "C",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "C",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "D",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "D",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "E",
+      "device": "phone",
+      "headings": 3,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 28,
+      "variant": "E",
+      "device": "web",
+      "headings": 3,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "A",
+      "device": "phone",
+      "headings": 3,
+      "controls": 13,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "A",
+      "device": "web",
+      "headings": 3,
+      "controls": 13,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "B",
+      "device": "phone",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "D",
+      "device": "phone",
+      "headings": 2,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "D",
+      "device": "web",
+      "headings": 2,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 29,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "A",
+      "device": "phone",
+      "headings": 3,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "A",
+      "device": "web",
+      "headings": 3,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "B",
+      "device": "phone",
+      "headings": 2,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "C",
+      "device": "phone",
+      "headings": 5,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "C",
+      "device": "web",
+      "headings": 5,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "D",
+      "device": "phone",
+      "headings": 2,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "D",
+      "device": "web",
+      "headings": 2,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 9,
+      "issues": []
+    },
+    {
+      "id": 30,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 9,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "A",
+      "device": "phone",
+      "headings": 4,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "A",
+      "device": "web",
+      "headings": 4,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "B",
+      "device": "phone",
+      "headings": 2,
+      "controls": 17,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 17,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "C",
+      "device": "phone",
+      "headings": 2,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "C",
+      "device": "web",
+      "headings": 2,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "D",
+      "device": "phone",
+      "headings": 3,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "D",
+      "device": "web",
+      "headings": 3,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 31,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "A",
+      "device": "phone",
+      "headings": 4,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "A",
+      "device": "web",
+      "headings": 4,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "B",
+      "device": "phone",
+      "headings": 2,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 8,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "D",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "D",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 32,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "A",
+      "device": "phone",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "A",
+      "device": "web",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "B",
+      "device": "phone",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "D",
+      "device": "phone",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "D",
+      "device": "web",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 33,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "A",
+      "device": "phone",
+      "headings": 4,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "A",
+      "device": "web",
+      "headings": 4,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "B",
+      "device": "phone",
+      "headings": 2,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 10,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "D",
+      "device": "phone",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "D",
+      "device": "web",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 34,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "A",
+      "device": "phone",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "A",
+      "device": "web",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "B",
+      "device": "phone",
+      "headings": 3,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "B",
+      "device": "web",
+      "headings": 3,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "D",
+      "device": "phone",
+      "headings": 3,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "D",
+      "device": "web",
+      "headings": 3,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "E",
+      "device": "phone",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 35,
+      "variant": "E",
+      "device": "web",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "A",
+      "device": "phone",
+      "headings": 2,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "A",
+      "device": "web",
+      "headings": 2,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "B",
+      "device": "phone",
+      "headings": 1,
+      "controls": 14,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 14,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 20,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 20,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "D",
+      "device": "phone",
+      "headings": 3,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "D",
+      "device": "web",
+      "headings": 3,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 36,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "A",
+      "device": "phone",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "A",
+      "device": "web",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "B",
+      "device": "phone",
+      "headings": 4,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "B",
+      "device": "web",
+      "headings": 4,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "C",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "C",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "D",
+      "device": "phone",
+      "headings": 4,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "D",
+      "device": "web",
+      "headings": 4,
+      "controls": 12,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 37,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 11,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "A",
+      "device": "phone",
+      "headings": 4,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "A",
+      "device": "web",
+      "headings": 4,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "B",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "B",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 5,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "D",
+      "device": "phone",
+      "headings": 7,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "D",
+      "device": "web",
+      "headings": 7,
+      "controls": 7,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "E",
+      "device": "phone",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 38,
+      "variant": "E",
+      "device": "web",
+      "headings": 3,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "A",
+      "device": "phone",
+      "headings": 2,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "A",
+      "device": "web",
+      "headings": 2,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "B",
+      "device": "phone",
+      "headings": 3,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "B",
+      "device": "web",
+      "headings": 3,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "C",
+      "device": "phone",
+      "headings": 3,
+      "controls": 9,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "C",
+      "device": "web",
+      "headings": 3,
+      "controls": 9,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "D",
+      "device": "phone",
+      "headings": 4,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "D",
+      "device": "web",
+      "headings": 4,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 39,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "A",
+      "device": "phone",
+      "headings": 2,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "A",
+      "device": "web",
+      "headings": 2,
+      "controls": 3,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "B",
+      "device": "phone",
+      "headings": 3,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "B",
+      "device": "web",
+      "headings": 3,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "C",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "C",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "D",
+      "device": "phone",
+      "headings": 2,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "D",
+      "device": "web",
+      "headings": 2,
+      "controls": 6,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "E",
+      "device": "phone",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    },
+    {
+      "id": 40,
+      "variant": "E",
+      "device": "web",
+      "headings": 2,
+      "controls": 4,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "coreJavaScriptSha256": "b75015f45d55d4fc6752bb37a3a95c4d566fb7e9e89fe49dfda700e5ec84594c",
+  "comparedInitialDeviceDOMs": 210,
+  "changedInitialDeviceDOMs": [
+    "8-D-phone",
+    "8-D-ipad",
+    "8-D-web"
+  ],
+  "checks": [
+    {
+      "name": "Across dates selects the proposed destination on desktop, tablet, and phone",
+      "status": "pass"
+    },
+    {
+      "name": "Reopening a three-day all-day draft across the year boundary preserves its civil-day span",
+      "status": "pass"
+    },
+    {
+      "name": "A one-day draft remains one day when moved to leap day",
+      "status": "pass"
+    },
+    {
+      "name": "Date-range details exposes date fields, date-range save, and day navigation",
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "name": "Frozen main HTML opens the all-day editor through its ordinary 07C control",
+      "status": "pass"
+    },
+    {
+      "name": "Frozen day and month share the selected range, including edit, cancel and undo",
+      "status": "pass"
+    },
+    {
+      "name": "Main-deck comparison preserves unsaved all-day edits on the original alternative",
+      "status": "pass"
+    },
+    {
+      "name": "An active 24B study timer continues through comparison without state mutation",
+      "status": "pass"
+    },
+    {
+      "name": "The timer and proof checks persist across the ordinary device control",
+      "status": "pass"
+    },
+    {
+      "name": "Opening another 24 alternative leaves the paused B record independent",
+      "status": "pass"
+    },
+    {
+      "name": "Embedded CSS and JavaScript sources have the frozen module identities",
+      "status": "pass"
+    }
+  ]
+}

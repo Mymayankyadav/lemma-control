@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "21E reserves selected 15-minute break",
+    "21E protects 16:45 break against overlapping 16:00–16:50 proof",
+    "21E prevents reserving break after conflicting proof added",
+    "21E accepts non-overlapping 13:00 recovery and preserves effort work",
+    "26E review memo retained after selecting a different observation",
+    "26E narrative selected record updates next estimate",
+    "25D reopens a reviewed item without erasing other decisions",
+    "25D closes after the corrected disposition",
+    "25E closed receipt preserves evening note",
+    "24C subsecond pause stays paused",
+    "24C early finish shows observed elapsed time",
+    "24C next duration does not rewrite prior interval",
+    "24C new interval adopts selected next duration",
+    "19E both projected intervals update before the divider is released",
+    "19E release commits the previewed split",
+    "19D two unequal shares add exactly to 100 percent",
+    "No uncaught JavaScript errors"
+  ],
+  "errors": []
+}

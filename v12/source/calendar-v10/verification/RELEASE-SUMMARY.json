@@ -1,0 +1,54 @@
+{
+  "sealedAtUTC": "2026-12-10T07:10:27Z",
+  "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+  "concepts": 40,
+  "variants": 200,
+  "deviceFrames": 600,
+  "standalonePages": 1200,
+  "matchingPreviews": 1200,
+  "svgExportFiles": 400,
+  "distinctArtworkSourceCompositions": 159,
+  "sourceFramesPreserved": 943,
+  "totalCombinedFrameRecords": 1543,
+  "renderAudit": {
+    "surfaces": 1200,
+    "remainingFindings": 0
+  },
+  "stateLayout": {
+    "visits": 400,
+    "primaryActionsExercised": 308,
+    "remainingFindings": 0
+  },
+  "fileRouteAssetChecks": {
+    "passed": 6424,
+    "failures": 0
+  },
+  "browserGates": {
+    "deck-integration": {
+      "checks": 14,
+      "pass": true
+    },
+    "review-route": {
+      "checks": 6,
+      "pass": true
+    },
+    "atlas-check": {
+      "checks": 6,
+      "pass": true
+    },
+    "offline-release": {
+      "checks": 4,
+      "pass": true
+    }
+  },
+  "offlineExternalRequests": 0,
+  "rebuildIdenticalArtifacts": 6,
+  "elapsedMinutesAtReleaseSeal": 121.2,
+  "requestedSubagents": {
+    "count": 3,
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "ultra"
+  },
+  "scopeAndLimitations": "See REVIEW-NOTES.md. Browser checks used Chromium; this is a local interactive design prototype. Counts represent distinct check types and should not be summed as unique user journeys.",
+  "pass": true
+}

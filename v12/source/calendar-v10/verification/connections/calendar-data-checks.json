@@ -1,0 +1,19 @@
+{
+  "method": "Rendered registered variants using independent fixture arithmetic and Python zoneinfo time conversion.",
+  "checks": {
+    "conflict repair": 15,
+    "shared proposal owner availability": 4,
+    "poll ranking": 64,
+    "poll save and counts": 64,
+    "booking intervals": 225,
+    "IANA time conversion": 216,
+    "travel and buffer": 60,
+    "sharing disclosure": 18,
+    "independent merge fields": 40,
+    "weekly availability totals": 128,
+    "reminder delivery": 72,
+    "import subset": 8
+  },
+  "total": 914,
+  "errors": []
+}

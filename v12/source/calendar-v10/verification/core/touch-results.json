@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "name": "Unheld touch body scrolls the phone without moving its block",
+      "status": "pass"
+    },
+    {
+      "name": "Hold and drag creates a precise range",
+      "status": "pass"
+    },
+    {
+      "name": "Held body moves, saves, and moves the saved occurrence again",
+      "status": "pass"
+    },
+    {
+      "name": "Explicit resize handle responds to touch without a hold",
+      "status": "pass"
+    },
+    {
+      "name": "Real touch cancellation clears the ghost and preserves the draft",
+      "status": "pass"
+    },
+    {
+      "name": "Escape during held touch cancels without moving",
+      "status": "pass"
+    },
+    {
+      "name": "Releasing beyond the schedule cancels without clamping to its edge",
+      "status": "pass"
+    },
+    {
+      "name": "Ordinary tap on an event still opens its numeric editor",
+      "status": "pass"
+    }
+  ],
+  "errors": []
+}

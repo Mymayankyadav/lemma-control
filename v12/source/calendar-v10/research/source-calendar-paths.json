@@ -1,0 +1,149 @@
+[
+  {
+    "screen": "calendar",
+    "title": "Calendar",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=day&date=2026-11-09"
+  },
+  {
+    "screen": "tasks",
+    "title": "Tasks",
+    "route": "/tasks",
+    "canonicalRoute": "/tasks",
+    "fixture": "/tasks"
+  },
+  {
+    "screen": "close-day",
+    "title": "Close the day",
+    "route": "/today/close",
+    "canonicalRoute": "/today/close",
+    "fixture": "/today/close"
+  },
+  {
+    "screen": "calendar-week",
+    "title": "Calendar · Week",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=week&date=2026-11-09"
+  },
+  {
+    "screen": "calendar-month",
+    "title": "Calendar · Month",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=month&date=2026-11-09"
+  },
+  {
+    "screen": "calendar-agenda",
+    "title": "Calendar · Agenda",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=agenda&date=2026-11-09"
+  },
+  {
+    "screen": "capture-block",
+    "title": "Capture · Time block",
+    "route": "/",
+    "canonicalRoute": "/",
+    "fixture": "/"
+  },
+  {
+    "screen": "calendar-block-delete",
+    "title": "Calendar · Delete time block",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=day&date=2026-11-09&edit=3355b0a9-8f05-4f91-8256-7360c577584d"
+  },
+  {
+    "screen": "calendar-block-detail",
+    "title": "Calendar · Edit time block",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=day&date=2026-11-09&edit=3355b0a9-8f05-4f91-8256-7360c577584d"
+  },
+  {
+    "screen": "calendar-block-new",
+    "title": "Calendar · New time block",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=day&date=2026-11-09&new=block"
+  },
+  {
+    "screen": "week",
+    "title": "Week",
+    "route": "/week",
+    "canonicalRoute": "/week",
+    "fixture": "/week"
+  },
+  {
+    "screen": "time-log",
+    "title": "Time log",
+    "route": "/log",
+    "canonicalRoute": "/log",
+    "fixture": "/log"
+  },
+  {
+    "screen": "focus",
+    "title": "Focus",
+    "route": "/focus",
+    "canonicalRoute": "/focus",
+    "fixture": "/focus"
+  },
+  {
+    "screen": "focus-running",
+    "title": "Focus · running",
+    "route": "/focus",
+    "canonicalRoute": "/focus",
+    "fixture": "/"
+  },
+  {
+    "screen": "calendar-planner",
+    "title": "Calendar · Planner",
+    "route": "/calendar",
+    "canonicalRoute": "/calendar",
+    "fixture": "/calendar?view=day&date=2026-11-09&plan=1"
+  },
+  {
+    "screen": "focus-paused",
+    "title": "Focus · Paused",
+    "route": "/focus",
+    "canonicalRoute": "/focus",
+    "fixture": "/?quick=1"
+  },
+  {
+    "screen": "settings-integrations",
+    "title": "Integrations and Connections",
+    "route": "/settings",
+    "canonicalRoute": null,
+    "fixture": "/settings?section=integrations"
+  },
+  {
+    "screen": "settings-planning",
+    "title": "Planning",
+    "route": "/settings",
+    "canonicalRoute": null,
+    "fixture": "/settings?section=planning"
+  },
+  {
+    "screen": "settings-reminders",
+    "title": "Reminders",
+    "route": "/settings",
+    "canonicalRoute": null,
+    "fixture": "/settings?section=reminders"
+  },
+  {
+    "screen": "settings-capacity",
+    "title": "Planning · Weekly study capacity",
+    "route": "/settings?section=planning",
+    "canonicalRoute": null,
+    "fixture": "/settings?section=planning"
+  },
+  {
+    "screen": "settings-study-goal",
+    "title": "Planning · Study goal",
+    "route": "/settings?section=planning",
+    "canonicalRoute": null,
+    "fixture": "/settings?section=planning"
+  }
+]

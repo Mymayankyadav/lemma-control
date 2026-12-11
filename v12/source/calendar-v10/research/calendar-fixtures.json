@@ -1,0 +1,511 @@
+{
+  "referenceDate": "2026-11-09",
+  "weekStartsOn": "Monday",
+  "weekEnd": "2026-11-15",
+  "timeZone": "Asia/Kolkata",
+  "timeNotation": "Local civil date and 24-hour clock. End times are exclusive.",
+  "weekRecords": [
+    {
+      "id": "warmup",
+      "date": "2026-11-09",
+      "start": "08:50",
+      "end": "09:15",
+      "durationMinutes": 25,
+      "title": "Review continuity proofs",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "seminar",
+      "date": "2026-11-09",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "title": "Topology seminar",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "lunch",
+      "date": "2026-11-09",
+      "start": "12:00",
+      "end": "12:45",
+      "durationMinutes": 45,
+      "title": "Lunch break",
+      "path": "Personal",
+      "kind": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "analysis",
+      "date": "2026-11-09",
+      "start": "15:00",
+      "end": "15:50",
+      "durationMinutes": 50,
+      "title": "Solve analysis problems",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "recall",
+      "date": "2026-11-09",
+      "start": "17:00",
+      "end": "17:25",
+      "durationMinutes": 25,
+      "title": "Recall key definitions",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "matrix",
+      "date": "2026-11-10",
+      "start": "09:35",
+      "end": "10:25",
+      "durationMinutes": 50,
+      "title": "Matrix factorization",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "notes",
+      "date": "2026-11-10",
+      "start": "11:30",
+      "end": "12:10",
+      "durationMinutes": 40,
+      "title": "Read topology notes",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "other",
+      "date": "2026-11-10",
+      "start": "15:00",
+      "end": "16:00",
+      "durationMinutes": 60,
+      "title": "Other commitment",
+      "path": "Personal",
+      "kind": "busy",
+      "status": "Planned"
+    },
+    {
+      "id": "meeting",
+      "date": "2026-11-10",
+      "start": "15:15",
+      "end": "16:00",
+      "durationMinutes": 45,
+      "title": "Project meeting",
+      "path": "Personal",
+      "kind": "busy",
+      "status": "Planned"
+    },
+    {
+      "id": "library",
+      "date": "2026-11-11",
+      "start": "09:15",
+      "end": "10:05",
+      "durationMinutes": 50,
+      "title": "Library study group",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "eigen",
+      "date": "2026-11-11",
+      "start": "13:00",
+      "end": "13:50",
+      "durationMinutes": 50,
+      "title": "Work on eigenvectors",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "walk",
+      "date": "2026-11-11",
+      "start": "16:00",
+      "end": "16:30",
+      "durationMinutes": 30,
+      "title": "Walk with Mira",
+      "path": "Personal",
+      "kind": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "problem",
+      "date": "2026-11-12",
+      "start": "09:30",
+      "end": "10:20",
+      "durationMinutes": 50,
+      "title": "Prove continuity",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "office",
+      "date": "2026-11-12",
+      "start": "14:10",
+      "end": "14:55",
+      "durationMinutes": 45,
+      "title": "Office hours",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "draft",
+      "date": "2026-11-12",
+      "start": "17:00",
+      "end": "17:30",
+      "durationMinutes": 30,
+      "title": "Draft proof outline",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "map",
+      "date": "2026-11-13",
+      "start": "09:45",
+      "end": "10:35",
+      "durationMinutes": 50,
+      "title": "Sketch a proof",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "set",
+      "date": "2026-11-13",
+      "start": "13:30",
+      "end": "14:20",
+      "durationMinutes": 50,
+      "title": "Problem set review",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "coffee",
+      "date": "2026-11-14",
+      "start": "11:00",
+      "end": "11:40",
+      "durationMinutes": 40,
+      "title": "Coffee with Nia",
+      "path": "Personal",
+      "kind": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "review",
+      "date": "2026-11-15",
+      "start": "16:00",
+      "end": "16:25",
+      "durationMinutes": 25,
+      "title": "Weekly recall",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    }
+  ],
+  "adjacentRecords": [
+    {
+      "id": "n01",
+      "date": "2026-11-01",
+      "start": "10:15",
+      "end": "10:40",
+      "durationMinutes": 25,
+      "title": "Write the induction step",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "n02",
+      "date": "2026-11-02",
+      "start": "09:00",
+      "end": "09:50",
+      "durationMinutes": 50,
+      "title": "Normed spaces",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "n03",
+      "date": "2026-11-02",
+      "start": "13:35",
+      "end": "14:05",
+      "durationMinutes": 30,
+      "title": "Sketch open sets",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "n04",
+      "date": "2026-11-03",
+      "start": "15:00",
+      "end": "16:15",
+      "durationMinutes": 75,
+      "title": "Completeness exercises",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "n05",
+      "date": "2026-11-04",
+      "start": "10:00",
+      "end": "10:45",
+      "durationMinutes": 45,
+      "title": "Rank and nullity",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "n06",
+      "date": "2026-11-06",
+      "start": "14:00",
+      "end": "14:40",
+      "durationMinutes": 40,
+      "title": "Sequences and limits",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "n07",
+      "date": "2026-11-07",
+      "start": "11:00",
+      "end": "11:25",
+      "durationMinutes": 25,
+      "title": "Recall session",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "prev",
+      "date": "2026-11-08",
+      "start": "09:00",
+      "end": "09:25",
+      "durationMinutes": 25,
+      "title": "Review continuity proofs",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Completed"
+    },
+    {
+      "id": "next",
+      "date": "2026-11-16",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "title": "Topology seminar",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n08",
+      "date": "2026-11-17",
+      "start": "10:00",
+      "end": "10:25",
+      "durationMinutes": 25,
+      "title": "Bijection flashcards",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "next2",
+      "date": "2026-11-17",
+      "start": "14:00",
+      "end": "14:50",
+      "durationMinutes": 50,
+      "title": "Proof workshop",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n09",
+      "date": "2026-11-18",
+      "start": "09:15",
+      "end": "10:05",
+      "durationMinutes": 50,
+      "title": "Compact metric spaces",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "next3",
+      "date": "2026-11-19",
+      "start": "09:45",
+      "end": "10:35",
+      "durationMinutes": 50,
+      "title": "Vector spaces",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n10",
+      "date": "2026-11-20",
+      "start": "14:00",
+      "end": "15:30",
+      "durationMinutes": 90,
+      "title": "Proof clinic",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n11",
+      "date": "2026-11-21",
+      "start": "10:15",
+      "end": "11:05",
+      "durationMinutes": 50,
+      "title": "Basis transformations",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n12",
+      "date": "2026-11-22",
+      "start": "16:00",
+      "end": "16:25",
+      "durationMinutes": 25,
+      "title": "Weekly recall",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n13",
+      "date": "2026-11-23",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "title": "Topology seminar",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n14",
+      "date": "2026-11-24",
+      "start": "13:45",
+      "end": "14:35",
+      "durationMinutes": 50,
+      "title": "Heine–Borel exercises",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n15",
+      "date": "2026-11-25",
+      "start": "10:30",
+      "end": "11:20",
+      "durationMinutes": 50,
+      "title": "Orthonormal bases",
+      "path": "Linear Algebra",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n16",
+      "date": "2026-11-26",
+      "start": "10:00",
+      "end": "10:25",
+      "durationMinutes": 25,
+      "title": "Read quotient spaces",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n17",
+      "date": "2026-11-27",
+      "start": "14:05",
+      "end": "15:35",
+      "durationMinutes": 90,
+      "title": "Problem set synthesis",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n18",
+      "date": "2026-11-29",
+      "start": "16:00",
+      "end": "16:25",
+      "durationMinutes": 25,
+      "title": "Weekly recall",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    },
+    {
+      "id": "n19",
+      "date": "2026-11-30",
+      "start": "10:00",
+      "end": "11:00",
+      "durationMinutes": 60,
+      "title": "Topology seminar",
+      "path": "Topology",
+      "kind": "study",
+      "status": "Planned"
+    }
+  ],
+  "dueDates": [
+    {
+      "date": "2026-11-12",
+      "title": "Problem set 4"
+    },
+    {
+      "date": "2026-11-15",
+      "title": "Compactness checkpoint"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Eigenvector exercises"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Seminar outline"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Topology reading"
+    }
+  ],
+  "allDayRecords": [
+    {
+      "id": "reading-period",
+      "title": "Compactness reading period",
+      "startDate": "2026-11-12",
+      "exclusiveEndDate": "2026-11-14",
+      "visibleDates": [
+        "2026-11-12",
+        "2026-11-13"
+      ],
+      "availability": "Free",
+      "path": "Real Analysis",
+      "kind": "study",
+      "status": "Planned"
+    }
+  ]
+}

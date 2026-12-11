@@ -1,0 +1,14 @@
+import fs from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+import {browser,root} from './browser.mjs';
+const b=await browser(),p=await b.newPage({viewport:{width:1440,height:1000}}),checks=[],errors=[];p.on('pageerror',e=>errors.push(e.message));
+const url=pathToFileURL(root+'/frames/index.html').href;
+const assert=(v,m)=>{if(!v)throw Error(m)};const check=async(name,fn)=>{try{await fn();checks.push({name,pass:true});}catch(e){checks.push({name,pass:false,error:e.message});}};
+await p.goto(url);await p.evaluate(()=>document.fonts.ready);
+await check('Complete 40-concept / 200-alternative atlas',async()=>{assert(await p.locator('.atlas-section').count()===40,'Concept count');assert(await p.locator('.atlas-card').count()===200,'Alternative count');assert(await p.locator('.atlas-card-image img').first().evaluate(i=>i.complete&&i.naturalWidth>0),'First image not loaded');});
+await check('Feature search filters actual variant metadata',async()=>{await p.fill('#atlas-search','drag');const n=await p.locator('.atlas-card').count();assert(n>0&&n<200,'Search did not filter');await p.fill('#atlas-search','');});
+await check('Collection and letter compose correctly',async()=>{await p.selectOption('#atlas-group','connections');await p.selectOption('#atlas-variant','4');assert(await p.locator('.atlas-card').count()===13,'Expected 13 E alternatives');});
+await check('Phone preview selects phone frame and thumbnail',async()=>{await p.selectOption('#atlas-device','phone');const link=await p.locator('.atlas-card-image').first().getAttribute('href');assert(link.endsWith('-e-phone'),'Wrong frame');const src=await p.locator('.atlas-card-image img').first().getAttribute('src');assert(src.includes('-phone-day.webp'),'Wrong thumbnail');});
+await check('Empty search has working reset',async()=>{await p.fill('#atlas-search','nomatchingdesignhere');assert(await p.locator('.atlas-empty').count()===1,'Missing empty state');await p.locator('[data-clear-filters]').click();assert(await p.locator('.atlas-card').count()===200,'Reset failed');});
+await check('320px controls and cards remain contained',async()=>{await p.setViewportSize({width:320,height:740});const w=await p.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));assert(w.scroll<=w.width,JSON.stringify(w));await p.screenshot({path:root+'/qa/atlas-phone.png'});});
+await p.setViewportSize({width:1440,height:1000});await p.selectOption('#atlas-device','web');await p.screenshot({path:root+'/qa/atlas-desktop.png'});await b.close();const result={checks,errors,pass:checks.every(x=>x.pass)&&!errors.length};await fs.writeFile(root+'/qa/atlas-check.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));

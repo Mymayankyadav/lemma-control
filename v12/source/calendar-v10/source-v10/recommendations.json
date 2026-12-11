@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "variant": "A",
+    "name": "Time marks",
+    "reason": "A timed grid shows the length and position of each commitment. Empty-space creation, event movement and an exact-time editor all work from the same day."
+  },
+  {
+    "id": 2,
+    "variant": "A",
+    "name": "Three columns",
+    "reason": "Three aligned dates expose whether a study block fits around fixed commitments. A single scale makes the Tuesday overlap and the next day’s openings comparable."
+  },
+  {
+    "id": 3,
+    "variant": "A",
+    "name": "Weekly grid",
+    "reason": "The week grid retains familiar time geometry and concurrent events. On a phone, the seven-date rail controls an enlarged three-day slice."
+  },
+  {
+    "id": 4,
+    "variant": "A",
+    "name": "Month pages",
+    "reason": "A named-event month offers a quick route from a date to its agenda. The preview keeps the selected date when the reader switches into Day."
+  },
+  {
+    "id": 5,
+    "variant": "C",
+    "name": "Free intervals",
+    "reason": "Scheduled blocks alternate with genuinely available intervals. A learner can place a short study session directly into an opening and undo the change."
+  },
+  {
+    "id": 6,
+    "variant": "A",
+    "name": "Month picker",
+    "reason": "The Monday-first month picker supports arrow keys, Home, End and month paging. Its selected date has an explicit destination preview."
+  },
+  {
+    "id": 7,
+    "variant": "A",
+    "name": "Paint time",
+    "reason": "Dragging a timed interval gives a proportional preview before saving. A short phone tap or typed time fields support precise entry."
+  },
+  {
+    "id": 8,
+    "variant": "A",
+    "name": "Ghost and drop",
+    "reason": "The original and proposed positions share a calendar surface. Moving by touch requires a deliberate hold and the saved change can be undone."
+  },
+  {
+    "id": 9,
+    "variant": "A",
+    "name": "Edge handles",
+    "reason": "Separate start and end handles make duration a spatial decision. Precise time controls retain the opposite endpoint and provide a keyboard route."
+  },
+  {
+    "id": 10,
+    "variant": "B",
+    "name": "Copy to dates",
+    "reason": "A month picker creates independent copies on one or more selected dates. The original block and its optional study links remain visible."
+  },
+  {
+    "id": 11,
+    "variant": "A",
+    "name": "Review sheet",
+    "reason": "A confirmation names the exact occurrence and shows how much time it releases. The linked task remains available and Undo restores the block."
+  },
+  {
+    "id": 12,
+    "variant": "D",
+    "name": "Term planner",
+    "reason": "A term calendar shows actual scheduled dates, boundaries and individually skipped sessions before saving the finite series."
+  },
+  {
+    "id": 13,
+    "variant": "B",
+    "name": "Series timeline",
+    "reason": "A per-date propagation diagram shows current and proposed times for every occurrence as the replacement scope changes."
+  },
+  {
+    "id": 14,
+    "variant": "B",
+    "name": "Study dossier",
+    "reason": "A study dossier presents the block’s timing, path, checkpoint and linked task together. The original study context remains available while editing."
+  },
+  {
+    "id": 15,
+    "variant": "A",
+    "name": "Dock and drop",
+    "reason": "The task tray and Monday schedule keep estimates, commitments and residual openings together. Both dragging and the Place task button reserve the exact duration."
+  },
+  {
+    "id": 16,
+    "variant": "B",
+    "name": "Working sheet",
+    "reason": "Choosing or removing a task immediately updates the remaining two-hour allowance. The fixed 15:00 session stays in the calculation."
+  },
+  {
+    "id": 17,
+    "variant": "A",
+    "name": "Tracing paper",
+    "reason": "The fixed and proposed time layers share a clock scale. Moving the proof and pinning it make a tentative reservation easy to distinguish from a commitment."
+  },
+  {
+    "id": 18,
+    "variant": "C",
+    "name": "Sequence ribbon",
+    "reason": "The sequence shows when each task starts inside the reserved hour. Reordering a step updates subsequent times, while overfilling prevents reservation."
+  },
+  {
+    "id": 19,
+    "variant": "E",
+    "name": "Piece by piece",
+    "reason": "An adjustable divider redistributes a fixed two hours between two dated sessions. Both time intervals update together before the pair is reserved."
+  },
+  {
+    "id": 20,
+    "variant": "A",
+    "name": "Week canvas",
+    "reason": "The seven-day bars expose the current distribution and remaining target. A half-hour adjustment changes both the chosen day and weekly balance."
+  },
+  {
+    "id": 21,
+    "variant": "A",
+    "name": "Effort account",
+    "reason": "Existing work, optional costs and the personal allowance remain independently legible. Changing the allowance or adding a task exposes an overload immediately."
+  },
+  {
+    "id": 22,
+    "variant": "A",
+    "name": "Weekly footprint",
+    "reason": "The week preview and occurrence list show exactly where protection will land. The applied receipt and individual locks let the user verify and preserve specific appointments."
+  },
+  {
+    "id": 23,
+    "variant": "C",
+    "name": "Recovery note",
+    "reason": "A saved proof note preserves where to resume, alongside the completed 20 minutes and the 30-minute replacement. This connects the time decision to the interrupted work."
+  },
+  {
+    "id": 24,
+    "variant": "B",
+    "name": "Problem sheet",
+    "reason": "A live timer and a short proof checklist let the student track both elapsed time and the current mathematical step without leaving the session."
+  },
+  {
+    "id": 25,
+    "variant": "B",
+    "name": "Carryover ledger",
+    "reason": "Each unfinished task has its own destination control, with live totals and an explicit close action. A reviewer can correct an earlier choice before closing."
+  },
+  {
+    "id": 26,
+    "variant": "A",
+    "name": "Paired measures",
+    "reason": "Paired bars expose the direction and size of each timing difference, and the missing record stays visible. The next estimate can be updated from a matched record."
+  },
+  {
+    "id": 27,
+    "variant": "E",
+    "name": "Rehearsal route",
+    "reason": "Each dated milestone opens its study prompt and leads toward the fixed Friday exam. Switching cadence changes the sequence while preserving 100 preparation minutes."
+  },
+  {
+    "id": 28,
+    "variant": "D",
+    "name": "Before and after",
+    "reason": "The original 45-minute conflict and the proposed move share a time scale, so the reviewer can verify both durations before applying."
+  },
+  {
+    "id": 29,
+    "variant": "B",
+    "name": "Compatible openings",
+    "reason": "B names the one unavailable participant and separates full from partial attendance. D is the alternative when some partners are optional."
+  },
+  {
+    "id": 30,
+    "variant": "A",
+    "name": "Group ballot",
+    "reason": "The organizer can inspect every participant’s response to each proposed time and see how their own ballot affects the group."
+  },
+  {
+    "id": 31,
+    "variant": "B",
+    "name": "Week of openings",
+    "reason": "The five-day inventory reveals available sessions, calendar conflicts and existing reservations. D is for the organizer who needs to change the daily booking limit."
+  },
+  {
+    "id": 32,
+    "variant": "B",
+    "name": "Workday overlap",
+    "reason": "Local working-hour strips show which cities can meet comfortably and display each city’s local date when a start crosses midnight."
+  },
+  {
+    "id": 33,
+    "variant": "B",
+    "name": "Leave-by strip",
+    "reason": "Departure, arrival and seminar start remain in chronological order while transport and buffer controls recalculate each interval."
+  },
+  {
+    "id": 34,
+    "variant": "D",
+    "name": "Partner preview",
+    "reason": "A side-by-side view shows what a partner sees under each share policy, independently of whether the owner displays the calendar."
+  },
+  {
+    "id": 35,
+    "variant": "B",
+    "name": "Field comparison",
+    "reason": "For each changed field, both versions remain visible while the reviewer chooses the start, end and location to retain."
+  },
+  {
+    "id": 36,
+    "variant": "A",
+    "name": "Date results",
+    "reason": "Dated results preserve time and study path, and opening a result gives event details with keyboard focus returned afterward."
+  },
+  {
+    "id": 37,
+    "variant": "A",
+    "name": "Weekly timetable",
+    "reason": "The weekly timetable shows how an edit affects the entire recurring schedule. The date-exception alternative handles individual overrides."
+  },
+  {
+    "id": 38,
+    "variant": "C",
+    "name": "Time check",
+    "reason": "The timing view shows both Tuesday conflicts and checks any proposed replacement against named calendar commitments."
+  },
+  {
+    "id": 39,
+    "variant": "A",
+    "name": "Reminder timeline",
+    "reason": "The alert and the 15:00 study block share a timeline, so changes to the lead time are immediately visible."
+  },
+  {
+    "id": 40,
+    "variant": "A",
+    "name": "First block",
+    "reason": "A new calendar needs a real first block with a title and duration. Use 40B, Filtered calendar, when existing records are hidden by source filters."
+  }
+]
