@@ -1979,3 +1979,99 @@ tasks:
     lane: "bugs"
     pr: 52
     priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
+  - id: V11-01
+    repo: "lemma"
+    title: "Tokens and the v11Look flag"
+    wave: 10
+    needs: []
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-02
+    repo: "lemma"
+    title: "The Lemma mark and lockup"
+    wave: 10
+    needs: [V11-01]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-03
+    repo: "lemma"
+    title: "One AppBar in four tiers"
+    wave: 10
+    needs: [V11-02]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-05
+    repo: "lemma"
+    title: "One tab style"
+    wave: 10
+    needs: [V11-03]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-04a
+    repo: "lemma"
+    title: "Hub screens on the hub tier"
+    wave: 10
+    needs: [V11-03, V11-05]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-04b
+    repo: "lemma"
+    title: "Money and Settings on the detail tier"
+    wave: 10
+    needs: [V11-03, V11-05]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-04c
+    repo: "lemma"
+    title: "Remaining product screens to hub or detail"
+    wave: 10
+    needs: [V11-03, V11-05]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-04d
+    repo: "lemma"
+    title: "Focus tier and headerless screens"
+    wave: 10
+    needs: [V11-03, V11-05]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-06
+    repo: "lemma"
+    title: "Calendar: one control strip and the five views"
+    wave: 10
+    needs: [V11-04a]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-07
+    repo: "lemma"
+    title: "Tablet and desktop rail"
+    wave: 10
+    needs: [V11-04a]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-08
+    repo: "lemma"
+    title: "Artwork"
+    wave: 10
+    needs: [V11-04a]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
+  - id: V11-09
+    repo: "lemma"
+    title: "v11 QA gate"
+    wave: 10
+    needs: [V11-04b, V11-04c, V11-04d, V11-06, V11-07, V11-08]
+    lock: false
+    lane: "roadmap"
+    owner_after_merge: "With Beta testing on, compare the changed screens with assets-v11/v11/screens; approve or reject the v11 golden candidates"
