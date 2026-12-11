@@ -1,0 +1,93 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "devices": [
+    {
+      "device": "phone",
+      "directEditorCanonicalId": "3355b0a9-8f05-4f91-8256-7360c577584d",
+      "newRouteClearedPriorEdit": true,
+      "createdAndReopened": {
+        "title": "Read the compactness proof",
+        "date": "2026-11-14",
+        "kind": "busy",
+        "start": "09:00",
+        "end": "09:25",
+        "path": "Topology",
+        "task": "Read topology notes"
+      },
+      "editedPickerValues": {
+        "checkpoint": "CP4 · Compactness",
+        "status": "Completed"
+      },
+      "retainedMetadata": [
+        "notes",
+        "place",
+        "link"
+      ],
+      "pickerEscapeAndFocusReturn": true,
+      "invalidRangeRejected": true,
+      "editUndo": true,
+      "keep": true,
+      "deleteUndo": true,
+      "plannerValidationAndSave": true
+    },
+    {
+      "device": "ipad",
+      "directEditorCanonicalId": "3355b0a9-8f05-4f91-8256-7360c577584d",
+      "newRouteClearedPriorEdit": true,
+      "createdAndReopened": {
+        "title": "Read the compactness proof",
+        "date": "2026-11-14",
+        "kind": "busy",
+        "start": "09:00",
+        "end": "09:25",
+        "path": "Topology",
+        "task": "Read topology notes"
+      },
+      "editedPickerValues": {
+        "checkpoint": "CP4 · Compactness",
+        "status": "Completed"
+      },
+      "retainedMetadata": [
+        "notes",
+        "place",
+        "link"
+      ],
+      "pickerEscapeAndFocusReturn": true,
+      "invalidRangeRejected": true,
+      "editUndo": true,
+      "keep": true,
+      "deleteUndo": true,
+      "plannerValidationAndSave": true
+    },
+    {
+      "device": "web",
+      "directEditorCanonicalId": "3355b0a9-8f05-4f91-8256-7360c577584d",
+      "newRouteClearedPriorEdit": true,
+      "createdAndReopened": {
+        "title": "Read the compactness proof",
+        "date": "2026-11-14",
+        "kind": "busy",
+        "start": "09:00",
+        "end": "09:25",
+        "path": "Topology",
+        "task": "Read topology notes"
+      },
+      "editedPickerValues": {
+        "checkpoint": "CP4 · Compactness",
+        "status": "Completed"
+      },
+      "retainedMetadata": [
+        "notes",
+        "place",
+        "link"
+      ],
+      "pickerEscapeAndFocusReturn": true,
+      "invalidRangeRejected": true,
+      "editUndo": true,
+      "keep": true,
+      "deleteUndo": true,
+      "plannerValidationAndSave": true
+    }
+  ],
+  "method": "Actual compiled bindFrame in the inner viewer scope calls the separately scoped native bindCalendarFrame with its Calendar editor callback. V9.3 form/metadata and V9.4 Calendar handlers execute on the embedded source DOM. Input, change, key, click and submit events are replayed. Native picker UI and pixels are outside this check."
+}

@@ -1,0 +1,186 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "search": [
+    {
+      "frame": "reader-library-ipad",
+      "filterTarget": "#pr-book-results",
+      "rows": 4,
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-library-phone",
+      "filterTarget": "#pr-book-results",
+      "rows": 4,
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-library-web",
+      "filterTarget": "#pr-book-results",
+      "rows": 4,
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-tools-ipad",
+      "findIn": "#pr-readable",
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-tools-phone",
+      "findIn": "#pr-readable",
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-tools-web",
+      "findIn": "#pr-readable",
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-topology-tools-phone",
+      "findIn": "#pr-readable",
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-topology-tools-ipad",
+      "findIn": "#pr-readable",
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "reader-topology-tools-web",
+      "findIn": "#pr-readable",
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "life-mail-ipad",
+      "filterTarget": "#pr-mail-results",
+      "rows": 3,
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "life-mail-phone",
+      "filterTarget": "#pr-mail-results",
+      "rows": 3,
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    },
+    {
+      "frame": "life-mail-web",
+      "filterTarget": "#pr-mail-results",
+      "rows": 3,
+      "matchingAndEmptyResults": true,
+      "cleared": true
+    }
+  ],
+  "cards": [
+    {
+      "frame": "capture-card-phone",
+      "unchangedTextareaIds": [
+        "capture-card-phone__new-card__text-field__capture-field",
+        "capture-card-phone__new-card__text-field__capture-field-2"
+      ],
+      "previewAndSave": true
+    },
+    {
+      "frame": "capture-card-ipad",
+      "unchangedTextareaIds": [
+        "capture-card-ipad__new-card__text-field__capture-field",
+        "capture-card-ipad__new-card__text-field__capture-field-2"
+      ],
+      "previewAndSave": true
+    },
+    {
+      "frame": "capture-card-web",
+      "unchangedTextareaIds": [
+        "capture-card-web__new-card__text-field__capture-field",
+        "capture-card-web__new-card__text-field__capture-field-2"
+      ],
+      "previewAndSave": true
+    }
+  ],
+  "browserComposers": [
+    {
+      "frame": "v9-c01-companion-live-phone",
+      "fieldName": "Question about this page",
+      "savedAndReopened": true,
+      "emptyDraftDisabled": true
+    },
+    {
+      "frame": "v9-c02-companion-handoff-phone",
+      "fieldName": "Question about this page",
+      "savedAndReopened": true,
+      "emptyDraftDisabled": true
+    },
+    {
+      "frame": "v9-c05-draw-sent-phone",
+      "fieldName": "Question about this page",
+      "savedAndReopened": true,
+      "emptyDraftDisabled": true
+    },
+    {
+      "frame": "v9-c06-claude-marks-phone",
+      "fieldName": "Question about this page",
+      "savedAndReopened": true,
+      "emptyDraftDisabled": true
+    },
+    {
+      "frame": "v9-m01-tutor-docked-phone",
+      "fieldName": "Ask the tutor",
+      "savedAndReopened": true,
+      "emptyDraftDisabled": true
+    },
+    {
+      "frame": "v9-m04-docked-keyboard-phone",
+      "fieldName": "Ask the tutor",
+      "savedAndReopened": true,
+      "emptyDraftDisabled": true
+    }
+  ],
+  "money": [
+    {
+      "frame": "money-overview-ipad",
+      "clicked": true,
+      "keyboardSubmitted": true,
+      "unknownQuestionHasHandoff": true
+    },
+    {
+      "frame": "money-overview-phone",
+      "clicked": true,
+      "keyboardSubmitted": true,
+      "unknownQuestionHasHandoff": true
+    },
+    {
+      "frame": "money-overview-web",
+      "clicked": true,
+      "keyboardSubmitted": true,
+      "unknownQuestionHasHandoff": true
+    },
+    {
+      "frame": "money-forecast-ipad",
+      "clicked": true,
+      "keyboardSubmitted": true,
+      "unknownQuestionHasHandoff": true
+    },
+    {
+      "frame": "money-forecast-phone",
+      "clicked": true,
+      "keyboardSubmitted": true,
+      "unknownQuestionHasHandoff": true
+    },
+    {
+      "frame": "money-forecast-web",
+      "clicked": true,
+      "keyboardSubmitted": true,
+      "unknownQuestionHasHandoff": true
+    }
+  ],
+  "method": "Existing V4 filtering, V9 Money questions and V9.3 form and companion handlers on their embedded source fragments. No requests to external services."
+}

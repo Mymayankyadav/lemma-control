@@ -1,0 +1,233 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "files": [
+    {
+      "source": "qa/source-retention.json",
+      "name": "source-retention.json",
+      "sha256": "4caa7848004856934d9a5c0ec733b1b2c684a1b2d0c94cdbe024ba96890066d0",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/snapshot-sources.json",
+      "name": "snapshot-sources.json",
+      "sha256": "bff9110398fca181e984298f17de68e8c1040f0ee97a9fdbf95f6a6ebf0fccc6",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/viewer-controls.json",
+      "name": "viewer-controls.json",
+      "sha256": "5db2b478a7aa07099f9d668ae19a021495d73d1facd7036784d6002ce8d9b46e",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/viewer-fit.json",
+      "name": "viewer-fit.json",
+      "sha256": "df8760189c7a711f0f86bc5e9f643de26ed21c4363d79de4727f642af7ae2206",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/shell-restoration.json",
+      "name": "shell-restoration.json",
+      "sha256": "fd0bc28fc482f085df5f6d0c2ee60ccc8bc05c8c6fe0ef86340d52188d6c7686",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/encoding-check.json",
+      "name": "encoding-check.json",
+      "sha256": "4fd543d7413be44675d7db33334cbeca636bd8d251094bb3db30171b507bfb77",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/markup-contracts.json",
+      "name": "markup-contracts.json",
+      "sha256": "ed924ae8809554dfc4e406103b0f54a35e8df564c53b80361d4509a3cdbe6d39",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/runtime-boundaries.json",
+      "name": "runtime-boundaries.json",
+      "sha256": "bd93fbcd0b60df6d9a2963f73628cda00b8cbbb3f84fa8e1cf8a2a987e976026",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/release-validation.json",
+      "name": "release-validation.json",
+      "sha256": "15d18736c3d766a5b2584b2d29834f70494d713271fe5be55e3d30f8b8bd2c77",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/calendar-source.json",
+      "name": "calendar-source.json",
+      "sha256": "20443b813b8aa80f864f5afa7fba43ed6df53c7a916f6f51f60ff7fdc551ac4a",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/calendar-interactions.json",
+      "name": "calendar-interactions.json",
+      "sha256": "d70c0cdd74eb6eae8fea870009fb1899f0ac77ac4ace4a5e53829fda34eac9c0",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/calendar-runtime-scope.json",
+      "name": "calendar-runtime-scope.json",
+      "sha256": "a4f08aa770b9b3a953731fba981cd9b9f37176ae7a08fc770a668b628ab61dc0",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/calendar-snapshots.json",
+      "name": "calendar-snapshots.json",
+      "sha256": "5c44f4f8a246f0bb6de824459a091c4c9444a1dde9b9923b278329cba2ebc2a8",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-reference.json",
+      "name": "inputs-reference.json",
+      "sha256": "9058823266e067366ea171ddc2e3aaf3cddbe3486904ea42de4885bd51a53232",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-cascade-v93.json",
+      "name": "inputs-cascade-v93.json",
+      "sha256": "88f82ce8a422a4d72f89210afec80704f193587db45778bf2d7e07dc69512b5e",
+      "role": "Historical V9.3 baseline"
+    },
+    {
+      "source": "qa/inputs-cascade.json",
+      "name": "inputs-cascade.json",
+      "sha256": "36969b4dec7ac24769cd332ad149b3e72d8a2701165146c1ea6849cd0bda6d13",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-fonts.json",
+      "name": "inputs-fonts.json",
+      "sha256": "013a5abaaff02318e1b7c44c57e6187ba1f89a89dd869c644ef373a34d9ae20e",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-related.json",
+      "name": "inputs-related.json",
+      "sha256": "43b3e426ca665ad98f0fd6da84c54189cb1234c5f635265ff9dcee38f0b9b125",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-focus.json",
+      "name": "inputs-focus.json",
+      "sha256": "71c02ef9b2f68ac7a16e6a6caf35598bcce0314eca709d7f5fdae1cabb820315",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-runtime.json",
+      "name": "inputs-runtime.json",
+      "sha256": "88b712c6639449e02e665ddc2c4ded1f60253dd66673e7c462d927441eafed98",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-inventory.json",
+      "name": "inputs-inventory.json",
+      "sha256": "46919edb9b3aa63de641c6fd1664d05e722b0ca2f1dd81c00fd069ab9c44b423",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-calendar.json",
+      "name": "inputs-calendar.json",
+      "sha256": "d2b2fb43b05e4124a6db76936bd06fc9fd66ddb1455168db855eb3ee131ac819",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/inputs-calendar-geometry.json",
+      "name": "inputs-calendar-geometry.json",
+      "sha256": "b318719715dcaf712cd8a6f7963168f64342103138bc95fcddbed2dda0ad677f",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_space.csv",
+      "name": "layout_space.csv",
+      "sha256": "ed02e7d045014e372f404632d33ef9994280a0a88b1b4a1768c192907b221712",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_risk_review.csv",
+      "name": "layout_risk_review.csv",
+      "sha256": "974a77c211019f5e261ac4e385628064500674d97f6b0910d90a41f07de11110",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_selector_inventory.csv",
+      "name": "layout_selector_inventory.csv",
+      "sha256": "8e8ec645994358526224b3ad2603ab86e350b68717aadfb022c13d86b7c50d55",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_summary.json",
+      "name": "layout_summary.json",
+      "sha256": "855a28e3d3b042bbe7c290b8465bf2677f60d982ab400d67fa9a058041db389a",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_regressions.json",
+      "name": "layout_regressions.json",
+      "sha256": "9f1465eacac078143179fc15dac932a3f881fcb94682fe799f37660b165a0da6",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_screenshots.json",
+      "name": "layout_screenshots.json",
+      "sha256": "458425e14288da9b94b5516047a6803d8b1c396af2325b228e0f79a0b960f3db",
+      "role": "Supplied Android screenshot observations"
+    },
+    {
+      "source": "qa/layout_calendar_bounds.json",
+      "name": "layout_calendar_bounds.json",
+      "sha256": "411a568a9552951593a64b3b6acd28355b0f49c99f00713b8b6916569a3b8d81",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_date_widths.json",
+      "name": "layout_date_widths.json",
+      "sha256": "1d05426d0e16b5922a99a8c93954ddb6c46a53ebffcfdc75f47383af61e3bfd4",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_header_fit.json",
+      "name": "layout_header_fit.json",
+      "sha256": "eeedb95adccfc82f669d1eaf277f1847be44942030f5c044cfe88afb4e2c2dda",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_extent_summary.json",
+      "name": "layout_extent_summary.json",
+      "sha256": "52d662e4947f7062e790f68dbc38297383719de1c10741de76854ff53d98bfcd",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_records.ndjson.gz",
+      "name": "layout_records.ndjson.gz",
+      "sha256": "71d103eee21c82c50817ba65195af0b8b10d2805ef2e57035527e968e2fc64d0",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_extent_records.ndjson.gz",
+      "name": "layout_extent_records.ndjson.gz",
+      "sha256": "69f45ab66e854ecd205a4c6fdb5905426a4507a12b5a053da7bdabf5951e5160",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/layout_atlas.json",
+      "name": "layout_atlas.json",
+      "sha256": "f1903127f8d5d8cb13543232b3c5ef23851ce2743114573abb9a644c12948ac2",
+      "role": "Final release evidence or unchanged-corpus proof"
+    },
+    {
+      "source": "qa/session-plan.json",
+      "name": "session-plan.json",
+      "sha256": "39ae8efa52d2d88c41a471e5d3957524d8be1549e617d2d40b85cbe9d66f6397",
+      "role": "Session start and requested minimum duration"
+    },
+    {
+      "source": "qa/layout_release_equivalence.json",
+      "name": "layout_release_equivalence.json",
+      "sha256": "c4251be9e71f884dbbaef0f8f5e517b608515d1d2a4785a7386da490865f4a88",
+      "role": "Final release evidence or unchanged-corpus proof"
+    }
+  ]
+}

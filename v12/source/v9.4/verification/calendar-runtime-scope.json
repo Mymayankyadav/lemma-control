@@ -1,0 +1,26 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "nativeBinderDefinitionLine": 3016,
+  "sharedRecordInitializationLine": 3007,
+  "startupPromiseLine": 3002,
+  "startDefinitionLine": 3783,
+  "innerRouteBinderLine": 4119,
+  "controllerInitializationLine": 12737,
+  "editorCallbackDefinitionLine": 13531,
+  "entryRouteDispatchLine": 14093,
+  "explicitNativeBridge": true,
+  "tutorTextDefinitionLine": 12633,
+  "tutorSaveCallLines": [
+    10624
+  ],
+  "invalidOuterReferences": [],
+  "earlyDirectMountCalls": [],
+  "preControllerStartupAwaits": [],
+  "installedHooks": [
+    "applyV94Shell(doc,frame,v92Options)",
+    "applyV94Inputs(doc,frame,v92Options)",
+    "applyV94Calendar(doc,frame,v92Options)",
+    "applyV94Layout(doc,frame,v92Options)"
+  ],
+  "method": "Parsed final standalone JavaScript into an AST. Checked lexical ownership, native callback injection, synchronous start initialization order and release hook calls. Behavior is exercised separately in the closure-isolated interaction suite."
+}

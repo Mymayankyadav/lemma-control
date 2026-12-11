@@ -1,0 +1,35 @@
+{
+  "edition": "9.4",
+  "partial": false,
+  "missingModules": [],
+  "output": "lemma-design-review-v9.4.html",
+  "bytes": 23939720,
+  "sha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "baseInputSha256": "fff06e07ad959cefad8089a6c396445edef86dbbc583abb5f54729968610eb1c",
+  "v9ReferenceSha256": "00d1b29d161b019c8dc223ecfc522c4aea2f3599b16edcbd4e7b902e91bc4de4",
+  "frames": 943,
+  "families": 343,
+  "moduleHashes": {
+    "shell.js": "7a7402b9fc2d4775fa4056e8289bee9a4b9cb6f0b6fdf4b1af13f6ecad2c6122",
+    "shell.css": "e53e23b13c0d5184c35bff709d28c0017111397315275a4d9010ddad86e46d91",
+    "input-restoration.js": "13d1a9d1b09e0126d1d369254a81efc6a2600151189259720ee239907c1cc41c",
+    "input-restoration.css": "923a9851484e82f6aa17318e85b5ffaa62229dc4e6307a769ae1cae8023b1a2d",
+    "calendar.js": "535a78250a64e9ffcce830a1f6fbdde3b5ef017cad462a449e96be7722e642ef",
+    "calendar.css": "54b508b3231354e744d470eb4a9ede87107b67561da598848637192668f92f2c",
+    "layout-fixes.js": "681dbee0576e9a820dc9bdb6e0efddae99d95671281f8ee3fd988bcf618c9209",
+    "layout-fixes.css": "53ccdbab56eeaa2fdf846a7bdd12da3112446026167b7ee9e0dab16b0fce9de2",
+    "inputs-repair-css.py": "34a37c081f0d49e62422a159e2e3441608660dcfa29b3f11212050f5225b334b"
+  },
+  "basePatches": [
+    "Preserve V9 calendar DOM before V9.3 replacement",
+    "Share Calendar mutations and deletion tombstones across device views with unique created IDs",
+    "Normalize direct Calendar editor routes across original device fixture IDs",
+    "Delegate Day projection and receipts to the restored Calendar controller",
+    "Scope empty Today art rule to the illustration",
+    "Preserve single field border in existing composite controls",
+    "Accept 24:00 exclusively as a same-day Calendar block end",
+    "Preserve native contenteditable paragraph boundaries and whitespace in saved Tutor answers",
+    "V9.4 UI labels and review preference storage",
+    "Distinct Today empty-state catalogue title"
+  ]
+}

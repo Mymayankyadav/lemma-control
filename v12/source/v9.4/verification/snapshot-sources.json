@@ -1,0 +1,35 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "frames": 943,
+  "counts": {
+    "day_named_controls": 28931,
+    "htmlSnapshots": 1886,
+    "localStylesheetReferences": 33960,
+    "night_named_controls": 28931,
+    "day_checked_palette_options": 18,
+    "night_checked_palette_options": 18
+  },
+  "quietGroundsByMode": {
+    "day": {
+      "deck-quiet-ground": 184,
+      "deck-lemma-ground": 615
+    },
+    "night": {
+      "deck-quiet-ground": 184,
+      "deck-lemma-ground": 615
+    }
+  },
+  "landmarks": {
+    "mainLandmarks": {
+      "1": 905,
+      "0": 38
+    },
+    "levelOneHeadings": {
+      "1": 928,
+      "0": 15
+    }
+  },
+  "duplicateContentAndTargets": [],
+  "issues": {},
+  "method": "Complete snapshot source verification. Accessible names consider supplied labels, label references, text alternatives, titles and placeholders. Hidden/inert nodes are excluded; actual visual visibility and browser accessibility tree require a browser."
+}

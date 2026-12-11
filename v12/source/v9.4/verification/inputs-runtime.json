@@ -1,0 +1,246 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "moduleSha256": "13d1a9d1b09e0126d1d369254a81efc6a2600151189259720ee239907c1cc41c",
+  "cssSha256": "923a9851484e82f6aa17318e85b5ffaa62229dc4e6307a769ae1cae8023b1a2d",
+  "mode": "release",
+  "runs": [
+    {
+      "device": "phone",
+      "family": "tutor-reading",
+      "originalComponentPreserved": true,
+      "actions": 7,
+      "interactions": [
+        "native-keyboard focus",
+        "multiline and long input",
+        "click save",
+        "repeat mount",
+        "post-save edit clears only the receipt",
+        "reopen saved draft",
+        "clear",
+        "form submit"
+      ],
+      "draftText": {
+        "richFixtures": 4,
+        "literalNewlines": true,
+        "blankBlocksAndEdgeNbsp": true,
+        "inlineFormatting": true,
+        "renderedGetterReadsAtSave": 1,
+        "liveMarkupPreserved": true
+      }
+    },
+    {
+      "device": "phone",
+      "family": "tutor-exam",
+      "originalComponentPreserved": true,
+      "actions": 7,
+      "interactions": [
+        "native-keyboard focus",
+        "multiline and long input",
+        "click save",
+        "repeat mount",
+        "post-save edit clears only the receipt",
+        "reopen saved draft",
+        "clear",
+        "form submit"
+      ],
+      "draftText": {
+        "richFixtures": 4,
+        "literalNewlines": true,
+        "blankBlocksAndEdgeNbsp": true,
+        "inlineFormatting": true,
+        "renderedGetterReadsAtSave": 1,
+        "liveMarkupPreserved": true
+      }
+    },
+    {
+      "device": "phone",
+      "family": "cards",
+      "originalFieldParent": true,
+      "name": "Search cards",
+      "querySurvives": true
+    },
+    {
+      "device": "phone",
+      "family": "paths",
+      "originalFieldParent": true,
+      "name": "Search paths and checkpoints",
+      "querySurvives": true
+    },
+    {
+      "device": "phone",
+      "family": "focus-running",
+      "hiddenLabelAssociated": true,
+      "parkAndRefocus": true
+    },
+    {
+      "device": "phone",
+      "family": "focus-paused",
+      "hiddenLabelAssociated": true,
+      "parkAndRefocus": true
+    },
+    {
+      "device": "phone",
+      "family": "tutor-checkpoint",
+      "clickTarget": "tutor-reading-phone"
+    },
+    {
+      "device": "ipad",
+      "family": "tutor-reading",
+      "originalComponentPreserved": true,
+      "actions": 7,
+      "interactions": [
+        "native-keyboard focus",
+        "multiline and long input",
+        "click save",
+        "repeat mount",
+        "post-save edit clears only the receipt",
+        "reopen saved draft",
+        "clear",
+        "form submit"
+      ],
+      "draftText": {
+        "richFixtures": 4,
+        "literalNewlines": true,
+        "blankBlocksAndEdgeNbsp": true,
+        "inlineFormatting": true,
+        "renderedGetterReadsAtSave": 1,
+        "liveMarkupPreserved": true
+      }
+    },
+    {
+      "device": "ipad",
+      "family": "tutor-exam",
+      "originalComponentPreserved": true,
+      "actions": 7,
+      "interactions": [
+        "native-keyboard focus",
+        "multiline and long input",
+        "click save",
+        "repeat mount",
+        "post-save edit clears only the receipt",
+        "reopen saved draft",
+        "clear",
+        "form submit"
+      ],
+      "draftText": {
+        "richFixtures": 4,
+        "literalNewlines": true,
+        "blankBlocksAndEdgeNbsp": true,
+        "inlineFormatting": true,
+        "renderedGetterReadsAtSave": 1,
+        "liveMarkupPreserved": true
+      }
+    },
+    {
+      "device": "ipad",
+      "family": "cards",
+      "originalFieldParent": true,
+      "name": "Search cards",
+      "querySurvives": true
+    },
+    {
+      "device": "ipad",
+      "family": "paths",
+      "originalFieldParent": true,
+      "name": "Search paths and checkpoints",
+      "querySurvives": true
+    },
+    {
+      "device": "ipad",
+      "family": "focus-running",
+      "hiddenLabelAssociated": true,
+      "parkAndRefocus": true
+    },
+    {
+      "device": "ipad",
+      "family": "focus-paused",
+      "hiddenLabelAssociated": true,
+      "parkAndRefocus": true
+    },
+    {
+      "device": "ipad",
+      "family": "tutor-checkpoint",
+      "clickTarget": "tutor-reading-ipad"
+    },
+    {
+      "device": "web",
+      "family": "tutor-reading",
+      "originalComponentPreserved": true,
+      "actions": 7,
+      "interactions": [
+        "native-keyboard focus",
+        "multiline and long input",
+        "click save",
+        "repeat mount",
+        "post-save edit clears only the receipt",
+        "reopen saved draft",
+        "clear",
+        "form submit"
+      ],
+      "draftText": {
+        "richFixtures": 4,
+        "literalNewlines": true,
+        "blankBlocksAndEdgeNbsp": true,
+        "inlineFormatting": true,
+        "renderedGetterReadsAtSave": 1,
+        "liveMarkupPreserved": true
+      }
+    },
+    {
+      "device": "web",
+      "family": "tutor-exam",
+      "originalComponentPreserved": true,
+      "actions": 7,
+      "interactions": [
+        "native-keyboard focus",
+        "multiline and long input",
+        "click save",
+        "repeat mount",
+        "post-save edit clears only the receipt",
+        "reopen saved draft",
+        "clear",
+        "form submit"
+      ],
+      "draftText": {
+        "richFixtures": 4,
+        "literalNewlines": true,
+        "blankBlocksAndEdgeNbsp": true,
+        "inlineFormatting": true,
+        "renderedGetterReadsAtSave": 1,
+        "liveMarkupPreserved": true
+      }
+    },
+    {
+      "device": "web",
+      "family": "cards",
+      "originalFieldParent": true,
+      "name": "Search cards",
+      "querySurvives": true
+    },
+    {
+      "device": "web",
+      "family": "paths",
+      "originalFieldParent": true,
+      "name": "Search paths and checkpoints",
+      "querySurvives": true
+    },
+    {
+      "device": "web",
+      "family": "focus-running",
+      "hiddenLabelAssociated": true,
+      "parkAndRefocus": true
+    },
+    {
+      "device": "web",
+      "family": "focus-paused",
+      "hiddenLabelAssociated": true,
+      "parkAndRefocus": true
+    },
+    {
+      "device": "web",
+      "family": "tutor-checkpoint",
+      "clickTarget": "tutor-reading-web"
+    }
+  ],
+  "method": "Original source fragments, capture and bubble listeners, shipped target resolver and form handlers. Native keyboard appearance and actual viewport geometry require on-device review."
+}

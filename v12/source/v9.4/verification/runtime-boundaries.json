@@ -1,0 +1,7 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "wholeRuntimeSyntaxPassed": true,
+  "nativeCalendarBoundary": "Explicit callback from viewer closure; no hidden refinement-name lookup in outer native binder",
+  "method": "Complete inline-runtime Node syntax check and explicit scope-bridge inspection. Calendar interaction reports separately exercise the handlers in distinct lexical scopes.",
+  "failures": []
+}

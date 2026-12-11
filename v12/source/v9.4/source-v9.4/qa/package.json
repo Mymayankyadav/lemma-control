@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "description": "Independent CSS and JavaScript audit parsers",
+  "dependencies": {
+    "postcss-selector-parser": "7.1.6",
+    "acorn": "8.18.0"
+  }
+}

@@ -1,0 +1,4673 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "reference": false,
+  "snapshots": 122,
+  "tutor": [
+    {
+      "frame": "tutor-exam-phone",
+      "mode": "day",
+      "viewport": 390,
+      "card": 366,
+      "gridTrack": 356,
+      "editor": 332,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 356,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-phone",
+      "mode": "night",
+      "viewport": 390,
+      "card": 366,
+      "gridTrack": 356,
+      "editor": 332,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 356,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1082,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1082,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "day",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1182,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "night",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1182,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 390,
+      "card": 366,
+      "gridTrack": 356,
+      "editor": 332,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 356,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "night",
+      "viewport": 390,
+      "card": 366,
+      "gridTrack": 356,
+      "editor": 332,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 356,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1082,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1082,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-web",
+      "mode": "day",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1182,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-web",
+      "mode": "night",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1182,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    }
+  ],
+  "composite": {
+    "Card face": [
+      {
+        "frame": "capture-card-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field-2",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field-2",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field-2",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field-2",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field-2",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field-2",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces textarea",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      }
+    ],
+    "Time field with clock": [
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__start",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__end",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input-6",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input-6",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input-6",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input-6",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input-6",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input-6",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0px",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "var(--v7-field)",
+          "selector": ":where(html[data-v7]) .v7-time-input input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "paddingInline": 16,
+        "initiallyHidden": true
+      }
+    ],
+    "Reader and Life search": [
+      {
+        "frame": "reader-library-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "pr-find-text",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "pr-find-text",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "pr-find-text",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "pr-find-text",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "pr-find-text",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "pr-find-text",
+        "inputBorder": 0,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 0,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "0",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "48px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search input",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "paddingInline": 0,
+        "initiallyHidden": false
+      }
+    ]
+  },
+  "searches": [
+    {
+      "frame": "paths-phone",
+      "mode": "day",
+      "viewport": 390,
+      "parent": "v7-hub-extra",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-b3669f88a63ceb3c.css"
+      }
+    },
+    {
+      "frame": "paths-phone",
+      "mode": "night",
+      "viewport": 390,
+      "parent": "v7-hub-extra",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-b3669f88a63ceb3c.css"
+      }
+    },
+    {
+      "frame": "paths-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "parent": "v7-hub-extra",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-b3669f88a63ceb3c.css"
+      }
+    },
+    {
+      "frame": "paths-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "parent": "v7-hub-extra",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-b3669f88a63ceb3c.css"
+      }
+    },
+    {
+      "frame": "paths-web",
+      "mode": "day",
+      "viewport": 1280,
+      "parent": "v7-hub-extra",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-b3669f88a63ceb3c.css"
+      }
+    },
+    {
+      "frame": "paths-web",
+      "mode": "night",
+      "viewport": 1280,
+      "parent": "v7-hub-extra",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-b3669f88a63ceb3c.css"
+      }
+    },
+    {
+      "frame": "cards-phone",
+      "mode": "day",
+      "viewport": 390,
+      "parent": "v7-hub-extra",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-c5ae29af7705d021.css"
+      }
+    },
+    {
+      "frame": "cards-phone",
+      "mode": "night",
+      "viewport": 390,
+      "parent": "v7-hub-extra",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-c5ae29af7705d021.css"
+      }
+    },
+    {
+      "frame": "cards-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "parent": "v7-hub-extra",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-d145b47580617947.css"
+      }
+    },
+    {
+      "frame": "cards-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "parent": "v7-hub-extra",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-d145b47580617947.css"
+      }
+    },
+    {
+      "frame": "cards-web",
+      "mode": "day",
+      "viewport": 1280,
+      "parent": "v7-hub-extra",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-c5ae29af7705d021.css"
+      }
+    },
+    {
+      "frame": "cards-web",
+      "mode": "night",
+      "viewport": 1280,
+      "parent": "v7-hub-extra",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "var(--v7-hairline)",
+        "selector": ":where(html[data-v7]) .v7-field",
+        "sheet": "kit-c5ae29af7705d021.css"
+      }
+    }
+  ],
+  "otherComposers": [
+    {
+      "frame": "money-overview-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-web",
+      "mode": "day",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-web",
+      "mode": "night",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-ask-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-web",
+      "mode": "day",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-web",
+      "mode": "night",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "v9-c01-companion-live-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c01-companion-live-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c02-companion-handoff-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Separate handoff action"
+    },
+    {
+      "frame": "v9-c02-companion-handoff-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Separate handoff action"
+    },
+    {
+      "frame": "v9-c05-draw-sent-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c05-draw-sent-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c06-claude-marks-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c06-claude-marks-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m01-tutor-docked-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m01-tutor-docked-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m04-docked-keyboard-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m04-docked-keyboard-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    }
+  ],
+  "responsive": [
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 320,
+      "card": 296,
+      "gridTrack": 286,
+      "editor": 262,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 286,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": false,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 350,
+      "card": 326,
+      "gridTrack": 316,
+      "editor": 292,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 316,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": false,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 360,
+      "card": 336,
+      "gridTrack": 326,
+      "editor": 302,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 326,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": false,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 375,
+      "card": 351,
+      "gridTrack": 341,
+      "editor": 317,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 341,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 414,
+      "card": 390,
+      "gridTrack": 380,
+      "editor": 356,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 380,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 430,
+      "card": 406,
+      "gridTrack": 396,
+      "editor": 372,
+      "editorMargins": 24,
+      "editorBorder": 0,
+      "editorPaddingInline": 0,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": 17,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 396,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": null,
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "0px",
+        "selector": "*",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "fontRule": {
+        "declaration": "400 var(--v7-type-body)/1.4 var(--v7-sans)",
+        "selector": ".lemma-tutor .tutor-answer-editor",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 22,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    }
+  ],
+  "issues": [],
+  "method": "Independent selector parser, loaded stylesheet order, inherited variables, LTR box and flex arithmetic. Widths are CSS-pixel source calculations. The 320–430 cases vary internal viewport width; the viewer normally scales its fixed-size sample. No native layout or screenshot is implied."
+}

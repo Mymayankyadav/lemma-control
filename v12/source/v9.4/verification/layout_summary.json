@@ -1,0 +1,705 @@
+{
+  "releaseSHA256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "frameIndexSHA256": "60219a20712a53727ff0453beac13cf12994b261f338670e954c2ed117b09f23",
+  "snapshotCorpusSHA256": "346356a18cec7765bb481af911698e38b60aa6a1e867c198f51c4ea61bc75c41",
+  "stylesSHA256": "6fbe19c407e70dfcc2f73b68c0a1c5c20d526de3cf31ff1f8dfb1d841e79ccf1",
+  "edition": "9.4",
+  "frameFamilies": 343,
+  "deviceFrames": 943,
+  "sourceStates": 1886,
+  "devices": {
+    "phone": 339,
+    "ipad": 302,
+    "web": 302
+  },
+  "linkedStylesheetCountAcrossStates": 32074,
+  "geometryBeforeBySignal": {
+    "nonwrapping-controls-exceed-track-budget": 60,
+    "field-inside-another-bordered-input-surface": 306,
+    "large-action-icon": 6,
+    "multiple-visible-app-header-candidates": 12,
+    "full-width-field-plus-inline-margins": 12,
+    "art-without-axis-size": 2
+  },
+  "geometryAfterBySignal": {
+    "field-inside-another-bordered-input-surface": 228,
+    "nonwrapping-controls-exceed-track-budget": 2
+  },
+  "dispositions": {
+    "Reviewed. Dialog or content panel boundary surrounds a separate labelled form field.": 138,
+    "Reviewed. Drawing toolstrip scrolls horizontally within its declared viewport.": 2
+  },
+  "unresolvedDimensionsByStateCount": {
+    "intrinsic footer height": 558,
+    "intrinsic scroll viewport height": 1568,
+    "normal-flow main height": 1622,
+    "unresolved header stack height": 24
+  },
+  "unresolvedContainerQueries": [],
+  "computedContainerSelectors": [
+    "goal-content (min-width:640px) :: .v92-goals .g-grid",
+    "goal-content (min-width:640px) :: .v92-goals .g-panel",
+    "goal-content (min-width:720px) :: .v92-goals .gj-daily",
+    "goal-content (min-width:720px) :: .v92-goals .gj-spread",
+    "mindful (max-width:360px) :: .mf-root .mf-cover",
+    "mindful (max-width:360px) :: .mf-root .mf-feature-copy",
+    "mindful (max-width:360px) :: .mf-root .mf-feature-copy>.mf-button",
+    "mindful (max-width:360px) :: .mf-root .mf-practice-row",
+    "mindful (max-width:360px) :: .mf-root .mf-thumb",
+    "mindful (min-width:565px) :: .mf-root .mf-feature-copy",
+    "mindful (min-width:565px) :: .mf-root .mf-library-grid",
+    "mindful (min-width:565px) :: .mf-root .mf-player-grid",
+    "mindful (min-width:565px) :: .mf-root .mf-split",
+    "mindful (min-width:565px) :: .mf-root .mf-split:has(.mf-reflection-art)",
+    "money-composer (max-width:265px) :: html[data-v93-money] .mg-front",
+    "money-composer (min-width:320px) :: html[data-v93-money] .mg-pair>.mg-group-fields",
+    "money-composer (min-width:320px) :: html[data-v93-money] .mg-three>.mg-group-fields",
+    "money-composer (min-width:320px) :: html[data-v93-money] details.mg-receipt-line>.mg-group-fields",
+    "money-composer (min-width:560px) :: html[data-v93-money] [data-mg-composer]>.mg-front",
+    "v7-wk-event (height >= 1.75rem) :: :where(html[data-v7]) .v7-wk-title"
+  ],
+  "dayNightDifferencesByKind": {
+    "space": [],
+    "main": [],
+    "headers": [],
+    "footers": [],
+    "specific": [],
+    "risks": [],
+    "fields": [],
+    "artwork": [],
+    "icons": [],
+    "containerQueries": []
+  },
+  "primaryFixtures": {
+    "today-empty-phone/day": {
+      "before": {
+        "today": {
+          "cardW": 358,
+          "actionW": 100,
+          "actionH": 90,
+          "actionTargetHMin": 36,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v93] .v93-empty-home svg",
+          "artSelector": "html[data-v93] .v93-empty-home svg"
+        }
+      },
+      "after": {
+        "today": {
+          "cardW": 358,
+          "actionW": 18,
+          "actionH": 18,
+          "actionTargetHMin": 44,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v94] .v93-empty-home > [data-v94-capture-action] > svg",
+          "artSelector": "html[data-v94] .v93-empty-home > [data-v94-empty-art] > svg"
+        }
+      }
+    },
+    "today-empty-phone/night": {
+      "before": {
+        "today": {
+          "cardW": 358,
+          "actionW": 100,
+          "actionH": 90,
+          "actionTargetHMin": 36,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v93] .v93-empty-home svg",
+          "artSelector": "html[data-v93] .v93-empty-home svg"
+        }
+      },
+      "after": {
+        "today": {
+          "cardW": 358,
+          "actionW": 18,
+          "actionH": 18,
+          "actionTargetHMin": 44,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v94] .v93-empty-home > [data-v94-capture-action] > svg",
+          "artSelector": "html[data-v94] .v93-empty-home > [data-v94-empty-art] > svg"
+        }
+      }
+    },
+    "today-empty-ipad/day": {
+      "before": {
+        "today": {
+          "cardW": 399.09,
+          "actionW": 100,
+          "actionH": 90,
+          "actionTargetHMin": 36,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v93] .v93-empty-home svg",
+          "artSelector": "html[data-v93] .v93-empty-home svg"
+        }
+      },
+      "after": {
+        "today": {
+          "cardW": 399.09,
+          "actionW": 18,
+          "actionH": 18,
+          "actionTargetHMin": 44,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v94] .v93-empty-home > [data-v94-capture-action] > svg",
+          "artSelector": "html[data-v94] .v93-empty-home > [data-v94-empty-art] > svg"
+        }
+      }
+    },
+    "today-empty-ipad/night": {
+      "before": {
+        "today": {
+          "cardW": 399.09,
+          "actionW": 100,
+          "actionH": 90,
+          "actionTargetHMin": 36,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v93] .v93-empty-home svg",
+          "artSelector": "html[data-v93] .v93-empty-home svg"
+        }
+      },
+      "after": {
+        "today": {
+          "cardW": 399.09,
+          "actionW": 18,
+          "actionH": 18,
+          "actionTargetHMin": 44,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v94] .v93-empty-home > [data-v94-capture-action] > svg",
+          "artSelector": "html[data-v94] .v93-empty-home > [data-v94-empty-art] > svg"
+        }
+      }
+    },
+    "today-empty-web/day": {
+      "before": {
+        "today": {
+          "cardW": 408.18,
+          "actionW": 100,
+          "actionH": 90,
+          "actionTargetHMin": 36,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v93] .v93-empty-home svg",
+          "artSelector": "html[data-v93] .v93-empty-home svg"
+        }
+      },
+      "after": {
+        "today": {
+          "cardW": 408.18,
+          "actionW": 18,
+          "actionH": 18,
+          "actionTargetHMin": 44,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v94] .v93-empty-home > [data-v94-capture-action] > svg",
+          "artSelector": "html[data-v94] .v93-empty-home > [data-v94-empty-art] > svg"
+        }
+      }
+    },
+    "today-empty-web/night": {
+      "before": {
+        "today": {
+          "cardW": 408.18,
+          "actionW": 100,
+          "actionH": 90,
+          "actionTargetHMin": 36,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v93] .v93-empty-home svg",
+          "artSelector": "html[data-v93] .v93-empty-home svg"
+        }
+      },
+      "after": {
+        "today": {
+          "cardW": 408.18,
+          "actionW": 18,
+          "actionH": 18,
+          "actionTargetHMin": 44,
+          "artW": 100,
+          "artH": 90,
+          "actionSelector": "html[data-v94] .v93-empty-home > [data-v94-capture-action] > svg",
+          "artSelector": "html[data-v94] .v93-empty-home > [data-v94-empty-art] > svg"
+        }
+      }
+    },
+    "tutor-exam-phone/day": {
+      "before": {
+        "tutor": {
+          "cardW": 358,
+          "fieldW": 348,
+          "editorW": 348,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 366,
+          "fieldW": 356,
+          "editorW": 332,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-exam-phone/night": {
+      "before": {
+        "tutor": {
+          "cardW": 358,
+          "fieldW": 348,
+          "editorW": 348,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 366,
+          "fieldW": 356,
+          "editorW": 332,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-exam-ipad/day": {
+      "before": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1106,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1082,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-exam-ipad/night": {
+      "before": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1106,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1082,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-exam-web/day": {
+      "before": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1206,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1182,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-exam-web/night": {
+      "before": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1206,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1182,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-reading-phone/day": {
+      "before": {
+        "tutor": {
+          "cardW": 358,
+          "fieldW": 348,
+          "editorW": 348,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 366,
+          "fieldW": 356,
+          "editorW": 332,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-reading-phone/night": {
+      "before": {
+        "tutor": {
+          "cardW": 358,
+          "fieldW": 348,
+          "editorW": 348,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 366,
+          "fieldW": 356,
+          "editorW": 332,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-reading-ipad/day": {
+      "before": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1106,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1082,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-reading-ipad/night": {
+      "before": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1106,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1116,
+          "fieldW": 1106,
+          "editorW": 1082,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-reading-web/day": {
+      "before": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1206,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1182,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    },
+    "tutor-reading-web/night": {
+      "before": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1206,
+          "innerStart": 17,
+          "endClearance": -7,
+          "cardBorder": 1,
+          "editorBorder": 1,
+          "labelLine": 17.55,
+          "editorHMin": 44,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 115.55,
+          "formSingleRowMinH": 125.55,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      },
+      "after": {
+        "tutor": {
+          "cardW": 1216,
+          "fieldW": 1206,
+          "editorW": 1182,
+          "innerStart": 17,
+          "endClearance": 17,
+          "cardBorder": 1,
+          "editorBorder": 0,
+          "labelLine": 0,
+          "editorHMin": 44.4,
+          "toolbarSingleRowH": 48,
+          "cardSingleRowMinH": 98.4,
+          "formSingleRowMinH": 108.4,
+          "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+          "widthExact": true
+        }
+      }
+    }
+  },
+  "remainingReviewRequired": [],
+  "declarationMethod": "All linked geometry stylesheets and inline declarations. CSS layer and important order, selector specificity, horizontal logical properties and percentage bases resolved in resting source trees. Container queries are evaluated when supported box dimensions determine the outcome.",
+  "limits": "Depth, scrolling, font fallback, clipping under large text, compositing, native keyboards, OS safe area and touch/pointer handling still require native-browser/device observation. Normal-flow measurements are labelled as intrinsic or upper bounds. Geometry is not a raster screenshot.",
+  "fileSHA256": {
+    "layout_space.csv": "ed02e7d045014e372f404632d33ef9994280a0a88b1b4a1768c192907b221712",
+    "layout_risk_review.csv": "974a77c211019f5e261ac4e385628064500674d97f6b0910d90a41f07de11110",
+    "layout_records.ndjson.gz": "71d103eee21c82c50817ba65195af0b8b10d2805ef2e57035527e968e2fc64d0",
+    "layout_extent_records.ndjson.gz": "69f45ab66e854ecd205a4c6fdb5905426a4507a12b5a053da7bdabf5951e5160",
+    "layout_extent_summary.json": "52d662e4947f7062e790f68dbc38297383719de1c10741de76854ff53d98bfcd",
+    "layout_selector_inventory.csv": "8e8ec645994358526224b3ad2603ab86e350b68717aadfb022c13d86b7c50d55",
+    "layout_screenshots.json": "458425e14288da9b94b5516047a6803d8b1c396af2325b228e0f79a0b960f3db",
+    "layout_regressions.json": "9f1465eacac078143179fc15dac932a3f881fcb94682fe799f37660b165a0da6",
+    "layout_calendar_bounds.json": "411a568a9552951593a64b3b6acd28355b0f49c99f00713b8b6916569a3b8d81",
+    "layout_header_fit.json": "eeedb95adccfc82f669d1eaf277f1847be44942030f5c044cfe88afb4e2c2dda",
+    "layout_date_widths.json": "1d05426d0e16b5922a99a8c93954ddb6c46a53ebffcfdc75f47383af61e3bfd4",
+    "layout_atlas.json": "f1903127f8d5d8cb13543232b3c5ef23851ce2743114573abb9a644c12948ac2",
+    "layout_release_equivalence.json": "c4251be9e71f884dbbaef0f8f5e517b608515d1d2a4785a7386da490865f4a88"
+  }
+}

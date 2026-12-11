@@ -1,0 +1,32 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "compiledShellSha256": "04707abb28e29750d5ab8b9f2d45d78ac0e3be8e0b322b1ca0a27d6a4bb31d3c",
+  "checks": [
+    {
+      "device": "phone",
+      "canonicalBackdropStates": 6,
+      "emptyStateAction": "correct route and independent artwork",
+      "firstUse": "distinct setup state",
+      "sharedSchedule": "move, delete and restore reflected in Today",
+      "repeatStable": true
+    },
+    {
+      "device": "ipad",
+      "canonicalBackdropStates": 6,
+      "emptyStateAction": "correct route and independent artwork",
+      "firstUse": "distinct setup state",
+      "sharedSchedule": "move, delete and restore reflected in Today",
+      "repeatStable": true
+    },
+    {
+      "device": "web",
+      "canonicalBackdropStates": 6,
+      "emptyStateAction": "correct route and independent artwork",
+      "firstUse": "distinct setup state",
+      "sharedSchedule": "move, delete and restore reflected in Today",
+      "repeatStable": true
+    }
+  ],
+  "failures": [],
+  "method": "Actual compiled Today renderer and event handlers on expanded embedded source trees. CSS selectors verified; pixel layout is a separate unresolved browser check."
+}

@@ -1,0 +1,248 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "stylesheetSha256": "54b508b3231354e744d470eb4a9ede87107b67561da598848637192668f92f2c",
+  "calendarSnapshots": 48,
+  "checks": [
+    {
+      "state": "calendar",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-week",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-month",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-agenda",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-planner",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-new",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-detail",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-delete",
+      "device": "phone",
+      "mode": "day"
+    },
+    {
+      "state": "calendar",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-week",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-month",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-agenda",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-planner",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-new",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-detail",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-delete",
+      "device": "ipad",
+      "mode": "day"
+    },
+    {
+      "state": "calendar",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-week",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-month",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-agenda",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-planner",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-new",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-detail",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar-block-delete",
+      "device": "web",
+      "mode": "day"
+    },
+    {
+      "state": "calendar",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-week",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-month",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-agenda",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-planner",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-new",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-detail",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-delete",
+      "device": "phone",
+      "mode": "night"
+    },
+    {
+      "state": "calendar",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-week",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-month",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-agenda",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-planner",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-new",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-detail",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-delete",
+      "device": "ipad",
+      "mode": "night"
+    },
+    {
+      "state": "calendar",
+      "device": "web",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-week",
+      "device": "web",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-month",
+      "device": "web",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-agenda",
+      "device": "web",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-planner",
+      "device": "web",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-new",
+      "device": "web",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-detail",
+      "device": "web",
+      "mode": "night"
+    },
+    {
+      "state": "calendar-block-delete",
+      "device": "web",
+      "mode": "night"
+    }
+  ],
+  "method": "Final exported UTF-8 HTML parsed with lxml. Examines original view controls, one-row header/brand structure, academic marker dates, suggestion windows, ruler and overlap declarations, editor and planner content. No image or layout engine."
+}

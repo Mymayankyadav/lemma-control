@@ -1,0 +1,546 @@
+{
+  "outerBorderCases": [
+    {
+      "mode": "standard",
+      "device": "phone",
+      "browser": false,
+      "cssLeft": 6,
+      "cssRight": 6,
+      "dimensionBorder": 12,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".device-shell.device-phone"
+    },
+    {
+      "mode": "standard",
+      "device": "phone",
+      "browser": true,
+      "cssLeft": 6,
+      "cssRight": 6,
+      "dimensionBorder": 12,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".device-shell.device-phone"
+    },
+    {
+      "mode": "standard",
+      "device": "ipad",
+      "browser": false,
+      "cssLeft": 6,
+      "cssRight": 6,
+      "dimensionBorder": 12,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".device-shell.device-ipad"
+    },
+    {
+      "mode": "standard",
+      "device": "ipad",
+      "browser": true,
+      "cssLeft": 6,
+      "cssRight": 6,
+      "dimensionBorder": 12,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".device-shell.device-browser.device-ipad"
+    },
+    {
+      "mode": "standard",
+      "device": "web",
+      "browser": false,
+      "cssLeft": 1,
+      "cssRight": 1,
+      "dimensionBorder": 2,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".device-shell.device-web"
+    },
+    {
+      "mode": "standard",
+      "device": "web",
+      "browser": true,
+      "cssLeft": 1,
+      "cssRight": 1,
+      "dimensionBorder": 2,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".device-shell.device-browser:not(.device-phone)"
+    },
+    {
+      "mode": "export",
+      "device": "phone",
+      "browser": false,
+      "cssLeft": 0,
+      "cssRight": 0,
+      "dimensionBorder": 0,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".export-mode .device-shell"
+    },
+    {
+      "mode": "export",
+      "device": "phone",
+      "browser": true,
+      "cssLeft": 0,
+      "cssRight": 0,
+      "dimensionBorder": 0,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".export-mode .device-shell"
+    },
+    {
+      "mode": "export",
+      "device": "ipad",
+      "browser": false,
+      "cssLeft": 0,
+      "cssRight": 0,
+      "dimensionBorder": 0,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".export-mode .device-shell"
+    },
+    {
+      "mode": "export",
+      "device": "ipad",
+      "browser": true,
+      "cssLeft": 0,
+      "cssRight": 0,
+      "dimensionBorder": 0,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".export-mode .device-shell"
+    },
+    {
+      "mode": "export",
+      "device": "web",
+      "browser": false,
+      "cssLeft": 0,
+      "cssRight": 0,
+      "dimensionBorder": 0,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".export-mode .device-shell"
+    },
+    {
+      "mode": "export",
+      "device": "web",
+      "browser": true,
+      "cssLeft": 0,
+      "cssRight": 0,
+      "dimensionBorder": 0,
+      "boxSizing": "border-box",
+      "matched": true,
+      "borderRule": ".export-mode .device-shell"
+    }
+  ],
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "frames": 943,
+  "scenarios": 11,
+  "captionHeights": [
+    0,
+    21,
+    42
+  ],
+  "cases": 31119,
+  "assertions": 529023,
+  "failures": [],
+  "samples": [
+    {
+      "frame": "today-after-phone",
+      "scenario": "phone",
+      "scale": 0.7897196261682243,
+      "extent": [
+        328,
+        707
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "phone",
+      "scale": 0.3179530201342282,
+      "extent": [
+        390,
+        296
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "phone",
+      "scale": 0.2956318252730109,
+      "extent": [
+        389,
+        269
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "phone",
+      "scale": 0.3206429780033841,
+      "extent": [
+        389,
+        295
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "phone-short",
+      "scale": 0.6214953271028038,
+      "extent": [
+        260,
+        563
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "phone-short",
+      "scale": 0.32046979865771813,
+      "extent": [
+        392,
+        298
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "phone-short",
+      "scale": 0.29797191887675506,
+      "extent": [
+        392,
+        270
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "phone-short",
+      "scale": 0.32318104906937395,
+      "extent": [
+        392,
+        297
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "small-phone",
+      "scale": 0.3644859813084112,
+      "extent": [
+        157,
+        343
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "small-phone",
+      "scale": 0.25922818791946306,
+      "extent": [
+        319,
+        247
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "small-phone",
+      "scale": 0.24102964118564743,
+      "extent": [
+        319,
+        225
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "small-phone",
+      "scale": 0.2614213197969543,
+      "extent": [
+        319,
+        246
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "phone-keyboard",
+      "scale": 0.2827102803738318,
+      "extent": [
+        124,
+        273
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "phone-keyboard",
+      "scale": 0.29086538461538464,
+      "extent": [
+        357,
+        274
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "phone-keyboard",
+      "scale": 0.2956318252730109,
+      "extent": [
+        389,
+        269
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "phone-keyboard",
+      "scale": 0.2944038929440389,
+      "extent": [
+        358,
+        273
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "short-landscape",
+      "scale": 0.29906542056074764,
+      "extent": [
+        141,
+        293
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "short-landscape",
+      "scale": 0.3076923076923077,
+      "extent": [
+        387,
+        293
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "short-landscape",
+      "scale": 0.3192019950124688,
+      "extent": [
+        430,
+        293
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "short-landscape",
+      "scale": 0.31143552311435524,
+      "extent": [
+        389,
+        293
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "folded",
+      "scale": 0.5584112149532711,
+      "extent": [
+        235,
+        510
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "folded",
+      "scale": 0.2256711409395973,
+      "extent": [
+        279,
+        219
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "folded",
+      "scale": 0.20982839313572543,
+      "extent": [
+        279,
+        200
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "folded",
+      "scale": 0.22758037225042302,
+      "extent": [
+        279,
+        219
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "tablet-portrait",
+      "scale": 0.985981308411215,
+      "extent": [
+        417,
+        881
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "tablet-portrait",
+      "scale": 0.6266778523489933,
+      "extent": [
+        767,
+        559
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "tablet-portrait",
+      "scale": 0.5826833073322933,
+      "extent": [
+        768,
+        505
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "tablet-portrait",
+      "scale": 0.631979695431472,
+      "extent": [
+        767,
+        557
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "tablet-landscape",
+      "scale": 0.7476635514018691,
+      "extent": [
+        321,
+        677
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "tablet-landscape",
+      "scale": 0.7692307692307693,
+      "extent": [
+        937,
+        677
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "tablet-landscape",
+      "scale": 0.7980049875311721,
+      "extent": [
+        1044,
+        677
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "tablet-landscape",
+      "scale": 0.7785888077858881,
+      "extent": [
+        941,
+        677
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "desktop",
+      "scale": 0.8411214953271028,
+      "extent": [
+        359,
+        757
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "desktop",
+      "scale": 0.8653846153846154,
+      "extent": [
+        1052,
+        757
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "desktop",
+      "scale": 0.8977556109725686,
+      "extent": [
+        1171,
+        757
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "desktop",
+      "scale": 0.8759124087591241,
+      "extent": [
+        1056,
+        757
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "desktop-with-panel",
+      "scale": 0.8060747663551402,
+      "extent": [
+        345,
+        727
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "desktop-with-panel",
+      "scale": 0.8293269230769231,
+      "extent": [
+        1009,
+        727
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "desktop-with-panel",
+      "scale": 0.7948517940717629,
+      "extent": [
+        1039,
+        675
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "desktop-with-panel",
+      "scale": 0.8394160583941606,
+      "extent": [
+        1013,
+        727
+      ]
+    },
+    {
+      "frame": "today-after-phone",
+      "scenario": "wide",
+      "scale": 1.030373831775701,
+      "extent": [
+        435,
+        919
+      ]
+    },
+    {
+      "frame": "today-after-ipad",
+      "scenario": "wide",
+      "scale": 1.0600961538461537,
+      "extent": [
+        1284,
+        919
+      ]
+    },
+    {
+      "frame": "today-after-web",
+      "scenario": "wide",
+      "scale": 1.0997506234413965,
+      "extent": [
+        1430,
+        919
+      ]
+    },
+    {
+      "frame": "v9-s07-desktop-bar-web",
+      "scenario": "wide",
+      "scale": 1.072992700729927,
+      "extent": [
+        1289,
+        919
+      ]
+    }
+  ],
+  "method": "Actual dimensions(), previewLayout(), scalePanes() and zoom functions from the integrated HTML. Synthetic stage sizes and captions are named fixtures. This is sizing arithmetic, not browser rendering."
+}

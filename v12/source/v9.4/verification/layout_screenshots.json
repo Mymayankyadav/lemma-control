@@ -1,0 +1,230 @@
+{
+  "method": "Visible image coordinates with 390 \u00d7 844 source calibration. The Fit percentage belongs to the review viewer; it is not a JPEG-to-CSS scale.",
+  "limits": "JPEG antialiasing and an oblique rounded corner introduce roughly one screenshot pixel of edge uncertainty. No V9.4 native-browser image was supplied.",
+  "sourceDimensions": [
+    390,
+    844
+  ],
+  "jpegDimensions": [
+    692,
+    1536
+  ],
+  "deviceInterior": [
+    111,
+    405,
+    580,
+    1418
+  ],
+  "horizontalScale": 1.202564,
+  "verticalScale": 1.200237,
+  "images": {
+    "21242.jpg": {
+      "sha256": "6d1967959bfa8479400b9b1ffeedee652128340efbc5a43a13224f563259b8c3",
+      "frame": "today-empty-phone",
+      "boxes": {
+        "appStatusAndHeader": {
+          "jpegBounds": [
+            111,
+            405,
+            580,
+            515
+          ],
+          "sourceCSSBounds": [
+            0.0,
+            0.0,
+            390.0,
+            91.6
+          ],
+          "sourceCSSWidth": 390.0,
+          "sourceCSSHeight": 91.6
+        },
+        "search": {
+          "jpegBounds": [
+            130,
+            577,
+            561,
+            638
+          ],
+          "sourceCSSBounds": [
+            15.8,
+            143.3,
+            374.2,
+            194.1
+          ],
+          "sourceCSSWidth": 358.4,
+          "sourceCSSHeight": 50.8
+        },
+        "firstStepCard": {
+          "jpegBounds": [
+            130,
+            654,
+            561,
+            913
+          ],
+          "sourceCSSBounds": [
+            15.8,
+            207.5,
+            374.2,
+            423.2
+          ],
+          "sourceCSSWidth": 358.4,
+          "sourceCSSHeight": 215.8
+        },
+        "emptyCard": {
+          "jpegBounds": [
+            130,
+            927,
+            561,
+            1174
+          ],
+          "sourceCSSBounds": [
+            15.8,
+            434.9,
+            374.2,
+            640.7
+          ],
+          "sourceCSSWidth": 358.4,
+          "sourceCSSHeight": 205.8
+        },
+        "plusPaintedInk": {
+          "jpegBounds": [
+            175,
+            1049,
+            255,
+            1129
+          ],
+          "sourceCSSBounds": [
+            53.2,
+            536.6,
+            119.7,
+            603.2
+          ],
+          "sourceCSSWidth": 66.5,
+          "sourceCSSHeight": 66.7
+        },
+        "dockNavigation": {
+          "jpegBounds": [
+            126,
+            1317,
+            493,
+            1394
+          ],
+          "sourceCSSBounds": [
+            12.5,
+            759.8,
+            317.7,
+            824.0
+          ],
+          "sourceCSSWidth": 305.2,
+          "sourceCSSHeight": 64.2
+        },
+        "dockCapture": {
+          "jpegBounds": [
+            502,
+            1324,
+            565,
+            1388
+          ],
+          "sourceCSSBounds": [
+            325.1,
+            765.7,
+            377.5,
+            819.0
+          ],
+          "sourceCSSWidth": 52.4,
+          "sourceCSSHeight": 53.3
+        },
+        "centerHomeIndicator": {
+          "jpegBounds": [
+            280,
+            1404,
+            410,
+            1410
+          ],
+          "sourceCSSBounds": [
+            140.5,
+            832.3,
+            248.6,
+            837.3
+          ],
+          "sourceCSSWidth": 108.1,
+          "sourceCSSHeight": 5.0
+        }
+      }
+    },
+    "21243.jpg": {
+      "sha256": "56743333e6e5ebfc89ad1931f318a2216b4faad0e7488e66580ba4c6ff03d32d",
+      "frame": "tutor-reading-phone",
+      "boxes": {
+        "appStatusAndHeader": {
+          "jpegBounds": [
+            111,
+            405,
+            580,
+            515
+          ],
+          "sourceCSSBounds": [
+            0.0,
+            0.0,
+            390.0,
+            91.6
+          ],
+          "sourceCSSWidth": 390.0,
+          "sourceCSSHeight": 91.6
+        },
+        "cardOuterBorder": {
+          "jpegBounds": [
+            126,
+            1251,
+            556,
+            1389
+          ],
+          "sourceCSSBounds": [
+            12.5,
+            704.9,
+            370.0,
+            819.8
+          ],
+          "sourceCSSWidth": 357.6,
+          "sourceCSSHeight": 115.0
+        },
+        "editorInnerBorder": {
+          "jpegBounds": [
+            146,
+            1275,
+            564,
+            1329
+          ],
+          "sourceCSSBounds": [
+            29.1,
+            724.9,
+            376.7,
+            769.8
+          ],
+          "sourceCSSWidth": 347.6,
+          "sourceCSSHeight": 45.0
+        },
+        "centerHomeIndicator": {
+          "jpegBounds": [
+            280,
+            1404,
+            410,
+            1410
+          ],
+          "sourceCSSBounds": [
+            140.5,
+            832.3,
+            248.6,
+            837.3
+          ],
+          "sourceCSSWidth": 108.1,
+          "sourceCSSHeight": 5.0
+        }
+      }
+    }
+  },
+  "tutorRightOverrunCSS": 6.65,
+  "editorToFrameRightCSS": 13.3,
+  "appHeaderBottomCSS": 91.65,
+  "plusInkPixels": 1186
+}

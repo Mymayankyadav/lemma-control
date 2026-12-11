@@ -1,0 +1,192 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "editions": [
+    {
+      "edition": 9,
+      "sha256": "00d1b29d161b019c8dc223ecfc522c4aea2f3599b16edcbd4e7b902e91bc4de4"
+    },
+    {
+      "edition": "9.2",
+      "sha256": "0c55939444b5f4cba79ed97ec119d263e6e5acd05c6634bf00f4ddcbbf30099d"
+    },
+    {
+      "edition": "9.3",
+      "sha256": "fff06e07ad959cefad8089a6c396445edef86dbbc583abb5f54729968610eb1c"
+    },
+    {
+      "edition": "9.4",
+      "sha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5"
+    }
+  ],
+  "frames": [
+    {
+      "id": "tutor-reading-phone",
+      "originalFrame": "d5042a1b04fbf6bb97cb5512e58c65ed82ac2ce9231c1057228833422b5f3b14",
+      "originalResolvedKit": "3fb21585a2f4d6d1eabfc8e6e3550e6658c7dab2ed05ff5bef9386d192e3cd20",
+      "originalFieldId": "tutor-reading-phone__checkpoint-tutor__group__your-answer",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-reading-ipad",
+      "originalFrame": "95bb268cb6b4ae1cc3512c442c414c8dc21182aa2f5de2c6c7fe0bd12de48ef0",
+      "originalResolvedKit": "3fb21585a2f4d6d1eabfc8e6e3550e6658c7dab2ed05ff5bef9386d192e3cd20",
+      "originalFieldId": "tutor-reading-ipad__checkpoint-tutor__group__your-answer",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-reading-web",
+      "originalFrame": "5404f2b40643b813fa4e7021b1406f94e0ecce358a4ca44a897b22ddfa1078e6",
+      "originalResolvedKit": "3fb21585a2f4d6d1eabfc8e6e3550e6658c7dab2ed05ff5bef9386d192e3cd20",
+      "originalFieldId": "tutor-reading-web__checkpoint-tutor__group__your-answer",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-exam-phone",
+      "originalFrame": "44473a0956d60bec3f6b35ce9b7280a92bbe3b73cb21f397a65b94e1a769b1ef",
+      "originalResolvedKit": "cc3320df15d29ae17aa9dec2a5149b416dac5296ae107bc6e7bf8f93a624569f",
+      "originalFieldId": "tutor-exam-phone__exam-tutor__group__your-answer",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-exam-ipad",
+      "originalFrame": "b4fbe6c6e6181d23616d6faf4f2e114b4a7a2972e29349e1e973c192dd7a128a",
+      "originalResolvedKit": "cc3320df15d29ae17aa9dec2a5149b416dac5296ae107bc6e7bf8f93a624569f",
+      "originalFieldId": "tutor-exam-ipad__exam-tutor__group__your-answer",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-exam-web",
+      "originalFrame": "e35f137eb8334de99f92faa07887bc0dca4f88daf7858eda1b30cc7039f5378f",
+      "originalResolvedKit": "cc3320df15d29ae17aa9dec2a5149b416dac5296ae107bc6e7bf8f93a624569f",
+      "originalFieldId": "tutor-exam-web__exam-tutor__group__your-answer",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-checkpoint-phone",
+      "originalFrame": "772e2c219687737cc2f2c55b04b680acc53b3d151dbd724a9a864af5f57e8808",
+      "originalResolvedKit": "f62650b9bb8dd1e4eb459adc212cb8f248cbd7131e2c6ec2374cf00fd40bb22e",
+      "originalFieldId": null,
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-checkpoint-ipad",
+      "originalFrame": "2122539b040a1a61df5961de4f80a6452df30596314564780213988fa3e0cbd5",
+      "originalResolvedKit": "323c60938e0b471019b263c92d90df070c8f32986445b36da3a2df15624b8134",
+      "originalFieldId": null,
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "tutor-checkpoint-web",
+      "originalFrame": "19efd395afa60ddfc9a19580822ea752d3316d919bb1b866b86921adb347c499",
+      "originalResolvedKit": "3fb21585a2f4d6d1eabfc8e6e3550e6658c7dab2ed05ff5bef9386d192e3cd20",
+      "originalFieldId": null,
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "cards-phone",
+      "originalFrame": "9a71e519847c881a6ffc4b41ed1135b7600f3ba540323c4bca29a2554e7eac86",
+      "originalResolvedKit": "c5ae29af7705d02187e74043f497ae6cfc547dccd2fb2f45093ae86404cdf28f",
+      "originalFieldId": "cards-phone__cards__input__search-cards",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "cards-ipad",
+      "originalFrame": "07870c1f721227c74c7e75345136547b794a0c638c87117234e4713e5d2b2261",
+      "originalResolvedKit": "d145b47580617947c7e2fe670a5283acd8a524aab440175506d4008f12876f93",
+      "originalFieldId": "cards-ipad__cards__input__search-cards",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "cards-web",
+      "originalFrame": "af48ccd0577ee347437c4dafea291ba401509b6ce2448603bde1b1e036580f38",
+      "originalResolvedKit": "c5ae29af7705d02187e74043f497ae6cfc547dccd2fb2f45093ae86404cdf28f",
+      "originalFieldId": "cards-web__cards__input__search-cards",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "paths-phone",
+      "originalFrame": "994fc27ac18f3c2c551ead2e89b5cf646d146b87595b167d28bfd1ca704c75fc",
+      "originalResolvedKit": "b3669f88a63ceb3ca7845c75358e719bd1891af4fd0b73a11ca4608c438b7760",
+      "originalFieldId": "paths-phone__paths__input__search-paths-and-checkpoints",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "paths-ipad",
+      "originalFrame": "930bbe50cbbda0c5c582498e917a4d941778712af01f323a8463ce2703bb2162",
+      "originalResolvedKit": "b3669f88a63ceb3ca7845c75358e719bd1891af4fd0b73a11ca4608c438b7760",
+      "originalFieldId": "paths-ipad__paths__input__search-paths-and-checkpoints",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "paths-web",
+      "originalFrame": "50a44b1bc3cb0afc798bc0c26d20324047821dd424bcd27b5856c929bc5b622e",
+      "originalResolvedKit": "b3669f88a63ceb3ca7845c75358e719bd1891af4fd0b73a11ca4608c438b7760",
+      "originalFieldId": "paths-web__paths__input__search-paths-and-checkpoints",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "focus-running-phone",
+      "originalFrame": "91cfaa1d568c0e7a33bd937f1bb1710866bd503b7f28571f137978ecb98cd0b5",
+      "originalResolvedKit": "20cb9433b50f2dfc80f5c76186690212c7638679b074d05c7636daf38b5b3ce3",
+      "originalFieldId": "focus-running-phone__session-controls__focus-thought__input",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "focus-running-ipad",
+      "originalFrame": "a66573f63b54d4e74f07e1b474109c818a44e16e6d81b1c017273d05c912349d",
+      "originalResolvedKit": "4f1c7788e3843ab579fe2318dd190d25e734219e74a0b65bbad6e2080502b821",
+      "originalFieldId": "focus-running-ipad__session-controls__focus-thought__input",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "focus-running-web",
+      "originalFrame": "6f3b6559dd77a3ea6a0db1cd0d8060b1169cdb19010638a7ed7e07035e69d98b",
+      "originalResolvedKit": "93e43791d6af619bb78e53b147ac6b69100b078a27a2ccdc0eb1a385e83096d8",
+      "originalFieldId": "focus-running-web__session-controls__focus-thought__input",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "focus-paused-phone",
+      "originalFrame": "ef37ceb91d20af28a33c74732ce26733c54dfb64070c7ac5d8e90e82ddc8d0b3",
+      "originalResolvedKit": "b30b23c57f8069c9839927ea7a79e9c667d4a2b4d93f6dff0652ea61b1d48136",
+      "originalFieldId": "focus-paused-phone__session-controls__focus-thought__input",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "focus-paused-ipad",
+      "originalFrame": "2b0ae8e4c9858876ac8786805f0b4734896b2bbcf4adfcf573075806e6e45ffa",
+      "originalResolvedKit": "aad6024c4a48cad0338384a90e05d3ae2b808685e88d343bdacf3a417f64aaca",
+      "originalFieldId": "focus-paused-ipad__session-controls__focus-thought__input",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    },
+    {
+      "id": "focus-paused-web",
+      "originalFrame": "65f7016490681e30aa07eea45eae578ac3c38045799c7bace442fb420366e0ce",
+      "originalResolvedKit": "aad6024c4a48cad0338384a90e05d3ae2b808685e88d343bdacf3a417f64aaca",
+      "originalFieldId": "focus-paused-web__session-controls__focus-thought__input",
+      "identicalExpandedBodyAcrossEditions": true,
+      "identicalKitAcrossEditions": true
+    }
+  ],
+  "method": "The checked editions use identical expanded frame fragments and resolved component CSS for these families. Later edition scripts and additional styles are evaluated separately on mounted release snapshots and live handler replay."
+}

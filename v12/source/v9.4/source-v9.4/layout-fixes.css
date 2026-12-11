@@ -1,0 +1,24 @@
+/* 22px native action icon + 2px gap + 24px notification count. */
+html[data-v94][data-v91] .v7-page-actions.v93-toolbar-actions > :is(a,button):has(> .v7-count-badge) {
+  flex-basis: 48px;
+  inline-size: 48px;
+  min-inline-size: 48px;
+}
+
+/* The drawing is an annotation of this 36px receipt line. Preserve its
+   original vector and use precisely the containing row's width and height. */
+html[data-v94][data-v91-family="v9-c05-draw-sent"] .thumb .stroke {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+/* The fixed 56px iPad detail bar has 4px bottom padding and a 1px rule.
+   Leave the full 44px control row inside its border box. */
+html[data-v94][data-ipad] :is(.v7-detail-header,.v7-immersive-header).v93-one-row {
+  padding-block-start: min(var(--v7-ipad-top, 4px), 7px);
+}
+
+/* The B04 filter's 48px editable control and two 2px edges share one row. */
+html[data-v94][data-v91-browser-concept="B04"] .field.sf:has(> .v93-b-filter-input) {
+  min-block-size: 52px;
+}

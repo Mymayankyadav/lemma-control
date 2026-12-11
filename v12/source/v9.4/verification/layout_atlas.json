@@ -1,0 +1,626 @@
+{
+ "sourceReleaseSHA256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+ "atlasSHA256": "7c67b96f29fe068e99ec45a70765a719d5dacfe25034f0917e6f03a9a47d4b01",
+ "method": "Executed unmodified fit() with explicit client dimensions, including zero height, padding only, one free pixel and recovery. CSS and embedded font arithmetic estimates the resting narrow control row. Native select arrows, system menu and actual wrapping require a browser.",
+ "fitCases": [
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    0,
+    0
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    16,
+    16
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    320,
+    0
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    320,
+    8
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    320,
+    16
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    320,
+    17
+   ],
+   "scale": 0.001184834123222749,
+   "allocatedSlot": [
+    0,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    320,
+    18
+   ],
+   "scale": 0.002369668246445498,
+   "allocatedSlot": [
+    0,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    320,
+    72
+   ],
+   "scale": 0.06635071090047394,
+   "allocatedSlot": [
+    25,
+    56
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    304,
+    300
+   ],
+   "scale": 0.33649289099526064,
+   "allocatedSlot": [
+    131,
+    284
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    374,
+    650
+   ],
+   "scale": 0.7511848341232228,
+   "allocatedSlot": [
+    292,
+    634
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    1162,
+    600
+   ],
+   "scale": 0.6919431279620853,
+   "allocatedSlot": [
+    269,
+    584
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    390,
+    844
+   ],
+   "canvasClient": [
+    2000,
+    2000
+   ],
+   "scale": 1,
+   "allocatedSlot": [
+    390,
+    844
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    0,
+    0
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    16,
+    16
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    320,
+    0
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    320,
+    8
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    320,
+    16
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    320,
+    17
+   ],
+   "scale": 0.0012195121951219512,
+   "allocatedSlot": [
+    1,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    320,
+    18
+   ],
+   "scale": 0.0024390243902439024,
+   "allocatedSlot": [
+    2,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    320,
+    72
+   ],
+   "scale": 0.06829268292682927,
+   "allocatedSlot": [
+    80,
+    56
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    304,
+    300
+   ],
+   "scale": 0.2440677966101695,
+   "allocatedSlot": [
+    288,
+    200
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    374,
+    650
+   ],
+   "scale": 0.30338983050847457,
+   "allocatedSlot": [
+    358,
+    248
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    1162,
+    600
+   ],
+   "scale": 0.7121951219512195,
+   "allocatedSlot": [
+    840,
+    584
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1180,
+    820
+   ],
+   "canvasClient": [
+    2000,
+    2000
+   ],
+   "scale": 1,
+   "allocatedSlot": [
+    1180,
+    820
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    0,
+    0
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    16,
+    16
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    320,
+    0
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    320,
+    8
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    320,
+    16
+   ],
+   "scale": 0,
+   "allocatedSlot": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    320,
+    17
+   ],
+   "scale": 0.00125,
+   "allocatedSlot": [
+    1,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    320,
+    18
+   ],
+   "scale": 0.0025,
+   "allocatedSlot": [
+    3,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    320,
+    72
+   ],
+   "scale": 0.07,
+   "allocatedSlot": [
+    89,
+    56
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    304,
+    300
+   ],
+   "scale": 0.225,
+   "allocatedSlot": [
+    288,
+    180
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    374,
+    650
+   ],
+   "scale": 0.2796875,
+   "allocatedSlot": [
+    358,
+    223
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    1162,
+    600
+   ],
+   "scale": 0.73,
+   "allocatedSlot": [
+    934,
+    584
+   ],
+   "passed": true
+  },
+  {
+   "native": [
+    1280,
+    800
+   ],
+   "canvasClient": [
+    2000,
+    2000
+   ],
+   "scale": 1,
+   "allocatedSlot": [
+    1280,
+    800
+   ],
+   "passed": true
+  }
+ ],
+ "narrowHeader": [
+  {
+   "viewport": 320,
+   "row": 304,
+   "screenPickerRemaining": 115.74,
+   "labelAdvance": 103.05,
+   "labelSlack": 12.69,
+   "remainingSelectCaptionAfterPadding": 73.74,
+   "minControlHeight": 48
+  },
+  {
+   "viewport": 360,
+   "row": 344,
+   "screenPickerRemaining": 155.74,
+   "labelAdvance": 103.05,
+   "labelSlack": 52.69,
+   "remainingSelectCaptionAfterPadding": 113.74,
+   "minControlHeight": 48
+  },
+  {
+   "viewport": 390,
+   "row": 374,
+   "screenPickerRemaining": 185.74,
+   "labelAdvance": 103.05,
+   "labelSlack": 82.69,
+   "remainingSelectCaptionAfterPadding": 143.74,
+   "minControlHeight": 48
+  },
+  {
+   "viewport": 650,
+   "row": 634,
+   "screenPickerRemaining": 445.74,
+   "labelAdvance": 103.05,
+   "labelSlack": 342.69,
+   "remainingSelectCaptionAfterPadding": 403.74,
+   "minControlHeight": 48
+  }
+ ],
+ "measuredAppearanceControl": 80.13,
+ "openLink": 92.13,
+ "longestScreenOption": "Reader · Winding number example explanation · Phone",
+ "longestOptionAdvance": 371.82,
+ "methodLimits": "The full screen selector caption truncates in compact layouts. Its associated label and mode selector stay available. At widths below this range the flex header can wrap."
+}

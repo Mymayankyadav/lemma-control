@@ -1,0 +1,27 @@
+/* Keep keyboard focus on the single outer writing surface. The resting
+   border, editor insets, typography and toolbar come from the Tutor kit. */
+.lemma-tutor .writing-composer-card:has(.tutor-answer-editor:focus-visible) {
+  outline: 2px solid var(--v91-focus, var(--v7-role-action-bg));
+  outline-offset: 1px;
+}
+
+/* The bordered wrapper carries the keyboard focus indication. One inherited
+   frozen capture also draws a permanent inset ring on its first card textarea. */
+html[data-v93-forms] [data-v93-form] :is(.pr-search, .v7-time-input, .v93-card-faces > label):has(> :focus-visible) {
+  outline: 2px solid var(--v91-focus, var(--v7-role-action-bg));
+  outline-offset: 2px;
+}
+@supports selector(:has(> :focus-visible)) {
+  .lemma-tutor .writing-composer-card .tutor-answer-editor:focus-visible,
+  html[data-v93-forms] [data-v93-form] :is(.pr-search > input, .v7-time-input > input, .v93-card-faces textarea):focus,
+  html[data-v93-forms] [data-v93-form] .v93-card-faces textarea[data-v7-autofocus="true"] {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+}
+@media (forced-colors: active) {
+  .lemma-tutor .writing-composer-card:has(.tutor-answer-editor:focus-visible),
+  html[data-v93-forms] [data-v93-form] :is(.pr-search, .v7-time-input, .v93-card-faces > label):has(> :focus-visible) {
+    outline-color: Highlight;
+  }
+}

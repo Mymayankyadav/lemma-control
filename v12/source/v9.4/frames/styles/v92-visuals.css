@@ -1,0 +1,78 @@
+/* Lemma 9.2 original SVG plates. Regenerate with visual-source/build.py. */
+.v92-art[data-v92-pigment="moss"]{--v92-plate-ink:#39483F;--v92-plate-accent:#587652;--v92-plate-wash:#C4D2B5;--v92-plate-paper:#F1F3E9;}
+:is(html[data-v91-mode="night"],html[data-theme="night"],html[data-appearance-mode="night"]) .v92-art[data-v92-pigment="moss"]{--v92-plate-ink:#D8E1D4;--v92-plate-accent:#A0BE9C;--v92-plate-wash:#4C6050;--v92-plate-paper:#334136;}
+.v92-art[data-v92-pigment="claret"]{--v92-plate-ink:#513641;--v92-plate-accent:#96566B;--v92-plate-wash:#DCC0C6;--v92-plate-paper:#F6EDEF;}
+:is(html[data-v91-mode="night"],html[data-theme="night"],html[data-appearance-mode="night"]) .v92-art[data-v92-pigment="claret"]{--v92-plate-ink:#F0D7E1;--v92-plate-accent:#D594AA;--v92-plate-wash:#725361;--v92-plate-paper:#44343D;}
+.v92-art[data-v92-pigment="indigo"]{--v92-plate-ink:#39415A;--v92-plate-accent:#666C98;--v92-plate-wash:#C8CCDF;--v92-plate-paper:#F1F1F7;}
+:is(html[data-v91-mode="night"],html[data-theme="night"],html[data-appearance-mode="night"]) .v92-art[data-v92-pigment="indigo"]{--v92-plate-ink:#E0E0F5;--v92-plate-accent:#ACADDA;--v92-plate-wash:#5C5F7E;--v92-plate-paper:#383A51;}
+.v92-art[data-v92-pigment="lake"]{--v92-plate-ink:#304A50;--v92-plate-accent:#477B80;--v92-plate-wash:#B9D3D1;--v92-plate-paper:#EDF4F2;}
+:is(html[data-v91-mode="night"],html[data-theme="night"],html[data-appearance-mode="night"]) .v92-art[data-v92-pigment="lake"]{--v92-plate-ink:#D4E9E9;--v92-plate-accent:#91BCC0;--v92-plate-wash:#486568;--v92-plate-paper:#304549;}
+.v92-art[data-v92-pigment="ochre"]{--v92-plate-ink:#534334;--v92-plate-accent:#997243;--v92-plate-wash:#DCC7A6;--v92-plate-paper:#F6F1E6;}
+:is(html[data-v91-mode="night"],html[data-theme="night"],html[data-appearance-mode="night"]) .v92-art[data-v92-pigment="ochre"]{--v92-plate-ink:#ECDFCA;--v92-plate-accent:#CFB38F;--v92-plate-wash:#716250;--v92-plate-paper:#443E33;}
+.v92-art[data-v92-pigment="umber"]{--v92-plate-ink:#4D403B;--v92-plate-accent:#976B54;--v92-plate-wash:#DDC3B1;--v92-plate-paper:#F7F0E9;}
+:is(html[data-v91-mode="night"],html[data-theme="night"],html[data-appearance-mode="night"]) .v92-art[data-v92-pigment="umber"]{--v92-plate-ink:#EBDBD3;--v92-plate-accent:#CAA28E;--v92-plate-wash:#715E53;--v92-plate-paper:#443A35;}
+svg.v92-art { display:block; max-inline-size:100%; pointer-events:none; flex-shrink:0; }
+svg.v92-art [data-ink="ink"] { color:var(--v92-plate-ink,currentColor); }
+svg.v92-art [data-ink="accent"] { color:var(--v92-plate-accent,currentColor); }
+svg.v92-art [data-ink="wash"] { color:var(--v92-plate-wash,currentColor); }
+svg.v92-art [data-ink="paper"] { color:var(--v92-plate-paper,currentColor); }
+svg[data-v92-art-carrier] > svg.v92-art.v92-nested-plate { width:100%; height:100%; }
+/* Fixed footprints from the source frame. No decoration reserves a new row or
+   paints over reading text. The hidden originals retain all frozen element IDs. */
+html[data-v92-visual-treatment] .v92-underprint { display:none !important; }
+html[data-v92-visual-treatment] .v92-art-slot > svg.v92-art {
+  width:32px; height:32px; max-width:100%; max-height:100%; margin:0;
+  align-self:center; justify-self:center;
+}
+html[data-v92-visual-treatment] .v7-row-lead.v92-art-slot > svg.v92-art { width:24px; height:24px; }
+html[data-v92-visual-treatment] .v92-art-slot[data-v92-art-size="cover"] > svg.v92-art { width:68px; height:68px; }
+html[data-v92-visual-treatment] .v92-art-slot[data-v92-art-size="subject"] > svg.v92-art { width:36px; height:36px; }
+html[data-v92-visual-treatment] .v92-art-slot[data-v92-art-size="plan"] > svg.v92-art { width:49px; height:49px; }
+html[data-v92-visual-treatment] .v92-art-slot[data-v92-art-size="feature"] > svg.v92-art { width:43px; height:43px; }
+html[data-v92-visual-treatment] .v92-art-slot[data-v92-art-size="empty"] > svg.v92-art { width:56px; height:56px; }
+html[data-v92-visual-treatment] .v92-art-slot[data-v92-art-size="book"] > svg.v92-art { width:24px; height:24px; }
+html[data-v92-visual-treatment] .v92-native-title { font-kerning:normal; letter-spacing:-.017em; }
+html[data-v92-visual-treatment] .v92-editorial-edge {
+  border-block-start-color:color-mix(in srgb,var(--v91-accent-ink) 35%,var(--v91-border));
+}
+html[data-v92-visual-treatment] .v92-chrome-edge {
+  border-block-end-color:color-mix(in srgb,var(--v91-control-border) 30%,var(--v91-border));
+}
+html[data-v92-visual-treatment] .v92-art-slot[data-v92-art-size="compact-subject"] > svg.v92-art { width:20px; height:20px; }
+/* Only a first raised panel gets the slightly warmer material. Group headers
+   lacking a border keep their transparent surface and carry a short ruled edge
+   through the existing low-pixel shadow. Values are derived from the V9.1 roles. */
+html[data-v92-visual-treatment] :is(.v7-card,.v7-rv-hero,.v7-tk-card,.v9-money-card,.mn-panel:not(.mn-accent-panel):not(.mn-warning):not(.mn-danger),.pr-book,.br-device-card).v92-editorial-edge {
+  background-color:color-mix(in srgb,var(--v91-surface) 98%,var(--v91-accent-ink));
+}
+html[data-v92-visual-treatment] :is(.pr-section-head,.mn-section-head,.v7-chart-heading,.cp-spec > header).v92-editorial-edge {
+  background-image:linear-gradient(90deg,var(--v91-border),transparent);
+  background-position:left bottom; background-repeat:no-repeat; background-size:36px 1px;
+}
+/* Native toolbar controls can use inverse or material-specific surfaces. A
+   one-pixel inner edge separates them without changing those surface colors. */
+html[data-v92-visual-treatment] :is(.v91-browser-pagebar,.v91-context-header,.v91-mini-host-header,.apphdr,.lbar,.rtop).v92-chrome-edge {
+  border-block-end-color:color-mix(in srgb,var(--v91-text) 28%,var(--v91-border));
+}
+html[data-v91-device="phone"] .v92-art-slot[data-v92-art-size="book"] > svg.v92-art { width:20px; height:20px; }
+html[data-v91-palette^="catppuccin"] svg.v92-art [data-ink="ink"] {
+  color:color-mix(in srgb,var(--v91-text) 60%,var(--v92-plate-ink));
+}
+html[data-v91-palette^="catppuccin"] svg.v92-art [data-ink="accent"] {
+  color:color-mix(in srgb,var(--v92-plate-accent) 65%,var(--v91-accent-ink));
+}
+html[data-v91-palette^="catppuccin"] svg.v92-art [data-ink="wash"] {
+  color:color-mix(in srgb,var(--v92-plate-wash) 75%,var(--v91-surface));
+}
+html[data-v91-palette^="catppuccin"] svg.v92-art [data-ink="paper"],
+html[data-v91-palette*="oled"] svg.v92-art [data-ink="paper"] {
+  color:color-mix(in srgb,var(--v91-surface) 68%,var(--v92-plate-paper));
+}
+@media (forced-colors:active) {
+  svg.v92-art [data-ink="ink"],svg.v92-art [data-ink="accent"] {color:CanvasText !important;}
+  svg.v92-art [data-ink="wash"],svg.v92-art [data-ink="paper"] {color:Canvas !important;}
+}
+html[data-contrast="high"] svg.v92-art [data-ink="ink"],
+html[data-contrast="high"] svg.v92-art [data-ink="accent"] {color:var(--v91-text,CanvasText);}
+html[data-contrast="high"] svg.v92-art [data-ink="wash"] {color:var(--v91-border,GrayText);}
+html[data-contrast="high"] svg.v92-art [data-ink="paper"] {color:var(--v91-surface,Canvas);}

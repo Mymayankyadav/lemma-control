@@ -1,0 +1,4745 @@
+{
+  "deckSha256": "fff06e07ad959cefad8089a6c396445edef86dbbc583abb5f54729968610eb1c",
+  "reference": true,
+  "snapshots": 122,
+  "tutor": [
+    {
+      "frame": "tutor-exam-phone",
+      "mode": "day",
+      "viewport": 390,
+      "card": 358,
+      "gridTrack": 348,
+      "editor": 348,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 348,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-phone",
+      "mode": "night",
+      "viewport": 390,
+      "card": 358,
+      "gridTrack": 348,
+      "editor": 348,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 348,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1106,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1106,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "day",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1206,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "night",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1206,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Write your answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-cc3320df15d29ae1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 390,
+      "card": 358,
+      "gridTrack": 348,
+      "editor": 348,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 348,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "night",
+      "viewport": 390,
+      "card": 358,
+      "gridTrack": 348,
+      "editor": 348,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 348,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1106,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "card": 1116,
+      "gridTrack": 1106,
+      "editor": 1106,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1106,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-web",
+      "mode": "day",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1206,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-web",
+      "mode": "night",
+      "viewport": 1280,
+      "card": 1216,
+      "gridTrack": 1206,
+      "editor": 1206,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 1206,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    }
+  ],
+  "composite": {
+    "Card face": [
+      {
+        "frame": "capture-card-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field-2",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "capture-card-phone__new-card__text-field__capture-field-2",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field-2",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "capture-card-ipad__new-card__text-field__capture-field-2",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field-2",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "capture-card-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "capture-card-web__new-card__text-field__capture-field-2",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] .v93-card-faces>.v7-field-group",
+          "sheet": "v93-forms.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      }
+    ],
+    "Time field with clock": [
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-delete-phone__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-delete-ipad__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-delete-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-delete-web__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-detail-phone__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-detail-ipad__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-detail-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-detail-web__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "calendar-block-new-phone__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-3b6ff2509fec6dd3.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "calendar-block-new-ipad__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-9bae02bfce410f72.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__start",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "calendar-block-new-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "calendar-block-new-web__time-block__field__end",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-7771064daa407183.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input-6",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "path-exam-setup-phone__screen__exam-form__input-6",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input-6",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "path-exam-setup-ipad__screen__exam-form__input-6",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input-6",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "path-exam-setup-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "path-exam-setup-web__screen__exam-form__input-6",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "var(--v7-hairline)",
+          "selector": ":where(html[data-v7]) .v7-time-input",
+          "sheet": "kit-cc3320df15d29ae1.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": true
+      }
+    ],
+    "Reader and Life search": [
+      {
+        "frame": "reader-library-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-library-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-tools-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-0da0ee603f4e253f.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": "pr-find-text",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": "pr-find-text",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": "pr-find-text",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": "pr-find-text",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": "pr-find-text",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "reader-topology-tools-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": "pr-find-text",
+        "inputBorder": 2,
+        "wrapperBorder": 2,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v4-area=\"product\"] .pr-search",
+          "sheet": "kit-877eac3ccbe1007d.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-ipad",
+        "mode": "day",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-ipad",
+        "mode": "night",
+        "viewport": 1180,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-phone",
+        "mode": "day",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-phone",
+        "mode": "night",
+        "viewport": 390,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-web",
+        "mode": "day",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      },
+      {
+        "frame": "life-mail-web",
+        "mode": "night",
+        "viewport": 1280,
+        "controlId": null,
+        "inputBorder": 2,
+        "wrapperBorder": 4,
+        "inputBorderRule": {
+          "declaration": "1px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "wrapperBorderRule": {
+          "declaration": "3px",
+          "selector": "html[data-v93-browser] .v93-b-mail-search label",
+          "sheet": "v93-browser.css"
+        },
+        "heightRule": {
+          "declaration": "44px",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "paddingInline": 22,
+        "initiallyHidden": false
+      }
+    ]
+  },
+  "searches": [
+    {
+      "frame": "paths-phone",
+      "mode": "day",
+      "viewport": 390,
+      "parent": "v93-search-field",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "paths-phone",
+      "mode": "night",
+      "viewport": 390,
+      "parent": "v93-search-field",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "paths-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "parent": "v93-search-field",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "paths-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "parent": "v93-search-field",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "paths-web",
+      "mode": "day",
+      "viewport": 1280,
+      "parent": "v93-search-field",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "paths-web",
+      "mode": "night",
+      "viewport": 1280,
+      "parent": "v93-search-field",
+      "name": "Search paths and checkpoints",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "cards-phone",
+      "mode": "day",
+      "viewport": 390,
+      "parent": "v93-search-field",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "cards-phone",
+      "mode": "night",
+      "viewport": 390,
+      "parent": "v93-search-field",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "cards-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "parent": "v93-search-field",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "cards-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "parent": "v93-search-field",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "cards-web",
+      "mode": "day",
+      "viewport": 1280,
+      "parent": "v93-search-field",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    },
+    {
+      "frame": "cards-web",
+      "mode": "night",
+      "viewport": 1280,
+      "parent": "v93-search-field",
+      "name": "Search cards",
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      }
+    }
+  ],
+  "otherComposers": [
+    {
+      "frame": "money-overview-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-web",
+      "mode": "day",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-overview-web",
+      "mode": "night",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "label",
+      "field": {
+        "declaration": "1px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": ".v9-money-ask input",
+        "sheet": "v9-money.css"
+      }
+    },
+    {
+      "frame": "money-ask-ipad",
+      "mode": "day",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-ipad",
+      "mode": "night",
+      "viewport": 1180,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-web",
+      "mode": "day",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "money-ask-web",
+      "mode": "night",
+      "viewport": 1280,
+      "kind": "Money question",
+      "parent": "mn-field mg-first-field",
+      "field": {
+        "declaration": "1px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      },
+      "minHeight": {
+        "declaration": "48px",
+        "selector": "html[data-v93-money] :is([data-mg-composer],[data-mg-supporting]) .mn-field :is(input,select,textarea)",
+        "sheet": "v93-money-goals.css"
+      }
+    },
+    {
+      "frame": "v9-c01-companion-live-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c01-companion-live-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c02-companion-handoff-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Separate handoff action"
+    },
+    {
+      "frame": "v9-c02-companion-handoff-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Separate handoff action"
+    },
+    {
+      "frame": "v9-c05-draw-sent-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c05-draw-sent-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c06-claude-marks-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-c06-claude-marks-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m01-tutor-docked-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m01-tutor-docked-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m04-docked-keyboard-phone",
+      "mode": "day",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    },
+    {
+      "frame": "v9-m04-docked-keyboard-phone",
+      "mode": "night",
+      "viewport": 390,
+      "kind": "Browser companion",
+      "inputBorder": 0,
+      "minWidth": "0",
+      "field": {
+        "declaration": "0",
+        "selector": "html[data-v93-browser] .v93-b-companion-draft",
+        "sheet": "v93-browser.css"
+      },
+      "action": "Save draft in this preview"
+    }
+  ],
+  "responsive": [
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 320,
+      "card": 288,
+      "gridTrack": 278,
+      "editor": 278,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 278,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": false,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 350,
+      "card": 318,
+      "gridTrack": 308,
+      "editor": 308,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 308,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": false,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 360,
+      "card": 328,
+      "gridTrack": 318,
+      "editor": 318,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 318,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": false,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 375,
+      "card": 343,
+      "gridTrack": 333,
+      "editor": 333,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 333,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": false,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 414,
+      "card": 382,
+      "gridTrack": 372,
+      "editor": 372,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 372,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "viewport": 430,
+      "card": 398,
+      "gridTrack": 388,
+      "editor": 388,
+      "editorMargins": 24,
+      "editorBorder": 2,
+      "editorPaddingInline": 22,
+      "cardFieldPaddingInline": 8,
+      "rightClearance": -7,
+      "fontPx": 16,
+      "placeholder": "Draft your next answer…",
+      "toolbarTrack": 388,
+      "toolbarButtons": 7,
+      "buttonWidth": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "buttonHeight": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "glyphWidths": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "glyphHeights": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "toolbarWrap": "wrap",
+      "oneRowAvailable": true,
+      "widthRule": {
+        "declaration": "100%",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "marginRule": {
+        "declaration": "var(--v7-space-3)",
+        "selector": ".lemma-tutor .writing-composer-card .field > :is(.writing-editor-wrap, .tutor-answer-editor)",
+        "sheet": "kit-3fb21585a2f4d6d1.css"
+      },
+      "borderRule": {
+        "declaration": "1px",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "fontRule": {
+        "declaration": "400 16px/1.4 var(--v91-ui,system-ui)",
+        "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+        "sheet": "v93-forms.css"
+      },
+      "writingFlow": {
+        "whiteSpace": {
+          "declaration": "pre-wrap",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "longToken": {
+          "declaration": "anywhere",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "verticalScroll": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "maxHeight": {
+          "declaration": "120px",
+          "selector": ".lemma-tutor .tutor-answer-editor",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "lineHeight": {
+          "declaration": "1.4",
+          "selector": "html[data-v93-forms] [data-v93-form] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=hidden]),textarea,select,[role=textbox])",
+          "sheet": "v93-forms.css"
+        },
+        "maximumHeightPx": 120,
+        "verticalPaddingAndBorder": 20,
+        "fieldDisplay": {
+          "declaration": "grid",
+          "selector": ".lemma-tutor .writing-composer-card .field",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        },
+        "fieldRowFlow": "row",
+        "toolbarFollowsEditor": true,
+        "toolbarInFlow": true,
+        "mainOverflow": {
+          "declaration": "auto",
+          "selector": ".lemma-tutor.v7-page[data-tutor-composer]",
+          "sheet": "kit-3fb21585a2f4d6d1.css"
+        }
+      }
+    }
+  ],
+  "issues": [],
+  "method": "Independent selector parser, loaded stylesheet order, inherited variables, LTR box and flex arithmetic. Widths are CSS-pixel source calculations. The 320–430 cases vary internal viewport width; the viewer normally scales its fixed-size sample. No native layout or screenshot is implied."
+}

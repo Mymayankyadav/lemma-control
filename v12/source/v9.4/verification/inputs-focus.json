@@ -1,0 +1,535 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "rows": [
+    {
+      "frame": "capture-card-phone",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "capture-card-phone__new-card__text-field__capture-field",
+      "host": "v7-field-group v93-card-front",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "capture-card-phone",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "capture-card-phone__new-card__text-field__capture-field-2",
+      "host": "v7-field-group v93-card-back",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "capture-card-phone",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "capture-card-phone__new-card__text-field__capture-field",
+      "host": "v7-field-group v93-card-front",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "capture-card-phone",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "capture-card-phone__new-card__text-field__capture-field-2",
+      "host": "v7-field-group v93-card-back",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "capture-card-phone",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "capture-card-phone__new-card__text-field__capture-field",
+      "host": "v7-field-group v93-card-front",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "capture-card-phone",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "capture-card-phone__new-card__text-field__capture-field-2",
+      "host": "v7-field-group v93-card-back",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "capture-card-phone",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "capture-card-phone__new-card__text-field__capture-field",
+      "host": "v7-field-group v93-card-front",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "capture-card-phone",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "capture-card-phone__new-card__text-field__capture-field-2",
+      "host": "v7-field-group v93-card-back",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "calendar-block-new-phone__time-block__field__start",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "calendar-block-new-phone__time-block__field__end",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "calendar-block-new-phone__time-block__field__start",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "calendar-block-new-phone__time-block__field__end",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "calendar-block-new-phone__time-block__field__start",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "calendar-block-new-phone__time-block__field__end",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "calendar-block-new-phone__time-block__field__start",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "calendar-block-new-phone",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "calendar-block-new-phone__time-block__field__end",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "path-exam-setup-ipad__screen__exam-form__input",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "path-exam-setup-ipad__screen__exam-form__input-6",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "path-exam-setup-ipad__screen__exam-form__input",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "path-exam-setup-ipad__screen__exam-form__input-6",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "path-exam-setup-ipad__screen__exam-form__input",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "path-exam-setup-ipad__screen__exam-form__input-6",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "path-exam-setup-ipad__screen__exam-form__input",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "path-exam-setup-ipad",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "path-exam-setup-ipad__screen__exam-form__input-6",
+      "host": "v7-time-input",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "tutor-exam-web__exam-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "tutor-exam-web__exam-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "tutor-exam-web__exam-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "tutor-exam-web",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "tutor-exam-web__exam-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "tutor-reading-phone__checkpoint-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "tutor-reading-phone__checkpoint-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "tutor-reading-phone__checkpoint-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "tutor-reading-phone",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "tutor-reading-phone__checkpoint-tutor__group__your-answer",
+      "host": "writing-composer-card",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "reader-library-phone",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "Search titles and subjects",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "reader-library-phone",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "Search titles and subjects",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "reader-library-phone",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "Search titles and subjects",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "reader-library-phone",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "Search titles and subjects",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "reader-tools-web",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "Find text in this section",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "reader-tools-web",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "Find text in this section",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "reader-tools-web",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "Find text in this section",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "reader-tools-web",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "Find text in this section",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "life-mail-ipad",
+      "mode": "day",
+      "forcedColors": false,
+      "field": "Search subjects and sources",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "life-mail-ipad",
+      "mode": "day",
+      "forcedColors": true,
+      "field": "Search subjects and sources",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    },
+    {
+      "frame": "life-mail-ipad",
+      "mode": "night",
+      "forcedColors": false,
+      "field": "Search subjects and sources",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": null
+    },
+    {
+      "frame": "life-mail-ipad",
+      "mode": "night",
+      "forcedColors": true,
+      "field": "Search subjects and sources",
+      "host": "pr-search",
+      "fieldOutline": "none",
+      "fieldShadow": "none",
+      "hostOutline": "2px solid var(--v91-focus, var(--v7-role-action-bg))",
+      "hostColor": "Highlight"
+    }
+  ],
+  "issues": [],
+  "tutorColors": [
+    {
+      "name": "warm-paper",
+      "editorTextOnCard": 18.43,
+      "placeholderOnCard": 5.34,
+      "focusOnCard": 5.55,
+      "focusOnPage": 5.26
+    },
+    {
+      "name": "warm-graphite",
+      "editorTextOnCard": 12.55,
+      "placeholderOnCard": 4.69,
+      "focusOnCard": 4.91,
+      "focusOnPage": 5.63
+    },
+    {
+      "name": "warm-graphite-oled",
+      "editorTextOnCard": 15.9,
+      "placeholderOnCard": 6.48,
+      "focusOnCard": 6.78,
+      "focusOnPage": 7.8
+    },
+    {
+      "name": "catppuccin-latte",
+      "editorTextOnCard": 7.99,
+      "placeholderOnCard": 5.57,
+      "focusOnCard": 5.41,
+      "focusOnPage": 4.79
+    },
+    {
+      "name": "catppuccin-latte-dark",
+      "editorTextOnCard": 12.34,
+      "placeholderOnCard": 6.11,
+      "focusOnCard": 6.01,
+      "focusOnPage": 6.96
+    },
+    {
+      "name": "catppuccin-latte-dark-oled",
+      "editorTextOnCard": 15.51,
+      "placeholderOnCard": 7.68,
+      "focusOnCard": 7.56,
+      "focusOnPage": 8.62
+    }
+  ],
+  "method": "Focus-visible and focus-within states are represented with test attributes of the same specificity. The original stylesheet order, layers, active selectors, importance and ordinary/forced-colors conditional states determine the declaration winners. Relative luminance checks use the six shipped palette token sets. No OS focus, system color or screen-reader output is simulated."
+}

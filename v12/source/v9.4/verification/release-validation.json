@@ -1,0 +1,120 @@
+{
+  "edition": "9.4",
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "deviceFrames": 943,
+  "screenFamilies": 343,
+  "appearanceSnapshots": 1886,
+  "verifiedReports": [
+    {
+      "file": "viewer-fit.json",
+      "sha256": "df8760189c7a711f0f86bc5e9f643de26ed21c4363d79de4727f642af7ae2206"
+    },
+    {
+      "file": "viewer-controls.json",
+      "sha256": "5db2b478a7aa07099f9d668ae19a021495d73d1facd7036784d6002ce8d9b46e"
+    },
+    {
+      "file": "shell-restoration.json",
+      "sha256": "fd0bc28fc482f085df5f6d0c2ee60ccc8bc05c8c6fe0ef86340d52188d6c7686"
+    },
+    {
+      "file": "source-retention.json",
+      "sha256": "4caa7848004856934d9a5c0ec733b1b2c684a1b2d0c94cdbe024ba96890066d0"
+    },
+    {
+      "file": "encoding-check.json",
+      "sha256": "4fd543d7413be44675d7db33334cbeca636bd8d251094bb3db30171b507bfb77"
+    },
+    {
+      "file": "markup-contracts.json",
+      "sha256": "ed924ae8809554dfc4e406103b0f54a35e8df564c53b80361d4509a3cdbe6d39"
+    },
+    {
+      "file": "snapshot-sources.json",
+      "sha256": "bff9110398fca181e984298f17de68e8c1040f0ee97a9fdbf95f6a6ebf0fccc6"
+    },
+    {
+      "file": "runtime-boundaries.json",
+      "sha256": "bd93fbcd0b60df6d9a2963f73628cda00b8cbbb3f84fa8e1cf8a2a987e976026"
+    },
+    {
+      "file": "calendar-runtime-scope.json",
+      "sha256": "a4f08aa770b9b3a953731fba981cd9b9f37176ae7a08fc770a668b628ab61dc0"
+    },
+    {
+      "file": "calendar-interactions.json",
+      "sha256": "d70c0cdd74eb6eae8fea870009fb1899f0ac77ac4ace4a5e53829fda34eac9c0"
+    },
+    {
+      "file": "calendar-source.json",
+      "sha256": "20443b813b8aa80f864f5afa7fba43ed6df53c7a916f6f51f60ff7fdc551ac4a"
+    },
+    {
+      "file": "calendar-snapshots.json",
+      "sha256": "5c44f4f8a246f0bb6de824459a091c4c9444a1dde9b9923b278329cba2ebc2a8"
+    },
+    {
+      "file": "inputs-runtime.json",
+      "sha256": "88b712c6639449e02e665ddc2c4ded1f60253dd66673e7c462d927441eafed98"
+    },
+    {
+      "file": "inputs-reference.json",
+      "sha256": "9058823266e067366ea171ddc2e3aaf3cddbe3486904ea42de4885bd51a53232"
+    },
+    {
+      "file": "inputs-inventory.json",
+      "sha256": "46919edb9b3aa63de641c6fd1664d05e722b0ca2f1dd81c00fd069ab9c44b423"
+    },
+    {
+      "file": "inputs-cascade.json",
+      "sha256": "36969b4dec7ac24769cd332ad149b3e72d8a2701165146c1ea6849cd0bda6d13"
+    },
+    {
+      "file": "inputs-focus.json",
+      "sha256": "71c02ef9b2f68ac7a16e6a6caf35598bcce0314eca709d7f5fdae1cabb820315"
+    },
+    {
+      "file": "inputs-fonts.json",
+      "sha256": "013a5abaaff02318e1b7c44c57e6187ba1f89a89dd869c644ef373a34d9ae20e"
+    },
+    {
+      "file": "inputs-related.json",
+      "sha256": "43b3e426ca665ad98f0fd6da84c54189cb1234c5f635265ff9dcee38f0b9b125"
+    },
+    {
+      "file": "inputs-calendar.json",
+      "sha256": "d2b2fb43b05e4124a6db76936bd06fc9fd66ddb1455168db855eb3ee131ac819"
+    },
+    {
+      "file": "inputs-calendar-geometry.json",
+      "sha256": "b318719715dcaf712cd8a6f7963168f64342103138bc95fcddbed2dda0ad677f"
+    },
+    {
+      "file": "inputs-inventory.json",
+      "sha256": "46919edb9b3aa63de641c6fd1664d05e722b0ca2f1dd81c00fd069ab9c44b423"
+    },
+    {
+      "file": "layout_summary.json",
+      "sha256": "855a28e3d3b042bbe7c290b8465bf2677f60d982ab400d67fa9a058041db389a"
+    },
+    {
+      "file": "layout_regressions.json",
+      "sha256": "9f1465eacac078143179fc15dac932a3f881fcb94682fe799f37660b165a0da6"
+    },
+    {
+      "file": "layout_date_widths.json",
+      "sha256": "1d05426d0e16b5922a99a8c93954ddb6c46a53ebffcfdc75f47383af61e3bfd4"
+    },
+    {
+      "file": "layout_extent_summary.json",
+      "sha256": "52d662e4947f7062e790f68dbc38297383719de1c10741de76854ff53d98bfcd"
+    },
+    {
+      "file": "layout_atlas.json",
+      "sha256": "f1903127f8d5d8cb13543232b3c5ef23851ce2743114573abb9a644c12948ac2"
+    }
+  ],
+  "passed": true,
+  "failures": [],
+  "method": "Release-byte binding, report assertions, source export counts, and linked measurement hashes. This gate aggregates the documented source, event and declared-geometry checks; it is not native browser rendering."
+}

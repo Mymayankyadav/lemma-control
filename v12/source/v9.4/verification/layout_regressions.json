@@ -1,0 +1,4023 @@
+{
+ "sourceSHA256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+ "cases": 140,
+ "failures": [],
+ "checks": [
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "navigation-after-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "navigation-after-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "navigation-after-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "navigation-after-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "navigation-after-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "navigation-after-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "tasks-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "tasks-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "tasks-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "tasks-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "tasks-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "tasks-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-week-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-week-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-week-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-week-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-week-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-week-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-month-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-month-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-month-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-month-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-month-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-month-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-agenda-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-agenda-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-agenda-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-agenda-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Empty card assigns independent geometry to its action glyph and illustration",
+   "frame": "today-empty-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": [
+     66.5,
+     66.7
+    ],
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Before-image plus ink agrees with the SVG path under meet scaling",
+   "frame": "today-empty-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": [
+     66.5,
+     66.7
+    ],
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Empty card assigns independent geometry to its action glyph and illustration",
+   "frame": "today-empty-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": [
+     66.5,
+     66.7
+    ],
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Before-image plus ink agrees with the SVG path under meet scaling",
+   "frame": "today-empty-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": [
+     66.5,
+     66.7
+    ],
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Empty card assigns independent geometry to its action glyph and illustration",
+   "frame": "today-empty-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": null,
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Empty card assigns independent geometry to its action glyph and illustration",
+   "frame": "today-empty-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": null,
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Empty card assigns independent geometry to its action glyph and illustration",
+   "frame": "today-empty-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": null,
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Empty card assigns independent geometry to its action glyph and illustration",
+   "frame": "today-empty-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "oldSVG": [
+     100,
+     90
+    ],
+    "newSVG": [
+     18,
+     18
+    ],
+    "art": [
+     100,
+     90
+    ],
+    "targetMinH": 44,
+    "predictedBeforeInk": 66.562,
+    "predictedAfterInk": 13.312,
+    "beforeObservedInk": null,
+    "independentSVGSelector": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-delete-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-delete-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-delete-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-delete-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-delete-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-delete-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-detail-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-detail-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-detail-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-detail-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-detail-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-detail-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-new-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-new-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-new-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-new-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-new-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-block-new-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "review-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "review-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "review-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "review-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "review-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "review-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Review actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "paths-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "paths-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "paths-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "paths-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "paths-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "paths-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "path-new-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "path-new-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "path-new-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "path-new-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "path-new-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "path-new-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "cards-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "cards-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "cards-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "cards-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "cards-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "cards-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "time-log-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "time-log-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "time-log-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "time-log-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "practice-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "practice-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "practice-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "practice-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "practice-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "practice-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-phone__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-phone__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to checkpoint",
+      "Back to checkpoint",
+      null,
+      "checkpoint-phone",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-phone__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-phone__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to checkpoint",
+      "Back to checkpoint",
+      null,
+      "checkpoint-phone",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-ipad__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-ipad__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to checkpoint",
+      "Back to checkpoint",
+      null,
+      "checkpoint-ipad",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-ipad__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-ipad__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to checkpoint",
+      "Back to checkpoint",
+      null,
+      "checkpoint-ipad",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-web__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-web__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to checkpoint",
+      "Back to checkpoint",
+      null,
+      "checkpoint-web",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-web__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-web__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to checkpoint",
+      "Back to checkpoint",
+      null,
+      "checkpoint-web",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-planner-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-planner-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ]
+    ],
+    "actionWidth": 92,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-planner-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-planner-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-planner-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "calendar-planner-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Calendar actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-learning-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-learning-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 358,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-learning-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-learning-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 876,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-learning-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Count-bearing native action reserves the glyph, gap and badge",
+   "frame": "progress-learning-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "row": "div.v7-hub-row.v93-one-row",
+    "w": 976,
+    "icons": [
+     [
+      "button",
+      44,
+      "Search"
+     ],
+     [
+      "a",
+      48,
+      "Inbox, 6 pending"
+     ],
+     [
+      "button.v7-icon-button",
+      44,
+      "Progress actions"
+     ]
+    ],
+    "actionWidth": 136,
+    "rowWrap": "nowrap",
+    "counted": true
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-library-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-library-phone__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-library-phone__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to Study",
+      "Back to Study",
+      null,
+      "review-phone",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-library-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-library-phone__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-library-phone__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to Study",
+      "Back to Study",
+      null,
+      "review-phone",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-library-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-library-ipad__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-library-ipad__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to Study",
+      "Back to Study",
+      null,
+      "review-ipad",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-library-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-library-ipad__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-library-ipad__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to Study",
+      "Back to Study",
+      null,
+      "review-ipad",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-library-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-library-web__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-library-web__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to Study",
+      "Back to Study",
+      null,
+      "review-web",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Pad keeps its original focusable H1 and all original header actions",
+   "frame": "pad-library-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "sourceAnchor": "pad-library-web__local-pad-page-header__heading__lemma-pad",
+    "targetAnchor": "pad-library-web__local-pad-page-header__heading__lemma-pad",
+    "tabIndex": "-1",
+    "actions": [
+     [
+      "button",
+      "Back to Study",
+      "Back to Study",
+      null,
+      "review-web",
+      null,
+      null
+     ],
+     [
+      "button",
+      "Search",
+      "Search",
+      null,
+      null,
+      null,
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-exam-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 358,
+     "fieldW": 348,
+     "editorW": 348,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 366,
+     "fieldW": 356,
+     "editorW": 332,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-exam-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 358,
+     "fieldW": 348,
+     "editorW": 348,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 366,
+     "fieldW": 356,
+     "editorW": 332,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-exam-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1106,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1082,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-exam-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1106,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1082,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-exam-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1206,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1182,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-exam-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1206,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1182,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-reading-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 358,
+     "fieldW": 348,
+     "editorW": 348,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 366,
+     "fieldW": 356,
+     "editorW": 332,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Before source reproduces the supplied Tutor edge overrun",
+   "frame": "tutor-reading-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "observedCSS": 6.65,
+    "sourceCSS": 7
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-reading-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 358,
+     "fieldW": 348,
+     "editorW": 348,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 366,
+     "fieldW": 356,
+     "editorW": 332,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Before source reproduces the supplied Tutor edge overrun",
+   "frame": "tutor-reading-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "observedCSS": 6.65,
+    "sourceCSS": 7
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-reading-ipad",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1106,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1082,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-reading-ipad",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1106,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1116,
+     "fieldW": 1106,
+     "editorW": 1082,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-reading-web",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1206,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1182,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Tutor editor fits between symmetric card insets with a single visible surface",
+   "frame": "tutor-reading-web",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "before": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1206,
+     "innerStart": 17,
+     "endClearance": -7,
+     "cardBorder": 1,
+     "editorBorder": 1,
+     "labelLine": 17.55,
+     "editorHMin": 44,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 115.55,
+     "formSingleRowMinH": 125.55,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "after": {
+     "cardW": 1216,
+     "fieldW": 1206,
+     "editorW": 1182,
+     "innerStart": 17,
+     "endClearance": 17,
+     "cardBorder": 1,
+     "editorBorder": 0,
+     "labelLine": 0,
+     "editorHMin": 44.4,
+     "toolbarSingleRowH": 48,
+     "cardSingleRowMinH": 98.4,
+     "formSingleRowMinH": 108.4,
+     "heightDependsOn": "one-line label, empty editor and one tool row; line wrapping and fill can increase the height",
+     "widthExact": true
+    },
+    "editableNamePreserved": true
+   }
+  },
+  {
+   "case": "Draw preview uses the exact annotation-row width and height",
+   "frame": "v9-c05-draw-sent-phone",
+   "mode": "day",
+   "passed": true,
+   "measurement": {
+    "owner": "div",
+    "w": 274,
+    "h": 36,
+    "source": "html[data-v94][data-v91-family=\"v9-c05-draw-sent\"] .thumb .stroke",
+    "parentW": 274,
+    "widthExact": true,
+    "type": "stroke"
+   }
+  },
+  {
+   "case": "Draw preview uses the exact annotation-row width and height",
+   "frame": "v9-c05-draw-sent-phone",
+   "mode": "night",
+   "passed": true,
+   "measurement": {
+    "owner": "div",
+    "w": 274,
+    "h": 36,
+    "source": "html[data-v94][data-v91-family=\"v9-c05-draw-sent\"] .thumb .stroke",
+    "parentW": 274,
+    "widthExact": true,
+    "type": "stroke"
+   }
+  }
+ ]
+}

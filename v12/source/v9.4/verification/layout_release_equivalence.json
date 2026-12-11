@@ -1,0 +1,19 @@
+{
+  "sourceReleaseSHA256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "measuredAgainstReleaseSHA256": "b9dff3afe30d4bd8507e677d5802a3e960cfcb908bb26069846eb320c6debb59",
+  "sameFrameMetadata": true,
+  "completeFrameCorpus": {
+    "members": 1886,
+    "orderedNamesAndMemberSHA256": "346356a18cec7765bb481af911698e38b60aa6a1e867c198f51c4ea61bc75c41"
+  },
+  "allStylesFontBinariesAndNotices": {
+    "members": 151,
+    "orderedNamesAndMemberSHA256": "18116a7b2ad40883178320fa91d29ef5893a9f1beeb76452aa7ae6eb3ac4ecfd"
+  },
+  "atlas": {
+    "members": 1,
+    "orderedNamesAndMemberSHA256": "2be5b04ea38b5328ffbaa9024d12a751d72591f516895975d949b3a33c5670b5"
+  },
+  "atlasSHA256": "7c67b96f29fe068e99ec45a70765a719d5dacfe25034f0917e6f03a9a47d4b01",
+  "note": "The only change among exported inputs is the release checksum inside frame-index.json. Full declaration results and screenshot observations carry forward unchanged. Event and save checks are separate."
+}

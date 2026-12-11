@@ -1,0 +1,13 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "files": 1887,
+  "unicodeCoverage": {
+    "₹": 421,
+    "·": 1887,
+    "–": 213,
+    "…": 85,
+    "→": 18
+  },
+  "failures": [],
+  "method": "UTF-8 sniff-window/BOM and lxml byte-detection equality versus explicit UTF-8. This verifies exported-file encoding rather than browser layout."
+}

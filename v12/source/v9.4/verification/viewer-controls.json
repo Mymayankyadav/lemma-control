@@ -1,0 +1,21 @@
+{
+  "deckSha256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+  "widths": [
+    320,
+    393,
+    561,
+    844,
+    1440
+  ],
+  "checks": [
+    "Menu focus trap",
+    "Modal open and close",
+    "Escape return focus",
+    "Notes focus",
+    "Focus view",
+    "Previous and next shortcuts",
+    "Zoom shortcuts"
+  ],
+  "method": "Extracted production event handlers and focus-state fixtures; no browser geometry",
+  "failures": []
+}

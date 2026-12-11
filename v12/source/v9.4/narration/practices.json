@@ -1,0 +1,56 @@
+[
+  {
+    "id": "desk", "title": "At your desk", "duration": 60,
+    "art": "desk-arrival", "motif": "quiet-moon", "anchor": "Touch or sight",
+    "summary": "Arrive at the desk before opening the next thing.",
+    "preparation": "Choose a place to rest your hand, or a patch of light you can see. You can keep your eyes open throughout.",
+    "cues": [
+      {"at": 0, "title": "Arrive", "text": "Let your hand rest somewhere easy. Feel the surface beneath it, or look for a patch of light nearby."},
+      {"at": 15, "title": "Find one detail", "text": "Notice one small detail. Perhaps the desk feels cool. Perhaps the light has a soft edge. Stay with whichever you chose."},
+      {"at": 33, "title": "Come back", "text": "If a thought about your work comes along, let it pass for a moment. Your hand, or the light, is still here."},
+      {"at": 49, "title": "Choose", "text": "Look around your desk again. Choose the first thing you want to do when this minute is yours again."}
+    ]
+  },
+  {
+    "id": "sound", "title": "Room tone", "duration": 120,
+    "art": "sound-field", "motif": "listening-shell", "anchor": "Sound or sight",
+    "summary": "Listen for the layers of an ordinary room.",
+    "preparation": "You can follow a sound or a still point in view. Use a speaker at a comfortable volume, or read the captions in silence.",
+    "cues": [
+      {"at": 0, "title": "Choose a point", "text": "Listen for a sound near you. A fan, a footstep, or the room itself. If you prefer a visual anchor, choose one edge you can see."},
+      {"at": 25, "title": "Listen nearby", "text": "Stay with that one sound. Notice how it starts or trails away. With a visual anchor, follow the edge from one end to the other."},
+      {"at": 52, "title": "Widen the field", "text": "Allow a second sound to join the first. Or notice the space around the edge you chose. Take a little time with the two together."},
+      {"at": 82, "title": "Return", "text": "Your attention may have moved somewhere else. Pick one sound or edge again. Each return can be quite ordinary."},
+      {"at": 104, "title": "Rejoin the room", "text": "Let the whole room come back into view. You can carry on listening, or leave these sounds here as you move on."}
+    ]
+  },
+  {
+    "id": "threshold", "title": "Between tasks", "duration": 180,
+    "art": "task-threshold", "motif": "walking-path", "anchor": "Contact or sight",
+    "summary": "Give one task an ending before another begins.",
+    "preparation": "Leave the last task where it is. Sit or stand in a comfortable position and let your gaze settle wherever you like.",
+    "cues": [
+      {"at": 0, "title": "Set it down", "text": "Take a moment between one task and the next. You might put down your pen, move your hand away from the keyboard, or simply look up."},
+      {"at": 32, "title": "Notice support", "text": "Notice a point of contact with the floor or chair. If that feels unhelpful, choose something in the room to look at instead."},
+      {"at": 65, "title": "Allow the gap", "text": "A piece of the last task may still be in your thoughts. You can leave it unfinished for these few moments. Find your point of contact again."},
+      {"at": 99, "title": "Widen your view", "text": "Let your gaze take in a little more of the room. Notice one thing that was here while you were busy, a corner, a colour, or a shadow."},
+      {"at": 136, "title": "Choose a beginning", "text": "Think of a small first step for whatever comes next. You might open one page, or write one word. You can also choose a longer pause."},
+      {"at": 165, "title": "Move when ready", "text": "Feel the support beneath you once more. When you are ready, let your hand move toward that first small step."}
+    ]
+  },
+  {
+    "id": "object", "title": "An ordinary object", "duration": 300,
+    "art": "ordinary-object", "motif": "garden-reeds", "anchor": "Sight or touch",
+    "summary": "Spend a few minutes with something you see every day.",
+    "preparation": "Choose an object within reach, such as a cup, a pencil or a key. You can keep it where it is, hold it, or follow its outline with your eyes.",
+    "cues": [
+      {"at": 0, "title": "Choose an object", "text": "Choose one ordinary object nearby. Let it stay where it is, or hold it lightly. Give yourself a moment to notice its shape."},
+      {"at": 40, "title": "Follow an edge", "text": "Follow a single edge with your eyes or with a finger. Notice where it curves, where it changes direction, and where the edge gives way to space."},
+      {"at": 85, "title": "Find a detail", "text": "Look or feel for one small detail you seldom notice. A seam, a nick, a change of texture. Spend a little time with it."},
+      {"at": 137, "title": "Shift perspective", "text": "If you like, turn the object a little, or look at it from another angle. Notice what changes and what stays familiar."},
+      {"at": 190, "title": "Return to one thing", "text": "When your thoughts wander, the object offers somewhere to return. Choose one detail again. You can linger with it in the quiet."},
+      {"at": 242, "title": "See the whole", "text": "Let the details come together into one familiar thing. Notice the surface that holds it, and the room around that surface."},
+      {"at": 283, "title": "Set it down", "text": "When you are ready, set the object down or let your gaze move on. Take one last look around before continuing with your day."}
+    ]
+  }
+]

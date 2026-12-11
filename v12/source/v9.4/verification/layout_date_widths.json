@@ -1,0 +1,275 @@
+{
+ "sourceSHA256": "56c3d716198e9e5dff2e7d6332b7342cf9922aaf1bef61b1a38dc13514e1fbc5",
+ "dateFormats": "Intl.DateTimeFormat(en-GB), UTC, with the day and month options used in this release.",
+ "calculation": "Shipment font at 14px, weight 600. Longest real date replaces the measured same-role caption. Visible siblings, pixels of padding, borders and gaps retain their effective declarations at each width.",
+ "distinctEnglishLabels": {
+  "day": 2562,
+  "month": 1200
+ },
+ "rows": [
+  {
+   "id": "calendar-phone",
+   "viewport": 320,
+   "rowWidth": 288,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 23.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 7.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 349,
+   "rowWidth": 317,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 52.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 36.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 350,
+   "rowWidth": 318,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 53.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 37.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 359,
+   "rowWidth": 327,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 62.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 46.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 360,
+   "rowWidth": 328,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 63.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 47.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 370,
+   "rowWidth": 338,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 73.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 57.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 371,
+   "rowWidth": 339,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 74.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 58.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 380,
+   "rowWidth": 348,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 83.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 67.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 381,
+   "rowWidth": 349,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 84.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 68.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 383,
+   "rowWidth": 351,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 86.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 70.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 384,
+   "rowWidth": 352,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 25.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 9.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-phone",
+   "viewport": 390,
+   "rowWidth": 358,
+   "currentDate": "Mon 9 Nov",
+   "currentSlack": 31.32,
+   "longestLabel": "Wed 30 Sept",
+   "longestTextAdvance": 85.3,
+   "longestSlack": 15.39,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 320,
+   "rowWidth": 288,
+   "currentDate": "Nov 2026",
+   "currentSlack": 12.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 4.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 349,
+   "rowWidth": 317,
+   "currentDate": "Nov 2026",
+   "currentSlack": 41.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 33.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 350,
+   "rowWidth": 318,
+   "currentDate": "Nov 2026",
+   "currentSlack": 42.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 34.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 359,
+   "rowWidth": 327,
+   "currentDate": "Nov 2026",
+   "currentSlack": 51.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 43.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 360,
+   "rowWidth": 328,
+   "currentDate": "Nov 2026",
+   "currentSlack": 52.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 44.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 370,
+   "rowWidth": 338,
+   "currentDate": "Nov 2026",
+   "currentSlack": 62.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 54.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 371,
+   "rowWidth": 339,
+   "currentDate": "Nov 2026",
+   "currentSlack": 63.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 55.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 380,
+   "rowWidth": 348,
+   "currentDate": "Nov 2026",
+   "currentSlack": 72.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 64.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 381,
+   "rowWidth": 349,
+   "currentDate": "Nov 2026",
+   "currentSlack": 73.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 65.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 383,
+   "rowWidth": 351,
+   "currentDate": "Nov 2026",
+   "currentSlack": 75.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 67.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 384,
+   "rowWidth": 352,
+   "currentDate": "Nov 2026",
+   "currentSlack": 14.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 6.09,
+   "rowWrap": "nowrap"
+  },
+  {
+   "id": "calendar-month-phone",
+   "viewport": 390,
+   "rowWidth": 358,
+   "currentDate": "Nov 2026",
+   "currentSlack": 20.35,
+   "longestLabel": "Sept 2000",
+   "longestTextAdvance": 70.43,
+   "longestSlack": 12.09,
+   "rowWrap": "nowrap"
+  }
+ ]
+}
