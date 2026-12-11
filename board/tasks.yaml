@@ -1941,6 +1941,7 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    pr: 51
     priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
   - id: AB47
     repo: "lemma-android"
@@ -1949,6 +1950,7 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    pr: 49
     priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
   - id: BB77
     repo: "lemma-browser"
@@ -1957,6 +1959,7 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    pr: 79
     priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
   - id: BB78
     repo: "lemma-browser"
@@ -1965,4 +1968,14 @@ tasks:
     needs: []
     lock: false
     lane: "bugs"
+    pr: 80
+    priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
+  - id: AB50
+    repo: "lemma-android"
+    title: "bug #50 Browser: the session pane sits above the gesture bar (lemma-android issue #50)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    pr: 52
     priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
