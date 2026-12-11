@@ -1,0 +1,228 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="l0890-title l0890-desc">
+  <title id="l0890-title">Signal in the mist</title>
+  <desc id="l0890-desc">A striped signal tower sends a warm beam across a misty harbor. Long banks of fog cover the distant hills, a sailboat approaches, and a timepiece sits near the water.</desc>
+  <defs>
+    <clipPath id="l0890-harbour-fog">
+      <path d="M65 306 Q76 248 123 207 Q141 165 193 148 Q241 107 285 115 Q324 75 384 100 Q431 89 465 124 Q523 137 543 182 Q580 215 576 266 Q583 310 535 335 Q489 353 437 358 Q342 389 267 364 Q206 353 165 373 Q109 392 70 355 Q57 338 65 306Z" fill="#F8F5EF" />
+    </clipPath>
+    <linearGradient id="l0890-harbour-air" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B9EA7" />
+      <stop offset="35%" stop-color="#BDBDB6" />
+      <stop offset="67%" stop-color="#D6C7A8" />
+      <stop offset="100%" stop-color="#8CA9A1" />
+    </linearGradient>
+    <linearGradient id="l0890-harbour-water" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A9B9AE" />
+      <stop offset="53%" stop-color="#83A8A2" />
+      <stop offset="100%" stop-color="#527F85" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b4b7a0" />
+      <stop offset="24%" stop-color="#728679" />
+      <stop offset="64%" stop-color="#627A70" />
+      <stop offset="100%" stop-color="#4a5e64" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0e4c5" />
+      <stop offset="24%" stop-color="#e2dabe" />
+      <stop offset="64%" stop-color="#DFD7BD" />
+      <stop offset="100%" stop-color="#959692" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbad93" />
+      <stop offset="24%" stop-color="#bc7361" />
+      <stop offset="64%" stop-color="#B46555" />
+      <stop offset="100%" stop-color="#7b5153" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbad93" />
+      <stop offset="24%" stop-color="#bc7361" />
+      <stop offset="64%" stop-color="#B46555" />
+      <stop offset="100%" stop-color="#7b5153" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d49ca3" />
+      <stop offset="24%" stop-color="#ae5380" />
+      <stop offset="64%" stop-color="#A54277" />
+      <stop offset="100%" stop-color="#723c68" />
+    </linearGradient>
+    <linearGradient id="l0890-fresnel-lens" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BC8A50" />
+      <stop offset="42%" stop-color="#FFF0B9" />
+      <stop offset="100%" stop-color="#E7A958" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-11" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d49ca3" />
+      <stop offset="24%" stop-color="#ae5380" />
+      <stop offset="64%" stop-color="#A54277" />
+      <stop offset="100%" stop-color="#723c68" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-12" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d49ca3" />
+      <stop offset="24%" stop-color="#ae5380" />
+      <stop offset="64%" stop-color="#A54277" />
+      <stop offset="100%" stop-color="#723c68" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-13" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d49ca3" />
+      <stop offset="24%" stop-color="#ae5380" />
+      <stop offset="64%" stop-color="#A54277" />
+      <stop offset="100%" stop-color="#723c68" />
+    </linearGradient>
+    <linearGradient id="l0890-enamel-14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fad08f" />
+      <stop offset="24%" stop-color="#f5b459" />
+      <stop offset="64%" stop-color="#F4AD4C" />
+      <stop offset="100%" stop-color="#a17d4e" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#l0890-harbour-fog)">
+    <path d="M65 306 Q76 248 123 207 Q141 165 193 148 Q241 107 285 115 Q324 75 384 100 Q431 89 465 124 Q523 137 543 182 Q580 215 576 266 Q583 310 535 335 Q489 353 437 358 Q342 389 267 364 Q206 353 165 373 Q109 392 70 355 Q57 338 65 306Z" fill="url(#l0890-harbour-air)" />
+    <circle cx="435" cy="146" r="39" fill="#E6C69F" opacity="0.64" />
+    <path d="M43 255 Q119 175 173 201 Q212 151 268 180 Q319 204 363 164 Q408 140 461 170 Q515 141 593 171 V285 H43Z" fill="#91A6A2" />
+    <path d="M48 275 Q119 228 163 239 Q207 195 262 224 Q285 244 327 229 Q367 188 407 203 Q463 231 516 201 Q554 183 598 204 V291 H46Z" fill="#728F91" />
+    <path d="M49 268 Q185 242 266 266 Q363 282 458 241 Q517 228 595 243 V393 H46Z" fill="url(#l0890-harbour-water)" />
+    <path d="M36 197 C95 182 149 203 207 194 S327 182 400 191 S514 181 600 178 L600 189 Q484 203 410 199 T231 205 Q117 212 36 205Z" fill="#E8DFCC" opacity="0.63" />
+    <path d="M36 225 C95 210 149 231 207 222 S327 210 400 219 S514 209 600 206 L600 217 Q484 231 410 227 T231 233 Q117 240 36 233Z" fill="#E4DFD1" opacity="0.59" />
+    <path d="M36 251 C95 236 149 257 207 248 S327 236 400 245 S514 235 600 232 L600 243 Q484 257 410 253 T231 259 Q117 266 36 259Z" fill="#DEDACC" opacity="0.66" />
+    <path d="M73 275 c2.86 -1.6 4.18 1.6 7.26 0 s4.4 1.6 7.26 0 s4.4 1.6 7.48 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M116 288 c3.9 -1.6 5.7 1.6 9.9 0 s6 1.6 9.9 0 s6 1.6 10.2 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M159 301 c4.94 -1.6 7.22 1.6 12.54 0 s7.6 1.6 12.54 0 s7.6 1.6 12.92 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M202 314 c5.98 -1.6 8.74 1.6 15.18 0 s9.2 1.6 15.18 0 s9.2 1.6 15.64 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M245 327 c7.02 -1.6 10.26 1.6 17.82 0 s10.8 1.6 17.82 0 s10.8 1.6 18.36 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M288 280 c8.06 -1.6 11.78 1.6 20.46 0 s12.4 1.6 20.46 0 s12.4 1.6 21.08 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M331 293 c2.86 -1.6 4.18 1.6 7.26 0 s4.4 1.6 7.26 0 s4.4 1.6 7.48 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M374 306 c3.9 -1.6 5.7 1.6 9.9 0 s6 1.6 9.9 0 s6 1.6 10.2 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M417 319 c4.94 -1.6 7.22 1.6 12.54 0 s7.6 1.6 12.54 0 s7.6 1.6 12.92 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M460 332 c5.98 -1.6 8.74 1.6 15.18 0 s9.2 1.6 15.18 0 s9.2 1.6 15.64 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M80 285 c7.02 -1.6 10.26 1.6 17.82 0 s10.8 1.6 17.82 0 s10.8 1.6 18.36 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M123 298 c8.06 -1.6 11.78 1.6 20.46 0 s12.4 1.6 20.46 0 s12.4 1.6 21.08 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M166 311 c2.86 -1.6 4.18 1.6 7.26 0 s4.4 1.6 7.26 0 s4.4 1.6 7.48 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M209 324 c3.9 -1.6 5.7 1.6 9.9 0 s6 1.6 9.9 0 s6 1.6 10.2 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M252 277 c4.94 -1.6 7.22 1.6 12.54 0 s7.6 1.6 12.54 0 s7.6 1.6 12.92 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M295 290 c5.98 -1.6 8.74 1.6 15.18 0 s9.2 1.6 15.18 0 s9.2 1.6 15.64 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M338 303 c7.02 -1.6 10.26 1.6 17.82 0 s10.8 1.6 17.82 0 s10.8 1.6 18.36 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M381 316 c8.06 -1.6 11.78 1.6 20.46 0 s12.4 1.6 20.46 0 s12.4 1.6 21.08 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M424 329 c2.86 -1.6 4.18 1.6 7.26 0 s4.4 1.6 7.26 0 s4.4 1.6 7.48 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M467 282 c3.9 -1.6 5.7 1.6 9.9 0 s6 1.6 9.9 0 s6 1.6 10.2 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M87 295 c4.94 -1.6 7.22 1.6 12.54 0 s7.6 1.6 12.54 0 s7.6 1.6 12.92 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M130 308 c5.98 -1.6 8.74 1.6 15.18 0 s9.2 1.6 15.18 0 s9.2 1.6 15.64 0" fill="none" stroke="#D1D6BD" stroke-width="0.78" stroke-linecap="round" />
+    <path d="M43 365 Q114 305 156 312 Q180 281 213 295 Q245 295 273 331 Q310 348 344 364 Q378 375 384 396 H41Z" fill="url(#l0890-enamel-5)" stroke="#583a60" stroke-width="1.05" />
+    <path d="M59 362 Q124 324 162 327 L175 311 L217 312 L241 329 Q263 348 284 354" fill="none" stroke="#D5C6A5" stroke-width="1" />
+    <g transform="translate(202 307) scale(1.02)" data-name="harbor signal tower and Fresnel lens">
+      <path d="M-22 -3 L-14 -91 L11 -92 L25 -3Z" fill="url(#l0890-enamel-6)" stroke="#583a60" stroke-width="1.4" />
+      <path d="M-16 -70 l31 -4 l2 15 l-36 4Z" fill="url(#l0890-enamel-7)" stroke="#583a60" stroke-width="0.67" />
+      <path d="M-19 -40 l37 -4 l2 15 l-42 4Z" fill="url(#l0890-enamel-8)" stroke="#583a60" stroke-width="0.67" />
+      <rect x="-22" y="-105" width="42" height="15" rx="1" fill="url(#l0890-enamel-9)" stroke="#583a60" stroke-width="1" />
+      <path d="M-19 -106 L-14 -126 L14 -126 L18 -106Z" fill="url(#l0890-fresnel-lens)" stroke="#583a60" stroke-width="1.05" />
+      <line x1="-13" y1="-125" x2="-13" y2="-105" stroke="#583a60" stroke-width="1.1" />
+      <line x1="0" y1="-125" x2="0" y2="-105" stroke="#583a60" stroke-width="1.1" />
+      <line x1="13" y1="-125" x2="13" y2="-105" stroke="#583a60" stroke-width="1.1" />
+      <line x1="-15" y1="-122" x2="15" y2="-122" stroke="#FFEAB6" stroke-width="0.8" />
+      <line x1="-15" y1="-118" x2="15" y2="-118" stroke="#FFEAB6" stroke-width="0.8" />
+      <line x1="-15" y1="-114" x2="15" y2="-114" stroke="#FFEAB6" stroke-width="0.8" />
+      <line x1="-15" y1="-110" x2="15" y2="-110" stroke="#FFEAB6" stroke-width="0.8" />
+      <path d="M-24 -126 L0 -142 L23 -126 L19 -123 H-18Z" fill="url(#l0890-enamel-11)" stroke="#583a60" stroke-width="1.1" />
+      <line x1="0" y1="-142" x2="0" y2="-149" stroke="#583a60" stroke-width="1.25" />
+      <circle cx="0" cy="-150" r="2.4" fill="#E5BD67" stroke="#583a60" stroke-width="0.6" />
+      <rect x="-7" y="-21" width="14" height="19" rx="4" fill="url(#l0890-enamel-12)" stroke="#583a60" stroke-width="0.8" />
+      <circle cx="3" cy="-11" r="1.1" fill="#DEBF76" />
+      <path d="M-27 -91 H25 M-20 -91 V-99 M-9 -91 V-99 M7 -91 V-99 M20 -91 V-99" fill="none" stroke="#583a60" stroke-width="0.82" />
+      <path d="M17 -117 L171 -135 L168 -103Z" fill="#F6DCA2" fill-opacity="0.31" />
+    </g>
+    <path d="M309 312 Q354 291 391 300 Q430 290 480 273 Q529 254 591 273" fill="none" stroke="#E4DCC7" stroke-width="3.1" opacity="0.6" stroke-linecap="round" />
+    <g transform="translate(487 274) rotate(1) scale(0.4)">
+      <path d="M-63 -25 Q-27 -14 13 -18 L62 -26 L48 -5 Q21 3 -37 -3Z" fill="url(#l0890-enamel-13)" stroke="#583a60" stroke-width="2.1" />
+      <path d="M-57 -22 Q0 -10 57 -23" fill="none" stroke="#FFF0CC" stroke-width="2.5" />
+      <line x1="-4" y1="-119" x2="-4" y2="-20" stroke="#583a60" stroke-width="3.1" />
+      <path d="M-8 -112 L-8 -28 L-53 -29 Q-20 -64 -8 -112Z" fill="#9ad1b3" stroke="#583a60" stroke-width="1.6" />
+      <path d="M1 -101 L49 -31 Q20 -39 0 -29Z" fill="#f6b75f" stroke="#583a60" stroke-width="1.5" />
+      <path d="M-10 -86 Q-19 -75 -22 -67" fill="none" stroke="#4DBAA0" stroke-width="1.2" />
+      <path d="M-12 -67 Q-24 -57 -29 -51" fill="none" stroke="#4DBAA0" stroke-width="1.2" />
+      <path d="M-14 -48 Q-29 -39 -36 -35" fill="none" stroke="#4DBAA0" stroke-width="1.2" />
+      <path d="M-4 -118 Q14 -128 32 -117 L8 -109 L-4 -111Z" fill="#F4AD4C" stroke="#583a60" stroke-width="1.1" />
+      <path d="M-2 -108 L56 -24 M-6 -104 L-58 -24" fill="none" stroke="#583a60" stroke-width="0.8" />
+      <circle cx="-25" cy="-11" r="2.1" fill="#FFF0CC" />
+      <circle cx="-10" cy="-11" r="2.1" fill="#FFF0CC" />
+      <circle cx="5" cy="-11" r="2.1" fill="#FFF0CC" />
+      <circle cx="20" cy="-11" r="2.1" fill="#FFF0CC" />
+      <circle cx="35" cy="-11" r="2.1" fill="#FFF0CC" />
+    </g>
+  </g>
+  <path d="M65 306 Q76 248 123 207 Q141 165 193 148 Q241 107 285 115 Q324 75 384 100 Q431 89 465 124 Q523 137 543 182 Q580 215 576 266 Q583 310 535 335 Q489 353 437 358 Q342 389 267 364 Q206 353 165 373 Q109 392 70 355 Q57 338 65 306Z" fill="none" stroke="#767785" stroke-width="1" />
+  <g transform="translate(464 347) rotate(9) scale(0.52)">
+    <path d="M-19 -11 L-27 0 M19 -11 L27 0" fill="none" stroke="#583a60" stroke-width="4" stroke-linecap="round" />
+    <circle cx="0" cy="-52" r="44" fill="url(#l0890-enamel-14)" stroke="#583a60" stroke-width="2.1" />
+    <circle cx="0" cy="-52" r="36" fill="#FFF0CC" stroke="#583a60" stroke-width="1.3" />
+    <line x1="29" y1="-52" x2="33" y2="-52" stroke="#583a60" stroke-width="1.6" />
+    <line x1="25.115" y1="-37.5" x2="28.579" y2="-35.5" stroke="#583a60" stroke-width="0.9" />
+    <line x1="14.5" y1="-26.885" x2="16.5" y2="-23.421" stroke="#583a60" stroke-width="0.9" />
+    <line x1="0" y1="-23" x2="0" y2="-19" stroke="#583a60" stroke-width="1.6" />
+    <line x1="-14.5" y1="-26.885" x2="-16.5" y2="-23.421" stroke="#583a60" stroke-width="0.9" />
+    <line x1="-25.115" y1="-37.5" x2="-28.579" y2="-35.5" stroke="#583a60" stroke-width="0.9" />
+    <line x1="-29" y1="-52" x2="-33" y2="-52" stroke="#583a60" stroke-width="1.6" />
+    <line x1="-25.115" y1="-66.5" x2="-28.579" y2="-68.5" stroke="#583a60" stroke-width="0.9" />
+    <line x1="-14.5" y1="-77.115" x2="-16.5" y2="-80.579" stroke="#583a60" stroke-width="0.9" />
+    <line x1="0" y1="-81" x2="0" y2="-85" stroke="#583a60" stroke-width="1.6" />
+    <line x1="14.5" y1="-77.115" x2="16.5" y2="-80.579" stroke="#583a60" stroke-width="0.9" />
+    <line x1="25.115" y1="-66.5" x2="28.579" y2="-68.5" stroke="#583a60" stroke-width="0.9" />
+    <path d="M-16 -61 L0 -52 L13 -73" fill="none" stroke="#583a60" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="0" y1="-52" x2="19" y2="-42" stroke="#F4AD4C" stroke-width="1.35" />
+    <circle cx="0" cy="-52" r="3.3" fill="#4DBAA0" stroke="#583a60" stroke-width="0.8" />
+    <path d="M-45 -85 Q-34 -107 -17 -92Z M18 -92 Q36 -106 45 -84Z" fill="#4DBAA0" stroke="#583a60" stroke-width="1.5" />
+    <path d="M-20 -91 L-24 -84 M20 -91 L24 -84" fill="none" stroke="#583a60" stroke-width="2" />
+    <g data-name="construction and material details">
+      <line x1="31.825" y1="-48.655" x2="32.819" y2="-48.551" stroke="#583a60" stroke-width="0.46" />
+      <line x1="31.301" y1="-45.347" x2="32.279" y2="-45.139" stroke="#583a60" stroke-width="0.46" />
+      <line x1="30.434" y1="-42.111" x2="31.385" y2="-41.802" stroke="#583a60" stroke-width="0.46" />
+      <line x1="29.233" y1="-38.984" x2="30.147" y2="-38.578" stroke="#583a60" stroke-width="0.46" />
+      <line x1="25.889" y1="-33.191" x2="26.698" y2="-32.603" stroke="#583a60" stroke-width="0.46" />
+      <line x1="23.781" y1="-30.588" x2="24.524" y2="-29.919" stroke="#583a60" stroke-width="0.46" />
+      <line x1="21.412" y1="-28.219" x2="22.081" y2="-27.476" stroke="#583a60" stroke-width="0.46" />
+      <line x1="18.809" y1="-26.111" x2="19.397" y2="-25.302" stroke="#583a60" stroke-width="0.46" />
+      <line x1="13.016" y1="-22.767" x2="13.422" y2="-21.853" stroke="#583a60" stroke-width="0.46" />
+      <line x1="9.889" y1="-21.566" x2="10.198" y2="-20.615" stroke="#583a60" stroke-width="0.46" />
+      <line x1="6.653" y1="-20.699" x2="6.861" y2="-19.721" stroke="#583a60" stroke-width="0.46" />
+      <line x1="3.345" y1="-20.175" x2="3.449" y2="-19.181" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-3.345" y1="-20.175" x2="-3.449" y2="-19.181" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-6.653" y1="-20.699" x2="-6.861" y2="-19.721" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-9.889" y1="-21.566" x2="-10.198" y2="-20.615" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-13.016" y1="-22.767" x2="-13.422" y2="-21.853" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-18.809" y1="-26.111" x2="-19.397" y2="-25.302" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-21.412" y1="-28.219" x2="-22.081" y2="-27.476" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-23.781" y1="-30.588" x2="-24.524" y2="-29.919" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-25.889" y1="-33.191" x2="-26.698" y2="-32.603" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-29.233" y1="-38.984" x2="-30.147" y2="-38.578" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-30.434" y1="-42.111" x2="-31.385" y2="-41.802" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-31.301" y1="-45.347" x2="-32.279" y2="-45.139" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-31.825" y1="-48.655" x2="-32.819" y2="-48.551" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-31.825" y1="-55.345" x2="-32.819" y2="-55.449" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-31.301" y1="-58.653" x2="-32.279" y2="-58.861" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-30.434" y1="-61.889" x2="-31.385" y2="-62.198" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-29.233" y1="-65.016" x2="-30.147" y2="-65.422" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-25.889" y1="-70.809" x2="-26.698" y2="-71.397" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-23.781" y1="-73.412" x2="-24.524" y2="-74.081" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-21.412" y1="-75.781" x2="-22.081" y2="-76.524" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-18.809" y1="-77.889" x2="-19.397" y2="-78.698" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-13.016" y1="-81.233" x2="-13.422" y2="-82.147" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-9.889" y1="-82.434" x2="-10.198" y2="-83.385" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-6.653" y1="-83.301" x2="-6.861" y2="-84.279" stroke="#583a60" stroke-width="0.46" />
+      <line x1="-3.345" y1="-83.825" x2="-3.449" y2="-84.819" stroke="#583a60" stroke-width="0.46" />
+      <line x1="3.345" y1="-83.825" x2="3.449" y2="-84.819" stroke="#583a60" stroke-width="0.46" />
+      <line x1="6.653" y1="-83.301" x2="6.861" y2="-84.279" stroke="#583a60" stroke-width="0.46" />
+      <line x1="9.889" y1="-82.434" x2="10.198" y2="-83.385" stroke="#583a60" stroke-width="0.46" />
+      <line x1="13.016" y1="-81.233" x2="13.422" y2="-82.147" stroke="#583a60" stroke-width="0.46" />
+      <line x1="18.809" y1="-77.889" x2="19.397" y2="-78.698" stroke="#583a60" stroke-width="0.46" />
+      <line x1="21.412" y1="-75.781" x2="22.081" y2="-76.524" stroke="#583a60" stroke-width="0.46" />
+      <line x1="23.781" y1="-73.412" x2="24.524" y2="-74.081" stroke="#583a60" stroke-width="0.46" />
+      <line x1="25.889" y1="-70.809" x2="26.698" y2="-71.397" stroke="#583a60" stroke-width="0.46" />
+      <line x1="29.233" y1="-65.016" x2="30.147" y2="-65.422" stroke="#583a60" stroke-width="0.46" />
+      <line x1="30.434" y1="-61.889" x2="31.385" y2="-62.198" stroke="#583a60" stroke-width="0.46" />
+      <line x1="31.301" y1="-58.653" x2="32.279" y2="-58.861" stroke="#583a60" stroke-width="0.46" />
+      <line x1="31.825" y1="-55.345" x2="32.819" y2="-55.449" stroke="#583a60" stroke-width="0.46" />
+      <path d="M-11 -96 L8 -96 M-4 -99 L4 -99" fill="none" stroke="#4DBAA0" stroke-width="1.15" />
+      <path d="M-36.82 -67.629 A40 40 0 0 1 -14.984 -89.087" fill="none" stroke="#FFF0CC" stroke-width="0.95" />
+    </g>
+  </g>
+</svg>

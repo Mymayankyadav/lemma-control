@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="l0101-title l0101-desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="l0101-title">The carousel of cues</title>
+  <desc id="l0101-desc">A rotating carousel carries five colored concept cards. A half-open index drawer, a ring of prompts and a brass key occupy the display base.</desc>
+  <defs>
+    <radialGradient id="l0101-contact-shade" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#304353" stop-opacity="0.93"/>
+      <stop offset="52%" stop-color="#425867" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#6B7D7D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="l0101-wash-1" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#caac8e"/>
+      <stop offset="32%" stop-color="#bb9675"/>
+      <stop offset="67%" stop-color="#B48B68"/>
+      <stop offset="100%" stop-color="#957863"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-2" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#e2c49f"/>
+      <stop offset="32%" stop-color="#d9b58a"/>
+      <stop offset="67%" stop-color="#D5AD80"/>
+      <stop offset="100%" stop-color="#ae9276"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-3" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ba9d83"/>
+      <stop offset="32%" stop-color="#a78266"/>
+      <stop offset="67%" stop-color="#9D7558"/>
+      <stop offset="100%" stop-color="#836756"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-4" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#95887c"/>
+      <stop offset="32%" stop-color="#77675d"/>
+      <stop offset="67%" stop-color="#68574E"/>
+      <stop offset="100%" stop-color="#594f4f"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-5" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#e7d7b9"/>
+      <stop offset="32%" stop-color="#e0cdac"/>
+      <stop offset="67%" stop-color="#DDC8A5"/>
+      <stop offset="100%" stop-color="#b5a793"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-6" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#eadfbf"/>
+      <stop offset="32%" stop-color="#e4d8b4"/>
+      <stop offset="67%" stop-color="#E1D4AE"/>
+      <stop offset="100%" stop-color="#b8b19a"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-7" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#bed7c0"/>
+      <stop offset="32%" stop-color="#abcdb5"/>
+      <stop offset="67%" stop-color="#a2c8af"/>
+      <stop offset="100%" stop-color="#86a79a"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-8" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#cbd0dc"/>
+      <stop offset="32%" stop-color="#bcc5d9"/>
+      <stop offset="67%" stop-color="#b5bfd7"/>
+      <stop offset="100%" stop-color="#95a0ba"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-9" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fcd6b8"/>
+      <stop offset="32%" stop-color="#fbccab"/>
+      <stop offset="67%" stop-color="#fac7a4"/>
+      <stop offset="100%" stop-color="#cba792"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-10" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d8be9e"/>
+      <stop offset="32%" stop-color="#cdad89"/>
+      <stop offset="67%" stop-color="#C8A47F"/>
+      <stop offset="100%" stop-color="#a48b75"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-11" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#bfa083"/>
+      <stop offset="32%" stop-color="#ad8766"/>
+      <stop offset="67%" stop-color="#A47A58"/>
+      <stop offset="100%" stop-color="#886b56"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-12" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#af9581"/>
+      <stop offset="32%" stop-color="#987864"/>
+      <stop offset="67%" stop-color="#8D6A55"/>
+      <stop offset="100%" stop-color="#765e54"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-13" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d1b092"/>
+      <stop offset="32%" stop-color="#c49b79"/>
+      <stop offset="67%" stop-color="#BD916D"/>
+      <stop offset="100%" stop-color="#9c7d67"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-14" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FBE0A5"/>
+      <stop offset="31%" stop-color="#EDBD63"/>
+      <stop offset="57%" stop-color="#D99F42"/>
+      <stop offset="75%" stop-color="#E7B454"/>
+      <stop offset="100%" stop-color="#A9783F"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-15" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7e9de7"/>
+      <stop offset="32%" stop-color="#5982e7"/>
+      <stop offset="67%" stop-color="#4775E7"/>
+      <stop offset="100%" stop-color="#4067c6"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-16" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#a0b3e2"/>
+      <stop offset="32%" stop-color="#859fe1"/>
+      <stop offset="67%" stop-color="#7795e0"/>
+      <stop offset="100%" stop-color="#6580c1"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-17" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f7dda6"/>
+      <stop offset="32%" stop-color="#f5d593"/>
+      <stop offset="67%" stop-color="#f4d189"/>
+      <stop offset="100%" stop-color="#c6ae7d"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-18" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d3b9c6"/>
+      <stop offset="32%" stop-color="#c6a7bc"/>
+      <stop offset="67%" stop-color="#c09eb7"/>
+      <stop offset="100%" stop-color="#9e87a1"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-19" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ac87b9"/>
+      <stop offset="32%" stop-color="#9566ac"/>
+      <stop offset="67%" stop-color="#8956A5"/>
+      <stop offset="100%" stop-color="#734f93"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-20" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#facdaf"/>
+      <stop offset="32%" stop-color="#f9c09f"/>
+      <stop offset="67%" stop-color="#f8ba97"/>
+      <stop offset="100%" stop-color="#ca9d88"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-21" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f6ab8e"/>
+      <stop offset="32%" stop-color="#f39575"/>
+      <stop offset="67%" stop-color="#F28A68"/>
+      <stop offset="100%" stop-color="#c57763"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-22" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#a9ceb9"/>
+      <stop offset="32%" stop-color="#90c1ac"/>
+      <stop offset="67%" stop-color="#84bba5"/>
+      <stop offset="100%" stop-color="#6f9d93"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-23" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#5dada1"/>
+      <stop offset="32%" stop-color="#2e978d"/>
+      <stop offset="67%" stop-color="#178C83"/>
+      <stop offset="100%" stop-color="#1a7978"/>
+    </linearGradient>
+    <linearGradient id="l0101-wash-24" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#bac5de"/>
+      <stop offset="32%" stop-color="#a7b6db"/>
+      <stop offset="67%" stop-color="#9dafda"/>
+      <stop offset="100%" stop-color="#8394bc"/>
+    </linearGradient>
+  </defs>
+  <g id="l0101-material-setting">
+    <ellipse cx="318" cy="338" rx="202" ry="31" fill="#788598" opacity="0.09"/>
+    <ellipse cx="319" cy="337" rx="159.58" ry="19.84" fill="#788598" opacity="0.13"/>
+    <path d="M133.0 304 A184.0 44.16 0 0 0 501.0 304 V324 A184.0 44.16 0 0 1 133.0 324 Z" fill="#426bcf" stroke="#253451" stroke-width="2"/>
+    <ellipse cx="317" cy="304" rx="184" ry="44.16" fill="#9aacdb" stroke="#253451" stroke-width="2"/>
+    <path d="M141.0 323 A176.0 34.4448 0 0 0 493.0 323" fill="none" stroke="#619bd9" stroke-width="1.4"/>
+    <line x1="493.872" y1="321.172" x2="493.872" y2="332.172" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="478.855" y1="330.004" x2="478.855" y2="341.004" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="456.287" y1="337.855" x2="456.287" y2="348.855" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="427.22" y1="344.36" x2="427.22" y2="355.36" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="393.011" y1="349.216" x2="393.011" y2="360.216" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="355.256" y1="352.195" x2="355.256" y2="363.195" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="315.715" y1="353.159" x2="315.715" y2="364.159" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="276.235" y1="352.063" x2="276.235" y2="363.063" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="238.657" y1="348.957" x2="238.657" y2="359.957" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="204.733" y1="343.988" x2="204.733" y2="354.988" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="176.048" y1="337.386" x2="176.048" y2="348.386" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="153.939" y1="329.459" x2="153.939" y2="340.459" stroke="#3d62ba" stroke-width="0.9"/>
+    <line x1="139.437" y1="320.578" x2="139.437" y2="331.578" stroke="#3d62ba" stroke-width="0.9"/>
+  </g>
+  <ellipse cx="189.158" cy="325.982" rx="44.226" ry="5.46" fill="url(#l0101-contact-shade)" opacity="0.21" transform="rotate(-3 189.158 325.982)"/>
+  <g id="l0101-open-index-drawer-1">
+    <g transform="translate(181 283) rotate(-7) scale(0.78 0.78)">
+      <path d="M-61 -41 L39 -52 L61 -36 V40 L-40 55 L-62 41Z" fill="url(#l0101-wash-1)" stroke="#253451" stroke-width="1.68"/>
+      <path d="M-61 -41 L39 -52 L61 -36 L-40 -22Z" fill="url(#l0101-wash-2)" stroke="#253451" stroke-width="1.1"/>
+      <path d="M-61 -41 L-40 -22 V55 L-62 41Z" fill="url(#l0101-wash-3)" stroke="#253451" stroke-width="1.12"/>
+      <path d="M-51 -39.0 q11.040000000000001 -1.98 21.6 -0.6900000000000001 t24.0 -0.96" fill="none" stroke="#AA8965" stroke-width="1"/>
+      <path d="M-48 -37.92 q11.040000000000001 -1.98 21.6 -0.6900000000000001 t24.0 -0.96" fill="none" stroke="#AA8965" stroke-width="0.82"/>
+      <path d="M-36 -19 L56 -32 V-5 L-36 9Z" fill="url(#l0101-wash-4)" stroke="#253451" stroke-width="1.04"/>
+      <path d="M-32 -13 L53 -25 L66 -11 L-21 2Z" fill="url(#l0101-wash-5)" stroke="#253451" stroke-width="0.93"/>
+      <path d="M-27 -13 L47 -24 L53 -16 L-21 -5Z" fill="url(#l0101-wash-6)" stroke="#253451" stroke-width="0.62"/>
+      <path d="M-17 -8 l-2 -12 l24 -3 l3 11z" fill="url(#l0101-wash-7)" stroke="#253451" stroke-width="0.75"/>
+      <path d="M-18 -19 l12 -1.5" fill="none" stroke="#178C83" stroke-width="1.55"/>
+      <path d="M6 -11 l-2 -12 l24 -3 l3 11z" fill="url(#l0101-wash-8)" stroke="#253451" stroke-width="0.75"/>
+      <path d="M5 -22 l12 -1.5" fill="none" stroke="#4775E7" stroke-width="1.55"/>
+      <path d="M27 -14 l-2 -12 l24 -3 l3 11z" fill="url(#l0101-wash-9)" stroke="#253451" stroke-width="0.75"/>
+      <path d="M26 -25 l12 -1.5" fill="none" stroke="#F28A68" stroke-width="1.55"/>
+      <path d="M-39 -4 L48 -18 L69 -9 L-21 6Z" fill="url(#l0101-wash-10)" stroke="#253451" stroke-width="1"/>
+      <path d="M-21 5 L69 -9 V11 L-21 27Z" fill="url(#l0101-wash-11)" stroke="#253451" stroke-width="1.1"/>
+      <path d="M-39 -4 L-21 5 V27 L-39 16Z" fill="url(#l0101-wash-12)" stroke="#253451" stroke-width="1"/>
+      <path d="M9 10 Q20 18 31 7" fill="none" stroke="#253451" stroke-width="2.9"/>
+      <path d="M9 10 Q20 18 31 7" fill="none" stroke="#EAB54D" stroke-width="1.65"/>
+      <path d="M-35 25 L55 11 V35 L-35 50Z" fill="url(#l0101-wash-13)" stroke="#253451" stroke-width="1"/>
+      <rect x="0" y="30" width="19" height="5.7" rx="1.3" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.72" transform="rotate(-8 0 30)"/>
+      <path d="M-31 45 L51 32 M-16 23 L65 9" fill="none" stroke="#E3B98D" stroke-width="0.8"/>
+    </g>
+  </g>
+  <ellipse cx="342.315" cy="301.658" rx="87.98" ry="11.97" fill="url(#l0101-contact-shade)" opacity="0.21" transform="rotate(-3 342.315 301.658)"/>
+  <g id="l0101-carousel-2">
+    <g transform="translate(331 212) rotate(-3) scale(1.71 1.71)">
+      <path d="M-54 44 Q-52 30 -5 29 Q42 26 54 40 V48 Q35 61 -8 60 Q-45 59 -54 49Z" fill="url(#l0101-wash-15)" stroke="#253451" stroke-width="1.4"/>
+      <ellipse cx="0" cy="42" rx="54" ry="13" fill="url(#l0101-wash-16)" stroke="#253451" stroke-width="1.28"/>
+      <ellipse cx="0" cy="41" rx="16" ry="4.1" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.9"/>
+      <path d="M-5 40 L-5 -9 L-2 -45 L3 -46 L5 -7 L6 40Z" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="1.1"/>
+      <ellipse cx="0" cy="-4" rx="59" ry="19.8" fill="none" stroke="#253451" stroke-width="3.8"/>
+      <ellipse cx="0" cy="-4" rx="59" ry="19.8" fill="none" stroke="url(#l0101-wash-14)" stroke-width="2.15"/>
+      <path d="M0 -4 L-49.887136900862934 -13.83722723078204" fill="none" stroke="#d49a52" stroke-width="1.42"/>
+      <circle cx="-49.887" cy="-13.837" r="1.45" fill="#EAB54D" stroke="#253451" stroke-width="0.55"/>
+      <path d="M0 -4 L2.031150708085563 -23.08836479606473" fill="none" stroke="#d49a52" stroke-width="1.42"/>
+      <circle cx="2.031" cy="-23.088" r="1.45" fill="#EAB54D" stroke="#253451" stroke-width="0.55"/>
+      <path d="M0 -4 L50.40267850025433 -13.549999999999999" fill="none" stroke="#d49a52" stroke-width="1.42"/>
+      <circle cx="50.403" cy="-13.55" r="1.45" fill="#EAB54D" stroke="#253451" stroke-width="0.55"/>
+      <path d="M0 -4 L42.56478543423573 9.026168677193722" fill="none" stroke="#d49a52" stroke-width="1.42"/>
+      <circle cx="42.565" cy="9.026" r="1.45" fill="#EAB54D" stroke="#253451" stroke-width="0.55"/>
+      <path d="M0 -4 L-21.802103736806085 13.709211622225641" fill="none" stroke="#d49a52" stroke-width="1.42"/>
+      <circle cx="-21.802" cy="13.709" r="1.45" fill="#EAB54D" stroke="#253451" stroke-width="0.55"/>
+      <path d="M0 -4 L-53.96210033578702 3.154985934243924" fill="none" stroke="#d49a52" stroke-width="1.42"/>
+      <circle cx="-53.962" cy="3.155" r="1.45" fill="#EAB54D" stroke="#253451" stroke-width="0.55"/>
+      <circle cx="0" cy="-45" r="3.3" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.85"/>
+      <line x1="0" y1="-4" x2="-32.2" y2="-7.2" stroke="#253451" stroke-width="2.2"/>
+      <line x1="0" y1="-4" x2="-32.2" y2="-7.2" stroke="#EAB54D" stroke-width="1.25"/>
+      <g transform="translate(-34 -24) rotate(-15) scale(1 1)">
+        <rect x="-16.8" y="-27" width="34.3" height="49.6" rx="2.7" fill="url(#l0101-wash-17)" stroke="#253451" stroke-width="1.23"/>
+        <rect x="-13.6" y="-23.6" width="27.9" height="4.2" rx="0.8" fill="url(#l0101-wash-14)"/>
+        <g transform="translate(0 -0.5) rotate(0) scale(0.42 0.42)">
+          <path d="M-20 -13 l3 3 l6 -7" fill="none" stroke="#EAB54D" stroke-width="2"/>
+          <line x1="-6" y1="-13" x2="20" y2="-13" stroke="#65758C" stroke-width="1.4"/>
+          <path d="M-20 -2 l3 3 l6 -7" fill="none" stroke="#EAB54D" stroke-width="2"/>
+          <line x1="-6" y1="-2" x2="17" y2="-2" stroke="#65758C" stroke-width="1.4"/>
+          <path d="M-20 9 l3 3 l6 -7" fill="none" stroke="#EAB54D" stroke-width="2"/>
+          <line x1="-6" y1="9" x2="14" y2="9" stroke="#65758C" stroke-width="1.4"/>
+        </g>
+        <rect x="-4.8" y="15" width="9.6" height="9" rx="1.65" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.77"/>
+        <line x1="-3.2" y1="17.6" x2="3.1" y2="17.6" stroke="#FFF0CC" stroke-width="0.75"/>
+        <circle cx="0" cy="21.2" r="1.2" fill="#BA7958" stroke="#253451" stroke-width="0.45"/>
+      </g>
+      <line x1="0" y1="-4" x2="0.8" y2="-19.2" stroke="#253451" stroke-width="2.2"/>
+      <line x1="0" y1="-4" x2="0.8" y2="-19.2" stroke="#EAB54D" stroke-width="1.25"/>
+      <g transform="translate(-1 -36) rotate(-3) scale(1 1)">
+        <rect x="-16.8" y="-27" width="34.3" height="49.6" rx="2.7" fill="url(#l0101-wash-18)" stroke="#253451" stroke-width="1.23"/>
+        <rect x="-13.6" y="-23.6" width="27.9" height="4.2" rx="0.8" fill="url(#l0101-wash-19)"/>
+        <g transform="translate(0 -0.5) rotate(0) scale(0.42 0.42)">
+          <circle cx="-8" cy="0" r="16" fill="none" stroke="#8956A5" stroke-width="2.4"/>
+          <circle cx="9" cy="0" r="16" fill="none" stroke="#DB6C91" stroke-width="2.4"/>
+        </g>
+        <rect x="-4.8" y="15" width="9.6" height="9" rx="1.65" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.77"/>
+        <line x1="-3.2" y1="17.6" x2="3.1" y2="17.6" stroke="#FFF0CC" stroke-width="0.75"/>
+        <circle cx="0" cy="21.2" r="1.2" fill="#BA7958" stroke="#253451" stroke-width="0.45"/>
+      </g>
+      <line x1="0" y1="-4" x2="41.8" y2="-3.2" stroke="#253451" stroke-width="2.2"/>
+      <line x1="0" y1="-4" x2="41.8" y2="-3.2" stroke="#EAB54D" stroke-width="1.25"/>
+      <g transform="translate(40 -20) rotate(11) scale(1 1)">
+        <rect x="-16.8" y="-27" width="34.3" height="49.6" rx="2.7" fill="url(#l0101-wash-20)" stroke="#253451" stroke-width="1.23"/>
+        <rect x="-13.6" y="-23.6" width="27.9" height="4.2" rx="0.8" fill="url(#l0101-wash-21)"/>
+        <g transform="translate(0 -0.5) rotate(0) scale(0.42 0.42)">
+          <path d="M-25 18 L-7 -22 L24 17 Z" fill="#f6cdbd" stroke="#F28A68" stroke-width="1.9"/>
+          <path d="M-7 -22 L-6 18 M-6 12 H0 V18" fill="none" stroke="#F28A68" stroke-width="1"/>
+          <circle cx="-25" cy="18" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+          <circle cx="-7" cy="-22" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+          <circle cx="24" cy="17" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+        </g>
+        <rect x="-4.8" y="15" width="9.6" height="9" rx="1.65" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.77"/>
+        <line x1="-3.2" y1="17.6" x2="3.1" y2="17.6" stroke="#FFF0CC" stroke-width="0.75"/>
+        <circle cx="0" cy="21.2" r="1.2" fill="#BA7958" stroke="#253451" stroke-width="0.45"/>
+      </g>
+      <line x1="0" y1="-4" x2="-41.2" y2="20.8" stroke="#253451" stroke-width="2.2"/>
+      <line x1="0" y1="-4" x2="-41.2" y2="20.8" stroke="#EAB54D" stroke-width="1.25"/>
+      <g transform="translate(-43 4) rotate(-10) scale(1 1)">
+        <rect x="-16.8" y="-27" width="34.3" height="49.6" rx="2.7" fill="url(#l0101-wash-22)" stroke="#253451" stroke-width="1.23"/>
+        <rect x="-13.6" y="-23.6" width="27.9" height="4.2" rx="0.8" fill="url(#l0101-wash-23)"/>
+        <g transform="translate(0 -0.5) rotate(0) scale(0.42 0.42)">
+          <polyline points="-23,6 -8,-17" fill="none" stroke="#178C83" stroke-width="1.65"/>
+          <polyline points="-23,6 -6,17" fill="none" stroke="#178C83" stroke-width="1.65"/>
+          <polyline points="-8,-17 10,-3" fill="none" stroke="#178C83" stroke-width="1.65"/>
+          <polyline points="10,-3 25,-15" fill="none" stroke="#178C83" stroke-width="1.65"/>
+          <polyline points="10,-3 18,16" fill="none" stroke="#178C83" stroke-width="1.65"/>
+          <polyline points="18,16 -6,17" fill="none" stroke="#178C83" stroke-width="1.65"/>
+          <polyline points="10,-3 -6,17" fill="none" stroke="#178C83" stroke-width="1.65"/>
+          <circle cx="-23" cy="6" r="3.4" fill="#EAB54D" stroke="#178C83" stroke-width="1.05"/>
+          <circle cx="-8" cy="-17" r="3.4" fill="#8BDAC3" stroke="#178C83" stroke-width="1.05"/>
+          <circle cx="10" cy="-3" r="3.4" fill="#8BDAC3" stroke="#178C83" stroke-width="1.05"/>
+          <circle cx="25" cy="-15" r="3.4" fill="#EAB54D" stroke="#178C83" stroke-width="1.05"/>
+          <circle cx="18" cy="16" r="3.4" fill="#8BDAC3" stroke="#178C83" stroke-width="1.05"/>
+          <circle cx="-6" cy="17" r="3.4" fill="#8BDAC3" stroke="#178C83" stroke-width="1.05"/>
+        </g>
+        <rect x="-4.8" y="15" width="9.6" height="9" rx="1.65" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.77"/>
+        <line x1="-3.2" y1="17.6" x2="3.1" y2="17.6" stroke="#FFF0CC" stroke-width="0.75"/>
+        <circle cx="0" cy="21.2" r="1.2" fill="#BA7958" stroke="#253451" stroke-width="0.45"/>
+      </g>
+      <line x1="0" y1="-4" x2="13.8" y2="25.8" stroke="#253451" stroke-width="2.2"/>
+      <line x1="0" y1="-4" x2="13.8" y2="25.8" stroke="#EAB54D" stroke-width="1.25"/>
+      <g transform="translate(12 9) rotate(7) scale(1 1)">
+        <rect x="-16.8" y="-27" width="34.3" height="49.6" rx="2.7" fill="url(#l0101-wash-24)" stroke="#253451" stroke-width="1.23"/>
+        <rect x="-13.6" y="-23.6" width="27.9" height="4.2" rx="0.8" fill="url(#l0101-wash-15)"/>
+        <g transform="translate(0 -0.5) rotate(0) scale(0.42 0.42)">
+          <line x1="-18" y1="-18" x2="-18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="-18" x2="18" y2="-18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-9" y1="-18" x2="-9" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="-9" x2="18" y2="-9" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="0" y1="-18" x2="0" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="0" x2="18" y2="0" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="9" y1="-18" x2="9" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="9" x2="18" y2="9" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="18" y1="-18" x2="18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="18" x2="18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-13" y1="14" x2="11.839" y2="-9.919" stroke="#4775E7" stroke-width="2.7"/>
+          <polygon points="11.842,-5.591 14,-12 7.514,-10.086" fill="#4775E7"/>
+        </g>
+        <rect x="-4.8" y="15" width="9.6" height="9" rx="1.65" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="0.77"/>
+        <line x1="-3.2" y1="17.6" x2="3.1" y2="17.6" stroke="#FFF0CC" stroke-width="0.75"/>
+        <circle cx="0" cy="21.2" r="1.2" fill="#BA7958" stroke="#253451" stroke-width="0.45"/>
+      </g>
+      <line x1="52" y1="42.9" x2="52" y2="44.65" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="51.36" y1="44.809" x2="51.36" y2="45.659" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="49.455" y1="46.67" x2="49.455" y2="47.52" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="46.332" y1="48.439" x2="46.332" y2="49.289" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="42.069" y1="50.071" x2="42.069" y2="51.821" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="36.77" y1="51.527" x2="36.77" y2="52.377" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="30.565" y1="52.77" x2="30.565" y2="53.62" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="23.608" y1="53.77" x2="23.608" y2="54.62" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="16.069" y1="54.503" x2="16.069" y2="56.253" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="8.135" y1="54.95" x2="8.135" y2="55.8" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="0" y1="55.1" x2="0" y2="55.95" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-8.135" y1="54.95" x2="-8.135" y2="55.8" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-16.069" y1="54.503" x2="-16.069" y2="56.253" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-23.608" y1="53.77" x2="-23.608" y2="54.62" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-30.565" y1="52.77" x2="-30.565" y2="53.62" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-36.77" y1="51.527" x2="-36.77" y2="52.377" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-42.069" y1="50.071" x2="-42.069" y2="51.821" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-46.332" y1="48.439" x2="-46.332" y2="49.289" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-49.455" y1="46.67" x2="-49.455" y2="47.52" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-51.36" y1="44.809" x2="-51.36" y2="45.659" stroke="#acb9d8" stroke-width="0.67"/>
+      <line x1="-52" y1="42.9" x2="-52" y2="44.65" stroke="#acb9d8" stroke-width="0.67"/>
+    </g>
+  </g>
+  <g id="l0101-ring-cards-3">
+    <g transform="translate(463 296) rotate(10) scale(0.74 0.74)">
+      <g transform="translate(-44 -25) rotate(24) scale(1 1)">
+        <rect x="-8" y="-9" width="108" height="74" rx="5" fill="#FFF0CC" stroke="#253451" stroke-width="1.5"/>
+        <rect x="-7" y="50" width="105" height="11" rx="3" fill="#EAB54D"/>
+      </g>
+      <g transform="translate(-44 -25) rotate(13) scale(1 1)">
+        <rect x="-8" y="-9" width="108" height="74" rx="5" fill="#FFF9E8" stroke="#253451" stroke-width="1.5"/>
+        <rect x="-7" y="50" width="105" height="11" rx="3" fill="#8956A5"/>
+      </g>
+      <g transform="translate(-44 -25) rotate(3) scale(1 1)">
+        <rect x="-8" y="-9" width="108" height="74" rx="5" fill="#FFF0CC" stroke="#253451" stroke-width="1.5"/>
+        <rect x="-7" y="50" width="105" height="11" rx="3" fill="#178C83"/>
+      </g>
+      <g transform="translate(-44 -25) rotate(-6) scale(1 1)">
+        <rect x="-8" y="-9" width="108" height="74" rx="5" fill="#FFF9E8" stroke="#253451" stroke-width="1.5"/>
+        <rect x="-7" y="50" width="105" height="11" rx="3" fill="#DB6C91"/>
+      </g>
+      <g transform="translate(-44 -25) rotate(-6) scale(1 1)">
+        <g transform="translate(41 21) rotate(0) scale(0.73 0.73)">
+          <circle cx="-8" cy="0" r="16" fill="none" stroke="#DB6C91" stroke-width="2.4"/>
+          <circle cx="9" cy="0" r="16" fill="none" stroke="#DB6C91" stroke-width="2.4"/>
+        </g>
+        <line x1="9" y1="41" x2="82" y2="41" stroke="#65758C" stroke-width="1.5" opacity="0.72"/>
+      </g>
+      <path d="M-47 -19 C-78 -21 -72 -61 -49 -62 C-33 -62 -32 -43 -37 -34" fill="none" stroke="#253451" stroke-width="5.2"/>
+      <path d="M-47 -19 C-78 -21 -72 -61 -49 -62 C-33 -62 -32 -43 -37 -34" fill="none" stroke="#EAB54D" stroke-width="3.4"/>
+      <circle cx="-46" cy="-19" r="2.3" fill="#253451"/>
+    </g>
+  </g>
+  <g id="l0101-key-4">
+    <g transform="translate(388 352) rotate(-9) scale(0.54 0.54)">
+      <path d="M-21 -8 H67 V4 H55 V13 H44 V4 H29 V10 H18 V4 H-21Z" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="1.8"/>
+      <path d="M-21 -7 Q-27 -31 -50 -27 Q-75 -25 -73 -1 Q-72 23 -50 23 Q-28 24 -21 4Z" fill="url(#l0101-wash-14)" stroke="#253451" stroke-width="1.8"/>
+      <ellipse cx="-50" cy="-2" rx="12" ry="11" fill="#FFF0CC" stroke="#253451" stroke-width="1.3"/>
+      <line x1="-18" y1="-4" x2="59" y2="-4" stroke="#f8dda2" stroke-width="1.1"/>
+    </g>
+  </g>
+</svg>

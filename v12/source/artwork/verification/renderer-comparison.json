@@ -1,0 +1,247 @@
+{
+  "scope": "Twelve selected artworks rendered at 640 x 480 with Inkscape 1.4 and librsvg. Not a full-browser compatibility test.",
+  "method": {
+    "sampleCount": 12,
+    "canvas": [
+      640,
+      480
+    ],
+    "renderers": [
+      "Inkscape 1.4 (e7c3feb100, 2024-10-09), page export",
+      "librsvg via rsvg_handle_render_document, Cairo ARGB32 surface"
+    ],
+    "method": "Each SVG was rendered at 640 × 480 with Inkscape and librsvg. Silhouette IoU compares masks where alpha > 0.15. Within the union of pixels where either alpha > 0.05, RGB is composited over white as C·alpha + (1−alpha). The mean is the absolute difference averaged over the three resulting RGB channels and the original alpha channel, all normalized to [0,1]. The threshold fraction counts foreground pixels whose largest white-composited RGB channel difference exceeds 0.20.",
+    "rounding": "The three aggregate metrics are rounded to five decimals. Bounds are half-open pixel boxes measured from each final RGBA image.",
+    "scope": "A twelve-artwork cross-renderer sample. It does not exercise a browser layout engine or a screen reader."
+  },
+  "samples": [
+    {
+      "id": "L0003",
+      "svgSha256": "870cb99df25647a6728e54707abc040996c7e27e2b70c8149a81a5be3e040348",
+      "inkscapeBounds": [
+        100,
+        75,
+        554,
+        384
+      ],
+      "librsvgBounds": [
+        100,
+        75,
+        554,
+        385
+      ],
+      "silhouetteIoU": 0.99982,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 0.00057,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0033",
+      "svgSha256": "a4bbadd0f1ca533a017003502c6e891d0740987667c38c8523ff8a75b76874aa",
+      "inkscapeBounds": [
+        126,
+        118,
+        492,
+        396
+      ],
+      "librsvgBounds": [
+        126,
+        118,
+        492,
+        396
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 0.0001,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0091",
+      "svgSha256": "afd58da1e4fc60a6a78e37b0b5cc3ed4cec5b3a06a38e8387ef8d370f21b1b16",
+      "inkscapeBounds": [
+        86,
+        142,
+        534,
+        368
+      ],
+      "librsvgBounds": [
+        86,
+        142,
+        534,
+        368
+      ],
+      "silhouetteIoU": 0.99996,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 0.00018,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0135",
+      "svgSha256": "ae49efaca226584a0749bd472bb1d2fe77a0348cee94324d9cdba41f240072e1",
+      "inkscapeBounds": [
+        82,
+        127,
+        550,
+        410
+      ],
+      "librsvgBounds": [
+        82,
+        127,
+        550,
+        410
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 6e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0178",
+      "svgSha256": "fdcb45e3cb387dbf31cca77617f0433068a23d98264087e47ecef32a8c3864f1",
+      "inkscapeBounds": [
+        82,
+        153,
+        549,
+        365
+      ],
+      "librsvgBounds": [
+        82,
+        153,
+        549,
+        365
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 6e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0205",
+      "svgSha256": "795f7adaaf6401679cf866637f9ef5b619c6d06ff7c36a20ac17d09165b147d9",
+      "inkscapeBounds": [
+        85,
+        99,
+        555,
+        374
+      ],
+      "librsvgBounds": [
+        85,
+        99,
+        555,
+        374
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 6e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0226",
+      "svgSha256": "6f6d7bb95026b1fcba76bb4b9ffe4426eb3e325189b72807f49cb0f6f85c127b",
+      "inkscapeBounds": [
+        118,
+        93,
+        528,
+        405
+      ],
+      "librsvgBounds": [
+        118,
+        93,
+        528,
+        405
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 2e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0227",
+      "svgSha256": "246a8a241ea6e84b558bc5df46ada9a48be4e137617126b97e36cb6a4300d614",
+      "inkscapeBounds": [
+        123,
+        83,
+        510,
+        385
+      ],
+      "librsvgBounds": [
+        123,
+        83,
+        510,
+        385
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 2e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0245",
+      "svgSha256": "3e33bb2f694fe4d5e6bf3b1b52d3e622650538e3b12b60609f1e1d94e7ab5e2d",
+      "inkscapeBounds": [
+        105,
+        127,
+        551,
+        396
+      ],
+      "librsvgBounds": [
+        105,
+        127,
+        551,
+        396
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 2e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0248",
+      "svgSha256": "707b9d1f55b521bde693ebd5f22fbee0957f66b40a5f347844b218494181e68d",
+      "inkscapeBounds": [
+        158,
+        138,
+        492,
+        367
+      ],
+      "librsvgBounds": [
+        158,
+        138,
+        492,
+        367
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 0.0001,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0284",
+      "svgSha256": "d9a7b353fcbfd4c98dde06936342a074e51e9222f220d9197056d821e05097b3",
+      "inkscapeBounds": [
+        82,
+        171,
+        549,
+        365
+      ],
+      "librsvgBounds": [
+        82,
+        171,
+        549,
+        365
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 8e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    },
+    {
+      "id": "L0300",
+      "svgSha256": "32e632c13d4b2f45e093188d8015fd36143b71bcfea3f8cfecf7e297db5f68ce",
+      "inkscapeBounds": [
+        150,
+        124,
+        492,
+        370
+      ],
+      "librsvgBounds": [
+        150,
+        124,
+        492,
+        370
+      ],
+      "silhouetteIoU": 1.0,
+      "meanAbsoluteWhiteCompositeRgbaDifference": 7e-05,
+      "foregroundFractionWithAnyWhiteCompositeRgbDifferenceAbove0_20": 0.0
+    }
+  ]
+}

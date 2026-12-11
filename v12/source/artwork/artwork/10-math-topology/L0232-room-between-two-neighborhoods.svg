@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="l0232-title l0232-desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="l0232-title">Room between two neighborhoods</title>
+  <desc id="l0232-desc">Two distinct points sit inside disjoint open disks. The gap between their boundaries illustrates the Hausdorff separation condition in the plane.</desc>
+  <defs>
+    <linearGradient id="l0232-wash-1" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#b6d4c3"/>
+      <stop offset="32%" stop-color="#accfbe"/>
+      <stop offset="67%" stop-color="#a7cdbb"/>
+      <stop offset="100%" stop-color="#9bc8b7"/>
+    </linearGradient>
+    <clipPath id="l0232-material-boundary"><path d="M84.699,287 C82.33,269.139 95.372,231.791 112.444,214.578 C129.515,197.365 175.184,179.366 198.509,172.246 C221.834,165.126 250.721,170.657 267.942,167.109 C285.164,163.562 291.909,149.855 313.319,148.595 C334.73,147.335 382.407,151.961 410.681,158.709 C438.956,165.458 482.165,180.315 501.816,193.584 C521.467,206.853 538.797,230.687 541.687,247.171 C544.577,263.655 533.496,289.567 521.086,303.478 C508.675,317.389 477.867,331.871 458.95,339.913 C440.034,347.955 418.307,355.103 394.976,357.092 C371.645,359.081 332.655,351.773 303.409,353.171 C274.162,354.569 226.277,369.342 200,366.413 C173.724,363.485 145.529,345.559 128.234,333.647 C110.939,321.735 87.067,304.86 84.699,287 Z"/></clipPath>
+    <linearGradient id="l0232-wash-2" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#b2cfb4"/>
+      <stop offset="32%" stop-color="#95c5b3"/>
+      <stop offset="67%" stop-color="#86c0b3"/>
+      <stop offset="100%" stop-color="#45a3ae"/>
+    </linearGradient>
+    <linearGradient id="l0232-wash-3" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d8bdbf"/>
+      <stop offset="32%" stop-color="#c9acc3"/>
+      <stop offset="67%" stop-color="#c2a4c5"/>
+      <stop offset="100%" stop-color="#8d81c3"/>
+    </linearGradient>
+    <linearGradient id="l0232-wash-4" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#5dada1"/>
+      <stop offset="32%" stop-color="#2e978d"/>
+      <stop offset="67%" stop-color="#178C83"/>
+      <stop offset="100%" stop-color="#1a7978"/>
+    </linearGradient>
+  </defs>
+  <g id="l0232-exhibit-setting">
+    <path d="M84.699,287 C82.33,269.139 95.372,231.791 112.444,214.578 C129.515,197.365 175.184,179.366 198.509,172.246 C221.834,165.126 250.721,170.657 267.942,167.109 C285.164,163.562 291.909,149.855 313.319,148.595 C334.73,147.335 382.407,151.961 410.681,158.709 C438.956,165.458 482.165,180.315 501.816,193.584 C521.467,206.853 538.797,230.687 541.687,247.171 C544.577,263.655 533.496,289.567 521.086,303.478 C508.675,317.389 477.867,331.871 458.95,339.913 C440.034,347.955 418.307,355.103 394.976,357.092 C371.645,359.081 332.655,351.773 303.409,353.171 C274.162,354.569 226.277,369.342 200,366.413 C173.724,363.485 145.529,345.559 128.234,333.647 C110.939,321.735 87.067,304.86 84.699,287 Z" fill="url(#l0232-wash-1)" stroke-width="1"/>
+    <g clip-path="url(#l0232-material-boundary)">
+      <path d="M90 279 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M95 285 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M100 291 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M105 297 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M110 303 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M115 309 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+    </g>
+  </g>
+  <g id="l0232-separated-open-disks">
+    <circle cx="245" cy="231" r="67" fill="url(#l0232-wash-2)" fill-opacity="0.83"/>
+    <circle cx="245" cy="231" r="67" fill="none" stroke="#178C83" stroke-width="2.3" stroke-dasharray="4 4"/>
+    <circle cx="245" cy="231" r="46.9" fill="none" stroke="#a5cec1" stroke-width="0.9"/>
+    <path d="M195.42000000000002 220.28 Q202.12 185.44 234.95 180.07999999999998" fill="none" stroke="#FFF9E8" stroke-width="2.9"/>
+    <circle cx="245.65" cy="232.4" r="6.6" fill="#253451" opacity="0.18"/>
+    <circle cx="245" cy="231" r="6" fill="#178C83" stroke="#253451" stroke-width="1.2"/>
+    <circle cx="243.68" cy="229.44" r="1.74" fill="#c5decf"/>
+    <circle cx="412" cy="242" r="64" fill="url(#l0232-wash-3)" fill-opacity="0.83"/>
+    <circle cx="412" cy="242" r="64" fill="none" stroke="#8956A5" stroke-width="2.3" stroke-dasharray="4 4"/>
+    <circle cx="412" cy="242" r="44.8" fill="none" stroke="#d1b9ce" stroke-width="0.9"/>
+    <path d="M364.64 231.76 Q371.04 198.48 402.4 193.36" fill="none" stroke="#FFF9E8" stroke-width="2.9"/>
+    <circle cx="412.65" cy="243.4" r="6.6" fill="#253451" opacity="0.18"/>
+    <circle cx="412" cy="242" r="6" fill="#8956A5" stroke="#253451" stroke-width="1.2"/>
+    <circle cx="410.68" cy="240.44" r="1.74" fill="#e2d0d7"/>
+    <line x1="316" y1="242" x2="343" y2="242" stroke="#EAB54D" stroke-width="1.5"/>
+    <path d="M318 237 v10 M341 237 v10" fill="none" stroke="#EAB54D" stroke-width="1.4"/>
+  </g>
+  <g id="l0232-workshop-instruments">
+    <g transform="translate(330 336) rotate(-7) scale(0.92 0.92)">
+      <path d="M-72 -12 H69 V1 H-35 L-44 43 L-57 53 L-52 0 H-64 L-67 31 L-76 42Z" fill="#ADC4CB" stroke="#253451" stroke-width="1.65"/>
+      <path d="M-31 -21 H1 V8 H-14 L-13 39 L-24 50 L-28 8 H-36Z" fill="url(#l0232-wash-4)" stroke="#253451" stroke-width="1.5"/>
+      <line x1="-64" y1="-10" x2="-64" y2="-4" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-58.5" y1="-10" x2="-58.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-53" y1="-10" x2="-53" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-47.5" y1="-10" x2="-47.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-42" y1="-10" x2="-42" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-36.5" y1="-10" x2="-36.5" y2="-4" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-31" y1="-10" x2="-31" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-25.5" y1="-10" x2="-25.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-20" y1="-10" x2="-20" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-14.5" y1="-10" x2="-14.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-9" y1="-10" x2="-9" y2="-4" stroke="#253451" stroke-width="0.85"/>
+      <line x1="-3.5" y1="-10" x2="-3.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="2" y1="-10" x2="2" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="7.5" y1="-10" x2="7.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="13" y1="-10" x2="13" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="18.5" y1="-10" x2="18.5" y2="-4" stroke="#253451" stroke-width="0.85"/>
+      <line x1="24" y1="-10" x2="24" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="29.5" y1="-10" x2="29.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="35" y1="-10" x2="35" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="40.5" y1="-10" x2="40.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="46" y1="-10" x2="46" y2="-4" stroke="#253451" stroke-width="0.85"/>
+      <line x1="51.5" y1="-10" x2="51.5" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <line x1="57" y1="-10" x2="57" y2="-7" stroke="#253451" stroke-width="0.85"/>
+      <circle cx="-15" cy="-14" r="3.6" fill="#EAB54D" stroke="#253451" stroke-width="0.85"/>
+    </g>
+    <g transform="translate(169 316) rotate(-42) scale(0.57 0.57)">
+      <g transform="translate(-4 41) rotate(-14) scale(1.03 1.03)">
+        <path d="M0 0 Q8 -35 20 -82" fill="none" stroke="#1b7274" stroke-width="2.3"/>
+        <path d="M1.472,-8.2 Q-1.081,-21.457 -17.137,-19.996 Q-14.171,-9.038 1.472,-8.2 Z" fill="#1f9187"/>
+        <path d="M1.472,-8.2 Q-8.103,-15.317 -15.462,-18.934" fill="none" stroke="#1a7c7a" stroke-width="0.983"/>
+        <path d="M1.472,-8.2 Q17.666,-6.382 28.081,-23.996 Q14.056,-24.587 1.472,-8.2 Z" fill="#2a998d"/>
+        <path d="M1.472,-8.2 Q16.292,-15.969 25.686,-22.574" fill="none" stroke="#1a7c7a" stroke-width="0.983"/>
+        <path d="M3.985,-20.664 Q2.217,-33.215 -12.981,-32.988 Q-10.712,-22.552 3.985,-20.664 Z" fill="#219389"/>
+        <path d="M3.985,-20.664 Q-4.694,-27.983 -11.454,-31.879" fill="none" stroke="#1a7c7a" stroke-width="0.912"/>
+        <path d="M3.985,-20.664 Q19.46,-19.891 28.951,-36.988 Q15.573,-36.736 3.985,-20.664 Z" fill="#309d91"/>
+        <path d="M3.985,-20.664 Q17.916,-28.792 26.704,-35.519" fill="none" stroke="#1a7c7a" stroke-width="0.912"/>
+        <path d="M6.831,-33.128 Q5.74,-44.917 -8.492,-45.763 Q-6.838,-35.906 6.831,-33.128 Z" fill="#24958a"/>
+        <path d="M6.831,-33.128 Q-0.962,-40.534 -7.113,-44.626" fill="none" stroke="#1a7c7a" stroke-width="0.84"/>
+        <path d="M6.831,-33.128 Q21.505,-33.275 30.154,-49.763 Q17.486,-48.777 6.831,-33.128 Z" fill="#36a194"/>
+        <path d="M6.831,-33.128 Q19.865,-41.496 28.055,-48.266" fill="none" stroke="#1a7c7a" stroke-width="0.84"/>
+        <path d="M10.01,-45.592 Q9.501,-56.566 -3.67,-58.321 Q-2.556,-49.095 10.01,-45.592 Z" fill="#27978c"/>
+        <path d="M10.01,-45.592 Q3.094,-52.972 -2.439,-57.176" fill="none" stroke="#1a7c7a" stroke-width="0.769"/>
+        <path d="M10.01,-45.592 Q23.811,-46.533 31.689,-62.321 Q19.788,-60.711 10.01,-45.592 Z" fill="#3ca597"/>
+        <path d="M10.01,-45.592 Q22.139,-54.078 29.738,-60.816" fill="none" stroke="#1a7c7a" stroke-width="0.769"/>
+        <path d="M13.521,-58.056 Q13.509,-68.166 1.485,-70.662 Q2.125,-62.116 13.521,-58.056 Z" fill="#2a998d"/>
+        <path d="M13.521,-58.056 Q7.475,-65.297 2.568,-69.528" fill="none" stroke="#1a7c7a" stroke-width="0.7"/>
+        <path d="M13.521,-58.056 Q26.386,-59.662 33.558,-74.662 Q22.473,-72.539 13.521,-58.056 Z" fill="#42a99b"/>
+        <path d="M13.521,-58.056 Q24.741,-66.54 31.754,-73.168" fill="none" stroke="#1a7c7a" stroke-width="0.7"/>
+        <path d="M17.365,-70.52 Q17.774,-79.717 6.972,-82.786 Q7.197,-74.969 17.365,-70.52 Z" fill="#2d9b8f"/>
+        <path d="M17.365,-70.52 Q12.182,-77.508 7.907,-81.682" fill="none" stroke="#1a7c7a" stroke-width="0.7"/>
+        <path d="M17.365,-70.52 Q29.236,-72.664 35.759,-86.786 Q25.535,-84.261 17.365,-70.52 Z" fill="#48ad9e"/>
+        <path d="M17.365,-70.52 Q27.671,-78.882 34.103,-85.322" fill="none" stroke="#1a7c7a" stroke-width="0.7"/>
+        <path d="M17,-70 Q25.891,-76.702 22,-90 Q14.803,-83.724 17,-70 Z" fill="#3aa396"/>
+        <path d="M17,-70 Q20.311,-80.647 21.55,-88.2" fill="none" stroke="#178C83" stroke-width="0.7"/>
+      </g>
+    </g>
+  </g>
+</svg>

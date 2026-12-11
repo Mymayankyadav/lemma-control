@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-10T08:05:51.286408+00:00",
+  "sourceScreenFamilies": 343,
+  "coveredScreenFamilies": 343,
+  "sourceAppAreas": 16,
+  "familiesByAppArea": {
+    "Today": 22,
+    "Study": 42,
+    "Analytics": 12,
+    "Money": 67,
+    "Reader": 29,
+    "Life": 25,
+    "Browser": 65,
+    "Security": 7,
+    "Connections": 6,
+    "Settings and Appearance": 23,
+    "Components": 8,
+    "New suggested features": 2,
+    "Companion": 15,
+    "Mini browser": 7,
+    "Lemma bar": 5,
+    "Mindfulness": 8
+  },
+  "artworkReferences": 760,
+  "distinctRecommendedArtworks": 506,
+  "exactSourceNamesAndKeys": "passed",
+  "artworkReferencesResolve": "passed",
+  "csvJsonAgreement": "passed",
+  "mappingType": "suggested placement"
+}

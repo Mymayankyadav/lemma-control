@@ -1,0 +1,531 @@
+{
+  "checks": 102,
+  "artworksChecked": 100,
+  "failed": [],
+  "results": [
+    {
+      "id": "L0201",
+      "claim": "Nine positive, equal-width rectangles have heights sampled exactly at their left endpoints.",
+      "passed": true
+    },
+    {
+      "id": "L0202",
+      "claim": "Every interval contains the marked point and lies strictly inside the preceding interval.",
+      "passed": true
+    },
+    {
+      "id": "L0203",
+      "claim": "The displayed alternating terms enter the prescribed open band at n=5.",
+      "passed": true
+    },
+    {
+      "id": "L0204",
+      "claim": "The marked level is between the endpoints and the located intersection actually has height one-half.",
+      "passed": true
+    },
+    {
+      "id": "L0206",
+      "claim": "The chosen horizontal tolerance lies inside the uniform Lipschitz tolerance at each sampled center.",
+      "passed": true
+    },
+    {
+      "id": "L0208",
+      "claim": "The broken ribbon is strictly longer than the direct ribbon.",
+      "passed": true
+    },
+    {
+      "id": "L0211",
+      "claim": "All sample heights of the oscillating curve lie inside ±x², with an explicit value at zero.",
+      "passed": true
+    },
+    {
+      "id": "L0214",
+      "claim": "Each trapezoid chord is at or above the displayed convex parabola.",
+      "passed": true
+    },
+    {
+      "id": "L0215",
+      "claim": "The retained corner has area exactly 2⁻⁸ of the original square.",
+      "passed": true
+    },
+    {
+      "id": "L0218",
+      "claim": "All five powers share endpoints zero and one and decrease in the interior as exponents double.",
+      "passed": true
+    },
+    {
+      "id": "L0219",
+      "claim": "The lifted helix winds exactly twice around its projected origin and increases in height.",
+      "passed": true
+    },
+    {
+      "id": "L0220",
+      "claim": "The oriented contour has winding number one inside and zero outside in mathematical y-up coordinates.",
+      "passed": true,
+      "observed": "1.00000000, 0.00000000"
+    },
+    {
+      "id": "L0221",
+      "claim": "Constant-real grid lines map to equal radii and constant-imaginary lines to a single ray.",
+      "passed": true
+    },
+    {
+      "id": "L0225",
+      "claim": "All seven lower and upper endpoint samples enclose the curve on their entire numerical test grid.",
+      "passed": true
+    },
+    {
+      "id": "L0226",
+      "claim": "The two ends of the Möbius mesh coincide only with the transverse coordinate reversed.",
+      "passed": true
+    },
+    {
+      "id": "L0227",
+      "claim": "The upright circle pierces the other disk once, and the two tubes stay disjoint.",
+      "passed": true,
+      "observed": "centerline clearance 0.9134, tube diameter .274"
+    },
+    {
+      "id": "L0227",
+      "claim": "Tube cross-section closes at the sweep seam.",
+      "passed": true,
+      "observed": "3.92e-16"
+    },
+    {
+      "id": "L0227",
+      "claim": "Tube cross-section closes at the sweep seam.",
+      "passed": true,
+      "observed": "3.16e-16"
+    },
+    {
+      "id": "L0228",
+      "claim": "North pole, unit-sphere sample and its equatorial stereographic image are collinear.",
+      "passed": true
+    },
+    {
+      "id": "L0230",
+      "claim": "The triangulated disk has Euler characteristic one and exactly one twelve-edge boundary.",
+      "passed": true,
+      "observed": "V=25, E=60, F=36"
+    },
+    {
+      "id": "L0231",
+      "claim": "The four open intervals overlap and strictly cover both endpoints of the closed segment.",
+      "passed": true
+    },
+    {
+      "id": "L0233",
+      "claim": "Both hollow endpoints are on both circle boundaries and every interior highlighted point is inside the open disk.",
+      "passed": true
+    },
+    {
+      "id": "L0235",
+      "claim": "The three displayed networks are individually connected.",
+      "passed": true
+    },
+    {
+      "id": "L0240",
+      "claim": "The nonpolar second intersection belongs to the circle and the projection ray.",
+      "passed": true
+    },
+    {
+      "id": "L0241",
+      "claim": "The illustrated retract radius is halfway between the inner and outer boundaries.",
+      "passed": true
+    },
+    {
+      "id": "L0243",
+      "claim": "The torus parameterization closes in both longitude and meridian and keeps a constant tube radius.",
+      "passed": true
+    },
+    {
+      "id": "L0245",
+      "claim": "The actual viewing projection has three transverse centerline crossings, each with visually distinct front and rear segments.",
+      "passed": true,
+      "observed": "count 3, depth separations [np.float64(0.929), np.float64(0.812), np.float64(0.72)]"
+    },
+    {
+      "id": "L0246",
+      "claim": "The faces form a closed tetrahedral surface of Euler characteristic two.",
+      "passed": true
+    },
+    {
+      "id": "L0248",
+      "claim": "Antipodal endpoints are centrally symmetric after projection to the page.",
+      "passed": true
+    },
+    {
+      "id": "L0251",
+      "claim": "The sheared quadrilateral preserves the source square area.",
+      "passed": true
+    },
+    {
+      "id": "L0252",
+      "claim": "The projection foot lies on the target line and its drop is orthogonal to that line.",
+      "passed": true
+    },
+    {
+      "id": "L0253",
+      "claim": "The drawn 3D drop is orthogonal to two independent spanning directions of the plane.",
+      "passed": true
+    },
+    {
+      "id": "L0254",
+      "claim": "The marked point is the sum of two teal basis steps and one coral step.",
+      "passed": true
+    },
+    {
+      "id": "L0255",
+      "claim": "Both overlaid frames are orthogonal and reconstruct the same unchanged vector.",
+      "passed": true
+    },
+    {
+      "id": "L0258",
+      "claim": "All six cube-plane intersection vertices satisfy x+y+z=0 exactly.",
+      "passed": true
+    },
+    {
+      "id": "L0260",
+      "claim": "The displayed image quadrilateral has exactly three times the source square area.",
+      "passed": true,
+      "observed": "3.0"
+    },
+    {
+      "id": "L0261",
+      "claim": "Reflected point pairs have identical vertical coordinates and a common perpendicular bisector.",
+      "passed": true
+    },
+    {
+      "id": "L0262",
+      "claim": "The quarter-turn arrows are equally long and exactly perpendicular.",
+      "passed": true
+    },
+    {
+      "id": "L0263",
+      "claim": "The Gram–Schmidt residual is perpendicular to the retained basis vector and reconstructs the original vector with the projection.",
+      "passed": true
+    },
+    {
+      "id": "L0264",
+      "claim": "The drawn linear map has the two stated singular values.",
+      "passed": true,
+      "observed": "[np.float64(1.55), np.float64(0.65)]"
+    },
+    {
+      "id": "L0267",
+      "claim": "The three rendered vectors are linearly independent.",
+      "passed": true
+    },
+    {
+      "id": "L0268",
+      "claim": "Every displayed linear combination lies in the span plane.",
+      "passed": true
+    },
+    {
+      "id": "L0269",
+      "claim": "Perpendicular height times base area equals the absolute determinant of the three edge vectors.",
+      "passed": true
+    },
+    {
+      "id": "L0270",
+      "claim": "The two transformation orders send the same source triangle to different images.",
+      "passed": true
+    },
+    {
+      "id": "L0271",
+      "claim": "The two clipped planes share exactly the line y=z=0.",
+      "passed": true
+    },
+    {
+      "id": "L0272",
+      "claim": "Body-diagonal projection produces six equally spaced equidistant boundary vertices and two coincident central vertices.",
+      "passed": true
+    },
+    {
+      "id": "L0273",
+      "claim": "The displayed pip product multiplies to the displayed output vector.",
+      "passed": true
+    },
+    {
+      "id": "L0274",
+      "claim": "The displayed 3×4 echelon matrix has rank two and nullity two.",
+      "passed": true
+    },
+    {
+      "id": "L0275",
+      "claim": "The three pip coordinates undergo the stated 3-cycle.",
+      "passed": true
+    },
+    {
+      "id": "L0282",
+      "claim": "The three-element power set has eight vertices and twelve covers, each gaining exactly one member.",
+      "passed": true
+    },
+    {
+      "id": "L0283",
+      "claim": "The source-to-destination matching has one and only one partner for every element on both sides.",
+      "passed": true
+    },
+    {
+      "id": "L0284",
+      "claim": "Three distinct object shapes occupy three of four distinct shape sockets.",
+      "passed": true
+    },
+    {
+      "id": "L0285",
+      "claim": "The five input cords hit every bell and two bells have two preimages.",
+      "passed": true
+    },
+    {
+      "id": "L0287",
+      "claim": "The diagonal enumeration visits every displayed lattice point exactly once.",
+      "passed": true
+    },
+    {
+      "id": "L0289",
+      "claim": "The six Euclidean squares partition all 104 unit cells of the 13×8 rectangle with neither overlaps nor gaps.",
+      "passed": true
+    },
+    {
+      "id": "L0290",
+      "claim": "All and only primes from 1 through 49 receive a gold-centered blue token.",
+      "passed": true,
+      "observed": "[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]"
+    },
+    {
+      "id": "L0291",
+      "claim": "All 21 displayed pip counts are the binomial coefficients in the first six rows of Pascal’s triangle.",
+      "passed": true
+    },
+    {
+      "id": "L0292",
+      "claim": "Three complete binary splits produce exactly eight terminal leaves.",
+      "passed": true
+    },
+    {
+      "id": "L0297",
+      "claim": "Each row has a witness while no single column is a witness for every row.",
+      "passed": true
+    },
+    {
+      "id": "L0298",
+      "claim": "The seven selected edges are connected and span the eight displayed vertices.",
+      "passed": true
+    },
+    {
+      "id": "L0299",
+      "claim": "Complementing each diagonal bit creates a row that differs from each displayed row at its diagonal entry.",
+      "passed": true
+    },
+    {
+      "id": "L0300",
+      "claim": "All ten distinct two-element subsets of the five pegs are included as edges.",
+      "passed": true
+    },
+    {
+      "id": "L0205",
+      "claim": "The two extrema pins mark the attained sine values −1 and +1 at −π/2 and +π/2, with both closed endpoints marked.",
+      "passed": true
+    },
+    {
+      "id": "L0207",
+      "claim": "Each displayed strip places its 21 terms on the same reciprocal scale, selecting tails beginning at 2, 4, and 8.",
+      "passed": true
+    },
+    {
+      "id": "L0209",
+      "claim": "The highlighted subsequence consists precisely of even-indexed terms 1 + 1/n and decreases toward one.",
+      "passed": true
+    },
+    {
+      "id": "L0210",
+      "claim": "The eight solid step heights increase strictly and their distances below one halve at each step.",
+      "passed": true
+    },
+    {
+      "id": "L0212",
+      "claim": "The three secants share the marked point, their slopes approach 2a, and the gold tangent has exactly that slope.",
+      "passed": true
+    },
+    {
+      "id": "L0213",
+      "claim": "Five consecutive unit-width exponential regions have a common area ratio e⁻¹ and total 1 − e⁻⁵.",
+      "passed": true
+    },
+    {
+      "id": "L0216",
+      "claim": "The four marked axial directions lie on each of the ℓ¹, Euclidean, and ℓ∞ unit boundaries.",
+      "passed": true
+    },
+    {
+      "id": "L0217",
+      "claim": "The two rays begin at the origin and have exactly the one-sided slopes −1 and +1.",
+      "passed": true
+    },
+    {
+      "id": "L0222",
+      "claim": "The singularity sits at z=1, the convergence sample is strictly inside the unit disk and the divergence sample is outside.",
+      "passed": true
+    },
+    {
+      "id": "L0223",
+      "claim": "The three exported polylines match the first one, three and seven odd Fourier harmonics at every sampled vertex.",
+      "passed": true,
+      "observed": "max coordinate/rounding error 0.000060"
+    },
+    {
+      "id": "L0224",
+      "claim": "All 28 arrows are positive radial gradients, and arrow lengths strictly increase across the three radii.",
+      "passed": true
+    },
+    {
+      "id": "L0229",
+      "claim": "Opposite horizontal arrows both point right, and the two pairs of vertical arrows point up.",
+      "passed": true
+    },
+    {
+      "id": "L0232",
+      "claim": "The two open disks have a strictly positive boundary-to-boundary gap.",
+      "passed": true,
+      "observed": "36.362 SVG units"
+    },
+    {
+      "id": "L0234",
+      "claim": "The colored rectangle is the product of the two drawn interval spans; all four endpoints are hollow and the marked point belongs to its interior.",
+      "passed": true
+    },
+    {
+      "id": "L0236",
+      "claim": "The two closed intervals share an axis and have disjoint spans with a positive gap.",
+      "passed": true,
+      "observed": "gap 72.0 SVG units"
+    },
+    {
+      "id": "L0237",
+      "claim": "The rectangle contains its distinguished point and misses every diagonal point since its entire x-range is below its y-range.",
+      "passed": true
+    },
+    {
+      "id": "L0238",
+      "claim": "The two chosen rectangle edges and the corresponding cylinder seam all carry matching upward arrows.",
+      "passed": true
+    },
+    {
+      "id": "L0239",
+      "claim": "The first two stages have distinct endpoints and the final single endpoint pin lies on the closed circle.",
+      "passed": true
+    },
+    {
+      "id": "L0242",
+      "claim": "The two circle centerlines are externally tangent exactly at the common gold basepoint.",
+      "passed": true
+    },
+    {
+      "id": "L0244",
+      "claim": "The right graph is an exact translation of the left and its added pin lies strictly inside exactly one edge.",
+      "passed": true
+    },
+    {
+      "id": "L0247",
+      "claim": "The right sample contains a genuine empty central disk and a closed surrounding band, including the highlighted radius-48 loop.",
+      "passed": true
+    },
+    {
+      "id": "L0249",
+      "claim": "The native textile fill has two genuine disjoint holes inside the separate external boundary.",
+      "passed": true
+    },
+    {
+      "id": "L0250",
+      "claim": "The three represented angular intervals cover the circle, every pair overlaps, and the triple intersection is empty.",
+      "passed": true
+    },
+    {
+      "id": "L0256",
+      "claim": "All 25 grid samples fall into nine x+y fibers, with color-matched images on one straight line.",
+      "passed": true
+    },
+    {
+      "id": "L0257",
+      "claim": "Five sampled heights lie on each of four fixed-base fibers of the same projection.",
+      "passed": true
+    },
+    {
+      "id": "L0259",
+      "claim": "Both image arrows are positive multiples of their sources, and the two source directions are perpendicular.",
+      "passed": true
+    },
+    {
+      "id": "L0265",
+      "claim": "The five concentric ellipses have the same axis ratio and successive positive quadratic levels 5, 4, 3, 2, 1.",
+      "passed": true
+    },
+    {
+      "id": "L0266",
+      "claim": "The two nonzero Jordan-chain arrows have the same unit length and N maps e₂ to e₁, then e₁ to zero.",
+      "passed": true
+    },
+    {
+      "id": "L0276",
+      "claim": "The outer, middle and inner compartments contain exactly three, two and one displayed tokens respectively.",
+      "passed": true
+    },
+    {
+      "id": "L0277",
+      "claim": "The three output shape–color pairs are exactly the set union of the two inputs, with one common input member.",
+      "passed": true
+    },
+    {
+      "id": "L0278",
+      "claim": "The three pins are respectively in the left disk only, both disks, and the right disk only.",
+      "passed": true
+    },
+    {
+      "id": "L0279",
+      "claim": "The two exported arc paths together fill exactly one of the disks and leave their intersection empty on every sampled nonboundary point.",
+      "passed": true,
+      "observed": "1046 samples away from antialiased edges"
+    },
+    {
+      "id": "L0280",
+      "claim": "The four solid tokens belong to the exported complement fill, and all three hollow specimen points lie in its cutout.",
+      "passed": true
+    },
+    {
+      "id": "L0281",
+      "claim": "The six compartments contain each product of two token shapes and three glaze colors exactly once.",
+      "passed": true
+    },
+    {
+      "id": "L0286",
+      "claim": "The three colored rows partition the integers zero to eight into their exact modulo-three classes.",
+      "passed": true
+    },
+    {
+      "id": "L0288",
+      "claim": "In the induction metaphor the first three dominoes lean in the direction of the ascending chain and their leading corners meet the following tile faces.",
+      "passed": true,
+      "observed": "angles [65.14, 60.82, 41.12, 0.0, 0.0, 0.0] degrees"
+    },
+    {
+      "id": "L0293",
+      "claim": "The gold pin occupies exactly those 4×6 incidence cells where the row integer divides the column integer.",
+      "passed": true
+    },
+    {
+      "id": "L0294",
+      "claim": "All four premise–conclusion possibilities occur and the output is false only for true-implies-false.",
+      "passed": true
+    },
+    {
+      "id": "L0295",
+      "claim": "The four pans contain exactly 8, 4, 2 and 1 counters; the three selected pans sum to 13.",
+      "passed": true
+    },
+    {
+      "id": "L0296",
+      "claim": "The three marked bar lengths are strictly ordered and the middle numerator–denominator pair equals the componentwise sum of its neighbors.",
+      "passed": true
+    }
+  ]
+}

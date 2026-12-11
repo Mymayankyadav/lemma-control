@@ -1,0 +1,45 @@
+{
+  "scope": "Two focused startup and clipboard-failure scenarios on the bundled 1,000-artwork gallery, using the actual gallery script and the reference's detached structural DOM adapter.",
+  "artworkRecords": 1000,
+  "execution": "Node.js VM and supplied structural DOM adapter",
+  "browserLayoutTested": false,
+  "screenReaderTested": false,
+  "testScript": "Independent detached-DOM review; script retained with production working files.",
+  "scenarios": [
+    {
+      "storageCondition": "localStorage.getItem and setItem throw a SecurityError",
+      "clipboardCondition": "navigator.clipboard.writeText rejects and document.execCommand is absent",
+      "galleryStartCount": 1000,
+      "defaultBackground": "paper",
+      "favoriteId": "L0001",
+      "favoriteOnlyResultCount": 1,
+      "favoriteRetainedDuringSession": true,
+      "copyStatus": "Clipboard is unavailable here. Use Download SVG.",
+      "temporaryTextareaCountAfterFailure": 0,
+      "downloadControlEnabled": true,
+      "focusedAfterCopyFailure": "detail-copy",
+      "escapeClosesDetailAndRestoresCardOpener": true,
+      "result": "passed"
+    },
+    {
+      "storageCondition": "localStorage.getItem returns malformed JSON",
+      "clipboardCondition": "navigator.clipboard.writeText rejects and document.execCommand is absent",
+      "galleryStartCount": 1000,
+      "defaultBackground": "paper",
+      "favoriteId": "L0001",
+      "favoriteOnlyResultCount": 1,
+      "favoriteRetainedDuringSession": true,
+      "copyStatus": "Clipboard is unavailable here. Use Download SVG.",
+      "temporaryTextareaCountAfterFailure": 0,
+      "downloadControlEnabled": true,
+      "focusedAfterCopyFailure": "detail-copy",
+      "escapeClosesDetailAndRestoresCardOpener": true,
+      "result": "passed"
+    }
+  ],
+  "summary": "Both scenarios passed. The favorite check covers the current running session.",
+  "testedGalleryFile": "lemma-artwork-gallery.html",
+  "testedGalleryBytes": 30409575,
+  "testedGallerySha256": "a42e0cfa1d66580f39d4d3dc9d3965a2d1ad6c9e3ee3a9c755c489e6ef7c099c",
+  "checkedAtUtc": "2026-12-10T08:04:40.800987+00:00"
+}

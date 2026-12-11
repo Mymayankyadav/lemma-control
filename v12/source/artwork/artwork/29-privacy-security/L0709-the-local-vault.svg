@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="l0709-title l0709-desc">
+  <title id="l0709-title">The local vault</title>
+  <desc id="l0709-desc">Layers of earth and stone surround an excavated vault chamber. The fitted safe, mineral lintel, portable drive and key ring identify a local store.</desc>
+  <defs>
+    <linearGradient id="l0709-excavated-earth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CAB28D" />
+      <stop offset="34%" stop-color="#C29671" />
+      <stop offset="65%" stop-color="#A67E62" />
+      <stop offset="100%" stop-color="#8D7060" />
+    </linearGradient>
+    <clipPath id="l0709-rock-strata">
+      <path d="M-199 -43 L-156 -89 L-100 -84 L-66 -113 L0 -95 L79 -122 L147 -95 L183 -54 L185 69 L139 99 L-131 112 L-192 81Z" fill="#F8F5EF" />
+    </clipPath>
+    <linearGradient id="l0709-enamel-4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bfb098" />
+      <stop offset="24%" stop-color="#86776b" />
+      <stop offset="64%" stop-color="#796A60" />
+      <stop offset="100%" stop-color="#57545a" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a0a9bf" />
+      <stop offset="24%" stop-color="#4e6cb3" />
+      <stop offset="64%" stop-color="#3a5db0" />
+      <stop offset="100%" stop-color="#324d8a" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a3adc8" />
+      <stop offset="24%" stop-color="#5273c4" />
+      <stop offset="64%" stop-color="#3f65c3" />
+      <stop offset="100%" stop-color="#355195" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7b5d9" />
+      <stop offset="24%" stop-color="#5981e4" />
+      <stop offset="64%" stop-color="#4775E7" />
+      <stop offset="100%" stop-color="#395bab" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9bf9c" />
+      <stop offset="24%" stop-color="#f39472" />
+      <stop offset="64%" stop-color="#F28A68" />
+      <stop offset="100%" stop-color="#a0685f" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9bf9c" />
+      <stop offset="24%" stop-color="#f39472" />
+      <stop offset="64%" stop-color="#F28A68" />
+      <stop offset="100%" stop-color="#a0685f" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-10" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9bf9c" />
+      <stop offset="24%" stop-color="#f39472" />
+      <stop offset="64%" stop-color="#F28A68" />
+      <stop offset="100%" stop-color="#a0685f" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-11" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbc7a7" />
+      <stop offset="24%" stop-color="#bba486" />
+      <stop offset="64%" stop-color="#B39B7E" />
+      <stop offset="100%" stop-color="#7a726c" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-12" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7c7a8" />
+      <stop offset="24%" stop-color="#b4a388" />
+      <stop offset="64%" stop-color="#AC9A80" />
+      <stop offset="100%" stop-color="#76716d" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-13" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7c7a8" />
+      <stop offset="24%" stop-color="#b4a388" />
+      <stop offset="64%" stop-color="#AC9A80" />
+      <stop offset="100%" stop-color="#76716d" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7c7a8" />
+      <stop offset="24%" stop-color="#b4a388" />
+      <stop offset="64%" stop-color="#AC9A80" />
+      <stop offset="100%" stop-color="#76716d" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-15" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7c7a8" />
+      <stop offset="24%" stop-color="#b4a388" />
+      <stop offset="64%" stop-color="#AC9A80" />
+      <stop offset="100%" stop-color="#76716d" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-16" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7c7a8" />
+      <stop offset="24%" stop-color="#b4a388" />
+      <stop offset="64%" stop-color="#AC9A80" />
+      <stop offset="100%" stop-color="#76716d" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7c7a8" />
+      <stop offset="24%" stop-color="#b4a388" />
+      <stop offset="64%" stop-color="#AC9A80" />
+      <stop offset="100%" stop-color="#76716d" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7b5d9" />
+      <stop offset="24%" stop-color="#5981e4" />
+      <stop offset="64%" stop-color="#4775E7" />
+      <stop offset="100%" stop-color="#395bab" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-19" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9bf9c" />
+      <stop offset="24%" stop-color="#f39472" />
+      <stop offset="64%" stop-color="#F28A68" />
+      <stop offset="100%" stop-color="#a0685f" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-20" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d48f" />
+      <stop offset="24%" stop-color="#ecbb5a" />
+      <stop offset="64%" stop-color="#EAB54D" />
+      <stop offset="100%" stop-color="#9b814f" />
+    </linearGradient>
+    <linearGradient id="l0709-enamel-21" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7b5d9" />
+      <stop offset="24%" stop-color="#5981e4" />
+      <stop offset="64%" stop-color="#4775E7" />
+      <stop offset="100%" stop-color="#395bab" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(314 268) rotate(-3) scale(1.06)" data-name="below-ground vault with excavated front wall">
+    <path d="M-199 -43 L-156 -89 L-100 -84 L-66 -113 L0 -95 L79 -122 L147 -95 L183 -54 L185 69 L139 99 L-131 112 L-192 81Z" fill="url(#l0709-excavated-earth)" stroke="#334e8d" stroke-width="1.35" />
+    <g clip-path="url(#l0709-rock-strata)">
+      <path d="M-220 -68 Q-128 -89 -57 -65 Q5 -44 71 -71 Q131 -90 209 -76 l1 11 Q128 -80 75 -61 Q8 -35 -56 -51 Q-135 -75 -220 -58Z" fill="#A7AD82" />
+      <path d="M-220 -42 Q-128 -63 -57 -39 Q5 -18 71 -45 Q131 -64 209 -50 l1 11 Q128 -54 75 -35 Q8 -9 -56 -25 Q-135 -49 -220 -32Z" fill="#C1AD82" />
+      <path d="M-220 -12 Q-128 -33 -57 -9 Q5 12 71 -15 Q131 -34 209 -20 l1 11 Q128 -24 75 -5 Q8 21 -56 5 Q-135 -19 -220 -2Z" fill="#D6B38F" />
+      <path d="M-220 19 Q-128 -2 -57 22 Q5 43 71 16 Q131 -3 209 11 l1 11 Q128 7 75 26 Q8 52 -56 36 Q-135 12 -220 29Z" fill="#A78871" />
+      <path d="M-220 44 Q-128 23 -57 47 Q5 68 71 41 Q131 22 209 36 l1 11 Q128 32 75 51 Q8 77 -56 61 Q-135 37 -220 54Z" fill="#C39E7F" />
+      <path d="M-220 72 Q-128 51 -57 75 Q5 96 71 69 Q131 50 209 64 l1 11 Q128 60 75 79 Q8 105 -56 89 Q-135 65 -220 82Z" fill="#977968" />
+      <path d="M-174 -66 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-91 -37 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-8 -8 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M75 21 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M158 50 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-103 -64 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-20 -35 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M63 -6 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M146 23 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-115 52 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-32 -62 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M51 -33 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M134 -4 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-127 25 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-44 54 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M39 -60 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M122 -31 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-139 -2 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M-56 27 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M27 56 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+      <path d="M110 -58 l5 -2 4 1" fill="none" stroke="#77685D" stroke-width="0.74" opacity="0.7" />
+    </g>
+    <path d="M-97 -58 L33 -75 L91 -45 L96 62 L-45 84 L-101 49Z" fill="url(#l0709-enamel-4)" stroke="#334e8d" stroke-width="1.2" />
+    <path d="M-82 -46 L30 -60 L74 -40 L79 52 L-44 68 L-85 43Z" fill="url(#l0709-enamel-5)" stroke="#334e8d" stroke-width="1.1" />
+    <g transform="translate(-8 2) rotate(-4) scale(0.93)" data-name="fitted steel vault door and five-spoke locking wheel">
+      <path d="M-59 -47 L43 -51 L63 -39 L63 44 L-39 59 L-59 45Z" fill="url(#l0709-enamel-6)" stroke="#334e8d" stroke-width="1.25" />
+      <path d="M-51 -41 L41 -45 L48 40 L-47 51Z" fill="url(#l0709-enamel-7)" stroke="#334e8d" stroke-width="1" />
+      <path d="M-45 -34 L35 -38 L41 34 L-41 44Z" fill="none" stroke="#acb9d8" stroke-width="0.79" />
+      <ellipse cx="-5" cy="1" rx="22" ry="20" fill="none" stroke="#334e8d" stroke-width="3.8" />
+      <ellipse cx="-5" cy="1" rx="22" ry="20" fill="none" stroke="#D9B67C" stroke-width="2.2" />
+      <line x1="-5" y1="1" x2="15" y2="1" stroke="#334e8d" stroke-width="2.5" />
+      <line x1="-5" y1="1" x2="15" y2="1" stroke="#CEAE76" stroke-width="1.22" />
+      <line x1="-5" y1="1" x2="1.18" y2="20.021" stroke="#334e8d" stroke-width="2.5" />
+      <line x1="-5" y1="1" x2="1.18" y2="20.021" stroke="#CEAE76" stroke-width="1.22" />
+      <line x1="-5" y1="1" x2="-21.18" y2="12.756" stroke="#334e8d" stroke-width="2.5" />
+      <line x1="-5" y1="1" x2="-21.18" y2="12.756" stroke="#CEAE76" stroke-width="1.22" />
+      <line x1="-5" y1="1" x2="-21.18" y2="-10.756" stroke="#334e8d" stroke-width="2.5" />
+      <line x1="-5" y1="1" x2="-21.18" y2="-10.756" stroke="#CEAE76" stroke-width="1.22" />
+      <line x1="-5" y1="1" x2="1.18" y2="-18.021" stroke="#334e8d" stroke-width="2.5" />
+      <line x1="-5" y1="1" x2="1.18" y2="-18.021" stroke="#CEAE76" stroke-width="1.22" />
+      <circle cx="-5" cy="1" r="5" fill="url(#l0709-enamel-8)" stroke="#334e8d" stroke-width="0.86" />
+      <rect x="39" y="-25" width="12" height="13" rx="2" fill="url(#l0709-enamel-9)" stroke="#334e8d" stroke-width="0.8" />
+      <rect x="39" y="25" width="12" height="13" rx="2" fill="url(#l0709-enamel-10)" stroke="#334e8d" stroke-width="0.8" />
+      <circle cx="-39" cy="-29" r="1.55" fill="#F28A68" stroke="#334e8d" stroke-width="0.6" />
+      <line x1="-38.051" y1="-28.578" x2="-39.949" y2="-29.422" stroke="#334e8d" stroke-width="0.496" stroke-linecap="round" />
+      <circle cx="29" cy="-32" r="1.55" fill="#F28A68" stroke="#334e8d" stroke-width="0.6" />
+      <line x1="29.949" y1="-31.578" x2="28.051" y2="-32.422" stroke="#334e8d" stroke-width="0.496" stroke-linecap="round" />
+      <circle cx="-35" cy="38" r="1.55" fill="#F28A68" stroke="#334e8d" stroke-width="0.6" />
+      <line x1="-34.051" y1="38.422" x2="-35.949" y2="37.578" stroke="#334e8d" stroke-width="0.496" stroke-linecap="round" />
+      <circle cx="33" cy="31" r="1.55" fill="#F28A68" stroke="#334e8d" stroke-width="0.6" />
+      <line x1="33.949" y1="31.422" x2="32.051" y2="30.578" stroke="#334e8d" stroke-width="0.496" stroke-linecap="round" />
+    </g>
+    <path d="M-104 51 L-46 79 L94 59 L102 66 L-45 92 L-110 59Z" fill="url(#l0709-enamel-11)" stroke="#334e8d" stroke-width="0.91" />
+    <path d="M-178 49 l5 -8 13 -3 8 6 -8 7Z" fill="url(#l0709-enamel-12)" stroke="#7F7868" stroke-width="0.58" />
+    <path d="M-151 -56 l5 -8 13 -3 8 6 -8 7Z" fill="url(#l0709-enamel-13)" stroke="#7F7868" stroke-width="0.58" />
+    <path d="M122 -40 l5 -8 13 -3 8 6 -8 7Z" fill="url(#l0709-enamel-14)" stroke="#7F7868" stroke-width="0.58" />
+    <path d="M139 49 l5 -8 13 -3 8 6 -8 7Z" fill="url(#l0709-enamel-15)" stroke="#7F7868" stroke-width="0.58" />
+    <path d="M100 81 l5 -8 13 -3 8 6 -8 7Z" fill="url(#l0709-enamel-16)" stroke="#7F7868" stroke-width="0.58" />
+    <path d="M-121 81 l5 -8 13 -3 8 6 -8 7Z" fill="url(#l0709-enamel-17)" stroke="#7F7868" stroke-width="0.58" />
+  </g>
+  <g transform="translate(470 359) rotate(15) scale(0.68)">
+    <path d="M-46 -93 L32 -100 L46 -88 V-16 L35 -6 L-46 -12Z" fill="url(#l0709-enamel-18)" stroke="#334e8d" stroke-width="1.8" />
+    <path d="M-46 -93 L-35 -82 L46 -88 M-35 -82 V-10" fill="none" stroke="#334e8d" stroke-width="1.4" />
+    <rect x="-27" y="-70" width="57" height="40" rx="3" fill="#7996e0" stroke="#334e8d" stroke-width="1" />
+    <rect x="-21" y="-63" width="38" height="2.2" rx="1" fill="#334e8d" />
+    <rect x="-21" y="-56" width="34" height="2.2" rx="1" fill="#334e8d" />
+    <rect x="-21" y="-49" width="30" height="2.2" rx="1" fill="#334e8d" />
+    <rect x="-21" y="-42" width="26" height="2.2" rx="1" fill="#334e8d" />
+    <circle cx="27" cy="-17" r="2.65" fill="#8BDAC3" stroke="#334e8d" stroke-width="0.8" />
+    <rect x="-22" y="-21" width="27" height="5" rx="1.2" fill="#334e8d" />
+    <path d="M-46 -58 Q-69 -59 -62 -33 Q-57 -15 -69 -11" fill="none" stroke="#334e8d" stroke-width="2.5" stroke-linecap="round" />
+    <g data-name="construction and material details">
+      <path d="M-38 -92 L28 -98" fill="none" stroke="#bbc2d6" stroke-width="0.75" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-30 -81 L31 -85" fill="none" stroke="#bbc2d6" stroke-width="0.75" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-43 -73 V-61" fill="none" stroke="#bbc2d6" stroke-width="0.75" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-57 -32 Q-56 -23 -59 -17" fill="none" stroke="#bbc2d6" stroke-width="0.75" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="-19" y1="-19" x2="-17" y2="-19" stroke="#F28A68" stroke-width="0.62" />
+      <line x1="-14.3" y1="-19" x2="-12.3" y2="-19" stroke="#F28A68" stroke-width="0.62" />
+      <line x1="-9.6" y1="-19" x2="-7.6" y2="-19" stroke="#F28A68" stroke-width="0.62" />
+      <line x1="-4.9" y1="-19" x2="-2.9" y2="-19" stroke="#F28A68" stroke-width="0.62" />
+      <line x1="-0.2" y1="-19" x2="1.8" y2="-19" stroke="#F28A68" stroke-width="0.62" />
+      <rect x="2" y="-40" width="22" height="6" rx="1.25" fill="#426acf" />
+      <line x1="5" y1="-37" x2="17" y2="-37" stroke="#FFF0CC" stroke-width="0.65" />
+      <circle cx="-28" cy="-77" r="1" fill="#F28A68" stroke="#334e8d" stroke-width="0.6" />
+      <line x1="-27.367" y1="-76.782" x2="-28.633" y2="-77.218" stroke="#334e8d" stroke-width="0.45" stroke-linecap="round" />
+      <circle cx="31" cy="-77" r="1" fill="#F28A68" stroke="#334e8d" stroke-width="0.6" />
+      <line x1="31.465" y1="-76.518" x2="30.535" y2="-77.482" stroke="#334e8d" stroke-width="0.45" stroke-linecap="round" />
+      <circle cx="-28" cy="-26" r="1" fill="#F28A68" stroke="#334e8d" stroke-width="0.6" />
+      <line x1="-27.804" y1="-25.359" x2="-28.196" y2="-26.641" stroke="#334e8d" stroke-width="0.45" stroke-linecap="round" />
+    </g>
+  </g>
+  <g transform="translate(142 362) rotate(-15) scale(0.59)">
+    <ellipse cx="-4" cy="-86" rx="19" ry="22" fill="none" stroke="#334e8d" stroke-width="4.5" transform="rotate(-21 -4 -86)" />
+    <ellipse cx="-5" cy="-86" rx="19" ry="22" fill="none" stroke="#F28A68" stroke-width="2" transform="rotate(-21 -4 -86)" />
+    <g transform="translate(-9 -79) rotate(24)">
+      <path d="M-9 0 Q-13 -14 0 -15 Q13 -14 10 -1 Q8 5 3 6 V42 H15 V51 H5 V57 H-4 V6 Q-8 5 -9 0Z" fill="url(#l0709-enamel-19)" stroke="#334e8d" stroke-width="1.3" />
+      <circle cx="0" cy="-6" r="4" fill="#FFF0CC" stroke="#334e8d" stroke-width="0.8" />
+      <line x1="0" y1="9" x2="0" y2="40" stroke="#facca9" stroke-width="1" />
+    </g>
+    <g transform="translate(6 -77) rotate(-15)">
+      <path d="M-9 0 Q-13 -14 0 -15 Q13 -14 10 -1 Q8 5 3 6 V42 H15 V51 H5 V57 H-4 V6 Q-8 5 -9 0Z" fill="url(#l0709-enamel-20)" stroke="#334e8d" stroke-width="1.3" />
+      <circle cx="0" cy="-6" r="4" fill="#FFF0CC" stroke="#334e8d" stroke-width="0.8" />
+      <line x1="0" y1="9" x2="0" y2="40" stroke="#f8dba0" stroke-width="1" />
+    </g>
+    <g transform="translate(9 -68) rotate(-40)">
+      <path d="M-9 0 Q-13 -14 0 -15 Q13 -14 10 -1 Q8 5 3 6 V42 H15 V51 H5 V57 H-4 V6 Q-8 5 -9 0Z" fill="url(#l0709-enamel-21)" stroke="#334e8d" stroke-width="1.3" />
+      <circle cx="0" cy="-6" r="4" fill="#FFF0CC" stroke="#334e8d" stroke-width="0.8" />
+      <line x1="0" y1="9" x2="0" y2="40" stroke="#bfc5d5" stroke-width="1" />
+    </g>
+    <g data-name="construction and material details">
+      <g transform="translate(-9 -79) rotate(24)">
+        <path d="M-8 -6 Q-7 -12 -2 -12" fill="none" stroke="#fbd1ae" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-2 13 V34" fill="none" stroke="#fbd1ae" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M4 46 H10" fill="none" stroke="#fbd1ae" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g transform="translate(6 -77) rotate(-15)">
+        <path d="M-8 -6 Q-7 -12 -2 -12" fill="none" stroke="#f9dea6" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-2 13 V34" fill="none" stroke="#f9dea6" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M4 46 H10" fill="none" stroke="#f9dea6" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g transform="translate(9 -68) rotate(-40)">
+        <path d="M-8 -6 Q-7 -12 -2 -12" fill="none" stroke="#c8cbd4" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-2 13 V34" fill="none" stroke="#c8cbd4" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M4 46 H10" fill="none" stroke="#c8cbd4" stroke-width="0.68" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,274 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="l0650-title l0650-desc">
+  <title id="l0650-title">The route home</title>
+  <desc id="l0650-desc">A pocket compass rests on the middle island, with a folded map upstream and a lighthouse at the far turn.</desc>
+  <defs>
+    <linearGradient id="l0650-moving-water" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4dbe3" />
+      <stop offset="40%" stop-color="#79b0dd" />
+      <stop offset="77%" stop-color="#437CAB" />
+      <stop offset="100%" stop-color="#85c1ce" />
+    </linearGradient>
+    <linearGradient id="l0650-enamel-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#90c0a9" />
+      <stop offset="24%" stop-color="#2e968a" />
+      <stop offset="64%" stop-color="#178C83" />
+      <stop offset="100%" stop-color="#1d696f" />
+    </linearGradient>
+    <linearGradient id="l0650-enamel-4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d48f" />
+      <stop offset="24%" stop-color="#ecbb5a" />
+      <stop offset="64%" stop-color="#EAB54D" />
+      <stop offset="100%" stop-color="#9b814f" />
+    </linearGradient>
+  </defs>
+  <g data-name="setting">
+    <path d="M60 352 Q50 326 98 306 C164 281 151 235 219 209 Q279 186 325 218 Q368 245 408 201 C451 148 492 137 556 154 Q592 162 578 185 Q515 178 486 207 C451 260 416 296 359 303 Q302 312 263 289 C222 269 208 299 177 333 Q127 385 77 373Z" fill="url(#l0650-moving-water)" stroke="#437CAB" stroke-width="1.2" />
+    <path d="M63 350 C166 329 172 267 226 246 S330 279 379 251 S465 147 559 169" fill="none" stroke="#FFF0CC" stroke-width="0.8" opacity="0.55" />
+    <path d="M68 352 C166 329 172 271 226 250 S330 283 379 256 S465 152 559 172" fill="none" stroke="#FFF0CC" stroke-width="0.87" opacity="0.55" />
+    <path d="M73 354 C166 329 172 275 226 254 S330 287 379 261 S465 157 559 175" fill="none" stroke="#FFF0CC" stroke-width="0.94" opacity="0.55" />
+    <path d="M78 356 C166 329 172 279 226 258 S330 291 379 266 S465 162 559 178" fill="none" stroke="#FFF0CC" stroke-width="1.01" opacity="0.55" />
+    <path d="M83 358 C166 329 172 283 226 262 S330 295 379 271 S465 167 559 181" fill="none" stroke="#FFF0CC" stroke-width="1.08" opacity="0.55" />
+    <path d="M71.5 330 q17.4 -19.2 49.3 -24 q40.6 -19.2 94.25 20.16 q-29 28.8 -66.7 28.8 q-49.3 2.4 -76.85 -24.72Z" fill="#f2ca7b" stroke="#315175" stroke-width="1.3" />
+    <path d="M75.85 333 q62.35 36 133.4 -2" fill="none" stroke="#EAB54D" stroke-width="3" stroke-linecap="round" />
+    <path d="M219 265 q23.28 -24.8 65.96 -31 q54.32 -24.8 126.1 26.04 q-38.8 37.2 -89.24 37.2 q-65.96 3.1 -102.82 -31.93Z" fill="#87a6b7" stroke="#315175" stroke-width="1.3" />
+    <path d="M224.82 268 q83.42 46.5 178.48 -2" fill="none" stroke="#437CAB" stroke-width="3" stroke-linecap="round" />
+    <path d="M423.5 183 q15.48 -17.6 43.86 -22 q36.12 -17.6 83.85 18.48 q-25.8 26.4 -59.34 26.4 q-43.86 2.2 -68.37 -22.66Z" fill="#6bb09d" stroke="#315175" stroke-width="1.3" />
+    <path d="M427.37 186 q55.47 33 118.68 -2" fill="none" stroke="#178C83" stroke-width="3" stroke-linecap="round" />
+    <g transform="translate(105 332) rotate(-22) scale(0.35)" data-name="field foliage">
+      <g transform="translate(-5 -3) rotate(-61)">
+        <path d="M0 0 Q-5.32 -10.08 0 -28 Q5.32 -12.6 0 0Z" fill="#437CAB" />
+        <path d="M0 -1.4 Q-0.6384 -12.88 0 -22.4" fill="none" stroke="#a7b9bc" stroke-width="0.98" opacity="0.82" />
+      </g>
+      <g transform="translate(3 -2) rotate(53)">
+        <path d="M0 0 Q-7.03 -13.32 0 -37 Q7.03 -16.65 0 0Z" fill="#63a6b6" />
+        <path d="M0 -1.85 Q-0.8436 -17.02 0 -29.6" fill="none" stroke="#b6cdc2" stroke-width="1.295" opacity="0.82" />
+      </g>
+      <g transform="translate(0 -4) rotate(-23)">
+        <path d="M0 0 Q-8.17 -15.48 0 -43 Q8.17 -19.35 0 0Z" fill="#2f8399" />
+        <path d="M0 -2.15 Q-0.9804 -19.78 0 -34.4" fill="none" stroke="#9dbdb4" stroke-width="1.505" opacity="0.82" />
+      </g>
+      <g transform="translate(7 -4) rotate(28)">
+        <path d="M0 0 Q-4.18 -7.92 0 -22 Q4.18 -9.9 0 0Z" fill="#EAB54D" />
+        <path d="M0 -1.1 Q-0.5016 -10.12 0 -17.6" fill="none" stroke="#f5d490" stroke-width="0.77" opacity="0.82" />
+      </g>
+      <g transform="translate(-6 -1) rotate(-84)">
+        <path d="M0 0 Q-3.99 -7.56 0 -21 Q3.99 -9.45 0 0Z" fill="#439f91" />
+        <path d="M0 -1.05 Q-0.4788 -9.66 0 -16.8" fill="none" stroke="#a7cab0" stroke-width="0.735" opacity="0.82" />
+      </g>
+    </g>
+    <g transform="translate(527 182) rotate(25) scale(0.32)" data-name="field foliage">
+      <g transform="translate(-5 -3) rotate(-61)">
+        <path d="M0 0 Q-5.32 -10.08 0 -28 Q5.32 -12.6 0 0Z" fill="#437CAB" />
+        <path d="M0 -1.4 Q-0.6384 -12.88 0 -22.4" fill="none" stroke="#a7b9bc" stroke-width="0.98" opacity="0.82" />
+      </g>
+      <g transform="translate(3 -2) rotate(53)">
+        <path d="M0 0 Q-7.03 -13.32 0 -37 Q7.03 -16.65 0 0Z" fill="#63a6b6" />
+        <path d="M0 -1.85 Q-0.8436 -17.02 0 -29.6" fill="none" stroke="#b6cdc2" stroke-width="1.295" opacity="0.82" />
+      </g>
+      <g transform="translate(0 -4) rotate(-23)">
+        <path d="M0 0 Q-8.17 -15.48 0 -43 Q8.17 -19.35 0 0Z" fill="#2f8399" />
+        <path d="M0 -2.15 Q-0.9804 -19.78 0 -34.4" fill="none" stroke="#9dbdb4" stroke-width="1.505" opacity="0.82" />
+      </g>
+      <g transform="translate(7 -4) rotate(28)">
+        <path d="M0 0 Q-4.18 -7.92 0 -22 Q4.18 -9.9 0 0Z" fill="#EAB54D" />
+        <path d="M0 -1.1 Q-0.5016 -10.12 0 -17.6" fill="none" stroke="#f5d490" stroke-width="0.77" opacity="0.82" />
+      </g>
+      <g transform="translate(-6 -1) rotate(-84)">
+        <path d="M0 0 Q-3.99 -7.56 0 -21 Q3.99 -9.45 0 0Z" fill="#439f91" />
+        <path d="M0 -1.05 Q-0.4788 -9.66 0 -16.8" fill="none" stroke="#a7cab0" stroke-width="0.735" opacity="0.82" />
+      </g>
+      <path d="M-2 -1 Q-4 -19 -11 -34 M0 0 Q4 -20 14 -30" fill="none" stroke="#315175" stroke-width="1.2" />
+      <g transform="translate(-11 -35) rotate(20)" data-name="flower">
+        <g transform="rotate(0)">
+          <path d="M0 1 Q-3.52 -3.52 0 -5.5 Q3.52 -3.52 0 1Z" fill="#178C83" />
+        </g>
+        <g transform="rotate(72)">
+          <path d="M0 1 Q-3.52 -3.52 0 -5.5 Q3.52 -3.52 0 1Z" fill="#178C83" />
+        </g>
+        <g transform="rotate(144)">
+          <path d="M0 1 Q-3.52 -3.52 0 -5.5 Q3.52 -3.52 0 1Z" fill="#178C83" />
+        </g>
+        <g transform="rotate(216)">
+          <path d="M0 1 Q-3.52 -3.52 0 -5.5 Q3.52 -3.52 0 1Z" fill="#178C83" />
+        </g>
+        <g transform="rotate(288)">
+          <path d="M0 1 Q-3.52 -3.52 0 -5.5 Q3.52 -3.52 0 1Z" fill="#178C83" />
+        </g>
+        <circle cx="0" cy="0" r="1.32" fill="#FFF0CC" />
+      </g>
+      <g transform="translate(14 -30) rotate(-14)" data-name="flower">
+        <g transform="rotate(0)">
+          <path d="M0 1 Q-2.752 -2.752 0 -4.3 Q2.752 -2.752 0 1Z" fill="#EAB54D" />
+        </g>
+        <g transform="rotate(90)">
+          <path d="M0 1 Q-2.752 -2.752 0 -4.3 Q2.752 -2.752 0 1Z" fill="#EAB54D" />
+        </g>
+        <g transform="rotate(180)">
+          <path d="M0 1 Q-2.752 -2.752 0 -4.3 Q2.752 -2.752 0 1Z" fill="#EAB54D" />
+        </g>
+        <g transform="rotate(270)">
+          <path d="M0 1 Q-2.752 -2.752 0 -4.3 Q2.752 -2.752 0 1Z" fill="#EAB54D" />
+        </g>
+        <circle cx="0" cy="0" r="1.032" fill="#315175" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(477.341 178.99) rotate(6.649) scale(0.69)" data-name="supporting subject — lighthouse">
+    <path d="M-32 -4 L-18 -93 H16 L29 -4Z" fill="#FFF0CC" stroke="#315175" stroke-width="2" />
+    <path d="M-25 -51 L-21 -73 L19 -65 L23 -42Z" fill="url(#l0650-enamel-3)" stroke="#315175" stroke-width="1" />
+    <rect x="-24" y="-99" width="47" height="8" rx="1.9" fill="#437CAB" stroke="#315175" stroke-width="1.7" />
+    <rect x="-17" y="-118" width="33" height="20" rx="1" fill="#f4d28c" stroke="#315175" stroke-width="1.65" />
+    <path d="M-23 -118 L0 -135 L23 -118Z" fill="#178C83" stroke="#315175" stroke-width="1.8" />
+    <line x1="0" y1="-141" x2="0" y2="-133" stroke="#315175" stroke-width="1.6" />
+    <circle cx="0" cy="-141" r="2" fill="#EAB54D" />
+    <line x1="-10" y1="-118" x2="-10" y2="-99" stroke="#315175" stroke-width="1.2" />
+    <line x1="0" y1="-118" x2="0" y2="-99" stroke="#315175" stroke-width="1.2" />
+    <line x1="10" y1="-118" x2="10" y2="-99" stroke="#315175" stroke-width="1.2" />
+    <path d="M-28 -99 V-106 H27 V-99 M-15 -105 V-98 M0 -105 V-98 M15 -105 V-98" fill="none" stroke="#315175" stroke-width="1.1" />
+    <path d="M-7 -73 V-82.5 A5.5 5.5 0 0 1 4 -82.5 V-73Z" fill="#93C9F6" stroke="#315175" stroke-width="1.55" />
+    <line x1="-1.5" y1="-87" x2="-1.5" y2="-73" stroke="#315175" stroke-width="1.2" />
+    <line x1="-7" y1="-79.75" x2="4" y2="-79.75" stroke="#315175" stroke-width="1.1" />
+    <line x1="-8.8" y1="-71.5" x2="5.8" y2="-71.5" stroke="#315175" stroke-width="2.3" stroke-linecap="round" />
+    <path d="M-7 -26 V-34.5 A5.5 5.5 0 0 1 4 -34.5 V-26Z" fill="#93C9F6" stroke="#315175" stroke-width="1.55" />
+    <line x1="-1.5" y1="-39" x2="-1.5" y2="-26" stroke="#315175" stroke-width="1.2" />
+    <line x1="-7" y1="-32.3" x2="4" y2="-32.3" stroke="#315175" stroke-width="1.1" />
+    <line x1="-8.8" y1="-24.5" x2="5.8" y2="-24.5" stroke="#315175" stroke-width="2.3" stroke-linecap="round" />
+    <path d="M-10 -4 V-17 Q-4 -26 2 -17 V-4Z" fill="#437CAB" stroke="#315175" stroke-width="1.1" />
+    <rect x="-35" y="-7" width="68" height="6" rx="1.5" fill="#315175" />
+    <g data-name="construction and material details">
+      <line x1="-13" y1="-45" x2="-6" y2="-45.6" stroke="#3f73a0" stroke-width="0.65" />
+      <line x1="7" y1="-36" x2="14" y2="-36.6" stroke="#3f73a0" stroke-width="0.65" />
+      <line x1="-16" y1="-25" x2="-8" y2="-25.6" stroke="#3f73a0" stroke-width="0.65" />
+      <line x1="3" y1="-25" x2="11" y2="-25.6" stroke="#3f73a0" stroke-width="0.65" />
+      <line x1="-16" y1="-62" x2="-10" y2="-62.6" stroke="#3f73a0" stroke-width="0.65" />
+      <line x1="10" y1="-74" x2="16" y2="-74.6" stroke="#3f73a0" stroke-width="0.65" />
+      <path d="M-13 -113 q13 -2 26 0" fill="none" stroke="#FFF0CC" stroke-width="0.6" />
+      <path d="M-13 -110 q13 -2 26 0" fill="none" stroke="#FFF0CC" stroke-width="0.6" />
+      <path d="M-13 -107 q13 -2 26 0" fill="none" stroke="#FFF0CC" stroke-width="0.6" />
+      <path d="M-13 -104 q13 -2 26 0" fill="none" stroke="#FFF0CC" stroke-width="0.6" />
+      <circle cx="0" cy="-108" r="3.1" fill="#EAB54D" stroke="#FFF0CC" stroke-width="0.65" />
+      <path d="M-18 -85 L-14 -83" fill="none" stroke="#315175" stroke-width="0.65" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-20 -15 L-16 -16" fill="none" stroke="#315175" stroke-width="0.65" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-24 -5 H23" fill="none" stroke="#315175" stroke-width="0.65" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g transform="translate(318.885 256.381) rotate(-2.118) scale(1.596)" data-name="main subject — pocket compass">
+    <ellipse cx="0" cy="-2" rx="50" ry="7" fill="#315175" opacity="0.13" />
+    <circle cx="0" cy="-111" r="9" fill="none" stroke="#315175" stroke-width="4" />
+    <rect x="-6" y="-106" width="12" height="11" rx="2" fill="#EAB54D" stroke="#315175" stroke-width="1.5" />
+    <circle cx="0" cy="-56" r="48" fill="#315175" />
+    <circle cx="-1" cy="-59" r="46" fill="url(#l0650-enamel-4)" stroke="#315175" stroke-width="2" />
+    <circle cx="-1" cy="-59" r="40" fill="#d0d3c4" stroke="#315175" stroke-width="1.4" />
+    <g transform="translate(-1 -59)" data-name="compass rose">
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#315175" stroke-width="1.6" />
+      <circle cx="0" cy="0" r="30.1" fill="none" stroke="#eec166" stroke-width="1" />
+      <line x1="25.2" y1="0" x2="31.5" y2="0" stroke="#315175" stroke-width="1.6" />
+      <line x1="27.462" y1="5.463" x2="30.895" y2="6.145" stroke="#315175" stroke-width="0.9" />
+      <line x1="25.869" y1="10.715" x2="29.102" y2="12.055" stroke="#315175" stroke-width="0.9" />
+      <line x1="20.953" y1="14" x2="26.191" y2="17.5" stroke="#315175" stroke-width="1.6" />
+      <line x1="19.799" y1="19.799" x2="22.274" y2="22.274" stroke="#315175" stroke-width="0.9" />
+      <line x1="15.556" y1="23.281" x2="17.5" y2="26.191" stroke="#315175" stroke-width="0.9" />
+      <line x1="9.644" y1="23.282" x2="12.055" y2="29.102" stroke="#315175" stroke-width="1.6" />
+      <line x1="5.463" y1="27.462" x2="6.145" y2="30.895" stroke="#315175" stroke-width="0.9" />
+      <line x1="0" y1="28" x2="0" y2="31.5" stroke="#315175" stroke-width="0.9" />
+      <line x1="-4.916" y1="24.716" x2="-6.145" y2="30.895" stroke="#315175" stroke-width="1.6" />
+      <line x1="-10.715" y1="25.869" x2="-12.055" y2="29.102" stroke="#315175" stroke-width="0.9" />
+      <line x1="-15.556" y1="23.281" x2="-17.5" y2="26.191" stroke="#315175" stroke-width="0.9" />
+      <line x1="-17.819" y1="17.819" x2="-22.274" y2="22.274" stroke="#315175" stroke-width="1.6" />
+      <line x1="-23.281" y1="15.556" x2="-26.191" y2="17.5" stroke="#315175" stroke-width="0.9" />
+      <line x1="-25.869" y1="10.715" x2="-29.102" y2="12.055" stroke="#315175" stroke-width="0.9" />
+      <line x1="-24.716" y1="4.916" x2="-30.895" y2="6.145" stroke="#315175" stroke-width="1.6" />
+      <line x1="-28" y1="0" x2="-31.5" y2="0" stroke="#315175" stroke-width="0.9" />
+      <line x1="-27.462" y1="-5.463" x2="-30.895" y2="-6.145" stroke="#315175" stroke-width="0.9" />
+      <line x1="-23.282" y1="-9.644" x2="-29.102" y2="-12.055" stroke="#315175" stroke-width="1.6" />
+      <line x1="-23.281" y1="-15.556" x2="-26.191" y2="-17.5" stroke="#315175" stroke-width="0.9" />
+      <line x1="-19.799" y1="-19.799" x2="-22.274" y2="-22.274" stroke="#315175" stroke-width="0.9" />
+      <line x1="-14" y1="-20.953" x2="-17.5" y2="-26.191" stroke="#315175" stroke-width="1.6" />
+      <line x1="-10.715" y1="-25.869" x2="-12.055" y2="-29.102" stroke="#315175" stroke-width="0.9" />
+      <line x1="-5.463" y1="-27.462" x2="-6.145" y2="-30.895" stroke="#315175" stroke-width="0.9" />
+      <line x1="0" y1="-25.2" x2="0" y2="-31.5" stroke="#315175" stroke-width="1.6" />
+      <line x1="5.463" y1="-27.462" x2="6.145" y2="-30.895" stroke="#315175" stroke-width="0.9" />
+      <line x1="10.715" y1="-25.869" x2="12.055" y2="-29.102" stroke="#315175" stroke-width="0.9" />
+      <line x1="14" y1="-20.953" x2="17.5" y2="-26.191" stroke="#315175" stroke-width="1.6" />
+      <line x1="19.799" y1="-19.799" x2="22.274" y2="-22.274" stroke="#315175" stroke-width="0.9" />
+      <line x1="23.281" y1="-15.556" x2="26.191" y2="-17.5" stroke="#315175" stroke-width="0.9" />
+      <line x1="23.282" y1="-9.644" x2="29.102" y2="-12.055" stroke="#315175" stroke-width="1.6" />
+      <line x1="27.462" y1="-5.463" x2="30.895" y2="-6.145" stroke="#315175" stroke-width="0.9" />
+      <polygon points="0,0 -4.51,-1.915 0,-26.6" fill="#178C83" />
+      <polygon points="0,0 4.51,-1.915 0,-26.6" fill="#315175" />
+      <polygon points="0,0 -1.836,-4.543 11.879,-11.879" fill="#eec166" />
+      <polygon points="0,0 4.543,1.836 11.879,-11.879" fill="#315175" />
+      <polygon points="0,0 1.915,-4.51 26.6,0" fill="#178C83" />
+      <polygon points="0,0 1.915,4.51 26.6,0" fill="#315175" />
+      <polygon points="0,0 4.543,-1.836 11.879,11.879" fill="#eec166" />
+      <polygon points="0,0 -1.836,4.543 11.879,11.879" fill="#315175" />
+      <polygon points="0,0 4.51,1.915 0,26.6" fill="#178C83" />
+      <polygon points="0,0 -4.51,1.915 0,26.6" fill="#315175" />
+      <polygon points="0,0 1.836,4.543 -11.879,11.879" fill="#eec166" />
+      <polygon points="0,0 -4.543,-1.836 -11.879,11.879" fill="#315175" />
+      <polygon points="0,0 -1.915,4.51 -26.6,0" fill="#178C83" />
+      <polygon points="0,0 -1.915,-4.51 -26.6,0" fill="#315175" />
+      <polygon points="0,0 -4.543,1.836 -11.879,-11.879" fill="#eec166" />
+      <polygon points="0,0 1.836,-4.543 -11.879,-11.879" fill="#315175" />
+      <circle cx="0" cy="0" r="3.85" fill="#eec166" stroke="#315175" stroke-width="0.9" />
+    </g>
+    <path d="M-35 -75 Q-32 -91 -16 -96" fill="none" stroke="#FFF0CC" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="30.212" cy="-87.103" r="1.8" fill="#315175" />
+    <circle cx="29.816" cy="-87.643" r="0.72" fill="#FFF0CC" />
+    <circle cx="28.698" cy="-29.302" r="1.8" fill="#315175" />
+    <circle cx="28.302" cy="-29.842" r="0.72" fill="#FFF0CC" />
+    <circle cx="-30.698" cy="-29.302" r="1.8" fill="#315175" />
+    <circle cx="-31.094" cy="-29.842" r="0.72" fill="#FFF0CC" />
+    <circle cx="-33.174" cy="-85.997" r="1.8" fill="#315175" />
+    <circle cx="-33.57" cy="-86.537" r="0.72" fill="#FFF0CC" />
+    <g data-name="construction and material details">
+      <polygon points="36,-59 32.46,-60.636 32.46,-57.364" fill="#178C83" />
+      <polygon points="-1,-22 0.636,-25.54 -2.636,-25.54" fill="#178C83" />
+      <polygon points="-38,-59 -34.46,-57.364 -34.46,-60.636" fill="#178C83" />
+      <polygon points="-1,-96 -2.636,-92.46 0.636,-92.46" fill="#178C83" />
+      <path d="M-16 -19 Q2 -12 19 -21" fill="none" stroke="#FFF0CC" stroke-width="0.9" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-7 -103 H5" fill="none" stroke="#FFF0CC" stroke-width="0.9" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-5 -100 H4" fill="none" stroke="#FFF0CC" stroke-width="0.9" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-2 -35 L0 -40" fill="none" stroke="#FFF0CC" stroke-width="0.9" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g transform="translate(153.684 321.322) rotate(-8.207) scale(0.877)" data-name="supporting subject — folded map">
+    <polygon points="-60,-77 -25,-88 11,-75 54,-87 58,-14 13,-2 -24,-15 -58,-3" fill="#dee5d9" stroke="#315175" stroke-width="2" />
+    <path d="M-25 -88 L11 -75 L13 -2 L-24 -15Z" fill="#c1cac1" stroke="#315175" stroke-width="1.1" />
+    <path d="M-54 -57 L-40 -63 L-34 -57 L-24 -66 L-14 -64 L-8 -72 L4 -64 L11 -62 L25 -68 L39 -77 L50 -75" fill="none" stroke="#437CAB" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M-54 -23 Q-33 -40 -25 -32 Q-11 -19 -2 -34 Q10 -52 19 -44 Q34 -35 51 -60" fill="none" stroke="#93C9F6" stroke-width="5.5" />
+    <path d="M-43 -48 Q-39 -35 -26 -39 Q-6 -44 0 -54 Q12 -66 28 -53 L39 -59" fill="none" stroke="#178C83" stroke-width="2.2" stroke-dasharray="2 4" stroke-linecap="round" />
+    <circle cx="-44" cy="-48" r="3.4" fill="#EAB54D" stroke="#315175" stroke-width="0.95" />
+    <circle cx="0" cy="-54" r="3.4" fill="#EAB54D" stroke="#315175" stroke-width="0.95" />
+    <circle cx="39" cy="-59" r="3.4" fill="#EAB54D" stroke="#315175" stroke-width="0.95" />
+    <path d="M-48 -62 l3 -6 l3 6Z" fill="#437CAB" />
+    <path d="M-39 -67 l3 -6 l3 6Z" fill="#437CAB" />
+    <path d="M14 -22 l3 -6 l3 6Z" fill="#437CAB" />
+    <path d="M22 -23 l3 -6 l3 6Z" fill="#437CAB" />
+    <path d="M32 -33 l3 -6 l3 6Z" fill="#437CAB" />
+    <line x1="-25" y1="-86" x2="-24" y2="-16" stroke="#315175" stroke-width="1.3" />
+    <line x1="11" y1="-74" x2="13" y2="-4" stroke="#315175" stroke-width="1.3" />
+    <g data-name="construction and material details">
+      <path d="M-51 -39 l3 -4 l3 4 v4 h-6Z" fill="#5daa99" stroke="#315175" stroke-width="0.6" />
+      <line x1="-48" y1="-36" x2="-48" y2="-38" stroke="#315175" stroke-width="0.55" />
+      <path d="M-31 -23 l3 -4 l3 4 v4 h-6Z" fill="#5daa99" stroke="#315175" stroke-width="0.6" />
+      <line x1="-28" y1="-20" x2="-28" y2="-22" stroke="#315175" stroke-width="0.55" />
+      <path d="M16 -49 l3 -4 l3 4 v4 h-6Z" fill="#5daa99" stroke="#315175" stroke-width="0.6" />
+      <line x1="19" y1="-46" x2="19" y2="-48" stroke="#315175" stroke-width="0.55" />
+      <path d="M38 -68 l3 -4 l3 4 v4 h-6Z" fill="#5daa99" stroke="#315175" stroke-width="0.6" />
+      <line x1="41" y1="-65" x2="41" y2="-67" stroke="#315175" stroke-width="0.55" />
+      <path d="M-47 -75 Q-41 -77 -35 -76" fill="none" stroke="#437CAB" stroke-width="0.73" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-43 -73 L-36 -75" fill="none" stroke="#437CAB" stroke-width="0.73" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M15 -13 L35 -20" fill="none" stroke="#437CAB" stroke-width="0.73" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M15 -10 L25 -13" fill="none" stroke="#437CAB" stroke-width="0.73" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="-4" y1="-80" x2="-4" y2="-78" stroke="#315175" stroke-width="0.52" />
+      <line x1="-1.3" y1="-79.52" x2="-1.3" y2="-77.52" stroke="#315175" stroke-width="0.52" />
+      <line x1="1.4" y1="-79.04" x2="1.4" y2="-77.04" stroke="#315175" stroke-width="0.52" />
+      <line x1="4.1" y1="-78.56" x2="4.1" y2="-76.56" stroke="#315175" stroke-width="0.52" />
+      <line x1="6.8" y1="-78.08" x2="6.8" y2="-76.08" stroke="#315175" stroke-width="0.52" />
+      <line x1="9.5" y1="-77.6" x2="9.5" y2="-75.6" stroke="#315175" stroke-width="0.52" />
+      <line x1="12.2" y1="-77.12" x2="12.2" y2="-75.12" stroke="#315175" stroke-width="0.52" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-10T08:05:51.286408+00:00",
+  "file": "previews/lemma-artwork-atlas.pdf",
+  "pages": 40,
+  "uniqueArtworkLabels": 1000,
+  "sha256": "800b725d2ac43effa9457c94e5af3c765f3b032e0a580dce214ead6db2e42316",
+  "independentImageAndLabelReview": {
+    "pages": 40,
+    "artworkCellsChecked": 1000,
+    "pdfSha256": "800b725d2ac43effa9457c94e5af3c765f3b032e0a580dce214ead6db2e42316",
+    "issues": [],
+    "method": "Extracted JPEG bytes from every displayed PDF image and compared those bytes with the deterministic 360 × 270 JPEG derived from its final reviewed 640 × 480 PNG. Read the ID and title from their physical text positions directly beneath the image. Checked the render report source hash against the delivered SVG for each cell.",
+    "matchingPhysicalTitlesAndIds": 1000,
+    "matchingEmbeddedPreviewJpegs": 1000,
+    "matchingSvgToRenderSourceHashes": 1000,
+    "finalRenderReportSha256": "5cdb7edab1eaeeca67e65acaf4afab9a0755a8e370675ad6bda236865e170cf6",
+    "sourceBindingCheckedAtUtc": "2026-12-10T08:05:25.380657+00:00",
+    "fullCurrentSourceHashMatches": 1000,
+    "finalMetadataCorrection": {
+      "id": "L0885",
+      "svgSha256": "ea7726686dcf2835cd737a53b0f7ab804b7abf27deb6a9a3661175dbd371a757",
+      "previewJpegRechecked": true,
+      "pdfSha256Unchanged": true
+    }
+  },
+  "layoutReview": "Rendered page samples 1, 9, 30 and 40 inspected at a legible size; all collection sheets reviewed separately.",
+  "format": "Raster previews in a PDF atlas; original deliverables remain native SVG."
+}

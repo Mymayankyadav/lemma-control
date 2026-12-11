@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="l0275-title l0275-desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="l0275-title">A basis cycles through three places</title>
+  <desc id="l0275-desc">The pip matrix sends the first coordinate vector to the second, the second to the third, and the third back to the first. A three-node cycle traces the same permutation.</desc>
+  <defs>
+    <linearGradient id="l0275-wash-1" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d5c6cc"/>
+      <stop offset="32%" stop-color="#cfbfc8"/>
+      <stop offset="67%" stop-color="#ccbcc6"/>
+      <stop offset="100%" stop-color="#c7b4c3"/>
+    </linearGradient>
+    <clipPath id="l0275-material-boundary"><path d="M85.221,285.409 C82.974,267.333 104.484,234.421 121.321,218.174 C138.158,201.927 176.797,184.638 197.468,177.099 C218.139,169.56 241.515,172.809 259.126,167.916 C276.737,163.022 290.833,146.537 314.875,144.474 C338.917,142.412 391.675,146.798 419.407,154.164 C447.138,161.53 482.7,178.949 499.751,193.582 C516.802,208.214 529.497,234.611 533.082,251.714 C536.668,268.817 533.505,294.492 523.653,307.602 C513.801,320.711 487.166,332.415 467.405,339.11 C447.644,345.806 417.755,350.672 391.914,352.241 C366.074,353.81 323.388,347.208 295.133,349.572 C266.877,351.936 227.369,369.633 203.545,368 C179.72,366.367 154.051,351.074 136.303,338.685 C118.554,326.297 87.468,303.486 85.221,285.409 Z"/></clipPath>
+    <linearGradient id="l0275-wash-2" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#e9d7cd"/>
+      <stop offset="32%" stop-color="#e3cdc6"/>
+      <stop offset="67%" stop-color="#e0c8c2"/>
+      <stop offset="100%" stop-color="#b7a7a9"/>
+    </linearGradient>
+    <linearGradient id="l0275-wash-3" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ceb3c4"/>
+      <stop offset="32%" stop-color="#c09fba"/>
+      <stop offset="67%" stop-color="#b995b5"/>
+      <stop offset="100%" stop-color="#98809f"/>
+    </linearGradient>
+    <linearGradient id="l0275-wash-4" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#5dada1"/>
+      <stop offset="32%" stop-color="#2e978d"/>
+      <stop offset="67%" stop-color="#178C83"/>
+      <stop offset="100%" stop-color="#1a7978"/>
+    </linearGradient>
+    <linearGradient id="l0275-wash-5" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f6ab8e"/>
+      <stop offset="32%" stop-color="#f39575"/>
+      <stop offset="67%" stop-color="#F28A68"/>
+      <stop offset="100%" stop-color="#c57763"/>
+    </linearGradient>
+    <linearGradient id="l0275-wash-6" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FBE0A5"/>
+      <stop offset="31%" stop-color="#EDBD63"/>
+      <stop offset="57%" stop-color="#D99F42"/>
+      <stop offset="75%" stop-color="#E7B454"/>
+      <stop offset="100%" stop-color="#A9783F"/>
+    </linearGradient>
+    <linearGradient id="l0275-wash-7" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7e9de7"/>
+      <stop offset="32%" stop-color="#5982e7"/>
+      <stop offset="67%" stop-color="#4775E7"/>
+      <stop offset="100%" stop-color="#4067c6"/>
+    </linearGradient>
+  </defs>
+  <g id="l0275-exhibit-setting">
+    <path d="M85.221,285.409 C82.974,267.333 104.484,234.421 121.321,218.174 C138.158,201.927 176.797,184.638 197.468,177.099 C218.139,169.56 241.515,172.809 259.126,167.916 C276.737,163.022 290.833,146.537 314.875,144.474 C338.917,142.412 391.675,146.798 419.407,154.164 C447.138,161.53 482.7,178.949 499.751,193.582 C516.802,208.214 529.497,234.611 533.082,251.714 C536.668,268.817 533.505,294.492 523.653,307.602 C513.801,320.711 487.166,332.415 467.405,339.11 C447.644,345.806 417.755,350.672 391.914,352.241 C366.074,353.81 323.388,347.208 295.133,349.572 C266.877,351.936 227.369,369.633 203.545,368 C179.72,366.367 154.051,351.074 136.303,338.685 C118.554,326.297 87.468,303.486 85.221,285.409 Z" fill="url(#l0275-wash-1)" stroke-width="1"/>
+    <g clip-path="url(#l0275-material-boundary)">
+      <path d="M90 279 q32 47 87 40" fill="none" stroke="#bfa8bf" stroke-width="1.1"/>
+      <path d="M95 285 q32 47 87 40" fill="none" stroke="#bfa8bf" stroke-width="1.1"/>
+      <path d="M100 291 q32 47 87 40" fill="none" stroke="#bfa8bf" stroke-width="1.1"/>
+      <path d="M105 297 q32 47 87 40" fill="none" stroke="#bfa8bf" stroke-width="1.1"/>
+      <path d="M110 303 q32 47 87 40" fill="none" stroke="#bfa8bf" stroke-width="1.1"/>
+      <path d="M115 309 q32 47 87 40" fill="none" stroke="#bfa8bf" stroke-width="1.1"/>
+    </g>
+  </g>
+  <g id="l0275-basis-permutation-cycle">
+    <polyline points="238.718,173.779 241.578,174.311 244.409,174.978 247.205,175.78 249.959,176.714 252.666,177.778 255.319,178.97 257.913,180.287 260.44,181.727 262.896,183.285 265.275,184.958 267.572,186.743 269.781,188.635 271.897,190.631 273.915,192.725 275.832,194.913 277.642,197.19 279.341,199.55 280.926,201.989 282.393,204.501 283.738,207.079 284.959,209.719 286.053,212.414 287.017,215.159 287.849,217.946 288.548,220.769 289.111,223.623 289.537,226.5 289.826,229.394 289.976,232.299 289.988,235.207 289.861,238.113 289.596,241.01 289.193,243.89 288.653,246.748 287.978,249.577 287.168,252.371 286.226,255.123" fill="none" stroke="#178C83" stroke-width="3.2"/>
+    <line x1="289.193" y1="243.89" x2="287.12" y2="251.739" stroke="#178C83" stroke-width="2.8"/>
+    <polygon points="284.494,247.425 286.226,255.123 291.533,249.284" fill="#178C83"/>
+    <circle cx="229.65" cy="174.4" r="7.26" fill="#253451" opacity="0.18"/>
+    <circle cx="229" cy="173" r="6.6" fill="#178C83" stroke="#253451" stroke-width="1.32"/>
+    <circle cx="227.548" cy="171.284" r="1.914" fill="#c5decf"/>
+    <polyline points="276.294,272.527 274.403,274.737 272.41,276.855 270.318,278.876 268.132,280.795 265.856,282.607 263.498,284.308 261.06,285.896 258.55,287.365 255.973,288.713 253.334,289.936 250.64,291.033 247.897,291.999 245.11,292.834 242.288,293.535 239.434,294.101 236.558,294.53 233.664,294.821 230.759,294.975 227.851,294.989 224.945,294.865 222.048,294.603 219.167,294.202 216.308,293.665 213.479,292.992 210.684,292.185 207.932,291.246 205.227,290.177 202.576,288.98 199.985,287.658 197.46,286.214 195.007,284.651 192.631,282.973 190.338,281.183 188.133,279.287 186.021,277.287 184.006,275.189 182.094,272.998" fill="none" stroke="#F28A68" stroke-width="3.2"/>
+    <line x1="190.338" y1="281.183" x2="184.578" y2="275.464" stroke="#F28A68" stroke-width="2.8"/>
+    <polygon points="189.626,275.347 182.094,272.998 184.497,280.513" fill="#F28A68"/>
+    <circle cx="282.478" cy="265.9" r="7.26" fill="#253451" opacity="0.18"/>
+    <circle cx="281.828" cy="264.5" r="6.6" fill="#F28A68" stroke="#253451" stroke-width="1.32"/>
+    <circle cx="280.376" cy="262.784" r="1.914" fill="#fcddc8"/>
+    <polyline points="171.988,255.694 171.019,252.952 170.181,250.166 169.477,247.344 168.909,244.492 168.477,241.615 168.183,238.722 168.027,235.817 168.01,232.909 168.131,230.003 168.391,227.106 168.788,224.224 169.323,221.365 169.993,218.535 170.797,215.74 171.734,212.986 172.801,210.28 173.995,207.628 175.315,205.036 176.757,202.51 178.317,200.055 179.993,197.678 181.78,195.383 183.674,193.176 185.672,191.062 187.768,189.046 189.958,187.131 192.236,185.323 194.598,183.626 197.039,182.044 199.552,180.579 202.132,179.236 204.773,178.018 207.469,176.926 210.214,175.965 213.002,175.135 215.826,174.44 218.68,173.879" fill="none" stroke="#4775E7" stroke-width="3.2"/>
+    <line x1="207.469" y1="176.926" x2="215.302" y2="174.797" stroke="#4775E7" stroke-width="2.8"/>
+    <polygon points="212.88,179.228 218.68,173.879 210.97,172.203" fill="#4775E7"/>
+    <circle cx="176.822" cy="265.9" r="7.26" fill="#253451" opacity="0.18"/>
+    <circle cx="176.172" cy="264.5" r="6.6" fill="#4775E7" stroke="#253451" stroke-width="1.32"/>
+    <circle cx="174.72" cy="262.784" r="1.914" fill="#d1d8e8"/>
+    <rect x="379.9" y="191.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-2)" stroke="#253451" stroke-width="1"/>
+    <rect x="409.9" y="191.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-2)" stroke="#253451" stroke-width="1"/>
+    <rect x="439.9" y="191.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-3)" stroke="#253451" stroke-width="1"/>
+    <circle cx="454" cy="206" r="2.43" fill="#253451"/>
+    <rect x="379.9" y="221.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-3)" stroke="#253451" stroke-width="1"/>
+    <circle cx="394" cy="236" r="2.43" fill="#253451"/>
+    <rect x="409.9" y="221.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-2)" stroke="#253451" stroke-width="1"/>
+    <rect x="439.9" y="221.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-2)" stroke="#253451" stroke-width="1"/>
+    <rect x="379.9" y="251.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-2)" stroke="#253451" stroke-width="1"/>
+    <rect x="409.9" y="251.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-3)" stroke="#253451" stroke-width="1"/>
+    <circle cx="424" cy="266" r="2.43" fill="#253451"/>
+    <rect x="439.9" y="251.9" width="28.2" height="28.2" rx="2" fill="url(#l0275-wash-2)" stroke="#253451" stroke-width="1"/>
+    <path d="M377.0 187.0 h-6 v98 h6 M471.0 187.0 h6 v98 h-6" fill="none" stroke="#253451" stroke-width="1.8"/>
+    <path d="M304 235 h47" fill="none" stroke="#783D59" stroke-width="1.25" stroke-dasharray="3 4"/>
+  </g>
+  <g id="l0275-workshop-instruments">
+    <g transform="translate(177 333) rotate(-12) scale(0.61 0.61)">
+      <path d="M-2 4 L-6 78 L1 78 L4 4Z" fill="#BA7958" stroke="#253451" stroke-width="1.4"/>
+      <g transform="translate(0 -5) rotate(0) scale(1 1)">
+        <path d="M0 1 Q-37 0 -54 -29 Q-26 -28 -9 -55 Q7 -36 0 1Z" fill="url(#l0275-wash-4)" stroke="#253451" stroke-width="1.75"/>
+        <path d="M0 1 Q-24 -4 -54 -29 Q-24 -10 -12 -23Z" fill="#1a7777" stroke="#253451" stroke-width="1"/>
+      </g>
+      <g transform="translate(0 -5) rotate(90) scale(1 1)">
+        <path d="M0 1 Q-37 0 -54 -29 Q-26 -28 -9 -55 Q7 -36 0 1Z" fill="url(#l0275-wash-5)" stroke="#253451" stroke-width="1.75"/>
+        <path d="M0 1 Q-24 -4 -54 -29 Q-24 -10 -12 -23Z" fill="#c17562" stroke="#253451" stroke-width="1"/>
+      </g>
+      <g transform="translate(0 -5) rotate(180) scale(1 1)">
+        <path d="M0 1 Q-37 0 -54 -29 Q-26 -28 -9 -55 Q7 -36 0 1Z" fill="url(#l0275-wash-6)" stroke="#253451" stroke-width="1.75"/>
+        <path d="M0 1 Q-24 -4 -54 -29 Q-24 -10 -12 -23Z" fill="#bb964e" stroke="#253451" stroke-width="1"/>
+      </g>
+      <g transform="translate(0 -5) rotate(270) scale(1 1)">
+        <path d="M0 1 Q-37 0 -54 -29 Q-26 -28 -9 -55 Q7 -36 0 1Z" fill="url(#l0275-wash-7)" stroke="#253451" stroke-width="1.75"/>
+        <path d="M0 1 Q-24 -4 -54 -29 Q-24 -10 -12 -23Z" fill="#3f65c3" stroke="#253451" stroke-width="1"/>
+      </g>
+      <circle cx="0" cy="-4" r="7" fill="#EAB54D" stroke="#253451" stroke-width="1.7"/>
+      <circle cx="-1" cy="-6" r="2.1" fill="#FFF0CC"/>
+    </g>
+    <g transform="translate(449 333) rotate(6) scale(0.59 0.59)">
+      <polygon points="44.044,-9.224 52.582,-6.643 52.64,6.17 44.165,8.63 43.685,10.799 50.257,16.83 44.749,28.399 36.046,26.938 34.673,28.684 37.978,36.969 27.996,45.002 20.789,39.91 18.794,40.888 18.177,49.786 5.698,52.693 1.413,44.978 -0.808,44.993 -5.224,52.742 -17.729,49.947 -18.242,41.137 -20.249,40.187 -27.591,45.252 -37.644,37.308 -34.284,29.148 -35.68,27.421 -44.493,28.799 -50.104,17.28 -43.536,11.387 -44.044,9.224 -52.582,6.643 -52.64,-6.17 -44.165,-8.63 -43.685,-10.799 -50.257,-16.83 -44.749,-28.399 -36.046,-26.938 -34.673,-28.684 -37.978,-36.969 -27.996,-45.002 -20.789,-39.91 -18.794,-40.888 -18.177,-49.786 -5.698,-52.693 -1.413,-44.978 0.808,-44.993 5.224,-52.742 17.729,-49.947 18.242,-41.137 20.249,-40.187 27.591,-45.252 37.644,-37.308 34.284,-29.148 35.68,-27.421 44.493,-28.799 50.104,-17.28 43.536,-11.387" fill="url(#l0275-wash-6)" stroke="#253451" stroke-width="1.9"/>
+      <circle cx="0" cy="0" r="34" fill="#FFF0CC" stroke="#253451" stroke-width="1.45"/>
+      <g transform="translate(0 0) rotate(0) scale(1 1)">
+        <path d="M-4 -34 H4 L6 -10 H-5Z" fill="#EAB54D" stroke="#253451" stroke-width="1.05"/>
+      </g>
+      <g transform="translate(0 0) rotate(60) scale(1 1)">
+        <path d="M-4 -34 H4 L6 -10 H-5Z" fill="#EAB54D" stroke="#253451" stroke-width="1.05"/>
+      </g>
+      <g transform="translate(0 0) rotate(120) scale(1 1)">
+        <path d="M-4 -34 H4 L6 -10 H-5Z" fill="#EAB54D" stroke="#253451" stroke-width="1.05"/>
+      </g>
+      <g transform="translate(0 0) rotate(180) scale(1 1)">
+        <path d="M-4 -34 H4 L6 -10 H-5Z" fill="#EAB54D" stroke="#253451" stroke-width="1.05"/>
+      </g>
+      <g transform="translate(0 0) rotate(240) scale(1 1)">
+        <path d="M-4 -34 H4 L6 -10 H-5Z" fill="#EAB54D" stroke="#253451" stroke-width="1.05"/>
+      </g>
+      <g transform="translate(0 0) rotate(300) scale(1 1)">
+        <path d="M-4 -34 H4 L6 -10 H-5Z" fill="#EAB54D" stroke="#253451" stroke-width="1.05"/>
+      </g>
+      <circle cx="0" cy="0" r="12" fill="#EAB54D" stroke="#253451" stroke-width="1.6"/>
+      <circle cx="0" cy="0" r="5" fill="#253451"/>
+    </g>
+  </g>
+</svg>

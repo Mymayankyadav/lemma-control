@@ -1,0 +1,41 @@
+﻿id,title,count,firstId,lastId,appAreas
+01-study-workspace,Study workspace,25,L0001,L0025,Reader | Study
+02-learning-paths,Learning paths,25,L0026,L0050,Study
+03-textbooks-reading,Textbooks & reading,25,L0051,L0075,Reader
+04-annotations-notes,Annotations & notes,25,L0076,L0100,Reader | Study
+05-flashcards-recall,Flashcards & recall,25,L0101,L0125,Study
+06-practice-problems,Practice problems,25,L0126,L0150,Study
+07-tutors-explanations,Tutors & explanations,25,L0151,L0175,Reader | Study
+08-exams-checkpoints,Exams & checkpoints,25,L0176,L0200,Study
+09-math-analysis,Mathematical analysis,25,L0201,L0225,Reader | Study
+10-math-topology,Topology,25,L0226,L0250,Reader | Study
+11-math-linear-algebra,Linear algebra,25,L0251,L0275,Study
+12-math-foundations,Mathematical foundations,25,L0276,L0300,Study
+13-today-daily-rhythm,Today & daily rhythm,25,L0301,L0325,Today
+14-calendar-planning,Calendar & planning,25,L0326,L0350,Study | Today
+15-tasks-capture,Tasks & capture,25,L0351,L0375,Today
+16-goals-habits,Goals & habits,25,L0376,L0400,Analytics
+17-analytics-progress,Analytics & progress,25,L0401,L0425,Analytics | Life | Study
+18-money-accounts,Money & accounts,25,L0426,L0450,Money
+19-budgets-bills,Budgets & bills,25,L0451,L0475,Money
+20-transactions-receipts,Transactions & receipts,25,L0476,L0500,Money
+21-investments-portfolio,Investments & portfolio,25,L0501,L0525,Money
+22-decisions-forecasts,Decisions & forecasts,25,L0526,L0550,Money
+23-supplies-shopping,Supplies & shopping,25,L0551,L0575,Money
+24-money-handoffs,Money handoffs,25,L0576,L0600,Money
+25-browser-discovery,Browser discovery,25,L0601,L0625,Browser | Lemma bar
+26-tabs-navigation,Tabs & navigation,25,L0626,L0650,Browser | Mini browser
+27-bookmarks-collections,Bookmarks & collections,25,L0651,L0675,Browser | Lemma bar | Life
+28-downloads-media,Downloads & media,25,L0676,L0700,Browser | Companion
+29-privacy-security,Privacy & security,25,L0701,L0725,Browser | Life | Security | Settings and Appearance
+30-companion-research,Companion research,25,L0726,L0750,Browser | Companion
+31-life-mail,Life mail,25,L0751,L0775,Life
+32-memory-reflection,Memory & reflection,25,L0776,L0800,Browser | Life
+33-connections-sync,Connections & sync,25,L0801,L0825,Browser | Connections | Life | Security | Settings and Appearance
+34-settings-personalization,Settings & personalization,25,L0826,L0850,Settings and Appearance
+35-onboarding-support,Onboarding & support,25,L0851,L0875,Components | Lemma bar | Life | Reader | Security | Settings and Appearance | Study | Today
+36-app-states-feedback,App states & feedback,25,L0876,L0900,Components | Reader | Settings and Appearance | Today
+37-focus-deep-work,Focus & deep work,25,L0901,L0925,Study
+38-mindful-practices,Mindful practices,25,L0926,L0950,Mindfulness
+39-botanical-milestones,Botanical milestones,25,L0951,L0975,Analytics
+40-environments-seasons,Environments & seasons,25,L0976,L1000,Analytics | Browser | Life | Mindfulness | Reader | Settings and Appearance | Study | Today

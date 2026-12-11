@@ -1,0 +1,11 @@
+/* Optional starting styles. Adjust widths and spacing to the app layout. */
+.lemma-artwork {
+  display: block;
+  width: min(100%, 32rem);
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+.lemma-artwork--compact { width: min(100%, 11rem); }
+.lemma-artwork--card { width: min(100%, 20rem); }
+.lemma-artwork--hero { width: min(100%, 40rem); }

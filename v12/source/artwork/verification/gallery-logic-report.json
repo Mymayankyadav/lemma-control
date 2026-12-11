@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-10T08:04:05.110Z",
+  "html": "lemma-artwork-gallery.html",
+  "artworks": 1000,
+  "testsPassed": 41,
+  "limits": [
+    "Detached DOM and event tests, no browser layout engine",
+    "No pixel-perfect or screen-reader conformance claim"
+  ],
+  "zipCheck": {
+    "entries": 1000,
+    "crc": "passed",
+    "unique_names": true
+  },
+  "actualDownloadAll": {
+    "artworks": 1000,
+    "entries": 1002,
+    "crc": "passed",
+    "xml": "passed",
+    "catalogue_paths": "passed"
+  },
+  "htmlSha256": "a42e0cfa1d66580f39d4d3dc9d3965a2d1ad6c9e3ee3a9c755c489e6ef7c099c"
+}

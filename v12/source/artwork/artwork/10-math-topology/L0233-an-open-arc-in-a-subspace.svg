@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="l0233-title l0233-desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="l0233-title">An open arc in a subspace</title>
+  <desc id="l0233-desc">A circle and an open disk meet in a highlighted arc. The two endpoint markers are hollow because the disk excludes its boundary.</desc>
+  <defs>
+    <linearGradient id="l0233-wash-1" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#b9cfe0"/>
+      <stop offset="32%" stop-color="#b0c9df"/>
+      <stop offset="67%" stop-color="#abc6de"/>
+      <stop offset="100%" stop-color="#a3c0df"/>
+    </linearGradient>
+    <clipPath id="l0233-material-boundary"><path d="M120.956,198.334 168.971,177.941 492.674,184.756 536.879,212.079 534.964,330.001 474.489,347.961 138.202,360.569 103.2,332.76 Z"/></clipPath>
+    <linearGradient id="l0233-wash-2" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0CC"/>
+      <stop offset="32%" stop-color="#cbdfc5"/>
+      <stop offset="67%" stop-color="#B1D7C1"/>
+      <stop offset="100%" stop-color="#8ABFB2"/>
+    </linearGradient>
+  </defs>
+  <g id="l0233-exhibit-setting">
+    <path d="M120.956,198.334 168.971,177.941 492.674,184.756 536.879,212.079 534.964,330.001 474.489,347.961 138.202,360.569 103.2,332.76 Z" fill="url(#l0233-wash-1)" stroke="#8ea6bf" stroke-width="1"/>
+    <g clip-path="url(#l0233-material-boundary)">
+      <g transform="translate(320 257) rotate(-3) scale(1 1)">
+        <line x1="-234" y1="-160" x2="-234" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-216" y1="-160" x2="-216" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-198" y1="-160" x2="-198" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-180" y1="-160" x2="-180" y2="160" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="-162" y1="-160" x2="-162" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-144" y1="-160" x2="-144" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-126" y1="-160" x2="-126" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-108" y1="-160" x2="-108" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-90" y1="-160" x2="-90" y2="160" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="-72" y1="-160" x2="-72" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-54" y1="-160" x2="-54" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-36" y1="-160" x2="-36" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-18" y1="-160" x2="-18" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="0" y1="-160" x2="0" y2="160" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="18" y1="-160" x2="18" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="36" y1="-160" x2="36" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="54" y1="-160" x2="54" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="72" y1="-160" x2="72" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="90" y1="-160" x2="90" y2="160" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="108" y1="-160" x2="108" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="126" y1="-160" x2="126" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="144" y1="-160" x2="144" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="162" y1="-160" x2="162" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="180" y1="-160" x2="180" y2="160" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="198" y1="-160" x2="198" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="216" y1="-160" x2="216" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="234" y1="-160" x2="234" y2="160" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="-144" x2="270" y2="-144" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="-126" x2="270" y2="-126" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="-108" x2="270" y2="-108" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="-90" x2="270" y2="-90" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="-270" y1="-72" x2="270" y2="-72" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="-54" x2="270" y2="-54" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="-36" x2="270" y2="-36" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="-18" x2="270" y2="-18" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="0" x2="270" y2="0" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="-270" y1="18" x2="270" y2="18" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="36" x2="270" y2="36" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="54" x2="270" y2="54" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="72" x2="270" y2="72" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="90" x2="270" y2="90" stroke="#97B8B7" stroke-width="1.25"/>
+        <line x1="-270" y1="108" x2="270" y2="108" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="126" x2="270" y2="126" stroke="#97B8B7" stroke-width="0.7"/>
+        <line x1="-270" y1="144" x2="270" y2="144" stroke="#97B8B7" stroke-width="0.7"/>
+      </g>
+    </g>
+  </g>
+  <g id="l0233-relative-open-arc">
+    <circle cx="293" cy="241" r="92" fill="none" stroke="#4775E7" stroke-width="3.1"/>
+    <circle cx="384" cy="241" r="72" fill="url(#l0233-wash-2)" fill-opacity="0.65"/>
+    <circle cx="384" cy="241" r="72" fill="none" stroke="#178C83" stroke-width="2" stroke-dasharray="4 4"/>
+    <polyline points="356.522,174.45 357.871,175.764 359.193,177.106 360.487,178.474 361.753,179.869 362.99,181.289 364.198,182.734 365.376,184.204 366.523,185.698 367.64,187.214 368.725,188.753 369.779,190.315 370.8,191.897 371.789,193.5 372.745,195.123 373.668,196.765 374.556,198.426 375.411,200.104 376.231,201.8 377.016,203.512 377.766,205.24 378.48,206.982 379.158,208.739 379.801,210.51 380.407,212.293 380.976,214.089 381.508,215.895 382.004,217.712 382.462,219.539 382.883,221.375 383.265,223.219 383.611,225.071 383.918,226.929 384.187,228.793 384.417,230.663 384.61,232.536 384.764,234.413 384.88,236.293 384.957,238.175 384.995,240.058 384.995,241.942 384.957,243.825 384.88,245.707 384.764,247.587 384.61,249.464 384.417,251.337 384.187,253.207 383.918,255.071 383.611,256.929 383.265,258.781 382.883,260.625 382.462,262.461 382.004,264.288 381.508,266.105 380.976,267.911 380.407,269.707 379.801,271.49 379.158,273.261 378.48,275.018 377.766,276.76 377.016,278.488 376.231,280.2 375.411,281.896 374.556,283.574 373.668,285.235 372.745,286.877 371.789,288.5 370.8,290.103 369.779,291.685 368.725,293.247 367.64,294.786 366.523,296.302 365.376,297.796 364.198,299.266 362.99,300.711 361.753,302.131 360.487,303.526 359.193,304.894 357.871,306.236 356.522,307.55" fill="none" stroke="#aa6c60" stroke-width="7"/>
+    <polyline points="356.522,174.45 357.871,175.764 359.193,177.106 360.487,178.474 361.753,179.869 362.99,181.289 364.198,182.734 365.376,184.204 366.523,185.698 367.64,187.214 368.725,188.753 369.779,190.315 370.8,191.897 371.789,193.5 372.745,195.123 373.668,196.765 374.556,198.426 375.411,200.104 376.231,201.8 377.016,203.512 377.766,205.24 378.48,206.982 379.158,208.739 379.801,210.51 380.407,212.293 380.976,214.089 381.508,215.895 382.004,217.712 382.462,219.539 382.883,221.375 383.265,223.219 383.611,225.071 383.918,226.929 384.187,228.793 384.417,230.663 384.61,232.536 384.764,234.413 384.88,236.293 384.957,238.175 384.995,240.058 384.995,241.942 384.957,243.825 384.88,245.707 384.764,247.587 384.61,249.464 384.417,251.337 384.187,253.207 383.918,255.071 383.611,256.929 383.265,258.781 382.883,260.625 382.462,262.461 382.004,264.288 381.508,266.105 380.976,267.911 380.407,269.707 379.801,271.49 379.158,273.261 378.48,275.018 377.766,276.76 377.016,278.488 376.231,280.2 375.411,281.896 374.556,283.574 373.668,285.235 372.745,286.877 371.789,288.5 370.8,290.103 369.779,291.685 368.725,293.247 367.64,294.786 366.523,296.302 365.376,297.796 364.198,299.266 362.99,300.711 361.753,302.131 360.487,303.526 359.193,304.894 357.871,306.236 356.522,307.55" fill="none" stroke="#F28A68" stroke-width="5.4"/>
+    <circle cx="356.522" cy="174.45" r="5" fill="#FFF0CC" stroke="#F28A68" stroke-width="2.1"/>
+    <circle cx="356.522" cy="307.55" r="5" fill="#FFF0CC" stroke="#F28A68" stroke-width="2.1"/>
+    <circle cx="293.65" cy="242.4" r="3.52" fill="#253451" opacity="0.18"/>
+    <circle cx="293" cy="241" r="3.2" fill="#4775E7" stroke="#253451" stroke-width="0.85"/>
+    <circle cx="292.296" cy="240.168" r="0.928" fill="#d1d8e8"/>
+    <circle cx="384.65" cy="242.4" r="3.52" fill="#253451" opacity="0.18"/>
+    <circle cx="384" cy="241" r="3.2" fill="#178C83" stroke="#253451" stroke-width="0.85"/>
+    <circle cx="383.296" cy="240.168" r="0.928" fill="#c5decf"/>
+    <path d="M207 214 Q217 189 239 177" fill="none" stroke="#93C9F6" stroke-width="1.4"/>
+  </g>
+  <g id="l0233-workshop-instruments">
+    <g transform="translate(447 318) rotate(18) scale(0.79 0.79)">
+      <g transform="translate(0 -59) rotate(0)">
+        <g transform="rotate(-21)">
+          <path d="M-5 0 L-4 97.5 L0 125 L4 97.5 L5 0 Z" fill="#EAB54D" stroke="#253451" stroke-width="1.75"/>
+          <path d="M-1 8 L-1 83.75" fill="none" stroke="#FFF0CC" stroke-width="2"/>
+          <path d="M-4 97.5 L0 125 L4 97.5 Z" fill="#65758C" stroke="#253451" stroke-width="1"/>
+        </g>
+        <g transform="rotate(21)">
+          <path d="M-5 0 L-4 97.5 L0 125 L4 97.5 L5 0 Z" fill="#EAB54D" stroke="#253451" stroke-width="1.75"/>
+          <path d="M-1 8 L-1 83.75" fill="none" stroke="#FFF0CC" stroke-width="2"/>
+          <path d="M-4 97.5 L0 125 L4 97.5 Z" fill="#65758C" stroke="#253451" stroke-width="1"/>
+        </g>
+        <line x1="-13.887" y1="36.176" x2="13.887" y2="36.176" stroke="#253451" stroke-width="3"/>
+        <rect x="-2.5" y="32.176" width="5" height="8" rx="1.4" fill="#EAB54D" stroke="#253451" stroke-width="1"/>
+        <rect x="-3" y="-17" width="6" height="13" rx="2" fill="#EAB54D" stroke="#253451" stroke-width="1.5"/>
+        <circle cx="0" cy="0" r="8" fill="#EAB54D" stroke="#253451" stroke-width="2"/>
+        <circle cx="0" cy="0" r="3" fill="#FFF0CC" stroke="#253451" stroke-width="1"/>
+      </g>
+    </g>
+    <g transform="translate(177 335) rotate(-17) scale(0.56 0.56)">
+      <g transform="translate(-13 -10) rotate(-17) scale(1 1)">
+        <rect x="-44" y="-55" width="88" height="110" rx="3" fill="#97c8bb" stroke="#253451" stroke-width="1.5" fill-opacity="0.52"/>
+        <rect x="-39" y="-51" width="75" height="5" rx="1.5" fill="#178C83"/>
+        <g transform="translate(0 1) rotate(0) scale(1.12 1.12)">
+          <circle cx="-8" cy="0" r="16" fill="none" stroke="#178C83" stroke-width="2.4"/>
+          <circle cx="9" cy="0" r="16" fill="none" stroke="#DB6C91" stroke-width="2.4"/>
+        </g>
+        <circle cx="-34" cy="44" r="2" fill="#FFF0CC" stroke="#178C83" stroke-width="0.8"/>
+      </g>
+      <g transform="translate(9 -1) rotate(2) scale(1 1)">
+        <rect x="-44" y="-55" width="88" height="110" rx="3" fill="#cab0ca" stroke="#253451" stroke-width="1.5" fill-opacity="0.52"/>
+        <rect x="-39" y="-51" width="75" height="5" rx="1.5" fill="#8956A5"/>
+        <g transform="translate(0 1) rotate(0) scale(1.12 1.12)">
+          <line x1="-18" y1="-18" x2="-18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="-18" x2="18" y2="-18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-9" y1="-18" x2="-9" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="-9" x2="18" y2="-9" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="0" y1="-18" x2="0" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="0" x2="18" y2="0" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="9" y1="-18" x2="9" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="9" x2="18" y2="9" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="18" y1="-18" x2="18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="18" x2="18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-13" y1="14" x2="11.839" y2="-9.919" stroke="#8956A5" stroke-width="2.7"/>
+          <polygon points="11.842,-5.591 14,-12 7.514,-10.086" fill="#8956A5"/>
+        </g>
+        <circle cx="-34" cy="44" r="2" fill="#FFF0CC" stroke="#8956A5" stroke-width="0.8"/>
+      </g>
+      <g transform="translate(15 12) rotate(18) scale(1 1)">
+        <rect x="-44" y="-55" width="88" height="110" rx="3" fill="#efbac1" stroke="#253451" stroke-width="1.5" fill-opacity="0.52"/>
+        <rect x="-39" y="-51" width="75" height="5" rx="1.5" fill="#DB6C91"/>
+        <g transform="translate(0 1) rotate(0) scale(1.12 1.12)">
+          <path d="M-25 18 L-7 -22 L24 17 Z" fill="#edc2cc" stroke="#DB6C91" stroke-width="1.9"/>
+          <path d="M-7 -22 L-6 18 M-6 12 H0 V18" fill="none" stroke="#DB6C91" stroke-width="1"/>
+          <circle cx="-25" cy="18" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+          <circle cx="-7" cy="-22" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+          <circle cx="24" cy="17" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+        </g>
+        <circle cx="-34" cy="44" r="2" fill="#FFF0CC" stroke="#DB6C91" stroke-width="0.8"/>
+      </g>
+    </g>
+  </g>
+</svg>

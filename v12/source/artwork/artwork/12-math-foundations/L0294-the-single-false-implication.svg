@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="l0294-title l0294-desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="l0294-title">The single false implication</title>
+  <desc id="l0294-desc">Four rows compare truth values using filled and hollow disks for true and false. The output of implication is hollow only in the row with a true premise and a false conclusion.</desc>
+  <defs>
+    <linearGradient id="l0294-wash-1" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#EFE6CD"/>
+      <stop offset="32%" stop-color="#dad6c0"/>
+      <stop offset="67%" stop-color="#CFCEB9"/>
+      <stop offset="100%" stop-color="#BEC1AF"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-2" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#c3c4b4"/>
+      <stop offset="32%" stop-color="#b2b5a5"/>
+      <stop offset="67%" stop-color="#A9AD9E"/>
+      <stop offset="100%" stop-color="#8c928d"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-3" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#e2e5d6"/>
+      <stop offset="32%" stop-color="#dadfd1"/>
+      <stop offset="67%" stop-color="#D6DCCE"/>
+      <stop offset="100%" stop-color="#afb7b2"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-4" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7e9de7"/>
+      <stop offset="32%" stop-color="#5982e7"/>
+      <stop offset="67%" stop-color="#4775E7"/>
+      <stop offset="100%" stop-color="#4067c6"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-5" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#5dada1"/>
+      <stop offset="32%" stop-color="#2e978d"/>
+      <stop offset="67%" stop-color="#178C83"/>
+      <stop offset="100%" stop-color="#1a7978"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-6" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#eeccba"/>
+      <stop offset="32%" stop-color="#e9bfad"/>
+      <stop offset="67%" stop-color="#E6B8A6"/>
+      <stop offset="100%" stop-color="#bc9b93"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-7" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#cf9f83"/>
+      <stop offset="32%" stop-color="#c18666"/>
+      <stop offset="67%" stop-color="#BA7958"/>
+      <stop offset="100%" stop-color="#996a56"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-8" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#e696ab"/>
+      <stop offset="32%" stop-color="#df7a9a"/>
+      <stop offset="67%" stop-color="#DB6C91"/>
+      <stop offset="100%" stop-color="#b36083"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-9" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f6ab8e"/>
+      <stop offset="32%" stop-color="#f39575"/>
+      <stop offset="67%" stop-color="#F28A68"/>
+      <stop offset="100%" stop-color="#c57763"/>
+    </linearGradient>
+    <linearGradient id="l0294-wash-10" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FBE0A5"/>
+      <stop offset="31%" stop-color="#EDBD63"/>
+      <stop offset="57%" stop-color="#D99F42"/>
+      <stop offset="75%" stop-color="#E7B454"/>
+      <stop offset="100%" stop-color="#A9783F"/>
+    </linearGradient>
+  </defs>
+  <g id="l0294-exhibit-setting">
+    <ellipse cx="322" cy="351" rx="220" ry="14" fill="#788598" opacity="0.09"/>
+    <ellipse cx="323" cy="350" rx="173.8" ry="8.96" fill="#788598" opacity="0.13"/>
+    <path d="M105 308 L495 294 L548 320 L83 341Z" fill="url(#l0294-wash-1)" stroke="#253451" stroke-width="1.8"/>
+    <path d="M83 341 L548 320 L547 331 L85 354Z" fill="url(#l0294-wash-2)" stroke="#253451" stroke-width="1.55"/>
+    <path d="M126 325 q12.0 -2 22.5 0 l11.25 -3 q18.0 2 30.0 -2" fill="none" stroke="#AAB3A6" stroke-width="0.88"/>
+    <path d="M294 310 q10.24 -2 19.2 0 l9.6 -3 q15.36 2 25.6 -2" fill="none" stroke="#AAB3A6" stroke-width="0.88"/>
+    <path d="M435 313 q8.48 -2 15.899999999999999 0 l7.949999999999999 -3 q12.719999999999999 2 21.200000000000003 -2" fill="none" stroke="#AAB3A6" stroke-width="0.88"/>
+    <path d="M333 328 q11.200000000000001 -2 21.0 0 l10.5 -3 q16.8 2 28.0 -2" fill="none" stroke="#AAB3A6" stroke-width="0.88"/>
+    <path d="M131 335 l4 -1 l3 1 l-4 1z" fill="#AAAF9E"/>
+    <path d="M257 327 l4 -1 l3 1 l-4 1z" fill="#AAAF9E"/>
+    <path d="M476 317 l4 -1 l3 1 l-4 1z" fill="#AAAF9E"/>
+    <path d="M97 345 L533 325" fill="none" stroke="#EDE0C3" stroke-width="1.3"/>
+  </g>
+  <g id="l0294-implication-switch-rows">
+    <rect x="180" y="153" width="268" height="35" rx="5" fill="url(#l0294-wash-3)" stroke="#253451" stroke-width="1.2"/>
+    <circle cx="216" cy="170" r="10.5" fill="url(#l0294-wash-4)" stroke="#4775E7" stroke-width="1.7"/>
+    <circle cx="213.6" cy="167.5" r="2" fill="#c0c6d5"/>
+    <circle cx="283" cy="170" r="10.5" fill="url(#l0294-wash-5)" stroke="#178C83" stroke-width="1.7"/>
+    <circle cx="280.6" cy="167.5" r="2" fill="#b0ceb3"/>
+    <circle cx="414" cy="170" r="10.5" fill="url(#l0294-wash-5)" stroke="#178C83" stroke-width="1.7"/>
+    <circle cx="411.6" cy="167.5" r="2" fill="#b0ceb3"/>
+    <line x1="319" y1="170" x2="372.75" y2="170" stroke="#65758C" stroke-width="1.65"/>
+    <polygon points="369.5,173.38 376,170 369.5,166.62" fill="#65758C"/>
+    <rect x="180" y="196" width="268" height="35" rx="5" fill="url(#l0294-wash-6)" stroke="#253451" stroke-width="1.2"/>
+    <circle cx="216" cy="213" r="10.5" fill="url(#l0294-wash-4)" stroke="#4775E7" stroke-width="1.7"/>
+    <circle cx="213.6" cy="210.5" r="2" fill="#c0c6d5"/>
+    <circle cx="283" cy="213" r="10.5" fill="#FFF0CC" stroke="#178C83" stroke-width="1.7"/>
+    <circle cx="414" cy="213" r="10.5" fill="#FFF0CC" stroke="#F28A68" stroke-width="1.7"/>
+    <line x1="319" y1="213" x2="372.75" y2="213" stroke="#65758C" stroke-width="1.65"/>
+    <polygon points="369.5,216.38 376,213 369.5,209.62" fill="#65758C"/>
+    <rect x="180" y="239" width="268" height="35" rx="5" fill="url(#l0294-wash-3)" stroke="#253451" stroke-width="1.2"/>
+    <circle cx="216" cy="256" r="10.5" fill="#FFF0CC" stroke="#4775E7" stroke-width="1.7"/>
+    <circle cx="283" cy="256" r="10.5" fill="url(#l0294-wash-5)" stroke="#178C83" stroke-width="1.7"/>
+    <circle cx="280.6" cy="253.5" r="2" fill="#b0ceb3"/>
+    <circle cx="414" cy="256" r="10.5" fill="url(#l0294-wash-5)" stroke="#178C83" stroke-width="1.7"/>
+    <circle cx="411.6" cy="253.5" r="2" fill="#b0ceb3"/>
+    <line x1="319" y1="256" x2="372.75" y2="256" stroke="#65758C" stroke-width="1.65"/>
+    <polygon points="369.5,259.38 376,256 369.5,252.62" fill="#65758C"/>
+    <rect x="180" y="282" width="268" height="35" rx="5" fill="url(#l0294-wash-3)" stroke="#253451" stroke-width="1.2"/>
+    <circle cx="216" cy="299" r="10.5" fill="#FFF0CC" stroke="#4775E7" stroke-width="1.7"/>
+    <circle cx="283" cy="299" r="10.5" fill="#FFF0CC" stroke="#178C83" stroke-width="1.7"/>
+    <circle cx="414" cy="299" r="10.5" fill="url(#l0294-wash-5)" stroke="#178C83" stroke-width="1.7"/>
+    <circle cx="411.6" cy="296.5" r="2" fill="#b0ceb3"/>
+    <line x1="319" y1="299" x2="372.75" y2="299" stroke="#65758C" stroke-width="1.65"/>
+    <polygon points="369.5,302.38 376,299 369.5,295.62" fill="#65758C"/>
+    <path d="M192 144 h103 M397 144 h33" fill="none" stroke="#EAB54D" stroke-width="2.1"/>
+  </g>
+  <g id="l0294-workshop-instruments">
+    <g transform="translate(466 309) rotate(7) scale(0.54 0.54)">
+      <circle cx="0" cy="0" r="58" fill="url(#l0294-wash-7)" stroke="#253451" stroke-width="1.95"/>
+      <circle cx="0" cy="0" r="52" fill="#FFF0CC" stroke="#253451" stroke-width="1.35"/>
+      <path d="M-38.024,27.626 A47 47 0 0 1 -43.578,-17.607 L-29.67,-11.987 A32 32 0 0 0 -25.889,18.809 Z" fill="url(#l0294-wash-8)" stroke="#253451" stroke-width="0.9"/>
+      <path d="M-41.877,-21.338 A47 47 0 0 1 -4.096,-46.821 L-2.789,-31.878 A32 32 0 0 0 -28.512,-14.528 Z" fill="url(#l0294-wash-9)" stroke="#253451" stroke-width="0.9"/>
+      <path d="M0,-47 A47 47 0 0 1 39.858,-24.906 L27.138,-16.957 A32 32 0 0 0 0,-32 Z" fill="url(#l0294-wash-10)" stroke="#253451" stroke-width="0.9"/>
+      <path d="M41.877,-21.338 A47 47 0 0 1 40.287,24.207 L27.429,16.481 A32 32 0 0 0 28.512,-14.528 Z" fill="url(#l0294-wash-5)" stroke="#253451" stroke-width="0.9"/>
+      <line x1="-29.125" y1="21.16" x2="-32.361" y2="23.511" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-32.888" y1="14.643" x2="-36.542" y2="16.269" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-35.213" y1="7.485" x2="-39.126" y2="8.316" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-36" y1="0" x2="-40" y2="0" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-35.213" y1="-7.485" x2="-39.126" y2="-8.316" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-32.888" y1="-14.643" x2="-36.542" y2="-16.269" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-29.125" y1="-21.16" x2="-32.361" y2="-23.511" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-24.089" y1="-26.753" x2="-26.765" y2="-29.726" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-18" y1="-31.177" x2="-20" y2="-34.641" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-11.125" y1="-34.238" x2="-12.361" y2="-38.042" stroke="#253451" stroke-width="0.75"/>
+      <line x1="-3.763" y1="-35.803" x2="-4.181" y2="-39.781" stroke="#253451" stroke-width="0.75"/>
+      <line x1="3.763" y1="-35.803" x2="4.181" y2="-39.781" stroke="#253451" stroke-width="0.75"/>
+      <line x1="11.125" y1="-34.238" x2="12.361" y2="-38.042" stroke="#253451" stroke-width="0.75"/>
+      <line x1="18" y1="-31.177" x2="20" y2="-34.641" stroke="#253451" stroke-width="0.75"/>
+      <line x1="24.089" y1="-26.753" x2="26.765" y2="-29.726" stroke="#253451" stroke-width="0.75"/>
+      <line x1="29.125" y1="-21.16" x2="32.361" y2="-23.511" stroke="#253451" stroke-width="0.75"/>
+      <line x1="32.888" y1="-14.643" x2="36.542" y2="-16.269" stroke="#253451" stroke-width="0.75"/>
+      <line x1="35.213" y1="-7.485" x2="39.126" y2="-8.316" stroke="#253451" stroke-width="0.75"/>
+      <line x1="36" y1="0" x2="40" y2="0" stroke="#253451" stroke-width="0.75"/>
+      <line x1="35.213" y1="7.485" x2="39.126" y2="8.316" stroke="#253451" stroke-width="0.75"/>
+      <line x1="32.888" y1="14.643" x2="36.542" y2="16.269" stroke="#253451" stroke-width="0.75"/>
+      <line x1="29.125" y1="21.16" x2="32.361" y2="23.511" stroke="#253451" stroke-width="0.75"/>
+      <path d="M-7 4 L24 -33 L6 7Z" fill="#253451"/>
+      <circle cx="0" cy="0" r="6.8" fill="#EAB54D" stroke="#253451" stroke-width="1.3"/>
+      <path d="M-18 30 Q0 35 18 28" fill="none" stroke="#65758C" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(209 348) rotate(6) scale(0.64 0.64)">
+      <g transform="translate(-66 0) rotate(0)">
+        <path d="M3.625 -7.25 H112.25 L134 0 L112.25 7.25 H3.625 Q0 7.25 0 0 Q0 -7.25 3.625 -7.25 Z" fill="#4775E7"/>
+        <polygon points="13.05,-4.713 112.25,-4.713 114.425,-1.812 13.05,-1.812" fill="#FFF0CC"/>
+        <polygon points="13.05,2.175 113.7,2.175 112.25,7.25 13.05,7.25" fill="#395bab"/>
+        <path d="M112.25 -7.25 L134 0 L112.25 7.25 Q114.062 4.785 112.25 2.465 Q114.062 0 112.25 -2.393 Q114.062 -4.785 112.25 -7.25 Z" fill="#DFC7A2"/>
+        <polygon points="127.91,-2.03 134,0 127.91,2.03" fill="#253451"/>
+        <path d="M13.05 -7.25 V7.25 H3.625 Q0 7.25 0 0 Q0 -7.25 3.625 -7.25 Z" fill="#F28A68"/>
+        <rect x="13.05" y="-7.25" width="6.525" height="14.5" rx="0" fill="#FFF0CC" stroke="#253451" stroke-width="0.9"/>
+        <path d="M3.625 -7.25 H112.25 L134 0 L112.25 7.25 H3.625 Q0 7.25 0 0 Q0 -7.25 3.625 -7.25 Z" fill="none" stroke="#253451" stroke-width="1.522"/>
+      </g>
+    </g>
+  </g>
+</svg>

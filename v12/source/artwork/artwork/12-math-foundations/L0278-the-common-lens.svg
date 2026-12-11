@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="l0278-title l0278-desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="l0278-title">The common lens</title>
+  <desc id="l0278-desc">Two open glass disks overlap in a lens. The violet pin lies inside both disks, while the outer pins belong to only one disk each.</desc>
+  <defs>
+    <linearGradient id="l0278-wash-1" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#b6d4c3"/>
+      <stop offset="32%" stop-color="#accfbe"/>
+      <stop offset="67%" stop-color="#a7cdbb"/>
+      <stop offset="100%" stop-color="#9bc8b7"/>
+    </linearGradient>
+    <clipPath id="l0278-material-boundary"><path d="M105.062,271.055 C103.825,251.707 109.254,221.521 120.149,208.227 C131.044,194.933 156.5,186.259 177.695,182.43 C198.891,178.601 237.931,187.18 261.453,182.699 C284.976,178.218 311.34,157.953 334.512,152.554 C357.684,147.156 394.062,142.783 415.933,146.711 C437.804,150.639 462.053,163.892 480.317,178.741 C498.581,193.589 528.316,224.966 537.691,245.703 C547.066,266.44 554.22,300.8 542.818,316.99 C531.416,333.18 487.137,347.782 461.677,353.638 C436.217,359.495 397.042,358.305 373.084,356.032 C349.127,353.759 324.626,338.766 301.96,338.484 C279.294,338.201 248.011,354.34 221.976,354.149 C195.942,353.958 145.936,349.673 128.399,337.208 C110.862,324.744 106.3,290.402 105.062,271.055 Z"/></clipPath>
+    <linearGradient id="l0278-wash-2" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#badbcd"/>
+      <stop offset="32%" stop-color="#a7d2c5"/>
+      <stop offset="67%" stop-color="#9DCEC1"/>
+      <stop offset="100%" stop-color="#83aca8"/>
+    </linearGradient>
+    <linearGradient id="l0278-wash-3" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d3c7d8"/>
+      <stop offset="32%" stop-color="#c6b8d3"/>
+      <stop offset="67%" stop-color="#C0B1D1"/>
+      <stop offset="100%" stop-color="#9e96b5"/>
+    </linearGradient>
+    <clipPath id="l0278-first-disk"><path d="M186 233 a83 83 0 1 0 166 0 a83 83 0 1 0 -166 0z"/></clipPath>
+    <linearGradient id="l0278-wash-4" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#a694b1"/>
+      <stop offset="32%" stop-color="#8d77a1"/>
+      <stop offset="67%" stop-color="#806999"/>
+      <stop offset="100%" stop-color="#6c5d89"/>
+    </linearGradient>
+  </defs>
+  <g id="l0278-exhibit-setting">
+    <path d="M105.062,271.055 C103.825,251.707 109.254,221.521 120.149,208.227 C131.044,194.933 156.5,186.259 177.695,182.43 C198.891,178.601 237.931,187.18 261.453,182.699 C284.976,178.218 311.34,157.953 334.512,152.554 C357.684,147.156 394.062,142.783 415.933,146.711 C437.804,150.639 462.053,163.892 480.317,178.741 C498.581,193.589 528.316,224.966 537.691,245.703 C547.066,266.44 554.22,300.8 542.818,316.99 C531.416,333.18 487.137,347.782 461.677,353.638 C436.217,359.495 397.042,358.305 373.084,356.032 C349.127,353.759 324.626,338.766 301.96,338.484 C279.294,338.201 248.011,354.34 221.976,354.149 C195.942,353.958 145.936,349.673 128.399,337.208 C110.862,324.744 106.3,290.402 105.062,271.055 Z" fill="url(#l0278-wash-1)" stroke-width="1"/>
+    <g clip-path="url(#l0278-material-boundary)">
+      <path d="M90 279 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M95 285 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M100 291 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M105 297 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M110 303 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+      <path d="M115 309 q32 47 87 40" fill="none" stroke="#8ac0b0" stroke-width="1.1"/>
+    </g>
+  </g>
+  <g id="l0278-two-glass-disks">
+    <circle cx="269" cy="233" r="83" fill="url(#l0278-wash-2)" fill-opacity="0.7"/>
+    <circle cx="365" cy="233" r="83" fill="url(#l0278-wash-3)" fill-opacity="0.7"/>
+    <g clip-path="url(#l0278-first-disk)">
+      <circle cx="365" cy="233" r="83" fill="url(#l0278-wash-4)"/>
+    </g>
+    <circle cx="269" cy="233" r="83" fill="none" stroke="#178C83" stroke-width="2.3" stroke-dasharray="5 4"/>
+    <path d="M205.92000000000002 211.42 Q215.05 179.05 244.1 169.92000000000002" fill="none" stroke="#FFF9E8" stroke-width="2.5"/>
+    <circle cx="365" cy="233" r="83" fill="none" stroke="#8956A5" stroke-width="2.3" stroke-dasharray="5 4"/>
+    <path d="M301.92 211.42 Q311.05 179.05 340.1 169.92000000000002" fill="none" stroke="#FFF9E8" stroke-width="2.5"/>
+    <circle cx="218.65" cy="239.4" r="6.16" fill="#253451" opacity="0.18"/>
+    <circle cx="218" cy="238" r="5.6" fill="#178C83" stroke="#253451" stroke-width="1.12"/>
+    <circle cx="216.768" cy="236.544" r="1.624" fill="#c5decf"/>
+    <circle cx="316.65" cy="239.4" r="6.16" fill="#253451" opacity="0.18"/>
+    <circle cx="316" cy="238" r="5.6" fill="#8956A5" stroke="#253451" stroke-width="1.12"/>
+    <circle cx="314.768" cy="236.544" r="1.624" fill="#e2d0d7"/>
+    <circle cx="421.65" cy="239.4" r="6.16" fill="#253451" opacity="0.18"/>
+    <circle cx="421" cy="238" r="5.6" fill="#F28A68" stroke="#253451" stroke-width="1.12"/>
+    <circle cx="419.768" cy="236.544" r="1.624" fill="#fcddc8"/>
+  </g>
+  <g id="l0278-workshop-instruments">
+    <g transform="translate(171 330) rotate(-15) scale(0.62 0.62)">
+      <g transform="translate(0 -19) rotate(-26)">
+        <rect x="-3.96" y="29.16" width="7.92" height="17.28" rx="1.62" fill="#253451"/>
+        <rect x="-5.4" y="42.48" width="10.8" height="29.52" rx="4.32" fill="#178C83" stroke="#253451" stroke-width="1.62"/>
+        <path d="M-2.52 48.24 V63.72" fill="none" stroke="#FFF9E8" stroke-width="1.44"/>
+        <circle cx="0" cy="0" r="36" fill="#EAB54D" stroke="#253451" stroke-width="2.34"/>
+        <circle cx="0" cy="0" r="28.8" fill="#C5E3E0" stroke="#253451" stroke-width="1.26"/>
+        <path d="M-19.8 -4.68 Q-17.64 -18 -6.12 -21.96" fill="none" stroke="#FFF9E8" stroke-width="3.06"/>
+        <circle cx="1.08" cy="-23.4" r="1.62" fill="#FFF9E8"/>
+      </g>
+    </g>
+    <g transform="translate(452 333) rotate(12) scale(0.57 0.57)">
+      <g transform="translate(-13 -10) rotate(-17) scale(1 1)">
+        <rect x="-44" y="-55" width="88" height="110" rx="3" fill="#97c8bb" stroke="#253451" stroke-width="1.5" fill-opacity="0.52"/>
+        <rect x="-39" y="-51" width="75" height="5" rx="1.5" fill="#178C83"/>
+        <g transform="translate(0 1) rotate(0) scale(1.12 1.12)">
+          <circle cx="-8" cy="0" r="16" fill="none" stroke="#178C83" stroke-width="2.4"/>
+          <circle cx="9" cy="0" r="16" fill="none" stroke="#DB6C91" stroke-width="2.4"/>
+        </g>
+        <circle cx="-34" cy="44" r="2" fill="#FFF0CC" stroke="#178C83" stroke-width="0.8"/>
+      </g>
+      <g transform="translate(9 -1) rotate(2) scale(1 1)">
+        <rect x="-44" y="-55" width="88" height="110" rx="3" fill="#cab0ca" stroke="#253451" stroke-width="1.5" fill-opacity="0.52"/>
+        <rect x="-39" y="-51" width="75" height="5" rx="1.5" fill="#8956A5"/>
+        <g transform="translate(0 1) rotate(0) scale(1.12 1.12)">
+          <line x1="-18" y1="-18" x2="-18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="-18" x2="18" y2="-18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-9" y1="-18" x2="-9" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="-9" x2="18" y2="-9" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="0" y1="-18" x2="0" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="0" x2="18" y2="0" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="9" y1="-18" x2="9" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="9" x2="18" y2="9" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="18" y1="-18" x2="18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-18" y1="18" x2="18" y2="18" stroke="#65758C" stroke-width="0.7"/>
+          <line x1="-13" y1="14" x2="11.839" y2="-9.919" stroke="#8956A5" stroke-width="2.7"/>
+          <polygon points="11.842,-5.591 14,-12 7.514,-10.086" fill="#8956A5"/>
+        </g>
+        <circle cx="-34" cy="44" r="2" fill="#FFF0CC" stroke="#8956A5" stroke-width="0.8"/>
+      </g>
+      <g transform="translate(15 12) rotate(18) scale(1 1)">
+        <rect x="-44" y="-55" width="88" height="110" rx="3" fill="#efbac1" stroke="#253451" stroke-width="1.5" fill-opacity="0.52"/>
+        <rect x="-39" y="-51" width="75" height="5" rx="1.5" fill="#DB6C91"/>
+        <g transform="translate(0 1) rotate(0) scale(1.12 1.12)">
+          <path d="M-25 18 L-7 -22 L24 17 Z" fill="#edc2cc" stroke="#DB6C91" stroke-width="1.9"/>
+          <path d="M-7 -22 L-6 18 M-6 12 H0 V18" fill="none" stroke="#DB6C91" stroke-width="1"/>
+          <circle cx="-25" cy="18" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+          <circle cx="-7" cy="-22" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+          <circle cx="24" cy="17" r="2.7" fill="#EAB54D" stroke="#253451" stroke-width="0.7"/>
+        </g>
+        <circle cx="-34" cy="44" r="2" fill="#FFF0CC" stroke="#DB6C91" stroke-width="0.8"/>
+      </g>
+    </g>
+  </g>
+</svg>

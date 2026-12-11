@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="l0244-title l0244-desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="l0244-title">A vertex along the same edge</title>
+  <desc id="l0244-desc">The two thread graphs have the same underlying shape. In the second graph a new degree-two vertex divides one existing edge, leaving the topological graph unchanged.</desc>
+  <defs>
+    <linearGradient id="l0244-wash-1" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#c3cfdd"/>
+      <stop offset="32%" stop-color="#bbc9dc"/>
+      <stop offset="67%" stop-color="#b7c6db"/>
+      <stop offset="100%" stop-color="#aec0dc"/>
+    </linearGradient>
+    <clipPath id="l0244-material-boundary"><path d="M102.795,271.041 C101.477,251.717 111.984,220.173 123.53,206.672 C135.075,193.171 159.602,184.586 179.765,181.033 C199.928,177.48 235.019,187.01 257.951,182.987 C280.883,178.964 308.408,159.472 332.647,154.213 C356.886,148.954 397.145,144.332 419.544,147.928 C441.943,151.524 464.805,163.777 481.971,178.186 C499.137,192.594 525.072,223.313 533.983,243.983 C542.895,264.653 551.658,299.415 541.38,315.985 C531.103,332.554 490.531,348.178 465.469,354.446 C440.407,360.714 399.406,360.049 374.3,357.77 C349.195,355.491 321.095,339.952 298.098,339.253 C275.1,338.554 245.853,353.672 220.986,353.109 C196.119,352.545 150.048,347.806 132.319,335.495 C114.591,323.185 104.114,290.364 102.795,271.041 Z"/></clipPath>
+    <linearGradient id="l0244-wash-2" x1="8%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#5dada1"/>
+      <stop offset="32%" stop-color="#2e978d"/>
+      <stop offset="67%" stop-color="#178C83"/>
+      <stop offset="100%" stop-color="#1a7978"/>
+    </linearGradient>
+  </defs>
+  <g id="l0244-exhibit-setting">
+    <path d="M102.795,271.041 C101.477,251.717 111.984,220.173 123.53,206.672 C135.075,193.171 159.602,184.586 179.765,181.033 C199.928,177.48 235.019,187.01 257.951,182.987 C280.883,178.964 308.408,159.472 332.647,154.213 C356.886,148.954 397.145,144.332 419.544,147.928 C441.943,151.524 464.805,163.777 481.971,178.186 C499.137,192.594 525.072,223.313 533.983,243.983 C542.895,264.653 551.658,299.415 541.38,315.985 C531.103,332.554 490.531,348.178 465.469,354.446 C440.407,360.714 399.406,360.049 374.3,357.77 C349.195,355.491 321.095,339.952 298.098,339.253 C275.1,338.554 245.853,353.672 220.986,353.109 C196.119,352.545 150.048,347.806 132.319,335.495 C114.591,323.185 104.114,290.364 102.795,271.041 Z" fill="url(#l0244-wash-1)" stroke-width="1"/>
+    <g clip-path="url(#l0244-material-boundary)">
+      <path d="M90 279 q32 47 87 40" fill="none" stroke="#a1b6dd" stroke-width="1.1"/>
+      <path d="M95 285 q32 47 87 40" fill="none" stroke="#a1b6dd" stroke-width="1.1"/>
+      <path d="M100 291 q32 47 87 40" fill="none" stroke="#a1b6dd" stroke-width="1.1"/>
+      <path d="M105 297 q32 47 87 40" fill="none" stroke="#a1b6dd" stroke-width="1.1"/>
+      <path d="M110 303 q32 47 87 40" fill="none" stroke="#a1b6dd" stroke-width="1.1"/>
+      <path d="M115 309 q32 47 87 40" fill="none" stroke="#a1b6dd" stroke-width="1.1"/>
+    </g>
+  </g>
+  <g id="l0244-equivalent-thread-graphs">
+    <polyline points="162,267 192,187" fill="none" stroke="#1c6d72" stroke-width="4.6"/>
+    <polyline points="162,267 192,187" fill="none" stroke="#178C83" stroke-width="3"/>
+    <polyline points="192,187 259,206" fill="none" stroke="#1c6d72" stroke-width="4.6"/>
+    <polyline points="192,187 259,206" fill="none" stroke="#178C83" stroke-width="3"/>
+    <polyline points="259,206 268,275" fill="none" stroke="#1c6d72" stroke-width="4.6"/>
+    <polyline points="259,206 268,275" fill="none" stroke="#178C83" stroke-width="3"/>
+    <polyline points="268,275 217,246" fill="none" stroke="#1c6d72" stroke-width="4.6"/>
+    <polyline points="268,275 217,246" fill="none" stroke="#178C83" stroke-width="3"/>
+    <polyline points="217,246 162,267" fill="none" stroke="#1c6d72" stroke-width="4.6"/>
+    <polyline points="217,246 162,267" fill="none" stroke="#178C83" stroke-width="3"/>
+    <polyline points="192,187 217,246" fill="none" stroke="#1c6d72" stroke-width="4.6"/>
+    <polyline points="192,187 217,246" fill="none" stroke="#178C83" stroke-width="3"/>
+    <circle cx="162.65" cy="268.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="162" cy="267" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="160.988" cy="265.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="192.65" cy="188.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="192" cy="187" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="190.988" cy="185.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="259.65" cy="207.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="259" cy="206" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="257.988" cy="204.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="268.65" cy="276.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="268" cy="275" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="266.988" cy="273.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="217.65" cy="247.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="217" cy="246" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="215.988" cy="244.804" r="1.334" fill="#fae8c1"/>
+    <path d="M153 290 q53 13 119 0" fill="none" stroke="#7db8a3" stroke-width="1.2"/>
+    <polyline points="370,267 400,187" fill="none" stroke="#3b5eb2" stroke-width="4.6"/>
+    <polyline points="370,267 400,187" fill="none" stroke="#4775E7" stroke-width="3"/>
+    <polyline points="400,187 467,206" fill="none" stroke="#3b5eb2" stroke-width="4.6"/>
+    <polyline points="400,187 467,206" fill="none" stroke="#4775E7" stroke-width="3"/>
+    <polyline points="467,206 476,275" fill="none" stroke="#3b5eb2" stroke-width="4.6"/>
+    <polyline points="467,206 476,275" fill="none" stroke="#4775E7" stroke-width="3"/>
+    <polyline points="476,275 425,246" fill="none" stroke="#3b5eb2" stroke-width="4.6"/>
+    <polyline points="476,275 425,246" fill="none" stroke="#4775E7" stroke-width="3"/>
+    <polyline points="425,246 370,267" fill="none" stroke="#3b5eb2" stroke-width="4.6"/>
+    <polyline points="425,246 370,267" fill="none" stroke="#4775E7" stroke-width="3"/>
+    <polyline points="400,187 425,246" fill="none" stroke="#3b5eb2" stroke-width="4.6"/>
+    <polyline points="400,187 425,246" fill="none" stroke="#4775E7" stroke-width="3"/>
+    <circle cx="370.65" cy="268.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="370" cy="267" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="368.988" cy="265.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="400.65" cy="188.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="400" cy="187" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="398.988" cy="185.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="467.65" cy="207.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="467" cy="206" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="465.988" cy="204.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="476.65" cy="276.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="476" cy="275" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="474.988" cy="273.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="425.65" cy="247.4" r="5.06" fill="#253451" opacity="0.18"/>
+    <circle cx="425" cy="246" r="4.6" fill="#EAB54D" stroke="#253451" stroke-width="0.92"/>
+    <circle cx="423.988" cy="244.804" r="1.334" fill="#fae8c1"/>
+    <circle cx="436.83" cy="198.66" r="6.05" fill="#253451" opacity="0.18"/>
+    <circle cx="436.18" cy="197.26" r="5.5" fill="#F28A68" stroke="#253451" stroke-width="1.1"/>
+    <circle cx="434.97" cy="195.83" r="1.595" fill="#fcddc8"/>
+    <path d="M361 290 q53 13 119 0" fill="none" stroke="#98abdb" stroke-width="1.2"/>
+    <line x1="283" y1="235" x2="347" y2="235" stroke="#783D59" stroke-width="2.2"/>
+    <polygon points="343,239.16 351,235 343,230.84" fill="#783D59"/>
+  </g>
+  <g id="l0244-workshop-instruments">
+    <g transform="translate(184 337) rotate(-12) scale(0.62 0.62)">
+      <path d="M-30 -42 Q0 -49 30 -42 L24 -33 L24 31 L32 39 Q0 48 -32 39 L-23 28 L-23 -31Z" fill="#BA7958" stroke="#253451" stroke-width="2"/>
+      <rect x="-26" y="-30" width="52" height="59" rx="6" fill="url(#l0244-wash-2)" stroke="#253451" stroke-width="1.4"/>
+      <path d="M-24 -26.0 Q-2 -18.0 24 -25.0" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 -21.5 Q-2 -13.6 24 -20.5" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 -17.0 Q-2 -9.2 24 -16.0" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 -12.5 Q-2 -4.799999999999999 24 -11.5" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 -8.0 Q-2 -0.3999999999999986 24 -7.0" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 -3.5 Q-2 4.0 24 -2.5" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 1.0 Q-2 8.400000000000002 24 2.0" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 5.5 Q-2 12.800000000000004 24 6.5" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 10.0 Q-2 17.200000000000003 24 11.0" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 14.5 Q-2 21.6 24 15.5" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 19.0 Q-2 26.0 24 20.0" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <path d="M-24 23.5 Q-2 30.400000000000006 24 24.5" fill="none" stroke="#86bca6" stroke-width="1.2"/>
+      <ellipse cx="0" cy="-41" rx="31" ry="7" fill="#E8BE8E" stroke="#253451" stroke-width="1.8"/>
+      <ellipse cx="0" cy="-41" rx="8" ry="3" fill="#BA7958"/>
+      <path d="M22 18 C58 22 66 55 33 55 C12 56 13 39 28 41 Q45 44 55 61" fill="none" stroke="#178C83" stroke-width="2.2"/>
+    </g>
+    <g transform="translate(451 337) rotate(12) scale(0.55 0.55)">
+      <path d="M-48,13 -16,-40 32,-23 48,28 -5,43 Z" fill="none" stroke="#4068c9" stroke-width="2.5"/>
+      <path d="M-48 13 L32 -23 L-5 43 L-16 -40" fill="none" stroke="#F28A68" stroke-width="1.8"/>
+      <ellipse cx="-46" cy="17" rx="5.2" ry="2.6" fill="#253451" opacity="0.19"/>
+      <line x1="-48" y1="13" x2="-46" y2="3" stroke="#253451" stroke-width="1.5"/>
+      <circle cx="-46" cy="2" r="5.3" fill="#4775E7" stroke="#253451" stroke-width="1.15"/>
+      <circle cx="-47" cy="1" r="1.4" fill="#FFF9E8"/>
+      <ellipse cx="-14" cy="-36" rx="5.2" ry="2.6" fill="#253451" opacity="0.19"/>
+      <line x1="-16" y1="-40" x2="-14" y2="-50" stroke="#253451" stroke-width="1.5"/>
+      <circle cx="-14" cy="-51" r="5.3" fill="#F28A68" stroke="#253451" stroke-width="1.15"/>
+      <circle cx="-15" cy="-52" r="1.4" fill="#FFF9E8"/>
+      <ellipse cx="34" cy="-19" rx="5.2" ry="2.6" fill="#253451" opacity="0.19"/>
+      <line x1="32" y1="-23" x2="34" y2="-33" stroke="#253451" stroke-width="1.5"/>
+      <circle cx="34" cy="-34" r="5.3" fill="#EAB54D" stroke="#253451" stroke-width="1.15"/>
+      <circle cx="33" cy="-35" r="1.4" fill="#FFF9E8"/>
+      <ellipse cx="50" cy="32" rx="5.2" ry="2.6" fill="#253451" opacity="0.19"/>
+      <line x1="48" y1="28" x2="50" y2="18" stroke="#253451" stroke-width="1.5"/>
+      <circle cx="50" cy="17" r="5.3" fill="#4775E7" stroke="#253451" stroke-width="1.15"/>
+      <circle cx="49" cy="16" r="1.4" fill="#FFF9E8"/>
+      <ellipse cx="-3" cy="47" rx="5.2" ry="2.6" fill="#253451" opacity="0.19"/>
+      <line x1="-5" y1="43" x2="-3" y2="33" stroke="#253451" stroke-width="1.5"/>
+      <circle cx="-3" cy="32" r="5.3" fill="#8956A5" stroke="#253451" stroke-width="1.15"/>
+      <circle cx="-4" cy="31" r="1.4" fill="#FFF9E8"/>
+    </g>
+  </g>
+</svg>

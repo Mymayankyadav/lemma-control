@@ -1,0 +1,119 @@
+{
+  "scope": "Selected numerical and construction details in the 200 Study and Reader scene plates",
+  "checks": 22,
+  "artworksChecked": 21,
+  "failed": [],
+  "results": [
+    {
+      "id": "L0018",
+      "claim": "The first film has three path nodes and the second has four, with exactly one gold insertion.",
+      "passed": true
+    },
+    {
+      "id": "L0027",
+      "claim": "All four stepping-stone centers land on the exported water footprint, progressing across the stream.",
+      "passed": true
+    },
+    {
+      "id": "L0055",
+      "claim": "Four open-interval arcs overlap across the entire horizontal segment and its filled endpoint pins coincide with the rendered line endpoints.",
+      "passed": true
+    },
+    {
+      "id": "L0066",
+      "claim": "Four open-interval arcs overlap across the entire horizontal segment and its filled endpoint pins coincide with the rendered line endpoints.",
+      "passed": true
+    },
+    {
+      "id": "L0065",
+      "claim": "Two visible counterclockwise circuits each wind once around its own marked origin.",
+      "passed": true
+    },
+    {
+      "id": "L0067",
+      "claim": "The three selected interval spans overlap and include both marked segment endpoints strictly.",
+      "passed": true
+    },
+    {
+      "id": "L0102",
+      "claim": "The revealed lens is exactly the intersection of the two represented ellipses at all sampled nonboundary points.",
+      "passed": true,
+      "observed": "853 sampled positions"
+    },
+    {
+      "id": "L0115",
+      "claim": "Five complete ring centerlines are joined by four local overpasses, one for each neighboring pair.",
+      "passed": true
+    },
+    {
+      "id": "L0117",
+      "claim": "Exactly five independent cue faces surround the large timepiece.",
+      "passed": true
+    },
+    {
+      "id": "L0123",
+      "claim": "The ten cue cards are independent SVG faces distributed as two distinct five-card rows.",
+      "passed": true
+    },
+    {
+      "id": "L0126",
+      "claim": "The seven nonoverlapping tangram pieces tile the whole square with the canonical area ratios.",
+      "passed": true
+    },
+    {
+      "id": "L0146",
+      "claim": "The seven nonoverlapping tangram pieces tile the whole square with the canonical area ratios.",
+      "passed": true
+    },
+    {
+      "id": "L0127",
+      "claim": "The 5×5 geoboard has 25 pegs, and each vertex of both stretched bands sits on one of them.",
+      "passed": true
+    },
+    {
+      "id": "L0128",
+      "claim": "The transformed chalkboard projection drops perpendicularly to its target line and lands on that line.",
+      "passed": true
+    },
+    {
+      "id": "L0135",
+      "claim": "The jump’s two horizontal branches share one abscissa, have different endpoint heights, and only one endpoint is filled.",
+      "passed": true
+    },
+    {
+      "id": "L0136",
+      "claim": "Undoing the individual piece poses yields four complementary wooden tiles that exactly cover their rectangular blank.",
+      "passed": true
+    },
+    {
+      "id": "L0146",
+      "claim": "Undoing the individual piece poses yields four complementary wooden tiles that exactly cover their rectangular blank.",
+      "passed": true
+    },
+    {
+      "id": "L0195",
+      "claim": "Undoing the individual piece poses yields four complementary wooden tiles that exactly cover their rectangular blank.",
+      "passed": true
+    },
+    {
+      "id": "L0155",
+      "claim": "The three classroom intervals form an open cover of both marked endpoints and every point between them.",
+      "passed": true
+    },
+    {
+      "id": "L0166",
+      "claim": "The matrix pips encode the identity and its defective 2×2 Jordan counterpart; their eigenspace dimensions are two and one.",
+      "passed": true
+    },
+    {
+      "id": "L0182",
+      "claim": "The three open disks cover the full segment, and the external point has three neighborhoods respectively disjoint from the matching disks.",
+      "passed": true
+    },
+    {
+      "id": "L0200",
+      "claim": "The cloche contains three separately drawn five-petal hellebores.",
+      "passed": true
+    }
+  ]
+}

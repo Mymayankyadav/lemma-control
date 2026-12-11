@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="l0815-title l0815-desc">
+  <title id="l0815-title">The channel tuning dial</title>
+  <desc id="l0815-desc">A lecturer stands beside a plotted curve in the tuner screen. A channel dial and playback slider sit beside it, with headphones and a strip of film below.</desc>
+  <defs>
+    <linearGradient id="l0815-enamel-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6a387" />
+      <stop offset="24%" stop-color="#b2604b" />
+      <stop offset="64%" stop-color="#AA503D" />
+      <stop offset="100%" stop-color="#754545" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c19e8b" />
+      <stop offset="24%" stop-color="#8a5752" />
+      <stop offset="64%" stop-color="#7d4644" />
+      <stop offset="100%" stop-color="#5a3f49" />
+    </linearGradient>
+    <clipPath id="l0815-lecture-frame">
+      <rect x="-139" y="-64" width="156" height="100" rx="6" fill="#F8F5EF" />
+    </clipPath>
+    <linearGradient id="l0815-lecture-studio" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9dabc" />
+      <stop offset="100%" stop-color="#b5cfb5" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b6bfa6" />
+      <stop offset="24%" stop-color="#759484" />
+      <stop offset="64%" stop-color="#668A7C" />
+      <stop offset="100%" stop-color="#4c686b" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9d497" />
+      <stop offset="24%" stop-color="#f3bc68" />
+      <stop offset="64%" stop-color="#F2B65D" />
+      <stop offset="100%" stop-color="#a08258" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dec1a1" />
+      <stop offset="24%" stop-color="#c1987b" />
+      <stop offset="64%" stop-color="#BA8E72" />
+      <stop offset="100%" stop-color="#7e6a65" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bbab96" />
+      <stop offset="24%" stop-color="#806f67" />
+      <stop offset="64%" stop-color="#72615C" />
+      <stop offset="100%" stop-color="#534f58" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-10" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a4c7b0" />
+      <stop offset="24%" stop-color="#55a497" />
+      <stop offset="64%" stop-color="#429B91" />
+      <stop offset="100%" stop-color="#367277" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-11" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6a387" />
+      <stop offset="24%" stop-color="#b2604b" />
+      <stop offset="64%" stop-color="#AA503D" />
+      <stop offset="100%" stop-color="#754545" />
+    </linearGradient>
+    <linearGradient id="l0815-enamel-12" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6a387" />
+      <stop offset="24%" stop-color="#b2604b" />
+      <stop offset="64%" stop-color="#AA503D" />
+      <stop offset="100%" stop-color="#754545" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="311" cy="359" rx="187" ry="12" fill="#5a3f49" opacity="0.085" />
+  <ellipse cx="311" cy="359" rx="121.55" ry="6" fill="#5a3f49" opacity="0.085" />
+  <g transform="translate(300 258) rotate(-5) scale(1.03)" data-name="video channel tuner with a small lecture screen">
+    <path d="M-165 -92 L102 -100 L140 -80 L150 66 L119 88 L-153 98 L-168 74Z" fill="url(#l0815-enamel-2)" stroke="#5a3f49" stroke-width="1.6" />
+    <path d="M102 -100 L141 -80 L152 64 L120 87 L109 -79Z" fill="url(#l0815-enamel-3)" stroke="#5a3f49" stroke-width="0.95" />
+    <rect x="-149" y="-74" width="176" height="120" rx="9" fill="#5a3f49" stroke="#5a3f49" stroke-width="1" />
+    <g clip-path="url(#l0815-lecture-frame)">
+      <rect x="-139" y="-64" width="157" height="102" fill="url(#l0815-lecture-studio)" />
+      <rect x="-129" y="-54" width="76" height="62" rx="2" fill="url(#l0815-enamel-6)" stroke="#5a3f49" stroke-width="0.78" />
+      <path d="M-121 -6 V-46 M-123 -11 H-62 M-118 -17 Q-104 -7 -94 -29 Q-84 -43 -68 -36" fill="none" stroke="#D9E1C4" stroke-width="1.05" />
+      <path d="M-51 37 Q-51 9 -36 1 Q-27 -7 -18 -7 Q-5 -4 6 10 Q12 16 18 29 V38Z" fill="url(#l0815-enamel-7)" stroke="#5a3f49" stroke-width="0.85" />
+      <ellipse cx="-22" cy="-17" rx="13" ry="16" fill="url(#l0815-enamel-8)" stroke="#5a3f49" stroke-width="0.67" />
+      <path d="M-36 -19 Q-38 -33 -27 -36 Q-12 -42 -7 -26 L-8 -18 Q-15 -23 -17 -27 Q-25 -20 -36 -19Z" fill="url(#l0815-enamel-9)" stroke="#5a3f49" stroke-width="0.73" />
+      <path d="M-30 -19 q2 -1 4 0 M-20 -20 q2 -1 4 0 M-23 -18 l-1 4 3 1" fill="none" stroke="#765F56" stroke-width="0.59" stroke-linecap="round" />
+      <path d="M-30 -2 l6 6 7 -7 M-25 6 l2 14" fill="none" stroke="#fadba3" stroke-width="0.73" />
+      <path d="M-29 -13 q6 4 12 0 M-42 12 l-23 -11 -6 2 22 16" fill="none" stroke="#8F7363" stroke-width="1.35" stroke-linecap="round" />
+    </g>
+    <path d="M43 -65 L96 -66 M45 -57 H82" fill="none" stroke="#FFF0CC" stroke-width="0.9" />
+    <circle cx="73" cy="-24" r="19" fill="url(#l0815-enamel-10)" stroke="#5a3f49" stroke-width="1.22" />
+    <circle cx="73" cy="-24" r="13" fill="none" stroke="#8f4a41" stroke-width="0.75" />
+    <line x1="73" y1="-24" x2="84" y2="-34" stroke="#5a3f49" stroke-width="1.55" />
+    <line x1="95" y1="-24" x2="98" y2="-24" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="93.098" y1="-15.052" x2="95.839" y2="-13.832" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="87.721" y1="-7.651" x2="89.728" y2="-5.421" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="79.798" y1="-3.077" x2="80.725" y2="-0.224" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="70.7" y1="-2.121" x2="70.387" y2="0.863" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="62" y1="-4.947" x2="60.5" y2="-2.349" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="55.202" y1="-11.069" x2="52.775" y2="-9.305" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="51.481" y1="-19.426" x2="48.546" y2="-18.802" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="51.481" y1="-28.574" x2="48.546" y2="-29.198" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="55.202" y1="-36.931" x2="52.775" y2="-38.695" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="62" y1="-43.053" x2="60.5" y2="-45.651" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="70.7" y1="-45.879" x2="70.387" y2="-48.863" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="79.798" y1="-44.923" x2="80.725" y2="-47.776" stroke="#FFF0CC" stroke-width="0.72" />
+    <line x1="49" y1="13" x2="99" y2="12" stroke="#5a3f49" stroke-width="1" />
+    <line x1="49" y1="18.6" x2="99" y2="17.6" stroke="#5a3f49" stroke-width="1" />
+    <line x1="49" y1="24.2" x2="99" y2="23.2" stroke="#5a3f49" stroke-width="1" />
+    <line x1="49" y1="29.8" x2="99" y2="28.8" stroke="#5a3f49" stroke-width="1" />
+    <line x1="49" y1="35.4" x2="99" y2="34.4" stroke="#5a3f49" stroke-width="1" />
+    <rect x="-138" y="58" width="179" height="10" rx="3" fill="#5a3f49" stroke="#429B91" stroke-width="0.9" />
+    <path d="M-132 63 H-43" fill="none" stroke="#F2B65D" stroke-width="1.8" />
+    <circle cx="-43" cy="63" r="3.2" fill="#429B91" stroke="#FFF0CC" stroke-width="0.55" />
+    <rect x="61" y="61" width="9" height="5" rx="1" fill="#FFF0CC" stroke="#5a3f49" stroke-width="0.5" />
+    <rect x="78" y="61" width="9" height="5" rx="1" fill="#FFF0CC" stroke="#5a3f49" stroke-width="0.5" />
+    <rect x="95" y="61" width="9" height="5" rx="1" fill="#FFF0CC" stroke="#5a3f49" stroke-width="0.5" />
+    <line x1="122" y1="-63" x2="132" y2="-59" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="122.55" y1="-53" x2="132.55" y2="-49" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="123.1" y1="-43" x2="133.1" y2="-39" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="123.65" y1="-33" x2="133.65" y2="-29" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="124.2" y1="-23" x2="134.2" y2="-19" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="124.75" y1="-13" x2="134.75" y2="-9" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="125.3" y1="-3" x2="135.3" y2="1" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="125.85" y1="7" x2="135.85" y2="11" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="126.4" y1="17" x2="136.4" y2="21" stroke="#5a3f49" stroke-width="0.7" />
+    <line x1="126.95" y1="27" x2="136.95" y2="31" stroke="#5a3f49" stroke-width="0.7" />
+  </g>
+  <g transform="translate(471 357) rotate(12) scale(0.68)">
+    <path d="M-44 -40 V-68 C-44 -131 43 -131 43 -68 V-40" fill="none" stroke="#5a3f49" stroke-width="10" stroke-linecap="round" />
+    <path d="M-41 -74 C-33 -122 33 -122 40 -74" fill="none" stroke="#F2B65D" stroke-width="5.6" stroke-linecap="round" />
+    <g transform="translate(-39 -44) rotate(-8)">
+      <rect x="-10" y="-21" width="22" height="46" rx="8" fill="url(#l0815-enamel-11)" stroke="#5a3f49" stroke-width="1.7" />
+      <rect x="-6" y="-15" width="13" height="33" rx="4" fill="#429B91" stroke="#5a3f49" stroke-width="1" />
+      <line x1="-2" y1="-10" x2="-2" y2="13" stroke="#5a3f49" stroke-width="1" />
+      <line x1="2" y1="-10" x2="2" y2="13" stroke="#5a3f49" stroke-width="1" />
+    </g>
+    <g transform="translate(39 -44) rotate(8)">
+      <rect x="-10" y="-21" width="22" height="46" rx="8" fill="url(#l0815-enamel-12)" stroke="#5a3f49" stroke-width="1.7" />
+      <rect x="-6" y="-15" width="13" height="33" rx="4" fill="#429B91" stroke="#5a3f49" stroke-width="1" />
+      <line x1="-2" y1="-10" x2="-2" y2="13" stroke="#5a3f49" stroke-width="1" />
+      <line x1="2" y1="-10" x2="2" y2="13" stroke="#5a3f49" stroke-width="1" />
+    </g>
+    <path d="M38 -20 Q41 -4 24 -5 Q13 -5 15 -15" fill="none" stroke="#5a3f49" stroke-width="1.7" stroke-linecap="round" />
+    <g data-name="construction and material details">
+      <path d="M-34 -86 Q-23 -109 -5 -111" fill="none" stroke="#fad89e" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M22 -104 Q30 -99 34 -89" fill="none" stroke="#fad89e" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g transform="translate(-39 -44) rotate(-8)">
+        <line x1="-8" y1="-13" x2="-6" y2="-12" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="-9" x2="-6" y2="-8" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="-5" x2="-6" y2="-4" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="-1" x2="-6" y2="0" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="3" x2="-6" y2="4" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="7" x2="-6" y2="8" stroke="#e6c0a1" stroke-width="0.8" />
+        <circle cx="5" cy="-16" r="1.5" fill="#F2B65D" />
+        <circle cx="5" cy="16" r="1.2" fill="#F2B65D" />
+      </g>
+      <g transform="translate(39 -44) rotate(8)">
+        <line x1="-8" y1="-13" x2="-6" y2="-12" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="-9" x2="-6" y2="-8" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="-5" x2="-6" y2="-4" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="-1" x2="-6" y2="0" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="3" x2="-6" y2="4" stroke="#e6c0a1" stroke-width="0.8" />
+        <line x1="-8" y1="7" x2="-6" y2="8" stroke="#e6c0a1" stroke-width="0.8" />
+        <circle cx="5" cy="-16" r="1.5" fill="#F2B65D" />
+        <circle cx="5" cy="16" r="1.2" fill="#F2B65D" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(145 355) rotate(-13) scale(0.54)">
+    <path d="M-64 -101 Q-22 -80 7 -91 Q28 -101 58 -87 L55 -26 Q27 -41 7 -29 Q-22 -16 -65 -40Z" fill="#5a3f49" stroke="#5a3f49" stroke-width="2" />
+    <g transform="translate(-57 -81) rotate(4)">
+      <rect x="0" y="0" width="30" height="36" rx="1.2" fill="#d9a88c" />
+      <path d="M1 32 L9 20 L15 26 L22 14 L29 30 V35 H1Z" fill="#AA503D" />
+      <circle cx="9" cy="8" r="4" fill="#FFF0CC" />
+    </g>
+    <g transform="translate(-19 -74) rotate(-4)">
+      <rect x="0" y="0" width="30" height="36" rx="1.2" fill="#f9d69a" />
+      <path d="M1 32 L9 20 L15 26 L22 14 L29 30 V35 H1Z" fill="#F2B65D" />
+      <circle cx="9" cy="8" r="4" fill="#FFF0CC" />
+    </g>
+    <g transform="translate(20 -78) rotate(-4)">
+      <rect x="0" y="0" width="30" height="36" rx="1.2" fill="#aacab1" />
+      <path d="M1 32 L9 20 L15 26 L22 14 L29 30 V35 H1Z" fill="#429B91" />
+      <circle cx="9" cy="8" r="4" fill="#FFF0CC" />
+    </g>
+    <rect x="-59" y="-94" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-59" y="-41" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-50.6" y="-90.955" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-50.6" y="-37.955" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-42.2" y="-88.517" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-42.2" y="-35.517" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-33.8" y="-87.17" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-33.8" y="-34.17" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-25.4" y="-87.183" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-25.4" y="-34.183" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-17" y="-88.553" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-17" y="-35.553" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-8.6" y="-91.008" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-8.6" y="-38.008" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-0.2" y="-94.059" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="-0.2" y="-41.059" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="8.2" y="-97.098" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="8.2" y="-44.098" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="16.6" y="-99.52" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="16.6" y="-46.52" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="25" y="-100.843" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="25" y="-47.843" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="33.4" y="-100.803" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="33.4" y="-47.803" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="41.8" y="-99.409" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="41.8" y="-46.409" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="50.2" y="-96.938" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <rect x="50.2" y="-43.938" width="4.4" height="3" rx="0.6" fill="#FFF0CC" />
+    <g data-name="construction and material details">
+      <g transform="translate(-57 -81) rotate(4)">
+        <path d="M4 26 L9 20 L13 24 M20 18 L22 14 L25 20" fill="none" stroke="#FFF0CC" stroke-width="0.65" />
+        <line x1="4" y1="33" x2="8" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+        <line x1="9" y1="33" x2="13" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+        <line x1="14" y1="33" x2="18" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+      </g>
+      <g transform="translate(-19 -74) rotate(-4)">
+        <path d="M4 26 L9 20 L13 24 M20 18 L22 14 L25 20" fill="none" stroke="#FFF0CC" stroke-width="0.65" />
+        <line x1="4" y1="33" x2="8" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+        <line x1="9" y1="33" x2="13" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+        <line x1="14" y1="33" x2="18" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+      </g>
+      <g transform="translate(20 -78) rotate(-4)">
+        <path d="M4 26 L9 20 L13 24 M20 18 L22 14 L25 20" fill="none" stroke="#FFF0CC" stroke-width="0.65" />
+        <line x1="4" y1="33" x2="8" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+        <line x1="9" y1="33" x2="13" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+        <line x1="14" y1="33" x2="18" y2="32.7" stroke="#994c40" stroke-width="0.55" />
+      </g>
+      <path d="M-55 -89 l26 6" fill="none" stroke="#429B91" stroke-width="0.62" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M18 -88 q13 -3 26 1" fill="none" stroke="#429B91" stroke-width="0.62" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>
