@@ -719,7 +719,7 @@
    "done": false,
    "lane": "bugs",
    "lock": false,
-   "pr": null,
+   "pr": 51,
    "repo": "lemma-android",
    "scope": [
     "android/app/src/main/java/io/github/mymayankyadav/lemma/MainActivity.java",
@@ -736,7 +736,7 @@
    "done": false,
    "lane": "bugs",
    "lock": false,
-   "pr": null,
+   "pr": 49,
    "repo": "lemma-android",
    "scope": [
     "app/browser/src/main/AndroidManifest.xml",
@@ -755,6 +755,22 @@
    "scope_open": true,
    "scope_unreadable": [],
    "title": "bug #47 One launcher icon: Browser and Phone data in the Canary shortcut menu (lemma-android issue #47)"
+  },
+  "AB50": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": 52,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/canary/java/io/github/mymayankyadav/lemma/browser/BrowserActivity.kt",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/BrowserEntryInstrumentation.java",
+    "docs/current/bug-50.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #50 Browser: the session pane sits above the gesture bar (lemma-android issue #50)"
   },
   "AF1": {
    "dependencies": [
@@ -2281,7 +2297,7 @@
    "done": false,
    "lane": "bugs",
    "lock": false,
-   "pr": null,
+   "pr": 79,
    "repo": "lemma-browser",
    "scope": [
     "browser-shell/ask/src/main/java/org/lemma/browser/shell/omnibox/SuggestionProvider.kt",
@@ -2297,7 +2313,7 @@
    "done": false,
    "lane": "bugs",
    "lock": false,
-   "pr": null,
+   "pr": 80,
    "repo": "lemma-browser",
    "scope": [
     "browser-shell/mini/src/main/java/org/lemma/browser/shell/mini/MiniTabBinding.kt",
