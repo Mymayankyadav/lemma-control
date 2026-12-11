@@ -1,0 +1,177 @@
+{
+  "scope": "Concepts 15–27 of Lemma Calendar V10",
+  "designs": 65,
+  "concepts": 13,
+  "variantsPerConcept": 5,
+  "supportedReviewFrames": 195,
+  "referenceWeek": "9–15 November 2026, Asia/Kolkata",
+  "fixtureRecordsChecked": 19,
+  "authoredArt": {
+    "engravedObjects": 22,
+    "studyDiagrams": [
+      "Continuity from the definition",
+      "Eigenvectors of a diagonal map",
+      "Open covers and a finite subcover"
+    ],
+    "svgExports": 130,
+    "distinctVariantCompositions": 65
+  },
+  "moduleSha256": {
+    "planning.js": "5c9691ac39338fbf84c3fb60b149f69bd362742da81a54a62f45279ed0470b41",
+    "planning.css": "83a284cf2be2085a1b3b30bcfdd77bd6bc0317760d7c3c15950234e6355646f3"
+  },
+  "verification": {
+    "normalEntry": {
+      "variants": 65,
+      "passes": 65,
+      "interactionAssertions": 240,
+      "pageErrors": 0,
+      "evidence": "verification/planning/interaction-report.json"
+    },
+    "edgeCases": {
+      "assertions": 69,
+      "pageErrors": 0,
+      "evidence": "verification/planning/edge-report.json"
+    },
+    "additionalFlows": {
+      "assertions": 17,
+      "pageErrors": 0,
+      "evidence": "verification/planning/secondary-report.json"
+    },
+    "emulatedTouch": {
+      "assertions": 8,
+      "pageErrors": 0,
+      "evidence": "verification/planning/touch-report.json",
+      "peerCasesPassed": 5,
+      "peerEvidence": "verification/planning/direct-manipulation.json"
+    },
+    "recommendedRoute": {
+      "integratedScreens": 13,
+      "integratedAssertions": 41,
+      "integratedFailures": 0,
+      "sourceAssertions": 28,
+      "sourceFailures": 0,
+      "evidence": [
+        "verification/planning/recommended-deck-report.json",
+        "verification/planning/recommended-source-report.json"
+      ]
+    },
+    "layout": {
+      "standardCases": 260,
+      "extendedCases": 325,
+      "screenOverflow": 0,
+      "clippedTextCases": 0,
+      "devices": {
+        "standard": [
+          "1280×800",
+          "1180×820",
+          "390×844",
+          "320×740"
+        ],
+        "extended": [
+          "1600×1000",
+          "768×1024",
+          "1024×768",
+          "844×390",
+          "430×932"
+        ]
+      },
+      "evidence": [
+        "verification/planning/layout-report.json",
+        "verification/planning/layout-extended-report.json"
+      ]
+    },
+    "accidentalWordFragmentation": {
+      "cases": 260,
+      "flagged": 0,
+      "evidence": "verification/planning/word-wrap-report.json"
+    },
+    "constraintChecks": {
+      "inboxReachableSchedules": 55,
+      "placementsChecked": 88,
+      "releasesChecked": 108,
+      "invalidPlacementsChecked": 47,
+      "focusRuleAndLockCombinations": 2184,
+      "acceptedLockedRuleEdits": 994,
+      "incompatibleLockedRuleEdits": 1190,
+      "authoredScenarioIntervals": 31,
+      "evidence": "verification/planning/constraints-report.json",
+      "method": "Pure JavaScript checks on the delivered implementation using a test-only VM export. Browser workflows are reported separately."
+    },
+    "integratedTimerComparison": {
+      "assertions": 5,
+      "passed": 5,
+      "method": "The QA session advances the stored start timestamp to exercise a natural expiry while five live previews are open.",
+      "evidence": "verification/planning/comparison-timer-report.json"
+    },
+    "integratedMobileToast": {
+      "assertions": 4,
+      "passed": 4,
+      "method": "Real closure, local Undo, phone-screen and status geometry measured inside the packaged main viewer.",
+      "evidence": "verification/planning/integrated-toast-report.json"
+    },
+    "standaloneExport": {
+      "svgFiles": 130,
+      "standalonePages": 390,
+      "coverageRows": 195,
+      "recommendedRecords": 13,
+      "distinctSvgCompositions": 65,
+      "scriptMatchesSource": true,
+      "issues": 0,
+      "evidence": "verification/planning/artifact-integrity-report.json",
+      "mainDeckFrameRecords": 195,
+      "sourceParity": {
+        "planning.js": {
+          "packagedEditableSourceMatches": true,
+          "buildManifestMatches": true,
+          "mainDeckContainsExactSource": true,
+          "standaloneRuntimeContainsExactSource": true
+        },
+        "planning.css": {
+          "packagedEditableSourceMatches": true,
+          "buildManifestMatches": true,
+          "mainDeckContainsExactSource": true,
+          "standaloneRuntimeContainsExactSource": true
+        }
+      },
+      "atlasThumbnailsMatchFinalPngs": 390,
+      "atlasThumbnailMismatches": 0
+    },
+    "savedPlanRevisions": {
+      "assertions": 66,
+      "method": "Action and render checks on the exact final source for reservation creation and revision, reversing an edit, Undo, matched comparison labels and final proof-step wording.",
+      "evidence": "verification/planning/save-state-report.json"
+    },
+    "finalImageReview": {
+      "mainHtmlSha256": "868a2de2dcad71535b05d8d903530da821740d7ca2fb19d31b552a4ee358c156",
+      "initialCaptureCases": 390,
+      "uniquePngs": 390,
+      "initialPageErrors": 0,
+      "initialGeometryAndLabelIssues": 0,
+      "targetedRevisionCases": 48,
+      "revisionVariants": [
+        "21D",
+        "24B",
+        "24D",
+        "24E",
+        "26A",
+        "26B"
+      ],
+      "revisionGeometryAndLabelIssues": 0,
+      "manualRevisionImages": 30,
+      "method": "Reviewed the six revised variants on desktop and 390-pixel phones in both appearance modes, plus 320-pixel phone night views. Inspected 13 recommended alternatives on phone/day, tablet/night and desktop/day. Verified every planning PNG has the expected dimensions.",
+      "observations": [
+        "The two rated tasks account for four effort points before optional work.",
+        "All three exposed continuity checklists end with Complete the proof and Verify the inequality.",
+        "The tracked estimate of 1 h 40 min and recorded total of 1 h 45 min share a baseline at 320 and 390 pixels. The unknown row remains visible.",
+        "The time ledger puts Largest difference between its other sort choices. Its four columns use an internal horizontal scroll area at 320 pixels."
+      ]
+    }
+  },
+  "limitations": [
+    "Local review state is independent for each concept and variant.",
+    "Browser tests used headless Chromium. Touch tests injected Chrome DevTools Protocol input under mobile emulation.",
+    "The fixture and frame comparisons are design-review examples. Production provider sync, cross-device persistence, other browser engines and a participant usability study have separate validation requirements."
+  ],
+  "verificationNote": "The full browser and geometry passes cover release candidates. Additional action and render checks on the exact final module verify reservation creation and revision, Undo, comparison labels and the final continuity proof step. The package-wide verification describes the final captures."
+}

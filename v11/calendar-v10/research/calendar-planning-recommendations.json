@@ -1,0 +1,80 @@
+[
+  {
+    "id": 15,
+    "variant": "A",
+    "name": "Dock and drop",
+    "reason": "The task tray and Monday schedule keep estimates, commitments and residual openings together. Both dragging and the Place task button reserve the exact duration."
+  },
+  {
+    "id": 16,
+    "variant": "B",
+    "name": "Working sheet",
+    "reason": "Choosing or removing a task immediately updates the remaining two-hour allowance. The fixed 15:00 session stays in the calculation."
+  },
+  {
+    "id": 17,
+    "variant": "A",
+    "name": "Tracing paper",
+    "reason": "The fixed and proposed time layers share a clock scale. Moving the proof and pinning it make a tentative reservation easy to distinguish from a commitment."
+  },
+  {
+    "id": 18,
+    "variant": "C",
+    "name": "Sequence ribbon",
+    "reason": "The sequence shows when each task starts inside the reserved hour. Reordering a step updates subsequent times, while overfilling prevents reservation."
+  },
+  {
+    "id": 19,
+    "variant": "E",
+    "name": "Piece by piece",
+    "reason": "An adjustable divider redistributes a fixed two hours between two dated sessions. Both time intervals update together before the pair is reserved."
+  },
+  {
+    "id": 20,
+    "variant": "A",
+    "name": "Week canvas",
+    "reason": "The seven-day bars expose the current distribution and remaining target. A half-hour adjustment changes both the chosen day and weekly balance."
+  },
+  {
+    "id": 21,
+    "variant": "A",
+    "name": "Effort account",
+    "reason": "Existing work, optional costs and the personal allowance remain independently legible. Changing the allowance or adding a task exposes an overload immediately."
+  },
+  {
+    "id": 22,
+    "variant": "A",
+    "name": "Weekly footprint",
+    "reason": "The week preview and occurrence list show exactly where protection will land. The applied receipt and individual locks let the user verify and preserve specific appointments."
+  },
+  {
+    "id": 23,
+    "variant": "C",
+    "name": "Recovery note",
+    "reason": "A saved proof note preserves where to resume, alongside the completed 20 minutes and the 30-minute replacement. This connects the time decision to the interrupted work."
+  },
+  {
+    "id": 24,
+    "variant": "B",
+    "name": "Problem sheet",
+    "reason": "A live timer and a short proof checklist let the student track both elapsed time and the current mathematical step without leaving the session."
+  },
+  {
+    "id": 25,
+    "variant": "B",
+    "name": "Carryover ledger",
+    "reason": "Each unfinished task has its own destination control, with live totals and an explicit close action. A reviewer can correct an earlier choice before closing."
+  },
+  {
+    "id": 26,
+    "variant": "A",
+    "name": "Paired measures",
+    "reason": "Paired bars expose the direction and size of each timing difference, and the missing record stays visible. The next estimate can be updated from a matched record."
+  },
+  {
+    "id": 27,
+    "variant": "E",
+    "name": "Rehearsal route",
+    "reason": "Each dated milestone opens its study prompt and leads toward the fixed Friday exam. Switching cadence changes the sequence while preserving 100 preparation minutes."
+  }
+]

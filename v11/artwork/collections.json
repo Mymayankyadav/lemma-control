@@ -1,0 +1,441 @@
+[
+  {
+    "id": "01-study-workspace",
+    "title": "Study workspace",
+    "count": 25,
+    "firstId": "L0001",
+    "lastId": "L0025",
+    "appAreas": [
+      "Reader",
+      "Study"
+    ]
+  },
+  {
+    "id": "02-learning-paths",
+    "title": "Learning paths",
+    "count": 25,
+    "firstId": "L0026",
+    "lastId": "L0050",
+    "appAreas": [
+      "Study"
+    ]
+  },
+  {
+    "id": "03-textbooks-reading",
+    "title": "Textbooks & reading",
+    "count": 25,
+    "firstId": "L0051",
+    "lastId": "L0075",
+    "appAreas": [
+      "Reader"
+    ]
+  },
+  {
+    "id": "04-annotations-notes",
+    "title": "Annotations & notes",
+    "count": 25,
+    "firstId": "L0076",
+    "lastId": "L0100",
+    "appAreas": [
+      "Reader",
+      "Study"
+    ]
+  },
+  {
+    "id": "05-flashcards-recall",
+    "title": "Flashcards & recall",
+    "count": 25,
+    "firstId": "L0101",
+    "lastId": "L0125",
+    "appAreas": [
+      "Study"
+    ]
+  },
+  {
+    "id": "06-practice-problems",
+    "title": "Practice problems",
+    "count": 25,
+    "firstId": "L0126",
+    "lastId": "L0150",
+    "appAreas": [
+      "Study"
+    ]
+  },
+  {
+    "id": "07-tutors-explanations",
+    "title": "Tutors & explanations",
+    "count": 25,
+    "firstId": "L0151",
+    "lastId": "L0175",
+    "appAreas": [
+      "Reader",
+      "Study"
+    ]
+  },
+  {
+    "id": "08-exams-checkpoints",
+    "title": "Exams & checkpoints",
+    "count": 25,
+    "firstId": "L0176",
+    "lastId": "L0200",
+    "appAreas": [
+      "Study"
+    ]
+  },
+  {
+    "id": "09-math-analysis",
+    "title": "Mathematical analysis",
+    "count": 25,
+    "firstId": "L0201",
+    "lastId": "L0225",
+    "appAreas": [
+      "Reader",
+      "Study"
+    ]
+  },
+  {
+    "id": "10-math-topology",
+    "title": "Topology",
+    "count": 25,
+    "firstId": "L0226",
+    "lastId": "L0250",
+    "appAreas": [
+      "Reader",
+      "Study"
+    ]
+  },
+  {
+    "id": "11-math-linear-algebra",
+    "title": "Linear algebra",
+    "count": 25,
+    "firstId": "L0251",
+    "lastId": "L0275",
+    "appAreas": [
+      "Study"
+    ]
+  },
+  {
+    "id": "12-math-foundations",
+    "title": "Mathematical foundations",
+    "count": 25,
+    "firstId": "L0276",
+    "lastId": "L0300",
+    "appAreas": [
+      "Study"
+    ]
+  },
+  {
+    "id": "13-today-daily-rhythm",
+    "title": "Today & daily rhythm",
+    "count": 25,
+    "firstId": "L0301",
+    "lastId": "L0325",
+    "appAreas": [
+      "Today"
+    ]
+  },
+  {
+    "id": "14-calendar-planning",
+    "title": "Calendar & planning",
+    "count": 25,
+    "firstId": "L0326",
+    "lastId": "L0350",
+    "appAreas": [
+      "Study",
+      "Today"
+    ]
+  },
+  {
+    "id": "15-tasks-capture",
+    "title": "Tasks & capture",
+    "count": 25,
+    "firstId": "L0351",
+    "lastId": "L0375",
+    "appAreas": [
+      "Today"
+    ]
+  },
+  {
+    "id": "16-goals-habits",
+    "title": "Goals & habits",
+    "count": 25,
+    "firstId": "L0376",
+    "lastId": "L0400",
+    "appAreas": [
+      "Analytics"
+    ]
+  },
+  {
+    "id": "17-analytics-progress",
+    "title": "Analytics & progress",
+    "count": 25,
+    "firstId": "L0401",
+    "lastId": "L0425",
+    "appAreas": [
+      "Analytics",
+      "Life",
+      "Study"
+    ]
+  },
+  {
+    "id": "18-money-accounts",
+    "title": "Money & accounts",
+    "count": 25,
+    "firstId": "L0426",
+    "lastId": "L0450",
+    "appAreas": [
+      "Money"
+    ]
+  },
+  {
+    "id": "19-budgets-bills",
+    "title": "Budgets & bills",
+    "count": 25,
+    "firstId": "L0451",
+    "lastId": "L0475",
+    "appAreas": [
+      "Money"
+    ]
+  },
+  {
+    "id": "20-transactions-receipts",
+    "title": "Transactions & receipts",
+    "count": 25,
+    "firstId": "L0476",
+    "lastId": "L0500",
+    "appAreas": [
+      "Money"
+    ]
+  },
+  {
+    "id": "21-investments-portfolio",
+    "title": "Investments & portfolio",
+    "count": 25,
+    "firstId": "L0501",
+    "lastId": "L0525",
+    "appAreas": [
+      "Money"
+    ]
+  },
+  {
+    "id": "22-decisions-forecasts",
+    "title": "Decisions & forecasts",
+    "count": 25,
+    "firstId": "L0526",
+    "lastId": "L0550",
+    "appAreas": [
+      "Money"
+    ]
+  },
+  {
+    "id": "23-supplies-shopping",
+    "title": "Supplies & shopping",
+    "count": 25,
+    "firstId": "L0551",
+    "lastId": "L0575",
+    "appAreas": [
+      "Money"
+    ]
+  },
+  {
+    "id": "24-money-handoffs",
+    "title": "Money handoffs",
+    "count": 25,
+    "firstId": "L0576",
+    "lastId": "L0600",
+    "appAreas": [
+      "Money"
+    ]
+  },
+  {
+    "id": "25-browser-discovery",
+    "title": "Browser discovery",
+    "count": 25,
+    "firstId": "L0601",
+    "lastId": "L0625",
+    "appAreas": [
+      "Browser",
+      "Lemma bar"
+    ]
+  },
+  {
+    "id": "26-tabs-navigation",
+    "title": "Tabs & navigation",
+    "count": 25,
+    "firstId": "L0626",
+    "lastId": "L0650",
+    "appAreas": [
+      "Browser",
+      "Mini browser"
+    ]
+  },
+  {
+    "id": "27-bookmarks-collections",
+    "title": "Bookmarks & collections",
+    "count": 25,
+    "firstId": "L0651",
+    "lastId": "L0675",
+    "appAreas": [
+      "Browser",
+      "Lemma bar",
+      "Life"
+    ]
+  },
+  {
+    "id": "28-downloads-media",
+    "title": "Downloads & media",
+    "count": 25,
+    "firstId": "L0676",
+    "lastId": "L0700",
+    "appAreas": [
+      "Browser",
+      "Companion"
+    ]
+  },
+  {
+    "id": "29-privacy-security",
+    "title": "Privacy & security",
+    "count": 25,
+    "firstId": "L0701",
+    "lastId": "L0725",
+    "appAreas": [
+      "Browser",
+      "Life",
+      "Security",
+      "Settings and Appearance"
+    ]
+  },
+  {
+    "id": "30-companion-research",
+    "title": "Companion research",
+    "count": 25,
+    "firstId": "L0726",
+    "lastId": "L0750",
+    "appAreas": [
+      "Browser",
+      "Companion"
+    ]
+  },
+  {
+    "id": "31-life-mail",
+    "title": "Life mail",
+    "count": 25,
+    "firstId": "L0751",
+    "lastId": "L0775",
+    "appAreas": [
+      "Life"
+    ]
+  },
+  {
+    "id": "32-memory-reflection",
+    "title": "Memory & reflection",
+    "count": 25,
+    "firstId": "L0776",
+    "lastId": "L0800",
+    "appAreas": [
+      "Browser",
+      "Life"
+    ]
+  },
+  {
+    "id": "33-connections-sync",
+    "title": "Connections & sync",
+    "count": 25,
+    "firstId": "L0801",
+    "lastId": "L0825",
+    "appAreas": [
+      "Browser",
+      "Connections",
+      "Life",
+      "Security",
+      "Settings and Appearance"
+    ]
+  },
+  {
+    "id": "34-settings-personalization",
+    "title": "Settings & personalization",
+    "count": 25,
+    "firstId": "L0826",
+    "lastId": "L0850",
+    "appAreas": [
+      "Settings and Appearance"
+    ]
+  },
+  {
+    "id": "35-onboarding-support",
+    "title": "Onboarding & support",
+    "count": 25,
+    "firstId": "L0851",
+    "lastId": "L0875",
+    "appAreas": [
+      "Components",
+      "Lemma bar",
+      "Life",
+      "Reader",
+      "Security",
+      "Settings and Appearance",
+      "Study",
+      "Today"
+    ]
+  },
+  {
+    "id": "36-app-states-feedback",
+    "title": "App states & feedback",
+    "count": 25,
+    "firstId": "L0876",
+    "lastId": "L0900",
+    "appAreas": [
+      "Components",
+      "Reader",
+      "Settings and Appearance",
+      "Today"
+    ]
+  },
+  {
+    "id": "37-focus-deep-work",
+    "title": "Focus & deep work",
+    "count": 25,
+    "firstId": "L0901",
+    "lastId": "L0925",
+    "appAreas": [
+      "Study"
+    ]
+  },
+  {
+    "id": "38-mindful-practices",
+    "title": "Mindful practices",
+    "count": 25,
+    "firstId": "L0926",
+    "lastId": "L0950",
+    "appAreas": [
+      "Mindfulness"
+    ]
+  },
+  {
+    "id": "39-botanical-milestones",
+    "title": "Botanical milestones",
+    "count": 25,
+    "firstId": "L0951",
+    "lastId": "L0975",
+    "appAreas": [
+      "Analytics"
+    ]
+  },
+  {
+    "id": "40-environments-seasons",
+    "title": "Environments & seasons",
+    "count": 25,
+    "firstId": "L0976",
+    "lastId": "L1000",
+    "appAreas": [
+      "Analytics",
+      "Browser",
+      "Life",
+      "Mindfulness",
+      "Reader",
+      "Settings and Appearance",
+      "Study",
+      "Today"
+    ]
+  }
+]

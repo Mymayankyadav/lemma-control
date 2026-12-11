@@ -1,0 +1,244 @@
+{
+  "review_date": "2026-12-10",
+  "sources": [
+    {
+      "label": "Create",
+      "url": "https://support.google.com/calendar/answer/72143?hl=en"
+    },
+    {
+      "label": "Shortcuts",
+      "url": "https://support.google.com/calendar/answer/37034?hl=en"
+    },
+    {
+      "label": "Screen reader",
+      "url": "https://support.google.com/calendar/answer/6101541?hl=en"
+    },
+    {
+      "label": "Recurring events",
+      "url": "https://support.google.com/calendar/answer/37115?hl=en"
+    },
+    {
+      "label": "Time zones",
+      "url": "https://support.google.com/calendar/answer/37064?hl=en"
+    },
+    {
+      "label": "Launch",
+      "url": "https://www.notion.com/blog/introducing-notion-calendar"
+    },
+    {
+      "label": "Scheduling and availability",
+      "url": "https://www.notion.com/help/availability-blocking-and-time-zones"
+    },
+    {
+      "label": "Shortcuts",
+      "url": "https://www.notion.com/help/notion-calendar-keyboard-shortcuts"
+    },
+    {
+      "label": "Editing",
+      "url": "https://flexibits.com/fantastical/help/editing-events-and-tasks"
+    },
+    {
+      "label": "Creation",
+      "url": "https://flexibits.com/fantastical/help/adding-events-and-tasks"
+    },
+    {
+      "label": "Modifiers",
+      "url": "https://flexibits.com/fantastical/help/keyboard-shortcuts"
+    },
+    {
+      "label": "Meeting proposals",
+      "url": "https://flexibits.com/fantastical/help/proposals"
+    },
+    {
+      "label": "Multi-session tasks",
+      "url": "https://www.morgen.so/guides/schedule-tasks-for-multiple-sessions"
+    },
+    {
+      "label": "Time-zone assistant",
+      "url": "https://www.morgen.so/guides/manage-multiple-time-zones-in-your-calendar"
+    },
+    {
+      "label": "Navigation",
+      "url": "https://www.morgen.so/guides/how-to-navigate-your-calendar-in-morgen"
+    },
+    {
+      "label": "Command bar",
+      "url": "https://www.morgen.so/guides/create-events-and-tasks-with-command-bar"
+    },
+    {
+      "label": "New Outlook",
+      "url": "https://support.microsoft.com/en-us/outlook/sharing/new-outlook-tips-for-executive-admins-and-delegates"
+    },
+    {
+      "label": "Polls",
+      "url": "https://support.microsoft.com/en-us/outlook/find-the-best-meeting-time-for-everyone-with-outlook-scheduling-poll"
+    },
+    {
+      "label": "Calendar views",
+      "url": "https://support.microsoft.com/en-us/outlook/calendar/change-how-you-view-your-outlook-calendar"
+    },
+    {
+      "label": "WCAG dragging movements",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements"
+    },
+    {
+      "label": "Date-picker example",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/"
+    },
+    {
+      "label": "iCalendar section 3.8.5.3",
+      "url": "https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.5.3"
+    },
+    {
+      "label": "iCalendar section 3.6.1",
+      "url": "https://datatracker.ietf.org/doc/html/rfc5545#section-3.6.1"
+    },
+    {
+      "label": "Booking rules",
+      "url": "https://support.google.com/calendar/answer/11423292?hl=en"
+    },
+    {
+      "label": "Calendar blocking",
+      "url": "https://www.notion.com/help/blocking"
+    },
+    {
+      "label": "Guest availability",
+      "url": "https://support.google.com/calendar/answer/6294878?hl=en"
+    },
+    {
+      "label": "Outlook scheduling",
+      "url": "https://support.microsoft.com/en-us/outlook/calendar/schedule-a-meeting-or-event-in-outlook"
+    },
+    {
+      "label": "Scheduling Assistant and rooms",
+      "url": "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook"
+    },
+    {
+      "label": "Morgen on iOS and Android",
+      "url": "https://www.morgen.so/guides/morgen-on-ios-android"
+    },
+    {
+      "label": "Fantastical on iOS",
+      "url": "https://flexibits.com/fantastical-ios/help/calendar-views"
+    },
+    {
+      "label": "Notion Calendar guide",
+      "url": "https://www.notion.com/help/guides/getting-started-with-notion-calendar"
+    }
+  ],
+  "patterns": [
+    {
+      "action": "create",
+      "direct": "select an empty interval",
+      "alternative": "choose a free slot and edit both endpoints",
+      "sources": [
+        "https://flexibits.com/fantastical/help/adding-events-and-tasks",
+        "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements"
+      ]
+    },
+    {
+      "action": "move",
+      "direct": "drag the event body and preserve elapsed duration",
+      "alternative": "open a numerical date/time editor",
+      "sources": [
+        "https://flexibits.com/fantastical/help/editing-events-and-tasks"
+      ]
+    },
+    {
+      "action": "resize",
+      "direct": "drag one edge and pin its opposite",
+      "alternative": "edit start or end in details",
+      "sources": [
+        "https://flexibits.com/fantastical/help/editing-events-and-tasks"
+      ]
+    },
+    {
+      "action": "recurrence",
+      "direct": "choose the affected occurrence set",
+      "alternative": "select a radio scope and preview dates",
+      "sources": [
+        "https://support.google.com/calendar/answer/37115?hl=en"
+      ]
+    },
+    {
+      "action": "place a session",
+      "direct": "drag an existing task onto a calendar",
+      "alternative": "set a session date, start and duration",
+      "sources": [
+        "https://www.morgen.so/guides/schedule-tasks-for-multiple-sessions"
+      ]
+    },
+    {
+      "action": "compare availability",
+      "direct": "move a candidate across attendee and resource rows",
+      "alternative": "choose a candidate from an accessible list",
+      "sources": [
+        "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook"
+      ]
+    },
+    {
+      "action": "share one-off times",
+      "direct": "paint availability ranges",
+      "alternative": "enter the dates and times",
+      "sources": [
+        "https://www.notion.com/help/availability-blocking-and-time-zones"
+      ]
+    },
+    {
+      "action": "adjust to another zone",
+      "direct": "inspect local time at a selected slot",
+      "alternative": "show date and time in a city list",
+      "sources": [
+        "https://www.morgen.so/guides/manage-multiple-time-zones-in-your-calendar"
+      ]
+    }
+  ],
+  "checked_fixtures": {
+    "week_of_november_9": [
+      [
+        "2026-11-09",
+        "Monday"
+      ],
+      [
+        "2026-11-10",
+        "Tuesday"
+      ],
+      [
+        "2026-11-11",
+        "Wednesday"
+      ],
+      [
+        "2026-11-12",
+        "Thursday"
+      ],
+      [
+        "2026-11-13",
+        "Friday"
+      ],
+      [
+        "2026-11-14",
+        "Saturday"
+      ],
+      [
+        "2026-11-15",
+        "Sunday"
+      ]
+    ],
+    "december_cross_zone": {
+      "America/Los_Angeles": "2026-12-10T16:30:00-08:00",
+      "America/New_York": "2026-12-10T19:30:00-05:00",
+      "Europe/London": "2026-12-11T00:30:00+00:00",
+      "Asia/Tokyo": "2026-12-11T09:30:00+09:00"
+    },
+    "november_grid_edges": [
+      "2026-10-26",
+      "2026-12-06"
+    ],
+    "tuesday_conflict_minutes": 45
+  },
+  "source_checks": {
+    "checked": "2026-12-10",
+    "method": "Opened referenced official product pages and standards sections, then located supporting passage text for the listed interactions.",
+    "blocking_metadata": "The browser title of Notion’s blocking article reads “Block users in Notion”. Its article heading and steps address calendar event blocking, source scope, detail sharing and busy-only visibility. The getting-started guide corroborates the behavior."
+  }
+}
