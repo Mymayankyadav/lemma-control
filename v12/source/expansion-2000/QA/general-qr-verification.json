@@ -1,0 +1,62 @@
+[
+  {
+    "size": [
+      640,
+      480
+    ],
+    "background": "#FAF9F5",
+    "detected": 1,
+    "symbols": [
+      {
+        "symbology": "QR-Code",
+        "payload": "https://example.com/",
+        "quality": 1
+      }
+    ]
+  },
+  {
+    "size": [
+      640,
+      480
+    ],
+    "background": "#262624",
+    "detected": 1,
+    "symbols": [
+      {
+        "symbology": "QR-Code",
+        "payload": "https://example.com/",
+        "quality": 1
+      }
+    ]
+  },
+  {
+    "size": [
+      320,
+      240
+    ],
+    "background": "#FAF9F5",
+    "detected": 1,
+    "symbols": [
+      {
+        "symbology": "QR-Code",
+        "payload": "https://example.com/",
+        "quality": 1
+      }
+    ]
+  },
+  {
+    "size": [
+      320,
+      240
+    ],
+    "background": "#262624",
+    "detected": 1,
+    "symbols": [
+      {
+        "symbology": "QR-Code",
+        "payload": "https://example.com/",
+        "quality": 1
+      }
+    ]
+  }
+]

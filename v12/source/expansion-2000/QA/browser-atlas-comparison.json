@@ -1,0 +1,3888 @@
+{
+  "gallerySha256": "b2bcad656dfa8fd0edf8903e8eb2fbe2a052f889c3b73a648714b8a6c6c29804",
+  "atlasSha256": "07a322745a56ce3924731eb507ed8e7f48050394d59cd0110d2e5c9892032b56",
+  "placements": 775,
+  "scenePlacements": 325,
+  "iconPlacements": 450,
+  "maximumMeanDifference": 4.4907,
+  "threshold": 5,
+  "channelScale": 255,
+  "method": "Every browser asset was rasterized directly from its original SVG at the exact PDF placement size. Its native color composite was compared against the matching crop in a full rendered PDF page.",
+  "results": [
+    {
+      "id": "L1774",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 4.4907
+    },
+    {
+      "id": "I0504",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.5592
+    },
+    {
+      "id": "I0580",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.5589
+    },
+    {
+      "id": "I0503",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.5085
+    },
+    {
+      "id": "I0587",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.5075
+    },
+    {
+      "id": "I0511",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.5064
+    },
+    {
+      "id": "I0510",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4933
+    },
+    {
+      "id": "I0531",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4887
+    },
+    {
+      "id": "I0625",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4841
+    },
+    {
+      "id": "I0581",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.483
+    },
+    {
+      "id": "I0593",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4817
+    },
+    {
+      "id": "I0588",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4769
+    },
+    {
+      "id": "I0603",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4357
+    },
+    {
+      "id": "I0604",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4308
+    },
+    {
+      "id": "I0476",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.43
+    },
+    {
+      "id": "I0509",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.4244
+    },
+    {
+      "id": "I0523",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3951
+    },
+    {
+      "id": "I0650",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3855
+    },
+    {
+      "id": "I0501",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3837
+    },
+    {
+      "id": "I0665",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3778
+    },
+    {
+      "id": "I0675",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3699
+    },
+    {
+      "id": "I0666",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3619
+    },
+    {
+      "id": "I0618",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3609
+    },
+    {
+      "id": "I0616",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3531
+    },
+    {
+      "id": "I0610",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3426
+    },
+    {
+      "id": "I0529",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3351
+    },
+    {
+      "id": "I0477",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3351
+    },
+    {
+      "id": "I0674",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3305
+    },
+    {
+      "id": "I0624",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3266
+    },
+    {
+      "id": "I0496",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3202
+    },
+    {
+      "id": "I0672",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3192
+    },
+    {
+      "id": "I0489",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3187
+    },
+    {
+      "id": "I0634",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3184
+    },
+    {
+      "id": "I0528",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3179
+    },
+    {
+      "id": "I0458",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3164
+    },
+    {
+      "id": "I0599",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.311
+    },
+    {
+      "id": "I0663",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.3071
+    },
+    {
+      "id": "I0505",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2966
+    },
+    {
+      "id": "I0611",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2963
+    },
+    {
+      "id": "I0597",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2876
+    },
+    {
+      "id": "I0549",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2868
+    },
+    {
+      "id": "I0504",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.2855
+    },
+    {
+      "id": "I0621",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2842
+    },
+    {
+      "id": "I0620",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2798
+    },
+    {
+      "id": "I0591",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2798
+    },
+    {
+      "id": "I0508",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2791
+    },
+    {
+      "id": "I0584",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.277
+    },
+    {
+      "id": "I0525",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2742
+    },
+    {
+      "id": "I0470",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2729
+    },
+    {
+      "id": "I0596",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2695
+    },
+    {
+      "id": "I0649",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2677
+    },
+    {
+      "id": "I0532",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2595
+    },
+    {
+      "id": "I0592",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2577
+    },
+    {
+      "id": "I0589",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2572
+    },
+    {
+      "id": "I0655",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2549
+    },
+    {
+      "id": "I0538",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2521
+    },
+    {
+      "id": "I0625",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.251
+    },
+    {
+      "id": "I0547",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.251
+    },
+    {
+      "id": "I0468",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2464
+    },
+    {
+      "id": "I0642",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2454
+    },
+    {
+      "id": "I0605",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2443
+    },
+    {
+      "id": "I0641",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2441
+    },
+    {
+      "id": "I0606",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2433
+    },
+    {
+      "id": "I0467",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2423
+    },
+    {
+      "id": "I0522",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2379
+    },
+    {
+      "id": "I0580",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.2353
+    },
+    {
+      "id": "I0553",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2351
+    },
+    {
+      "id": "I0562",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2335
+    },
+    {
+      "id": "I0511",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.2328
+    },
+    {
+      "id": "I0524",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.232
+    },
+    {
+      "id": "I0457",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.231
+    },
+    {
+      "id": "I0614",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2307
+    },
+    {
+      "id": "I0495",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2302
+    },
+    {
+      "id": "I0600",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2269
+    },
+    {
+      "id": "I0510",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.2197
+    },
+    {
+      "id": "I0648",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2178
+    },
+    {
+      "id": "I0548",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2176
+    },
+    {
+      "id": "I0651",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2148
+    },
+    {
+      "id": "I0613",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2148
+    },
+    {
+      "id": "L1917",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.2115
+    },
+    {
+      "id": "I0466",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2112
+    },
+    {
+      "id": "I0615",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2106
+    },
+    {
+      "id": "I0573",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2104
+    },
+    {
+      "id": "I0671",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2101
+    },
+    {
+      "id": "I0619",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2099
+    },
+    {
+      "id": "L1812",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.2091
+    },
+    {
+      "id": "I0623",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2083
+    },
+    {
+      "id": "I0595",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2047
+    },
+    {
+      "id": "I0657",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2029
+    },
+    {
+      "id": "I0640",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2027
+    },
+    {
+      "id": "I0670",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.2024
+    },
+    {
+      "id": "I0638",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1991
+    },
+    {
+      "id": "I0492",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1986
+    },
+    {
+      "id": "I0494",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1944
+    },
+    {
+      "id": "I0506",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1937
+    },
+    {
+      "id": "I0483",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1896
+    },
+    {
+      "id": "I0608",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.189
+    },
+    {
+      "id": "I0515",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.189
+    },
+    {
+      "id": "I0533",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1865
+    },
+    {
+      "id": "I0602",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1852
+    },
+    {
+      "id": "I0587",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1839
+    },
+    {
+      "id": "I0635",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1836
+    },
+    {
+      "id": "I0586",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1829
+    },
+    {
+      "id": "I0616",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.18
+    },
+    {
+      "id": "I0485",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.178
+    },
+    {
+      "id": "I0579",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1775
+    },
+    {
+      "id": "I0626",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1772
+    },
+    {
+      "id": "I0590",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1754
+    },
+    {
+      "id": "I0486",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1713
+    },
+    {
+      "id": "I0557",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1685
+    },
+    {
+      "id": "I0554",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1672
+    },
+    {
+      "id": "I0578",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1669
+    },
+    {
+      "id": "I0661",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1638
+    },
+    {
+      "id": "I0550",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1597
+    },
+    {
+      "id": "I0581",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1595
+    },
+    {
+      "id": "I0500",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1592
+    },
+    {
+      "id": "I0647",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1582
+    },
+    {
+      "id": "I0593",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1582
+    },
+    {
+      "id": "I0609",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1574
+    },
+    {
+      "id": "I0662",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1564
+    },
+    {
+      "id": "I0646",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1553
+    },
+    {
+      "id": "L1678",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.1548
+    },
+    {
+      "id": "I0588",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1533
+    },
+    {
+      "id": "I0607",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1528
+    },
+    {
+      "id": "I0571",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1517
+    },
+    {
+      "id": "I0487",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1481
+    },
+    {
+      "id": "I0465",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1471
+    },
+    {
+      "id": "I0518",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1461
+    },
+    {
+      "id": "I0478",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1427
+    },
+    {
+      "id": "I0577",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.142
+    },
+    {
+      "id": "I0643",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1394
+    },
+    {
+      "id": "I0460",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1371
+    },
+    {
+      "id": "I0534",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1368
+    },
+    {
+      "id": "I0598",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1353
+    },
+    {
+      "id": "I0617",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1348
+    },
+    {
+      "id": "I0656",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1307
+    },
+    {
+      "id": "I0484",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1301
+    },
+    {
+      "id": "L1747",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.1234
+    },
+    {
+      "id": "I0574",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1214
+    },
+    {
+      "id": "I0585",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1204
+    },
+    {
+      "id": "I0545",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1199
+    },
+    {
+      "id": "L1866",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.1181
+    },
+    {
+      "id": "I0462",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1168
+    },
+    {
+      "id": "I0560",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1155
+    },
+    {
+      "id": "L1987",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.1151
+    },
+    {
+      "id": "I0507",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1145
+    },
+    {
+      "id": "L1689",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.114
+    },
+    {
+      "id": "L1700",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.1123
+    },
+    {
+      "id": "I0658",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1109
+    },
+    {
+      "id": "L1694",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.11
+    },
+    {
+      "id": "I0530",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1098
+    },
+    {
+      "id": "I0649",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1096
+    },
+    {
+      "id": "I0567",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1093
+    },
+    {
+      "id": "I0665",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1088
+    },
+    {
+      "id": "I0464",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.106
+    },
+    {
+      "id": "I0599",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1044
+    },
+    {
+      "id": "I0523",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1037
+    },
+    {
+      "id": "I0503",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.1037
+    },
+    {
+      "id": "I0631",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1031
+    },
+    {
+      "id": "I0582",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1029
+    },
+    {
+      "id": "I0654",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1019
+    },
+    {
+      "id": "I0673",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.1003
+    },
+    {
+      "id": "L1872",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.1002
+    },
+    {
+      "id": "L1831",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0998
+    },
+    {
+      "id": "L1733",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0983
+    },
+    {
+      "id": "I0479",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0983
+    },
+    {
+      "id": "L1676",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0961
+    },
+    {
+      "id": "I0540",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0934
+    },
+    {
+      "id": "L1691",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0917
+    },
+    {
+      "id": "I0482",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0905
+    },
+    {
+      "id": "I0469",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0877
+    },
+    {
+      "id": "I0537",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0869
+    },
+    {
+      "id": "L1849",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0867
+    },
+    {
+      "id": "I0575",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0841
+    },
+    {
+      "id": "I0452",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0838
+    },
+    {
+      "id": "I0637",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0831
+    },
+    {
+      "id": "I0499",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0828
+    },
+    {
+      "id": "I0603",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0815
+    },
+    {
+      "id": "I0660",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0813
+    },
+    {
+      "id": "L1809",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0809
+    },
+    {
+      "id": "I0477",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.08
+    },
+    {
+      "id": "I0664",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0795
+    },
+    {
+      "id": "I0669",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.079
+    },
+    {
+      "id": "I0556",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0777
+    },
+    {
+      "id": "I0612",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0764
+    },
+    {
+      "id": "L1857",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0754
+    },
+    {
+      "id": "I0513",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0746
+    },
+    {
+      "id": "L1787",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0744
+    },
+    {
+      "id": "I0527",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0743
+    },
+    {
+      "id": "L1877",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0734
+    },
+    {
+      "id": "L1870",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0727
+    },
+    {
+      "id": "L1688",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.072
+    },
+    {
+      "id": "I0558",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0715
+    },
+    {
+      "id": "I0555",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0702
+    },
+    {
+      "id": "I0653",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0694
+    },
+    {
+      "id": "I0627",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0684
+    },
+    {
+      "id": "I0544",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0658
+    },
+    {
+      "id": "I0502",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0625
+    },
+    {
+      "id": "L1989",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0616
+    },
+    {
+      "id": "I0517",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0615
+    },
+    {
+      "id": "I0644",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0612
+    },
+    {
+      "id": "I0525",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.061
+    },
+    {
+      "id": "L1819",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0591
+    },
+    {
+      "id": "I0645",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0589
+    },
+    {
+      "id": "I0563",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0584
+    },
+    {
+      "id": "I0472",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0584
+    },
+    {
+      "id": "L1682",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0553
+    },
+    {
+      "id": "L1796",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0552
+    },
+    {
+      "id": "I0512",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0517
+    },
+    {
+      "id": "L1697",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0497
+    },
+    {
+      "id": "L1850",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0487
+    },
+    {
+      "id": "I0666",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0471
+    },
+    {
+      "id": "I0453",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0458
+    },
+    {
+      "id": "L1826",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0457
+    },
+    {
+      "id": "I0505",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0445
+    },
+    {
+      "id": "I0490",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0437
+    },
+    {
+      "id": "I0601",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0424
+    },
+    {
+      "id": "I0491",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0422
+    },
+    {
+      "id": "L1789",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.04
+    },
+    {
+      "id": "I0591",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0399
+    },
+    {
+      "id": "L1821",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0395
+    },
+    {
+      "id": "I0519",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0394
+    },
+    {
+      "id": "I0632",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0391
+    },
+    {
+      "id": "I0514",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0386
+    },
+    {
+      "id": "L1714",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0362
+    },
+    {
+      "id": "L1794",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0361
+    },
+    {
+      "id": "I0552",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.036
+    },
+    {
+      "id": "L1945",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0334
+    },
+    {
+      "id": "L1969",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0332
+    },
+    {
+      "id": "L1800",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0332
+    },
+    {
+      "id": "L1696",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0332
+    },
+    {
+      "id": "L1679",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.032
+    },
+    {
+      "id": "L1703",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0313
+    },
+    {
+      "id": "I0610",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0306
+    },
+    {
+      "id": "I0597",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0301
+    },
+    {
+      "id": "I0594",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0293
+    },
+    {
+      "id": "I0551",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0291
+    },
+    {
+      "id": "I0542",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0285
+    },
+    {
+      "id": "I0459",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0283
+    },
+    {
+      "id": "L1801",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0281
+    },
+    {
+      "id": "I0570",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0275
+    },
+    {
+      "id": "I0628",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.027
+    },
+    {
+      "id": "L1708",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0263
+    },
+    {
+      "id": "L1820",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0258
+    },
+    {
+      "id": "L1685",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.025
+    },
+    {
+      "id": "L1982",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0242
+    },
+    {
+      "id": "I0652",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0237
+    },
+    {
+      "id": "I0622",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0231
+    },
+    {
+      "id": "I0604",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0231
+    },
+    {
+      "id": "L1731",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0227
+    },
+    {
+      "id": "I0481",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0224
+    },
+    {
+      "id": "L1938",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0218
+    },
+    {
+      "id": "L1680",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0204
+    },
+    {
+      "id": "I0618",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0195
+    },
+    {
+      "id": "L1842",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0192
+    },
+    {
+      "id": "L1848",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.019
+    },
+    {
+      "id": "I0520",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0188
+    },
+    {
+      "id": "I0483",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0177
+    },
+    {
+      "id": "I0509",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0172
+    },
+    {
+      "id": "I0592",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0167
+    },
+    {
+      "id": "L1854",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0166
+    },
+    {
+      "id": "L1722",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0163
+    },
+    {
+      "id": "I0471",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0162
+    },
+    {
+      "id": "L1779",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0157
+    },
+    {
+      "id": "I0638",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0147
+    },
+    {
+      "id": "I0521",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0144
+    },
+    {
+      "id": "L1683",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0139
+    },
+    {
+      "id": "I0621",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0136
+    },
+    {
+      "id": "L1953",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0133
+    },
+    {
+      "id": "I0501",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0129
+    },
+    {
+      "id": "L1851",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0126
+    },
+    {
+      "id": "I0596",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0121
+    },
+    {
+      "id": "I0535",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0118
+    },
+    {
+      "id": "L1710",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0108
+    },
+    {
+      "id": "L1810",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0104
+    },
+    {
+      "id": "L1781",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0095
+    },
+    {
+      "id": "I0569",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0095
+    },
+    {
+      "id": "L1957",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0091
+    },
+    {
+      "id": "L1798",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0075
+    },
+    {
+      "id": "I0455",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0072
+    },
+    {
+      "id": "L1825",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0067
+    },
+    {
+      "id": "L1690",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0066
+    },
+    {
+      "id": "L1808",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0058
+    },
+    {
+      "id": "I0565",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0057
+    },
+    {
+      "id": "L1941",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0052
+    },
+    {
+      "id": "L1699",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0052
+    },
+    {
+      "id": "L1898",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0051
+    },
+    {
+      "id": "I0634",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0046
+    },
+    {
+      "id": "L1839",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0044
+    },
+    {
+      "id": "I0493",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0044
+    },
+    {
+      "id": "L1881",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.004
+    },
+    {
+      "id": "L1720",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0036
+    },
+    {
+      "id": "L1955",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0031
+    },
+    {
+      "id": "I0564",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 1.0028
+    },
+    {
+      "id": "I0573",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0026
+    },
+    {
+      "id": "I0476",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 1.0018
+    },
+    {
+      "id": "L1952",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 1.0017
+    },
+    {
+      "id": "I0606",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9997
+    },
+    {
+      "id": "I0463",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9995
+    },
+    {
+      "id": "I0583",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9987
+    },
+    {
+      "id": "I0473",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9987
+    },
+    {
+      "id": "I0461",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9985
+    },
+    {
+      "id": "I0451",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9982
+    },
+    {
+      "id": "L1692",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.998
+    },
+    {
+      "id": "L1902",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9972
+    },
+    {
+      "id": "I0657",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9964
+    },
+    {
+      "id": "L1903",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9962
+    },
+    {
+      "id": "L1695",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9946
+    },
+    {
+      "id": "I0659",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9943
+    },
+    {
+      "id": "I0572",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9938
+    },
+    {
+      "id": "I0629",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9936
+    },
+    {
+      "id": "L1971",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9934
+    },
+    {
+      "id": "I0561",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9915
+    },
+    {
+      "id": "I0633",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.991
+    },
+    {
+      "id": "I0475",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9907
+    },
+    {
+      "id": "L1999",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9903
+    },
+    {
+      "id": "L1906",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.99
+    },
+    {
+      "id": "L1707",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9894
+    },
+    {
+      "id": "L1861",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9889
+    },
+    {
+      "id": "L1693",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9889
+    },
+    {
+      "id": "L1811",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9886
+    },
+    {
+      "id": "L1836",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9885
+    },
+    {
+      "id": "L1750",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9878
+    },
+    {
+      "id": "L1686",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9869
+    },
+    {
+      "id": "L1869",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9863
+    },
+    {
+      "id": "L1944",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9862
+    },
+    {
+      "id": "L1845",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9839
+    },
+    {
+      "id": "L1970",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9832
+    },
+    {
+      "id": "I0566",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.983
+    },
+    {
+      "id": "I0620",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9817
+    },
+    {
+      "id": "L1838",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9816
+    },
+    {
+      "id": "I0562",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9815
+    },
+    {
+      "id": "L1846",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9811
+    },
+    {
+      "id": "I0675",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9807
+    },
+    {
+      "id": "L1888",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9779
+    },
+    {
+      "id": "L1726",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9776
+    },
+    {
+      "id": "I0536",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9776
+    },
+    {
+      "id": "I0474",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9774
+    },
+    {
+      "id": "L1956",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9767
+    },
+    {
+      "id": "L1833",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9765
+    },
+    {
+      "id": "I0641",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9753
+    },
+    {
+      "id": "L1867",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9752
+    },
+    {
+      "id": "L1860",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9752
+    },
+    {
+      "id": "I0559",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9751
+    },
+    {
+      "id": "L1895",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9745
+    },
+    {
+      "id": "L1698",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9734
+    },
+    {
+      "id": "I0528",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9733
+    },
+    {
+      "id": "L1725",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.973
+    },
+    {
+      "id": "L1771",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9727
+    },
+    {
+      "id": "L1840",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9726
+    },
+    {
+      "id": "L1996",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9721
+    },
+    {
+      "id": "I0672",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.972
+    },
+    {
+      "id": "I0454",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.972
+    },
+    {
+      "id": "L1830",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9714
+    },
+    {
+      "id": "L1975",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9713
+    },
+    {
+      "id": "L1757",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9698
+    },
+    {
+      "id": "I0630",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9697
+    },
+    {
+      "id": "I0605",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9691
+    },
+    {
+      "id": "L1788",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9688
+    },
+    {
+      "id": "L1713",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9685
+    },
+    {
+      "id": "L1922",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9682
+    },
+    {
+      "id": "L1950",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9677
+    },
+    {
+      "id": "I0498",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9668
+    },
+    {
+      "id": "L1776",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9666
+    },
+    {
+      "id": "I0549",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9663
+    },
+    {
+      "id": "L1823",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9659
+    },
+    {
+      "id": "L1786",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9646
+    },
+    {
+      "id": "L1885",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9644
+    },
+    {
+      "id": "L1702",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9642
+    },
+    {
+      "id": "L1856",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9631
+    },
+    {
+      "id": "L1897",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9629
+    },
+    {
+      "id": "L1873",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9624
+    },
+    {
+      "id": "I0650",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9619
+    },
+    {
+      "id": "I0480",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9619
+    },
+    {
+      "id": "L1730",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9614
+    },
+    {
+      "id": "I0516",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9614
+    },
+    {
+      "id": "I0496",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9614
+    },
+    {
+      "id": "I0595",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9612
+    },
+    {
+      "id": "L1827",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9607
+    },
+    {
+      "id": "L1929",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9599
+    },
+    {
+      "id": "I0489",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9599
+    },
+    {
+      "id": "L1979",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.959
+    },
+    {
+      "id": "L1717",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9571
+    },
+    {
+      "id": "I0488",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9568
+    },
+    {
+      "id": "L1841",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9561
+    },
+    {
+      "id": "L1994",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9527
+    },
+    {
+      "id": "L1863",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9527
+    },
+    {
+      "id": "L1684",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9504
+    },
+    {
+      "id": "L1784",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9494
+    },
+    {
+      "id": "L1790",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9491
+    },
+    {
+      "id": "L1875",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9482
+    },
+    {
+      "id": "L1777",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9459
+    },
+    {
+      "id": "I0546",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9455
+    },
+    {
+      "id": "L1803",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9454
+    },
+    {
+      "id": "I0457",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9447
+    },
+    {
+      "id": "L1951",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9439
+    },
+    {
+      "id": "L1813",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9437
+    },
+    {
+      "id": "L1681",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9433
+    },
+    {
+      "id": "L1984",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9432
+    },
+    {
+      "id": "L1816",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9428
+    },
+    {
+      "id": "I0456",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9426
+    },
+    {
+      "id": "I0553",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9424
+    },
+    {
+      "id": "L1735",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9419
+    },
+    {
+      "id": "L1992",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9414
+    },
+    {
+      "id": "I0667",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9414
+    },
+    {
+      "id": "I0655",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9406
+    },
+    {
+      "id": "L1706",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.94
+    },
+    {
+      "id": "L1981",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9396
+    },
+    {
+      "id": "I0614",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.939
+    },
+    {
+      "id": "L1889",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9384
+    },
+    {
+      "id": "L1865",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9383
+    },
+    {
+      "id": "L1765",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9378
+    },
+    {
+      "id": "L1960",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9376
+    },
+    {
+      "id": "L1687",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9373
+    },
+    {
+      "id": "L1782",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9369
+    },
+    {
+      "id": "L1780",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9369
+    },
+    {
+      "id": "L1718",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9368
+    },
+    {
+      "id": "L1739",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9359
+    },
+    {
+      "id": "L1728",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9358
+    },
+    {
+      "id": "L1828",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9345
+    },
+    {
+      "id": "I0468",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9342
+    },
+    {
+      "id": "I0640",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9339
+    },
+    {
+      "id": "I0539",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9336
+    },
+    {
+      "id": "L1804",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9305
+    },
+    {
+      "id": "I0467",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.93
+    },
+    {
+      "id": "L1978",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9298
+    },
+    {
+      "id": "L1862",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9272
+    },
+    {
+      "id": "I0578",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.927
+    },
+    {
+      "id": "L1760",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9264
+    },
+    {
+      "id": "I0479",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9264
+    },
+    {
+      "id": "L1806",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9262
+    },
+    {
+      "id": "L1783",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9259
+    },
+    {
+      "id": "L1926",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9257
+    },
+    {
+      "id": "L1998",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9251
+    },
+    {
+      "id": "L1934",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9249
+    },
+    {
+      "id": "L1968",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9245
+    },
+    {
+      "id": "I0668",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9244
+    },
+    {
+      "id": "L1755",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9235
+    },
+    {
+      "id": "L1991",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9229
+    },
+    {
+      "id": "L1962",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9225
+    },
+    {
+      "id": "I0613",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9223
+    },
+    {
+      "id": "I0550",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9216
+    },
+    {
+      "id": "L1965",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9214
+    },
+    {
+      "id": "L1822",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9212
+    },
+    {
+      "id": "L1829",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9199
+    },
+    {
+      "id": "L1853",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9197
+    },
+    {
+      "id": "L1972",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9191
+    },
+    {
+      "id": "L1843",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9189
+    },
+    {
+      "id": "I0482",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9187
+    },
+    {
+      "id": "L1729",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9182
+    },
+    {
+      "id": "I0611",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9174
+    },
+    {
+      "id": "I0506",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9164
+    },
+    {
+      "id": "I0497",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9141
+    },
+    {
+      "id": "L1724",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.914
+    },
+    {
+      "id": "I0589",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9138
+    },
+    {
+      "id": "L1844",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9137
+    },
+    {
+      "id": "L1913",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9136
+    },
+    {
+      "id": "I0647",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9133
+    },
+    {
+      "id": "I0485",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9133
+    },
+    {
+      "id": "L1741",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9127
+    },
+    {
+      "id": "L1883",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9126
+    },
+    {
+      "id": "L1723",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9123
+    },
+    {
+      "id": "L1795",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9118
+    },
+    {
+      "id": "L1818",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9113
+    },
+    {
+      "id": "L1727",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.911
+    },
+    {
+      "id": "L1736",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9103
+    },
+    {
+      "id": "L1807",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9097
+    },
+    {
+      "id": "I0538",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9097
+    },
+    {
+      "id": "L1677",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9096
+    },
+    {
+      "id": "L1925",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9075
+    },
+    {
+      "id": "L1993",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9069
+    },
+    {
+      "id": "L1855",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9069
+    },
+    {
+      "id": "L1967",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9064
+    },
+    {
+      "id": "I0607",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.9059
+    },
+    {
+      "id": "L1904",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9058
+    },
+    {
+      "id": "L1814",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9058
+    },
+    {
+      "id": "L1797",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9049
+    },
+    {
+      "id": "L1923",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9046
+    },
+    {
+      "id": "L1932",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9036
+    },
+    {
+      "id": "I0639",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9035
+    },
+    {
+      "id": "L1937",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9026
+    },
+    {
+      "id": "L1891",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.9019
+    },
+    {
+      "id": "I0568",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.9012
+    },
+    {
+      "id": "L1890",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8996
+    },
+    {
+      "id": "L1773",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8991
+    },
+    {
+      "id": "L1701",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8962
+    },
+    {
+      "id": "L1894",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8961
+    },
+    {
+      "id": "L1946",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8959
+    },
+    {
+      "id": "L1799",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8952
+    },
+    {
+      "id": "I0661",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8948
+    },
+    {
+      "id": "L1834",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8946
+    },
+    {
+      "id": "L1899",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8944
+    },
+    {
+      "id": "L1858",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.894
+    },
+    {
+      "id": "I0586",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8935
+    },
+    {
+      "id": "L1948",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8914
+    },
+    {
+      "id": "L1802",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8913
+    },
+    {
+      "id": "L1778",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8908
+    },
+    {
+      "id": "L1868",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8901
+    },
+    {
+      "id": "L1961",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.89
+    },
+    {
+      "id": "L1933",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8898
+    },
+    {
+      "id": "L1824",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8898
+    },
+    {
+      "id": "I0554",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8894
+    },
+    {
+      "id": "L1715",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8886
+    },
+    {
+      "id": "I0584",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8881
+    },
+    {
+      "id": "L1768",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8879
+    },
+    {
+      "id": "I0548",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8876
+    },
+    {
+      "id": "L1738",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8875
+    },
+    {
+      "id": "L1835",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8874
+    },
+    {
+      "id": "L1805",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8874
+    },
+    {
+      "id": "L1879",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8873
+    },
+    {
+      "id": "I0662",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8873
+    },
+    {
+      "id": "L1864",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8867
+    },
+    {
+      "id": "L1716",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8863
+    },
+    {
+      "id": "I0533",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8861
+    },
+    {
+      "id": "L1792",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8842
+    },
+    {
+      "id": "I0541",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.883
+    },
+    {
+      "id": "L1936",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8819
+    },
+    {
+      "id": "L1931",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8804
+    },
+    {
+      "id": "L1980",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8802
+    },
+    {
+      "id": "L1874",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.879
+    },
+    {
+      "id": "L1943",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8775
+    },
+    {
+      "id": "L1817",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8775
+    },
+    {
+      "id": "L1785",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8767
+    },
+    {
+      "id": "L1912",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8747
+    },
+    {
+      "id": "L1815",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8741
+    },
+    {
+      "id": "L1939",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8736
+    },
+    {
+      "id": "I0624",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8732
+    },
+    {
+      "id": "L1793",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.873
+    },
+    {
+      "id": "L1837",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8728
+    },
+    {
+      "id": "L1880",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8727
+    },
+    {
+      "id": "L1896",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8726
+    },
+    {
+      "id": "L1762",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8719
+    },
+    {
+      "id": "L1928",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8715
+    },
+    {
+      "id": "I0524",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8714
+    },
+    {
+      "id": "I0495",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8714
+    },
+    {
+      "id": "L1959",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8703
+    },
+    {
+      "id": "L1942",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8688
+    },
+    {
+      "id": "I0615",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8688
+    },
+    {
+      "id": "I0663",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8686
+    },
+    {
+      "id": "L1958",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8676
+    },
+    {
+      "id": "L1954",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8676
+    },
+    {
+      "id": "I0648",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.867
+    },
+    {
+      "id": "L1791",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8664
+    },
+    {
+      "id": "I0674",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8663
+    },
+    {
+      "id": "I0608",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.866
+    },
+    {
+      "id": "L1947",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8642
+    },
+    {
+      "id": "I0670",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8642
+    },
+    {
+      "id": "L1884",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8637
+    },
+    {
+      "id": "I0486",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8637
+    },
+    {
+      "id": "I0466",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8634
+    },
+    {
+      "id": "L1910",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8629
+    },
+    {
+      "id": "L1832",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8626
+    },
+    {
+      "id": "L1963",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8625
+    },
+    {
+      "id": "L1764",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.862
+    },
+    {
+      "id": "I0522",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8611
+    },
+    {
+      "id": "L1983",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.861
+    },
+    {
+      "id": "L1711",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.861
+    },
+    {
+      "id": "I0529",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8606
+    },
+    {
+      "id": "L1935",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8595
+    },
+    {
+      "id": "I0469",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8593
+    },
+    {
+      "id": "L1907",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8592
+    },
+    {
+      "id": "L1964",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.859
+    },
+    {
+      "id": "L1920",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8585
+    },
+    {
+      "id": "I0492",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8585
+    },
+    {
+      "id": "L1892",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8583
+    },
+    {
+      "id": "L1974",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8581
+    },
+    {
+      "id": "L1847",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.858
+    },
+    {
+      "id": "L1772",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8565
+    },
+    {
+      "id": "I0636",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.8562
+    },
+    {
+      "id": "L1742",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.855
+    },
+    {
+      "id": "L1734",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.855
+    },
+    {
+      "id": "I0626",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8549
+    },
+    {
+      "id": "L1919",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8545
+    },
+    {
+      "id": "I0551",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8544
+    },
+    {
+      "id": "L1893",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.854
+    },
+    {
+      "id": "L1770",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.854
+    },
+    {
+      "id": "I0531",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8539
+    },
+    {
+      "id": "L1871",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8532
+    },
+    {
+      "id": "L1930",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8531
+    },
+    {
+      "id": "I0579",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8531
+    },
+    {
+      "id": "I0575",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8531
+    },
+    {
+      "id": "L1744",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8525
+    },
+    {
+      "id": "L1758",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8507
+    },
+    {
+      "id": "I0481",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8506
+    },
+    {
+      "id": "I0590",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8501
+    },
+    {
+      "id": "L1859",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8495
+    },
+    {
+      "id": "I0526",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.8495
+    },
+    {
+      "id": "I0651",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8493
+    },
+    {
+      "id": "L1721",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8479
+    },
+    {
+      "id": "I0642",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8475
+    },
+    {
+      "id": "L1737",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8473
+    },
+    {
+      "id": "L1769",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8458
+    },
+    {
+      "id": "L1876",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8449
+    },
+    {
+      "id": "L1985",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8448
+    },
+    {
+      "id": "L1748",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8448
+    },
+    {
+      "id": "I0517",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8447
+    },
+    {
+      "id": "L1704",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8445
+    },
+    {
+      "id": "I0508",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8431
+    },
+    {
+      "id": "I0470",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8431
+    },
+    {
+      "id": "I0532",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8418
+    },
+    {
+      "id": "L1743",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8409
+    },
+    {
+      "id": "L1852",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8401
+    },
+    {
+      "id": "I0576",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.84
+    },
+    {
+      "id": "L1914",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8396
+    },
+    {
+      "id": "L1973",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8382
+    },
+    {
+      "id": "I0527",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8382
+    },
+    {
+      "id": "I0600",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8374
+    },
+    {
+      "id": "L1712",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8362
+    },
+    {
+      "id": "I0460",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8349
+    },
+    {
+      "id": "I0543",
+      "surface": "day",
+      "meanAbsoluteRgbDifference": 0.8326
+    },
+    {
+      "id": "L1977",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8314
+    },
+    {
+      "id": "L1901",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8293
+    },
+    {
+      "id": "L1752",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8293
+    },
+    {
+      "id": "I0571",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8277
+    },
+    {
+      "id": "L1761",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8276
+    },
+    {
+      "id": "I0545",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8261
+    },
+    {
+      "id": "L1746",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8252
+    },
+    {
+      "id": "L1732",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8243
+    },
+    {
+      "id": "I0598",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8241
+    },
+    {
+      "id": "L1927",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8229
+    },
+    {
+      "id": "L1705",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8228
+    },
+    {
+      "id": "L1949",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8198
+    },
+    {
+      "id": "L1997",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8194
+    },
+    {
+      "id": "I0500",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8194
+    },
+    {
+      "id": "L1753",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8186
+    },
+    {
+      "id": "I0631",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8184
+    },
+    {
+      "id": "L1709",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8166
+    },
+    {
+      "id": "I0484",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8164
+    },
+    {
+      "id": "L1966",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8161
+    },
+    {
+      "id": "L1882",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.816
+    },
+    {
+      "id": "I0644",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8158
+    },
+    {
+      "id": "I0643",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.813
+    },
+    {
+      "id": "L1990",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8128
+    },
+    {
+      "id": "L1916",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8118
+    },
+    {
+      "id": "I0637",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8112
+    },
+    {
+      "id": "I0499",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8097
+    },
+    {
+      "id": "L1887",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8079
+    },
+    {
+      "id": "I0619",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8079
+    },
+    {
+      "id": "L1751",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8057
+    },
+    {
+      "id": "I0585",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.803
+    },
+    {
+      "id": "I0494",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8027
+    },
+    {
+      "id": "L1886",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8025
+    },
+    {
+      "id": "L2000",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.801
+    },
+    {
+      "id": "L1740",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.8007
+    },
+    {
+      "id": "I0653",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.8004
+    },
+    {
+      "id": "I0515",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7994
+    },
+    {
+      "id": "I0552",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7986
+    },
+    {
+      "id": "L1909",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7984
+    },
+    {
+      "id": "I0656",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7968
+    },
+    {
+      "id": "L1988",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7961
+    },
+    {
+      "id": "I0646",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7953
+    },
+    {
+      "id": "I0558",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7948
+    },
+    {
+      "id": "L1911",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7947
+    },
+    {
+      "id": "I0458",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7935
+    },
+    {
+      "id": "I0577",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7922
+    },
+    {
+      "id": "L1767",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.79
+    },
+    {
+      "id": "L1745",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7885
+    },
+    {
+      "id": "I0563",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7881
+    },
+    {
+      "id": "L1763",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.787
+    },
+    {
+      "id": "I0461",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7855
+    },
+    {
+      "id": "L1719",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.783
+    },
+    {
+      "id": "I0635",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7822
+    },
+    {
+      "id": "I0491",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7816
+    },
+    {
+      "id": "I0582",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7796
+    },
+    {
+      "id": "I0542",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7793
+    },
+    {
+      "id": "L1775",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7757
+    },
+    {
+      "id": "I0464",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7757
+    },
+    {
+      "id": "L1940",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7756
+    },
+    {
+      "id": "L1749",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7734
+    },
+    {
+      "id": "I0547",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7731
+    },
+    {
+      "id": "I0557",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7729
+    },
+    {
+      "id": "I0487",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7719
+    },
+    {
+      "id": "I0459",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7713
+    },
+    {
+      "id": "L1878",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7711
+    },
+    {
+      "id": "I0658",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7708
+    },
+    {
+      "id": "I0507",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.769
+    },
+    {
+      "id": "I0671",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7683
+    },
+    {
+      "id": "I0669",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7667
+    },
+    {
+      "id": "I0465",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7667
+    },
+    {
+      "id": "L1900",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.765
+    },
+    {
+      "id": "L1995",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7629
+    },
+    {
+      "id": "I0623",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7629
+    },
+    {
+      "id": "L1766",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7613
+    },
+    {
+      "id": "I0514",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7593
+    },
+    {
+      "id": "L1924",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.757
+    },
+    {
+      "id": "I0567",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7554
+    },
+    {
+      "id": "I0652",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7546
+    },
+    {
+      "id": "I0617",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7541
+    },
+    {
+      "id": "I0472",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7515
+    },
+    {
+      "id": "I0518",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7513
+    },
+    {
+      "id": "I0560",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7508
+    },
+    {
+      "id": "I0534",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7477
+    },
+    {
+      "id": "I0602",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7474
+    },
+    {
+      "id": "I0572",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7456
+    },
+    {
+      "id": "L1759",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7448
+    },
+    {
+      "id": "I0654",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7402
+    },
+    {
+      "id": "I0493",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7369
+    },
+    {
+      "id": "I0627",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7366
+    },
+    {
+      "id": "I0463",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7361
+    },
+    {
+      "id": "L1756",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7339
+    },
+    {
+      "id": "I0537",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7338
+    },
+    {
+      "id": "I0471",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7328
+    },
+    {
+      "id": "L1921",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7325
+    },
+    {
+      "id": "I0660",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7315
+    },
+    {
+      "id": "L1905",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7254
+    },
+    {
+      "id": "I0570",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7253
+    },
+    {
+      "id": "I0555",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7243
+    },
+    {
+      "id": "I0453",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.724
+    },
+    {
+      "id": "I0478",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7225
+    },
+    {
+      "id": "I0673",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7217
+    },
+    {
+      "id": "I0664",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7204
+    },
+    {
+      "id": "I0629",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7204
+    },
+    {
+      "id": "I0574",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7204
+    },
+    {
+      "id": "I0645",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7199
+    },
+    {
+      "id": "L1986",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7198
+    },
+    {
+      "id": "L1976",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.719
+    },
+    {
+      "id": "I0561",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7166
+    },
+    {
+      "id": "I0609",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7153
+    },
+    {
+      "id": "L1754",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7132
+    },
+    {
+      "id": "I0544",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.713
+    },
+    {
+      "id": "I0556",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7114
+    },
+    {
+      "id": "L1908",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.7105
+    },
+    {
+      "id": "I0488",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7094
+    },
+    {
+      "id": "I0456",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7068
+    },
+    {
+      "id": "I0498",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.705
+    },
+    {
+      "id": "I0490",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7047
+    },
+    {
+      "id": "I0513",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7045
+    },
+    {
+      "id": "I0452",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.7006
+    },
+    {
+      "id": "I0667",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6929
+    },
+    {
+      "id": "I0564",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6916
+    },
+    {
+      "id": "I0473",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6865
+    },
+    {
+      "id": "I0583",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6857
+    },
+    {
+      "id": "I0569",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6842
+    },
+    {
+      "id": "L1918",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.6841
+    },
+    {
+      "id": "I0462",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6836
+    },
+    {
+      "id": "I0502",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6806
+    },
+    {
+      "id": "I0566",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6762
+    },
+    {
+      "id": "I0454",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6759
+    },
+    {
+      "id": "I0601",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6741
+    },
+    {
+      "id": "I0632",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6708
+    },
+    {
+      "id": "I0659",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6649
+    },
+    {
+      "id": "I0639",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6646
+    },
+    {
+      "id": "I0520",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6644
+    },
+    {
+      "id": "I0512",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6644
+    },
+    {
+      "id": "I0535",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6638
+    },
+    {
+      "id": "I0516",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6623
+    },
+    {
+      "id": "L1915",
+      "surface": "scene",
+      "meanAbsoluteRgbDifference": 0.6615
+    },
+    {
+      "id": "I0612",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6613
+    },
+    {
+      "id": "I0630",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.66
+    },
+    {
+      "id": "I0474",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6577
+    },
+    {
+      "id": "I0451",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6561
+    },
+    {
+      "id": "I0565",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6556
+    },
+    {
+      "id": "I0628",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6553
+    },
+    {
+      "id": "I0521",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6548
+    },
+    {
+      "id": "I0530",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6535
+    },
+    {
+      "id": "I0540",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6533
+    },
+    {
+      "id": "I0559",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6523
+    },
+    {
+      "id": "I0455",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6499
+    },
+    {
+      "id": "I0480",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6397
+    },
+    {
+      "id": "I0541",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6337
+    },
+    {
+      "id": "I0519",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.626
+    },
+    {
+      "id": "I0622",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6183
+    },
+    {
+      "id": "I0475",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6181
+    },
+    {
+      "id": "I0636",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.616
+    },
+    {
+      "id": "I0594",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6116
+    },
+    {
+      "id": "I0497",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.6052
+    },
+    {
+      "id": "I0526",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.598
+    },
+    {
+      "id": "I0568",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.5977
+    },
+    {
+      "id": "I0546",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.5926
+    },
+    {
+      "id": "I0539",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.589
+    },
+    {
+      "id": "I0536",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.5887
+    },
+    {
+      "id": "I0633",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.5841
+    },
+    {
+      "id": "I0576",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.5687
+    },
+    {
+      "id": "I0668",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.5607
+    },
+    {
+      "id": "I0543",
+      "surface": "night",
+      "meanAbsoluteRgbDifference": 0.5031
+    }
+  ]
+}

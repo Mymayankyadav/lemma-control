@@ -1,0 +1,970 @@
+[
+  {
+    "category": "s01-share-intake",
+    "title": "Android share intake",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1001",
+    "lastId": "L1025",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s02-device-calendar",
+    "title": "Device calendar provider",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1026",
+    "lastId": "L1050",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s03-launcher-surfaces",
+    "title": "Launcher and Quick Settings",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1051",
+    "lastId": "L1075",
+    "statuses": [
+      "canary",
+      "implemented"
+    ]
+  },
+  {
+    "category": "s04-timer-mechanisms",
+    "title": "Native focus timer",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1076",
+    "lastId": "L1100",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s05-reminder-channels",
+    "title": "Reminder channels and study mode",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1101",
+    "lastId": "L1125",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s06-money-intake",
+    "title": "Device-held Money intake",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1126",
+    "lastId": "L1150",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s07-secure-window",
+    "title": "App lock and secure windows",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1151",
+    "lastId": "L1175",
+    "statuses": [
+      "contract"
+    ]
+  },
+  {
+    "category": "s08-health-daily",
+    "title": "Health Connect daily totals",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1176",
+    "lastId": "L1200",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s09-usage-intervals",
+    "title": "Screen time intervals",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1201",
+    "lastId": "L1225",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s10-imsc-mail",
+    "title": "IMSc mail on device",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1226",
+    "lastId": "L1250",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s11-speech-touch",
+    "title": "System speech and haptic input",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1251",
+    "lastId": "L1275",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s12-adaptive-host",
+    "title": "Adaptive Android host",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1276",
+    "lastId": "L1300",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s13-device-enrollment",
+    "title": "Device key enrollment",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "L1301",
+    "lastId": "L1325",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s14-atlas-relations-evidence",
+    "title": "Atlas relations and map evidence",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1326",
+    "lastId": "L1350",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s15-adaptive-calibration-capacity",
+    "title": "Adaptive calibration and capacity",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1351",
+    "lastId": "L1375",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s16-plan-proposal-decisions",
+    "title": "Plan proposals and checkpoint decisions",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1376",
+    "lastId": "L1400",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s17-card-recall-history",
+    "title": "Card recall and interval history",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1401",
+    "lastId": "L1425",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s18-review-receipts-recovery",
+    "title": "Review receipts and round recovery",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1426",
+    "lastId": "L1450",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s19-reading-library-intake",
+    "title": "Reading library intake and reconstruction",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1451",
+    "lastId": "L1475",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s20-reader-mark-restoration",
+    "title": "Reader marks and passage restoration",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1476",
+    "lastId": "L1500",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s21-reading-passage-actions",
+    "title": "Reading references and passage actions",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1501",
+    "lastId": "L1525",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s22-reading-plans-budgets",
+    "title": "Reading plans and section budgets",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1526",
+    "lastId": "L1550",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s23-mathematical-ink-authorship",
+    "title": "Mathematical ink and equation authorship",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1551",
+    "lastId": "L1575",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s24-exam-blueprint-coverage",
+    "title": "Exam blueprint and coverage",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1576",
+    "lastId": "L1600",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s25-calendar-intersections-logs",
+    "title": "Calendar intersections and focus logs",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1601",
+    "lastId": "L1625",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s26-focus-drift-parked-thoughts",
+    "title": "Focus drift and parked thoughts",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1626",
+    "lastId": "L1650",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s27-morning-weekly-life-briefs",
+    "title": "Morning and weekly Life briefs",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "L1651",
+    "lastId": "L1675",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s28-scoped-omnibox",
+    "title": "Scoped omnibox and native new tab",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1676",
+    "lastId": "L1700",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s29-tab-groups-inactivity",
+    "title": "Tab groups, inactivity and undo",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1701",
+    "lastId": "L1725",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s30-reader-narration",
+    "title": "Reader appearance and narration",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1726",
+    "lastId": "L1750",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s31-document-page-tools",
+    "title": "Translation, Find and page output",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1751",
+    "lastId": "L1775",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s32-image-provenance",
+    "title": "Image provenance evidence",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1776",
+    "lastId": "L1800",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s33-media-capture-moments",
+    "title": "Media choices and captured moments",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1801",
+    "lastId": "L1825",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s34-research-budgets-citations",
+    "title": "Research budgets and citations",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1826",
+    "lastId": "L1850",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "s35-watch-result-filters",
+    "title": "Watch filters and visible effects",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1851",
+    "lastId": "L1875",
+    "statuses": [
+      "contract"
+    ]
+  },
+  {
+    "category": "s36-collector-typed-drafts",
+    "title": "Collector typed drafts",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1876",
+    "lastId": "L1900",
+    "statuses": [
+      "contract"
+    ]
+  },
+  {
+    "category": "s37-origin-permissions",
+    "title": "Origin information and permissions",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1901",
+    "lastId": "L1925",
+    "statuses": [
+      "contract",
+      "implemented"
+    ]
+  },
+  {
+    "category": "s38-history-offline-library",
+    "title": "History and offline library",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1926",
+    "lastId": "L1950",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "s39-transfer-verification",
+    "title": "Transfer verification and recovery",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1951",
+    "lastId": "L1975",
+    "statuses": [
+      "canary",
+      "implemented"
+    ]
+  },
+  {
+    "category": "s40-mini-session-geometry",
+    "title": "Mini browser session choreography",
+    "kind": "scene",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "L1976",
+    "lastId": "L2000",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i01-share-transfer",
+    "title": "Shared files and transfer",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0001",
+    "lastId": "I0025",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i02-calendar-provider",
+    "title": "Calendar provider actions",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0026",
+    "lastId": "I0050",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i03-launcher-timer",
+    "title": "Launcher and timer controls",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0051",
+    "lastId": "I0075",
+    "statuses": [
+      "canary",
+      "implemented"
+    ]
+  },
+  {
+    "category": "i04-notice-policy",
+    "title": "Notifications and study mode",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0076",
+    "lastId": "I0100",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i05-money-signals",
+    "title": "Local Money signals",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0101",
+    "lastId": "I0125",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i06-device-protection",
+    "title": "Device protection",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0126",
+    "lastId": "I0150",
+    "statuses": [
+      "canary",
+      "contract"
+    ]
+  },
+  {
+    "category": "i07-health-access",
+    "title": "Health Connect access",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0151",
+    "lastId": "I0175",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i08-usage-events",
+    "title": "Usage activity",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0176",
+    "lastId": "I0200",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i09-mail-local",
+    "title": "Native IMSc mail",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Android",
+    "firstId": "I0201",
+    "lastId": "I0225",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i10-atlas-relationships",
+    "title": "Atlas relationship types",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0226",
+    "lastId": "I0250",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i11-adaptive-evidence",
+    "title": "Adaptive study evidence",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0251",
+    "lastId": "I0275",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i12-proposal-changes",
+    "title": "Plan proposal changes",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0276",
+    "lastId": "I0300",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i13-card-scheduling",
+    "title": "Card scheduling and recall",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0301",
+    "lastId": "I0325",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i14-reading-intake",
+    "title": "Reading library intake",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0326",
+    "lastId": "I0350",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i15-passage-anchors",
+    "title": "Reader passage anchors",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0351",
+    "lastId": "I0375",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i16-mathematical-input",
+    "title": "Mathematical input and recognition",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0376",
+    "lastId": "I0400",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i17-exam-blueprint",
+    "title": "Exam marks, coverage and topic actions",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0401",
+    "lastId": "I0425",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i18-focus-time",
+    "title": "Focus and scheduled time",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Lemma core",
+    "firstId": "I0426",
+    "lastId": "I0450",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i19-omnibox-new-tab",
+    "title": "Omnibox and new tab",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0451",
+    "lastId": "I0475",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i20-tab-tray-groups",
+    "title": "Tab tray and groups",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0476",
+    "lastId": "I0500",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i21-reader-page-tools",
+    "title": "Reader and page tools",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0501",
+    "lastId": "I0525",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i22-site-choices",
+    "title": "Site choices and data windows",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0526",
+    "lastId": "I0550",
+    "statuses": [
+      "contract",
+      "implemented"
+    ]
+  },
+  {
+    "category": "i23-library-transfers",
+    "title": "Library and transfers",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0551",
+    "lastId": "I0575",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i24-media-save-routes",
+    "title": "Media save routes",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0576",
+    "lastId": "I0600",
+    "statuses": [
+      "canary",
+      "implemented"
+    ]
+  },
+  {
+    "category": "i25-image-source-evidence",
+    "title": "Image source evidence",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0601",
+    "lastId": "I0625",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i26-research-watch-collector",
+    "title": "Research, Watch and Collector",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0626",
+    "lastId": "I0650",
+    "statuses": [
+      "canary",
+      "contract"
+    ]
+  },
+  {
+    "category": "i27-mini-browser-surfaces",
+    "title": "Mini browser surfaces",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Browser",
+    "firstId": "I0651",
+    "lastId": "I0675",
+    "statuses": [
+      "canary"
+    ]
+  },
+  {
+    "category": "i28-navigation-actions",
+    "title": "Navigation actions",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0676",
+    "lastId": "I0700",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i29-selection-actions",
+    "title": "Selection and item actions",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0701",
+    "lastId": "I0725",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i30-layout-views",
+    "title": "Layouts and views",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0726",
+    "lastId": "I0750",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i31-typography-editing",
+    "title": "Typography and text editing",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0751",
+    "lastId": "I0775",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i32-drawing-canvas",
+    "title": "Drawing and canvas tools",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0776",
+    "lastId": "I0800",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i33-color-appearance",
+    "title": "Color and appearance",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0801",
+    "lastId": "I0825",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i34-feedback-progress",
+    "title": "Feedback and progress",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0826",
+    "lastId": "I0850",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i35-accessibility-input",
+    "title": "Accessibility and input",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0851",
+    "lastId": "I0875",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i36-search-filter-sort",
+    "title": "Search, filter and sort",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0876",
+    "lastId": "I0900",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i37-charts-measures",
+    "title": "Charts and measures",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0901",
+    "lastId": "I0925",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i38-content-containers",
+    "title": "Content containers",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0926",
+    "lastId": "I0950",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i39-overlays-controls",
+    "title": "Overlays and controls",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0951",
+    "lastId": "I0975",
+    "statuses": [
+      "implemented"
+    ]
+  },
+  {
+    "category": "i40-gestures-interaction",
+    "title": "Gestures and interaction",
+    "kind": "icon",
+    "count": 25,
+    "appReference": "Shared UI",
+    "firstId": "I0976",
+    "lastId": "I1000",
+    "statuses": [
+      "implemented"
+    ]
+  }
+]

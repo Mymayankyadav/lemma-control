@@ -1,0 +1,342 @@
+{
+  "screenPairings": [
+    {
+      "app": "Android",
+      "screen": "Android share sheet · PDF received",
+      "sceneId": "L1004",
+      "iconId": "I0004",
+      "rationale": "Use the printing press on the intake explanation and the page entering a tray beside an individual PDF.",
+      "qualification": "The implemented receiver accepts PDF streams and retains the private copy until the web layer acknowledges it."
+    },
+    {
+      "app": "Android",
+      "screen": "Calendar settings · read busy time",
+      "sceneId": "L1039",
+      "iconId": "I0031",
+      "rationale": "The two clock pins explain how a busy interval is bounded, and the compact bar identifies the same operation in a calendar row.",
+      "qualification": "The native query reads timed busy instances from selected calendars and skips free and all-day instances."
+    },
+    {
+      "app": "Android",
+      "screen": "Launcher settings · dynamic shortcut capacity",
+      "sceneId": "L1060",
+      "iconId": "I0057",
+      "rationale": "The occupied and available rail slots explain why a launcher has a limited number of dynamic entries.",
+      "qualification": "The implementation caps dynamic entries at two and also respects the remaining per-activity launcher allowance."
+    },
+    {
+      "app": "Android",
+      "screen": "Native focus timer · pause action",
+      "sceneId": "L1077",
+      "iconId": "I0063",
+      "rationale": "A paused pendulum suits the session-state explanation while the crowned pause symbol identifies the compact action.",
+      "qualification": "Native pause stores elapsed focused time and clears the active phase deadline."
+    },
+    {
+      "app": "Android",
+      "screen": "Money intake privacy · excluded messages",
+      "sceneId": "L1137",
+      "iconId": "I0112",
+      "rationale": "The separate barrier shows why a private-code message stays outside the intake funnel, and the icon marks that exclusion in a settings row.",
+      "qualification": "The opt-in parser excludes private verification and password-related messages."
+    },
+    {
+      "app": "Android",
+      "screen": "Life security settings · protect screen capture",
+      "sceneId": "L1151",
+      "iconId": "I0127",
+      "rationale": "Use the handset and camera shutter to explain capture protection, then repeat its compact barred-camera cue beside the setting.",
+      "qualification": "A16 implements this guarded bridge operation with both the Life feature gate and the secure-window preference defaulting off."
+    },
+    {
+      "app": "Android",
+      "screen": "Health Connect · choose a completed day",
+      "sceneId": "L1186",
+      "iconId": "I0160",
+      "rationale": "The bounded date board explains the selectable history range, and the checked heart-shaped leaf identifies the date-picker action.",
+      "qualification": "This Canary flow starts off per owner and limits manual selection to eligible completed days."
+    },
+    {
+      "app": "Android",
+      "screen": "Screen time · foreground intervals",
+      "sceneId": "L1201",
+      "iconId": "I0181",
+      "rationale": "Adjacent colored intervals on one recording rail explain foreground handoffs, while the compact interval mark fits a detail row.",
+      "qualification": "Canary screen time requires owner opt-in and Android Usage Access."
+    },
+    {
+      "app": "Android",
+      "screen": "IMSc mail · account-side index privacy",
+      "sceneId": "L1240",
+      "iconId": "I0213",
+      "rationale": "The partition shows the difference in detail between the local letter and its compact account index card.",
+      "qualification": "The Canary mailbox requires its native login and sends an index with a fixed subject and an empty preview snippet."
+    },
+    {
+      "app": "Android",
+      "screen": "Device approval · sign one rules statement",
+      "sceneId": "L1312",
+      "iconId": "I0145",
+      "rationale": "A single clamped statement beneath the seal press explains the one-use authorization, and the rules-key glyph identifies the key purpose.",
+      "qualification": "The gated native signing flow obtains one platform authentication for one immutable rules statement."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Atlas edit impact preview",
+      "sceneId": "L1338",
+      "iconId": "I0237",
+      "rationale": "Use the radial prerequisite groups in the preview header and the incoming-arrow icon beside the prerequisite count.",
+      "qualification": "The pinned Atlas source computes a proposed edit’s impact locally before it is applied."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Weekday study availability",
+      "sceneId": "L1362",
+      "iconId": "I0259",
+      "rationale": "The separately adjustable rails explain day-specific minute allowances, while the compact bars identify the weekday-capacity control.",
+      "qualification": "The weekday capacity editor is implemented in the pinned core source."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Study plan proposal comparison",
+      "sceneId": "L1386",
+      "iconId": "I0291",
+      "rationale": "The paired display wells introduce the current and proposed plans, and the two plan leaves identify a comparison row.",
+      "qualification": "The proposal comparison and inbox change rows are implemented in the pinned core source."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Per-card recall history",
+      "sceneId": "L1404",
+      "iconId": "I0305",
+      "rationale": "The grouped records on the date rail introduce clustered review events, and the compact marker can identify a tap group on the history plot.",
+      "qualification": "The pinned recall model groups nearby review events."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Reader photo-to-PDF preparation",
+      "sceneId": "L1464",
+      "iconId": "I0334",
+      "rationale": "The page press illustrates assembling selected photographs into a PDF, and the bound photo packet identifies that import choice.",
+      "qualification": "Canary. The Reader flag defaults off in the standard configuration and on for Beta testing devices at the pinned revision."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Reader mark with an ambiguous quote",
+      "sceneId": "L1488",
+      "iconId": "I0358",
+      "rationale": "The forked route explains two candidate passage locations, and the branching quote icon can sit beside the unresolved mark.",
+      "qualification": "Canary. The pinned Reader flag defaults off in the standard configuration and on for Beta testing devices."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Tutor handwritten-symbol candidates",
+      "sceneId": "L1563",
+      "iconId": "I0380",
+      "rationale": "The separate symbols on the carousel introduce alternative readings of an ink group, and the branching stroke identifies the candidate chooser.",
+      "qualification": "The pinned tutor ink pad and ink-session model support symbol candidates."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Exam coverage ledger",
+      "sceneId": "L1588",
+      "iconId": "I0413",
+      "rationale": "The attached practice slip distinguishes scored evidence in the illustration, and the checked row identifies a topic with supporting practice.",
+      "qualification": "The coverage ledger is implemented in the pinned exam source."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Calendar overlap acknowledgement",
+      "sceneId": "L1611",
+      "iconId": "I0446",
+      "rationale": "The seal beside a recorded interval illustrates a saved response, and the checked intersection can identify the acknowledgement in a conflict row.",
+      "qualification": "The pinned overlap contract records the choice and the participating interval versions."
+    },
+    {
+      "app": "Lemma core",
+      "screen": "Parked thought review",
+      "sceneId": "L1647",
+      "iconId": "I0435",
+      "rationale": "The conversion press illustrates turning a captured thought into a task, and the thought-and-check icon fits the corresponding action.",
+      "qualification": "The pinned thought-transition model supports conversion from a parked thought to a task."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Native new-tab shortcuts",
+      "sceneId": "L1694",
+      "iconId": "I0470",
+      "rationale": "Use the eight-card sorting tray to introduce the most-visited section and the compact grid to identify its tile layout.",
+      "qualification": "Implemented browser reference in B28. The native new tab ranks up to eight local most-visited tiles."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Recently closed tab",
+      "sceneId": "L1713",
+      "iconId": "I0493",
+      "rationale": "Pair the five-stud clockwork gate with the reserve icon when explaining the short interval in which a closed tab can be restored.",
+      "qualification": "Implemented B29 tab-tray behavior. The five-second reserve applies to the just-closed live tab."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Reader narration",
+      "sceneId": "L1737",
+      "iconId": "I0509",
+      "rationale": "The separate sentence panels explain how narration advances through an article, while the speaker-marked page identifies the playback action.",
+      "qualification": "Implemented browser Reader and Android narration references in B31."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Share the current page",
+      "sceneId": "L1774",
+      "iconId": "I0525",
+      "rationale": "Use the tiled QR illustration to introduce page sharing and the compact QR icon for the action that generates the current page’s code.",
+      "qualification": "Implemented B31 page-sharing behavior. The illustration intentionally encodes https://example.com/ and is a sample."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Image provenance results",
+      "sceneId": "L1796",
+      "iconId": "I0621",
+      "rationale": "The two kingfisher prints with different captions explain why attribution remains open, and the compact contradiction mark identifies that state on the evidence card.",
+      "qualification": "B37 image provenance is a canary feature. Conflicting captions suppress a named attribution."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Save a media moment",
+      "sceneId": "L1806",
+      "iconId": "I0581",
+      "rationale": "A ribbon marks one frame on the editing reel, while a dial in the compact film strip identifies the action that saves the selected playback instant.",
+      "qualification": "B36 media capture is a canary flow. The saved moment belongs to the selected player."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Research report citations",
+      "sceneId": "L1849",
+      "iconId": "I0642",
+      "rationale": "Threads connect a report to its source tabs, and the compact citation-group icon identifies the entry point for opening those sources together.",
+      "qualification": "B38 research runs are installed by the canary host. Only validated citation URLs enter the dedicated source group."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Watch result controls",
+      "sceneId": "L1851",
+      "iconId": "I0647",
+      "rationale": "The four-row board introduces temporary effects on results, and the reorder icon identifies the control for changing their visible order.",
+      "qualification": "B17 describes the browser-side Watch contract. A host must support the corresponding operation."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Resuming a download",
+      "sceneId": "L1957",
+      "iconId": "I0569",
+      "rationale": "The precisely aligned tape seam explains why a retained prefix needs a matching suffix, and the transfer icon identifies that verification step.",
+      "qualification": "Implemented B33 range-resumption behavior. Appending depends on the exact, complete suffix checks."
+    },
+    {
+      "app": "Lemma Browser",
+      "screen": "Mini browser membership",
+      "sceneId": "L1983",
+      "iconId": "I0658",
+      "rationale": "The five-place carrier shows the oldest tab moving back to the full browser, while the eviction icon identifies what happens when a sixth member opens.",
+      "qualification": "B39 supplies a canary Mini browser kit. The underlying tab is returned to its full owner when its Mini membership is evicted."
+    }
+  ],
+  "sharedControls": [
+    {
+      "family": "Navigation",
+      "iconIds": [
+        "I0676",
+        "I0686"
+      ],
+      "placement": "Back controls and a return to the parent surface."
+    },
+    {
+      "family": "Selection",
+      "iconIds": [
+        "I0701",
+        "I0702"
+      ],
+      "placement": "Unselected and selected item states."
+    },
+    {
+      "family": "Layouts",
+      "iconIds": [
+        "I0726"
+      ],
+      "placement": "A switch into a tiled content view."
+    },
+    {
+      "family": "Typography",
+      "iconIds": [
+        "I0751"
+      ],
+      "placement": "A bold-formatting action in a text toolbar."
+    },
+    {
+      "family": "Drawing",
+      "iconIds": [
+        "I0776"
+      ],
+      "placement": "A pencil tool in an ink or canvas toolbar."
+    },
+    {
+      "family": "Appearance",
+      "iconIds": [
+        "I0801"
+      ],
+      "placement": "Opening a color or appearance choice."
+    },
+    {
+      "family": "Feedback",
+      "iconIds": [
+        "I0829",
+        "I0847"
+      ],
+      "placement": "Distinct success and unlocked states."
+    },
+    {
+      "family": "Accessibility",
+      "iconIds": [
+        "I0851"
+      ],
+      "placement": "Opening accessibility or input preferences."
+    },
+    {
+      "family": "Search",
+      "iconIds": [
+        "I0876",
+        "I0881"
+      ],
+      "placement": "Search and movement to the next matching passage."
+    },
+    {
+      "family": "Charts",
+      "iconIds": [
+        "I0904"
+      ],
+      "placement": "A selector for stacked-series views."
+    },
+    {
+      "family": "Content",
+      "iconIds": [
+        "I0926"
+      ],
+      "placement": "A folder or content-container entry point."
+    },
+    {
+      "family": "Overlays",
+      "iconIds": [
+        "I0951"
+      ],
+      "placement": "Opening a menu of contextual actions."
+    },
+    {
+      "family": "Gestures",
+      "iconIds": [
+        "I0986",
+        "I0987"
+      ],
+      "placement": "Paired inward and outward pinch instruction cues."
+    }
+  ]
+}

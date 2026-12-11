@@ -1,0 +1,495 @@
+{
+  "pages": 82,
+  "expectedAssetIDs": 2000,
+  "missingAssetIDs": [],
+  "imageObjects": [],
+  "outlineEntries": 82,
+  "bytes": 38385690,
+  "sha256": "07a322745a56ce3924731eb507ed8e7f48050394d59cd0110d2e5c9892032b56",
+  "gallerySha256": "b2bcad656dfa8fd0edf8903e8eb2fbe2a052f889c3b73a648714b8a6c6c29804",
+  "vectorColorSamples": [
+    {
+      "page": 2,
+      "id": "L1001",
+      "category": "s01-share-intake",
+      "meanAbsoluteChannelDifference": 1.009
+    },
+    {
+      "page": 3,
+      "id": "L1026",
+      "category": "s02-device-calendar",
+      "meanAbsoluteChannelDifference": 1.114
+    },
+    {
+      "page": 4,
+      "id": "L1051",
+      "category": "s03-launcher-surfaces",
+      "meanAbsoluteChannelDifference": 0.9366
+    },
+    {
+      "page": 5,
+      "id": "L1076",
+      "category": "s04-timer-mechanisms",
+      "meanAbsoluteChannelDifference": 1.1336
+    },
+    {
+      "page": 6,
+      "id": "L1101",
+      "category": "s05-reminder-channels",
+      "meanAbsoluteChannelDifference": 1.1748
+    },
+    {
+      "page": 7,
+      "id": "L1126",
+      "category": "s06-money-intake",
+      "meanAbsoluteChannelDifference": 1.0614
+    },
+    {
+      "page": 8,
+      "id": "L1151",
+      "category": "s07-secure-window",
+      "meanAbsoluteChannelDifference": 1.151
+    },
+    {
+      "page": 9,
+      "id": "L1176",
+      "category": "s08-health-daily",
+      "meanAbsoluteChannelDifference": 0.8817
+    },
+    {
+      "page": 10,
+      "id": "L1201",
+      "category": "s09-usage-intervals",
+      "meanAbsoluteChannelDifference": 1.0341
+    },
+    {
+      "page": 11,
+      "id": "L1226",
+      "category": "s10-imsc-mail",
+      "meanAbsoluteChannelDifference": 0.9532
+    },
+    {
+      "page": 12,
+      "id": "L1251",
+      "category": "s11-speech-touch",
+      "meanAbsoluteChannelDifference": 1.2155
+    },
+    {
+      "page": 13,
+      "id": "L1276",
+      "category": "s12-adaptive-host",
+      "meanAbsoluteChannelDifference": 0.9819
+    },
+    {
+      "page": 14,
+      "id": "L1301",
+      "category": "s13-device-enrollment",
+      "meanAbsoluteChannelDifference": 1.1403
+    },
+    {
+      "page": 15,
+      "id": "L1326",
+      "category": "s14-atlas-relations-evidence",
+      "meanAbsoluteChannelDifference": 1.264
+    },
+    {
+      "page": 16,
+      "id": "L1351",
+      "category": "s15-adaptive-calibration-capacity",
+      "meanAbsoluteChannelDifference": 1.2383
+    },
+    {
+      "page": 17,
+      "id": "L1376",
+      "category": "s16-plan-proposal-decisions",
+      "meanAbsoluteChannelDifference": 1.1706
+    },
+    {
+      "page": 18,
+      "id": "L1401",
+      "category": "s17-card-recall-history",
+      "meanAbsoluteChannelDifference": 1.3289
+    },
+    {
+      "page": 19,
+      "id": "L1426",
+      "category": "s18-review-receipts-recovery",
+      "meanAbsoluteChannelDifference": 1.2387
+    },
+    {
+      "page": 20,
+      "id": "L1451",
+      "category": "s19-reading-library-intake",
+      "meanAbsoluteChannelDifference": 1.3228
+    },
+    {
+      "page": 21,
+      "id": "L1476",
+      "category": "s20-reader-mark-restoration",
+      "meanAbsoluteChannelDifference": 1.3807
+    },
+    {
+      "page": 22,
+      "id": "L1501",
+      "category": "s21-reading-passage-actions",
+      "meanAbsoluteChannelDifference": 1.4029
+    },
+    {
+      "page": 23,
+      "id": "L1526",
+      "category": "s22-reading-plans-budgets",
+      "meanAbsoluteChannelDifference": 1.646
+    },
+    {
+      "page": 24,
+      "id": "L1551",
+      "category": "s23-mathematical-ink-authorship",
+      "meanAbsoluteChannelDifference": 1.2919
+    },
+    {
+      "page": 25,
+      "id": "L1576",
+      "category": "s24-exam-blueprint-coverage",
+      "meanAbsoluteChannelDifference": 1.3316
+    },
+    {
+      "page": 26,
+      "id": "L1601",
+      "category": "s25-calendar-intersections-logs",
+      "meanAbsoluteChannelDifference": 1.4337
+    },
+    {
+      "page": 27,
+      "id": "L1626",
+      "category": "s26-focus-drift-parked-thoughts",
+      "meanAbsoluteChannelDifference": 1.2101
+    },
+    {
+      "page": 28,
+      "id": "L1651",
+      "category": "s27-morning-weekly-life-briefs",
+      "meanAbsoluteChannelDifference": 1.3457
+    },
+    {
+      "page": 29,
+      "id": "L1676",
+      "category": "s28-scoped-omnibox",
+      "meanAbsoluteChannelDifference": 1.0961
+    },
+    {
+      "page": 30,
+      "id": "L1701",
+      "category": "s29-tab-groups-inactivity",
+      "meanAbsoluteChannelDifference": 0.8962
+    },
+    {
+      "page": 31,
+      "id": "L1726",
+      "category": "s30-reader-narration",
+      "meanAbsoluteChannelDifference": 0.9776
+    },
+    {
+      "page": 32,
+      "id": "L1751",
+      "category": "s31-document-page-tools",
+      "meanAbsoluteChannelDifference": 0.8057
+    },
+    {
+      "page": 33,
+      "id": "L1776",
+      "category": "s32-image-provenance",
+      "meanAbsoluteChannelDifference": 0.9666
+    },
+    {
+      "page": 34,
+      "id": "L1801",
+      "category": "s33-media-capture-moments",
+      "meanAbsoluteChannelDifference": 1.0281
+    },
+    {
+      "page": 35,
+      "id": "L1826",
+      "category": "s34-research-budgets-citations",
+      "meanAbsoluteChannelDifference": 1.0457
+    },
+    {
+      "page": 36,
+      "id": "L1851",
+      "category": "s35-watch-result-filters",
+      "meanAbsoluteChannelDifference": 1.0126
+    },
+    {
+      "page": 37,
+      "id": "L1876",
+      "category": "s36-collector-typed-drafts",
+      "meanAbsoluteChannelDifference": 0.8449
+    },
+    {
+      "page": 38,
+      "id": "L1901",
+      "category": "s37-origin-permissions",
+      "meanAbsoluteChannelDifference": 0.8293
+    },
+    {
+      "page": 39,
+      "id": "L1926",
+      "category": "s38-history-offline-library",
+      "meanAbsoluteChannelDifference": 0.9257
+    },
+    {
+      "page": 40,
+      "id": "L1951",
+      "category": "s39-transfer-verification",
+      "meanAbsoluteChannelDifference": 0.9439
+    },
+    {
+      "page": 41,
+      "id": "L1976",
+      "category": "s40-mini-session-geometry",
+      "meanAbsoluteChannelDifference": 0.719
+    },
+    {
+      "page": 42,
+      "id": "I0001",
+      "category": "i01-share-transfer",
+      "meanAbsoluteChannelDifference": 1.0766
+    },
+    {
+      "page": 43,
+      "id": "I0026",
+      "category": "i02-calendar-provider",
+      "meanAbsoluteChannelDifference": 1.4084
+    },
+    {
+      "page": 44,
+      "id": "I0051",
+      "category": "i03-launcher-timer",
+      "meanAbsoluteChannelDifference": 1.4671
+    },
+    {
+      "page": 45,
+      "id": "I0076",
+      "category": "i04-notice-policy",
+      "meanAbsoluteChannelDifference": 1.1836
+    },
+    {
+      "page": 46,
+      "id": "I0101",
+      "category": "i05-money-signals",
+      "meanAbsoluteChannelDifference": 1.1605
+    },
+    {
+      "page": 47,
+      "id": "I0126",
+      "category": "i06-device-protection",
+      "meanAbsoluteChannelDifference": 1.5934
+    },
+    {
+      "page": 48,
+      "id": "I0151",
+      "category": "i07-health-access",
+      "meanAbsoluteChannelDifference": 1.0792
+    },
+    {
+      "page": 49,
+      "id": "I0176",
+      "category": "i08-usage-events",
+      "meanAbsoluteChannelDifference": 1.4038
+    },
+    {
+      "page": 50,
+      "id": "I0201",
+      "category": "i09-mail-local",
+      "meanAbsoluteChannelDifference": 1.4326
+    },
+    {
+      "page": 51,
+      "id": "I0226",
+      "category": "i10-atlas-relationships",
+      "meanAbsoluteChannelDifference": 1.0252
+    },
+    {
+      "page": 52,
+      "id": "I0251",
+      "category": "i11-adaptive-evidence",
+      "meanAbsoluteChannelDifference": 1.1181
+    },
+    {
+      "page": 53,
+      "id": "I0276",
+      "category": "i12-proposal-changes",
+      "meanAbsoluteChannelDifference": 1.241
+    },
+    {
+      "page": 54,
+      "id": "I0301",
+      "category": "i13-card-scheduling",
+      "meanAbsoluteChannelDifference": 1.1003
+    },
+    {
+      "page": 55,
+      "id": "I0326",
+      "category": "i14-reading-intake",
+      "meanAbsoluteChannelDifference": 1.0242
+    },
+    {
+      "page": 56,
+      "id": "I0351",
+      "category": "i15-passage-anchors",
+      "meanAbsoluteChannelDifference": 0.9689
+    },
+    {
+      "page": 57,
+      "id": "I0376",
+      "category": "i16-mathematical-input",
+      "meanAbsoluteChannelDifference": 1.3819
+    },
+    {
+      "page": 58,
+      "id": "I0401",
+      "category": "i17-exam-blueprint",
+      "meanAbsoluteChannelDifference": 1.5154
+    },
+    {
+      "page": 59,
+      "id": "I0426",
+      "category": "i18-focus-time",
+      "meanAbsoluteChannelDifference": 1.0105
+    },
+    {
+      "page": 60,
+      "id": "I0451",
+      "category": "i19-omnibox-new-tab",
+      "meanAbsoluteChannelDifference": 0.9982
+    },
+    {
+      "page": 61,
+      "id": "I0476",
+      "category": "i20-tab-tray-groups",
+      "meanAbsoluteChannelDifference": 1.43
+    },
+    {
+      "page": 62,
+      "id": "I0501",
+      "category": "i21-reader-page-tools",
+      "meanAbsoluteChannelDifference": 1.3837
+    },
+    {
+      "page": 63,
+      "id": "I0526",
+      "category": "i22-site-choices",
+      "meanAbsoluteChannelDifference": 0.8495
+    },
+    {
+      "page": 64,
+      "id": "I0551",
+      "category": "i23-library-transfers",
+      "meanAbsoluteChannelDifference": 1.0291
+    },
+    {
+      "page": 65,
+      "id": "I0576",
+      "category": "i24-media-save-routes",
+      "meanAbsoluteChannelDifference": 0.84
+    },
+    {
+      "page": 66,
+      "id": "I0601",
+      "category": "i25-image-source-evidence",
+      "meanAbsoluteChannelDifference": 1.0424
+    },
+    {
+      "page": 67,
+      "id": "I0626",
+      "category": "i26-research-watch-collector",
+      "meanAbsoluteChannelDifference": 1.1772
+    },
+    {
+      "page": 68,
+      "id": "I0651",
+      "category": "i27-mini-browser-surfaces",
+      "meanAbsoluteChannelDifference": 1.2148
+    },
+    {
+      "page": 69,
+      "id": "I0676",
+      "category": "i28-navigation-actions",
+      "meanAbsoluteChannelDifference": 0.8621
+    },
+    {
+      "page": 70,
+      "id": "I0701",
+      "category": "i29-selection-actions",
+      "meanAbsoluteChannelDifference": 1.1348
+    },
+    {
+      "page": 71,
+      "id": "I0726",
+      "category": "i30-layout-views",
+      "meanAbsoluteChannelDifference": 1.4419
+    },
+    {
+      "page": 72,
+      "id": "I0751",
+      "category": "i31-typography-editing",
+      "meanAbsoluteChannelDifference": 1.0872
+    },
+    {
+      "page": 73,
+      "id": "I0776",
+      "category": "i32-drawing-canvas",
+      "meanAbsoluteChannelDifference": 0.9444
+    },
+    {
+      "page": 74,
+      "id": "I0801",
+      "category": "i33-color-appearance",
+      "meanAbsoluteChannelDifference": 1.1708
+    },
+    {
+      "page": 75,
+      "id": "I0826",
+      "category": "i34-feedback-progress",
+      "meanAbsoluteChannelDifference": 1.2441
+    },
+    {
+      "page": 76,
+      "id": "I0851",
+      "category": "i35-accessibility-input",
+      "meanAbsoluteChannelDifference": 1.3843
+    },
+    {
+      "page": 77,
+      "id": "I0876",
+      "category": "i36-search-filter-sort",
+      "meanAbsoluteChannelDifference": 1.0712
+    },
+    {
+      "page": 78,
+      "id": "I0901",
+      "category": "i37-charts-measures",
+      "meanAbsoluteChannelDifference": 1.0918
+    },
+    {
+      "page": 79,
+      "id": "I0926",
+      "category": "i38-content-containers",
+      "meanAbsoluteChannelDifference": 1.3976
+    },
+    {
+      "page": 80,
+      "id": "I0951",
+      "category": "i39-overlays-controls",
+      "meanAbsoluteChannelDifference": 1.5646
+    },
+    {
+      "page": 81,
+      "id": "I0976",
+      "category": "i40-gestures-interaction",
+      "meanAbsoluteChannelDifference": 1.0057
+    }
+  ],
+  "maximumMeanChannelDifference": 1.646,
+  "colorComparisonNote": "One representative from every collection, SVG native raster versus the final PDF placement at matching dimensions. Small differences reflect antialiasing between librsvg/Cairo and MuPDF.",
+  "rendererWarnings": ""
+}

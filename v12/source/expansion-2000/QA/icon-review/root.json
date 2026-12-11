@@ -1,0 +1,3693 @@
+{
+  "assets": 325,
+  "surfaces": [
+    "#FAF9F5",
+    "#262624"
+  ],
+  "sizes": [
+    24,
+    16
+  ],
+  "exactRasterDuplicates": [],
+  "clipped": [],
+  "underTwo": [],
+  "closest": [
+    [
+      0.0,
+      "I0709",
+      "I0710"
+    ],
+    [
+      0.0,
+      "I0798",
+      "I0799"
+    ],
+    [
+      0.0,
+      "I0884",
+      "I0885"
+    ],
+    [
+      0.0,
+      "I0928",
+      "I0929"
+    ],
+    [
+      0.00861,
+      "I0728",
+      "I0764"
+    ],
+    [
+      0.01569,
+      "I0877",
+      "I0878"
+    ],
+    [
+      0.02094,
+      "I0876",
+      "I0878"
+    ],
+    [
+      0.02431,
+      "I0756",
+      "I0757"
+    ],
+    [
+      0.02486,
+      "I0876",
+      "I0879"
+    ],
+    [
+      0.02627,
+      "I0766",
+      "I0767"
+    ],
+    [
+      0.02712,
+      "I0988",
+      "I0989"
+    ],
+    [
+      0.03011,
+      "I0696",
+      "I0697"
+    ],
+    [
+      0.03166,
+      "I0701",
+      "I0702"
+    ],
+    [
+      0.03282,
+      "I0998",
+      "I0999"
+    ],
+    [
+      0.03329,
+      "I0704",
+      "I0826"
+    ],
+    [
+      0.03577,
+      "I0870",
+      "I0871"
+    ],
+    [
+      0.03623,
+      "I0701",
+      "I0703"
+    ],
+    [
+      0.03745,
+      "I0877",
+      "I0881"
+    ],
+    [
+      0.0389,
+      "I0677",
+      "I0915"
+    ],
+    [
+      0.03917,
+      "I0877",
+      "I0882"
+    ]
+  ],
+  "items": [
+    {
+      "id": "I0676",
+      "title": "Go left",
+      "clearance": [
+        3.75,
+        9.75,
+        3.75,
+        9.75
+      ],
+      "sha256": "d95a28cfd835adb803f0ce42b77b65dd013ecd86a55b0bfe58779af72bcb9778"
+    },
+    {
+      "id": "I0677",
+      "title": "Go right",
+      "clearance": [
+        3.75,
+        9.75,
+        3.75,
+        9.75
+      ],
+      "sha256": "cd00d8615db358a5472b8249a90eabbde6bec30f5dabfd9424bb1c0b400955ca"
+    },
+    {
+      "id": "I0678",
+      "title": "Go up",
+      "clearance": [
+        9.75,
+        3.75,
+        9.75,
+        3.75
+      ],
+      "sha256": "cd5f4ff6bcd38d962b6ffba94a2c0e6565931344309c211515361de2c3c441b2"
+    },
+    {
+      "id": "I0679",
+      "title": "Go down",
+      "clearance": [
+        9.75,
+        3.75,
+        9.75,
+        3.75
+      ],
+      "sha256": "fd2af61ad2faf725911662ff70a485e11cb7d57de2ac2b6a0466a7ce52edeaf2"
+    },
+    {
+      "id": "I0680",
+      "title": "Previous item",
+      "clearance": [
+        4.0,
+        5.75,
+        9.75,
+        5.75
+      ],
+      "sha256": "06a1ce7a0cfa73ebd7c9926e079d774b92b1b2b682339945706c33e2e3d66989"
+    },
+    {
+      "id": "I0681",
+      "title": "Next item",
+      "clearance": [
+        9.75,
+        5.75,
+        4.0,
+        5.75
+      ],
+      "sha256": "b680f24294529b0e10ea34c3924043a69d9d7c1eaff99fb02785bebddb777959"
+    },
+    {
+      "id": "I0682",
+      "title": "First item",
+      "clearance": [
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "45353058537cb9bc547647f17ae6df86d48babe185308892b8111ba81df3621c"
+    },
+    {
+      "id": "I0683",
+      "title": "Last item",
+      "clearance": [
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "cadc65ebadaebf18be38442c590f85d4cec8fbb2c158b9465f71a95bea1fd392"
+    },
+    {
+      "id": "I0684",
+      "title": "Return to home",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "d04bddbffeb66d7d9a076236585dc86bdcb15d9c078558524c7268170afa8775"
+    },
+    {
+      "id": "I0685",
+      "title": "Open destination",
+      "clearance": [
+        4.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "82a5451a1b00055dbcb6ca9741d9c242b5f96d45cf82b26324112703cf7b14c0"
+    },
+    {
+      "id": "I0686",
+      "title": "Return to parent",
+      "clearance": [
+        5.75,
+        5.0,
+        5.75,
+        3.75
+      ],
+      "sha256": "cafb9fb7a222c7a8c630bac4b21c77ad7820aecd873f5641d6354ef07d8b8a19"
+    },
+    {
+      "id": "I0687",
+      "title": "Return to previous view",
+      "clearance": [
+        5.0,
+        2.0,
+        4.0,
+        3.0
+      ],
+      "sha256": "fccdc325a1673ca658b7882a0d87cdd41c63b4d68423013c5b4b1f7429c6c465"
+    },
+    {
+      "id": "I0688",
+      "title": "Refresh view",
+      "clearance": [
+        5.0,
+        5.25,
+        5.0,
+        5.0
+      ],
+      "sha256": "bedd47738c3c98062abfeb328a4b69afc3fa9cbf684ca06bf6b1854ef0a9b321"
+    },
+    {
+      "id": "I0689",
+      "title": "Exchange direction",
+      "clearance": [
+        4.0,
+        4.5,
+        4.0,
+        4.5
+      ],
+      "sha256": "0266f301cf2deec365a82754e3cd893b74eb02bb7d30f044444c28ffe19c320b"
+    },
+    {
+      "id": "I0690",
+      "title": "Expand section",
+      "clearance": [
+        6.75,
+        2.75,
+        6.75,
+        2.75
+      ],
+      "sha256": "74be1491e9e92d807fcaca21006c79388deaa18cf3ae4788425d6a127f2f0adc"
+    },
+    {
+      "id": "I0691",
+      "title": "Collapse section",
+      "clearance": [
+        6.75,
+        2.75,
+        6.75,
+        2.75
+      ],
+      "sha256": "4d5dd1860c804dc13b8ee6d14d4ee885ca397ca4e24ad8d595c8de8e611a4496"
+    },
+    {
+      "id": "I0692",
+      "title": "Menu navigation",
+      "clearance": [
+        3.75,
+        5.75,
+        3.75,
+        5.75
+      ],
+      "sha256": "ccaad47973a024f088cf83beec8004b937c54ea15f17121e918d1c1b0e884a67"
+    },
+    {
+      "id": "I0693",
+      "title": "More horizontal",
+      "clearance": [
+        4.75,
+        13.75,
+        4.75,
+        13.75
+      ],
+      "sha256": "c57a4b913115b1f08485c9e9062667d73d65b6308c5f70748a7e7ac0d4d5b539"
+    },
+    {
+      "id": "I0694",
+      "title": "More vertical",
+      "clearance": [
+        13.75,
+        4.75,
+        13.75,
+        4.75
+      ],
+      "sha256": "042abf3e2aae27089e2db31002ab3b1072678242f746e745d65d9ac7bf6cd414"
+    },
+    {
+      "id": "I0695",
+      "title": "Close view",
+      "clearance": [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "sha256": "253ed001ed4f37de46ed3d32a654860cf1e048f42e24c84cdd0968fc016f6b00"
+    },
+    {
+      "id": "I0696",
+      "title": "Add destination",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "5bb02c32a7861c9a556dd9d538b61c721c39ddb82c15e7159edc32333667f383"
+    },
+    {
+      "id": "I0697",
+      "title": "Remove destination",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "5ebf440049e314819045855e5bc9e9cf53bb5042e6e06daedf7196c8f514a727"
+    },
+    {
+      "id": "I0698",
+      "title": "Branch route",
+      "clearance": [
+        3.0,
+        5.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "3e91ce3721e9a44cf95d60ad3ad4977c2b504fc8f909eda0e5945c3ae1a99e95"
+    },
+    {
+      "id": "I0699",
+      "title": "Flag destination",
+      "clearance": [
+        5.0,
+        3.0,
+        5.0,
+        3.0
+      ],
+      "sha256": "3a5782134cc9d8511952d7fab640e63bc5fa1eac7ec60cdeffbbcac1804f0f10"
+    },
+    {
+      "id": "I0700",
+      "title": "Clear destination flag",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "3a6cc0e558140b7758b3176ed2f0195e084747135fbc8f5b802433f69a07bb90"
+    },
+    {
+      "id": "I0701",
+      "title": "Unchecked box",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "e2c99417d87e0ceb98951f65bcd49139a80e0ff985c0e4ec0d61e404083dd0bf"
+    },
+    {
+      "id": "I0702",
+      "title": "Checked box",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "5118ff675e3cd3f2ddda41cd5132b147e3f7768c52f738d8b325d89895dc6d59"
+    },
+    {
+      "id": "I0703",
+      "title": "Mixed selection",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "22ee67d55e8914344718991858d7892454628009b4217a1c68e1a15cb0062d15"
+    },
+    {
+      "id": "I0704",
+      "title": "Unselected option",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "9688d2ff6034b021d8d31d40a9ec19ed531ea3426558938cd84744c71ac1b5fc"
+    },
+    {
+      "id": "I0705",
+      "title": "Selected option",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "960fcc464aadf4cb8802916738c31dd5580d384b6919626b2809bd4024b6de61"
+    },
+    {
+      "id": "I0706",
+      "title": "Select all items",
+      "clearance": [
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "858bc4b1f0f894ab85bb7126d58a7b2e102a7e73149f406bfcd04409c405c188"
+    },
+    {
+      "id": "I0707",
+      "title": "Clear selection",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "0d3ee60c94b35890d41af5c1d6cf8352b2ddf4fa7031006d42d5fc5dc598a42b"
+    },
+    {
+      "id": "I0708",
+      "title": "Invert selection",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "30019a465f272b46dcf7af96654a0f9fa9c8c949436adf8d6263c1b2cc25f228"
+    },
+    {
+      "id": "I0709",
+      "title": "Add item",
+      "clearance": [
+        4.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "d0df78a5d886c7bd6f7ebb33c3309966cbcff80c66f35990c69158b09654c72b"
+    },
+    {
+      "id": "I0710",
+      "title": "Remove item",
+      "clearance": [
+        4.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "df22eeaae2f2ab916e19edd100cf425fa25f6198815acea12f189227dfd8494f"
+    },
+    {
+      "id": "I0711",
+      "title": "Duplicate item",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "0398709245ebb05fe8e949ea37498ac809acf7a2535235bb7da037f9d15f2b29"
+    },
+    {
+      "id": "I0712",
+      "title": "Copy content",
+      "clearance": [
+        5.0,
+        3.0,
+        4.0,
+        2.0
+      ],
+      "sha256": "a2d5af30d36252c3d1dd9751bf30b64a6d7f03c79220aa301e3c1f5565c4bedc"
+    },
+    {
+      "id": "I0713",
+      "title": "Paste content",
+      "clearance": [
+        5.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "9cecee03036fff8c5040e2863061ef04751c91b15d86559a5a6301b643e111b7"
+    },
+    {
+      "id": "I0714",
+      "title": "Cut content",
+      "clearance": [
+        2.0,
+        3.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "c33226f505ffe0d62e29adf8c1b0a1ef53107d513de85d4d75269393c05f3bb0"
+    },
+    {
+      "id": "I0715",
+      "title": "Delete item",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "1446bfdaf231f971e5b0c4b1df324c9297876499654ec22bba222a38c31afeb9"
+    },
+    {
+      "id": "I0716",
+      "title": "Restore item",
+      "clearance": [
+        4.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "1c1e3f685e2b234e235bee09038ba6a2a00f100894271b1a997c10b59a531778"
+    },
+    {
+      "id": "I0717",
+      "title": "Archive item",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "47091291489f56c454b9a1be290d5a6cde8004266f8f6954fdcc3b99798c9c82"
+    },
+    {
+      "id": "I0718",
+      "title": "Unarchive item",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "94e5440669f8efe7f5e364b22788961509170f31464964338c115ed9edcf2d36"
+    },
+    {
+      "id": "I0719",
+      "title": "Move item",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "4c9f1886dd81383c87b38e3e3499eeceeb5b9e0614eb72a5e33ea14c2c8409f8"
+    },
+    {
+      "id": "I0720",
+      "title": "Drag handle",
+      "clearance": [
+        9.0,
+        5.0,
+        9.0,
+        5.0
+      ],
+      "sha256": "b10d485de2d8e4ce657a14d1a8af6dd4fd15e2510b7d3038a4fadba1ac06417c"
+    },
+    {
+      "id": "I0721",
+      "title": "Pin item",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        2.0
+      ],
+      "sha256": "c2324e707d8b4758b8cda78a82b9951b3da842bc7f38f7a44116089f96fc02b4"
+    },
+    {
+      "id": "I0722",
+      "title": "Unpin item",
+      "clearance": [
+        2.75,
+        2.75,
+        2.75,
+        2.75
+      ],
+      "sha256": "5f3e565cd6c174ae74d3f36ec3195b6c83fd474193fec23d525d9e20cc33c970"
+    },
+    {
+      "id": "I0723",
+      "title": "Bookmark item",
+      "clearance": [
+        7.0,
+        3.0,
+        7.0,
+        2.0
+      ],
+      "sha256": "ca967464c73bb1f9409cdc3aba73b36b70e49bf5f6fb1a301bdce8d52e5b8ed8"
+    },
+    {
+      "id": "I0724",
+      "title": "Favorite item",
+      "clearance": [
+        3.5,
+        3.0,
+        3.5,
+        5.25
+      ],
+      "sha256": "fa182ca93a0d1332a4be497cb60f24ad0cbd3b00b579e748dba400e9eb840121"
+    },
+    {
+      "id": "I0725",
+      "title": "Heart item",
+      "clearance": [
+        2.75,
+        3.5,
+        2.75,
+        3.0
+      ],
+      "sha256": "209b022e5ad584f81c3b797b1e2a8c59ffa9708622f4833b8cc4fc4952f78c98"
+    },
+    {
+      "id": "I0726",
+      "title": "Four-tile view",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "5553ab06823f2c974875105364f5d9646f92384c3209c7cea7b54a73d473f01b"
+    },
+    {
+      "id": "I0727",
+      "title": "Nine-tile view",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "994af330843bd1638a28967b11fdea008660f3258b0b2b224cb78d24c7475567"
+    },
+    {
+      "id": "I0728",
+      "title": "Comfortable list",
+      "clearance": [
+        3.5,
+        5.5,
+        4.0,
+        5.5
+      ],
+      "sha256": "385a037be2501e50cb76d78fe7ad3cac9cee636604559db523956e48adc98674"
+    },
+    {
+      "id": "I0729",
+      "title": "Compact list",
+      "clearance": [
+        4.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      "sha256": "59d240e85a32a5a0675be2357c6e8a2ef2c337178b563ea51176dec60f32e6eb"
+    },
+    {
+      "id": "I0730",
+      "title": "Two columns",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "03dd7a3306c050a93eb9953a41351a9e7bdfe009ad4b093089518941f48522ad"
+    },
+    {
+      "id": "I0731",
+      "title": "Three columns",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "d2c20fac7b4f2d8b74c48e295697c57eed939b869b53b940782fc5cce88cf3b3"
+    },
+    {
+      "id": "I0732",
+      "title": "Vertical split",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "de8e039aca233e3d0833b2266c3b7f0a6af0b31b671479b7bc87a128267b9ca1"
+    },
+    {
+      "id": "I0733",
+      "title": "Horizontal split",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "3be13f447ef9391a58f395a16cd8fa37aacebe94e0360f5195d517a860440311"
+    },
+    {
+      "id": "I0734",
+      "title": "Left sidebar",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "ff32e9431a1b352dee4ace70f488c082c8d15d0cf0501741249a07c15efb4f23"
+    },
+    {
+      "id": "I0735",
+      "title": "Right sidebar",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "038b4c650489080fb694f936f1fcdd60d914d7136c1b1d8a16c9d963f8c23a16"
+    },
+    {
+      "id": "I0736",
+      "title": "Bottom panel",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "caa075b3020bfb621a460d354f3a5b1d70e53a60cb981a78ab0ad535b110e877"
+    },
+    {
+      "id": "I0737",
+      "title": "Top panel",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "91d4a81735b1a7c4443e1ce6617e99de5aa403fa22a46ae658143a3d4208d3b8"
+    },
+    {
+      "id": "I0738",
+      "title": "Wide feature tile",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "4bb094397157d13b4c8584fda578ff51484d87fe2da5b4192882b6488c34f1a1"
+    },
+    {
+      "id": "I0739",
+      "title": "Tall feature tile",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "f9e70707462e8323438cfbc4a1cf2a60311fdf60757d24a5c9d8ed4dc9027400"
+    },
+    {
+      "id": "I0740",
+      "title": "Fanned cards",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "1efe5e6f2caa18d3ef0414fb22dfb620f4389d4208aebc05cb8b07f513f285f5"
+    },
+    {
+      "id": "I0741",
+      "title": "Overlapping views",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "202f4fc002484a0d24636364bd3452f7bcbcd9d6f072ddd85b905fd7353e41ed"
+    },
+    {
+      "id": "I0742",
+      "title": "Masonry tiles",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "939cd5875190809b0192e2c83835fc7ca9c3d93a5e49462ef7f2f560088d1650"
+    },
+    {
+      "id": "I0743",
+      "title": "Table view",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "0393ebb9a84eb7b656252143360b7ab3e0bf2ec0747df18f025629c196c7cd1b"
+    },
+    {
+      "id": "I0744",
+      "title": "Detail beside list",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "9ae2bf8c6f5343027175d3d2947dafa222d5ade8d7c98b78a8b0f58b2b6283d2"
+    },
+    {
+      "id": "I0745",
+      "title": "Focused center",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "5901908313868cff94d1457325790f4bc530e28149d8a383fc5aa63752b5bc9c"
+    },
+    {
+      "id": "I0746",
+      "title": "Focused column",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "dac965800ad926fe1c7aa1a49f8881790867d4dde240194996df7c9a0b3134a0"
+    },
+    {
+      "id": "I0747",
+      "title": "Enter full screen",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "e69356cc9362dad3a3dcbbf51598d407230d9f4fe93afeb13764aaf6ab54019a"
+    },
+    {
+      "id": "I0748",
+      "title": "Leave full screen",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "421f4b13e2ea06eeb5bed6da20f4845292e8f9284e25a953b5e0ef0cf6807c4d"
+    },
+    {
+      "id": "I0749",
+      "title": "Center the canvas",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "cd2343164bbee7fe0191cb1eed652a6ca48b62a8005995970d81e1cf3d728ca1"
+    },
+    {
+      "id": "I0750",
+      "title": "Fit the frame",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "25273a09abcb87ce44df3aa51cee6d50fab7a589fe625b0543a10030c2b40ebd"
+    },
+    {
+      "id": "I0751",
+      "title": "Bold text",
+      "clearance": [
+        6.5,
+        2.5,
+        3.5,
+        2.5
+      ],
+      "sha256": "5f1bfc2ec394d241a44dc3c22091fa26880770a87a7c1d9ffdbb1fdd39ae6bdc"
+    },
+    {
+      "id": "I0752",
+      "title": "Italic text",
+      "clearance": [
+        3.75,
+        2.75,
+        3.75,
+        2.75
+      ],
+      "sha256": "3ab519e060c9ec2d305f29c7ccadb41d4a7dc67528313cd848df8d74f3ac62c2"
+    },
+    {
+      "id": "I0753",
+      "title": "Underlined text",
+      "clearance": [
+        4.0,
+        3.0,
+        4.0,
+        2.0
+      ],
+      "sha256": "b862db0375c1e9bd6be9fd544888958cdde07bd6e74cf5342212f0fe7bcb2eab"
+    },
+    {
+      "id": "I0754",
+      "title": "Struck text",
+      "clearance": [
+        2.0,
+        2.5,
+        2.0,
+        2.75
+      ],
+      "sha256": "ba87ed2b00d7068aa929750ee32133a528cdf5f75aca833a3d671fd4cbcba561"
+    },
+    {
+      "id": "I0755",
+      "title": "Highlight text",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "6397f9be14c36e0865bb2d3bbe16a5fa27bbaf7f32e42cb65aaf149620f6703c"
+    },
+    {
+      "id": "I0756",
+      "title": "Increase text size",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "5c49f5949c0e14aa1274701c3253c6d9c8bf5742379d5fab56484dbc7f598521"
+    },
+    {
+      "id": "I0757",
+      "title": "Decrease text size",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "2befbd3fbb7e42d74db3fcc675fc25e63826a5eaf8af77f96030ff45d2c74e70"
+    },
+    {
+      "id": "I0758",
+      "title": "Heading one",
+      "clearance": [
+        3.0,
+        4.0,
+        6.0,
+        4.0
+      ],
+      "sha256": "a50ab6a2f836ffb73bf75acf29ec89cbf4c261dbd54d90fb5c8b91cb4b4ac27c"
+    },
+    {
+      "id": "I0759",
+      "title": "Heading two",
+      "clearance": [
+        2.0,
+        3.25,
+        2.25,
+        3.25
+      ],
+      "sha256": "1ea537f23f0fec9621230ca8ab0b8c2f62d56d330cb2da627dd0606392b39868"
+    },
+    {
+      "id": "I0760",
+      "title": "Align left",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "6d13752940d722fa1b343050290275c43da566b41973a4a2ac04760a6fb93927"
+    },
+    {
+      "id": "I0761",
+      "title": "Align center",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "e71ed130e4b35ac98ad75cea07005e48344c04ea631360f4c7fa5cbc37db5b60"
+    },
+    {
+      "id": "I0762",
+      "title": "Align right",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "55a2bf70cdbad9aef09ed99bcbdd07626958172a4422f925bcc5e94f521e1cf4"
+    },
+    {
+      "id": "I0763",
+      "title": "Justify text",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "7afad2d984329b5bcf79124e823f6e1d401984386326da110c6198e6b7a404d5"
+    },
+    {
+      "id": "I0764",
+      "title": "Bulleted list",
+      "clearance": [
+        3.25,
+        5.25,
+        3.0,
+        5.25
+      ],
+      "sha256": "2c70578def8cea7d75a0a2a9170320f8b0d3957e09add6a8c76aebd36c7e58ec"
+    },
+    {
+      "id": "I0765",
+      "title": "Numbered list",
+      "clearance": [
+        2.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "6b20389354ce9a5d11247194854c031443c0394fdff01704b32178bfb5d00674"
+    },
+    {
+      "id": "I0766",
+      "title": "Indent text",
+      "clearance": [
+        2.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "c6c3663ebd456ed562d2312310eb57c4ef8c5f4b20878d33f37bc74b93891bbd"
+    },
+    {
+      "id": "I0767",
+      "title": "Outdent text",
+      "clearance": [
+        2.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "2c52f4d22d0e14b2c723417d984b178fe5df9e7c7f16f2c62af9eb1725235c2e"
+    },
+    {
+      "id": "I0768",
+      "title": "Quote block",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "bd3894819f79b8d9623416437372825db9659210d1d0577380313522a8b6aed7"
+    },
+    {
+      "id": "I0769",
+      "title": "Code text",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "775119279975a7527e849433aed9cf1787d2c76ef68f18ff1e46df38a36dfa7e"
+    },
+    {
+      "id": "I0770",
+      "title": "Link text",
+      "clearance": [
+        2.0,
+        3.25,
+        2.0,
+        3.25
+      ],
+      "sha256": "057ac483ed0084a2b02bdc93345b7bff70fc0144952708d8790c6cf25c50b7f1"
+    },
+    {
+      "id": "I0771",
+      "title": "Unlink text",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "79a417143e10e8c65f8bb9d35f5403b099a48c4f5501ab4c73dba5c9bc227d74"
+    },
+    {
+      "id": "I0772",
+      "title": "Subscript text",
+      "clearance": [
+        3.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "e08d74bdc64e84a527f27d9f91444c6376caaddd270147e7c0ad9e28ca20180f"
+    },
+    {
+      "id": "I0773",
+      "title": "Superscript text",
+      "clearance": [
+        3.0,
+        2.5,
+        2.0,
+        6.0
+      ],
+      "sha256": "281854cec75def6f32a095bdacfdb30c18d1f09b120f8438cb6175ce4b06a4e9"
+    },
+    {
+      "id": "I0774",
+      "title": "Wrap line",
+      "clearance": [
+        2.5,
+        2.5,
+        2.5,
+        2.5
+      ],
+      "sha256": "c4d140973a82788b99e819d6e1985a2680fb978a644169930aa79f8ba6fa6ec8"
+    },
+    {
+      "id": "I0775",
+      "title": "Clear formatting",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "a7d98de72f9fcf50cb9c73d6093725292c5a33561beb12bac80e0e5475742df5"
+    },
+    {
+      "id": "I0776",
+      "title": "Pencil tool",
+      "clearance": [
+        2.0,
+        4.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "8a363c1e7856cc16092a4e4392af3463c45decd2ac4aa31126c6d1da679d9c9b"
+    },
+    {
+      "id": "I0777",
+      "title": "Pen nib",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "725e2e353530beb8f3a41d4595672a625642793f0f8b0bd1853ae4d22b6813ee"
+    },
+    {
+      "id": "I0778",
+      "title": "Brush tool",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.75
+      ],
+      "sha256": "ef4a75a899c0e424f132f37bf70fea027f4ddf38bcbcbf32315081ba7b8c9e7f"
+    },
+    {
+      "id": "I0779",
+      "title": "Highlighter tool",
+      "clearance": [
+        2.0,
+        3.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "e31a5f435571680d1b1ca8588c1adda64b4bf7e644c73a64afbaad2f333db9f2"
+    },
+    {
+      "id": "I0780",
+      "title": "Eraser tool",
+      "clearance": [
+        3.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "25194019f33d5dc4fe2193d8d96250706af151cfc33877ebe9fbab8f0705549a"
+    },
+    {
+      "id": "I0781",
+      "title": "Straight line",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "b3c20a160a6fc49cf2e332972a2ba08c55123c9bb14c090b836565e39dc7d173"
+    },
+    {
+      "id": "I0782",
+      "title": "Freehand stroke",
+      "clearance": [
+        2.5,
+        4.5,
+        2.5,
+        6.25
+      ],
+      "sha256": "19f40ea600716bde40f6bc65084ac76478ef9a506089042152647d1bc1734c11"
+    },
+    {
+      "id": "I0783",
+      "title": "Bezier curve",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "d8ca2051492714230c44fc2e75ec005fd002ddd331d14e8333a895d74a743f32"
+    },
+    {
+      "id": "I0784",
+      "title": "Rectangle tool",
+      "clearance": [
+        3.25,
+        4.25,
+        3.25,
+        4.25
+      ],
+      "sha256": "5215cb123140ab994f9dc77b2159c35cfc2b312613d88607324ed4b4ceaa4e58"
+    },
+    {
+      "id": "I0785",
+      "title": "Ellipse tool",
+      "clearance": [
+        2.0,
+        7.0,
+        2.0,
+        7.0
+      ],
+      "sha256": "9993cf5856106c782060a491c621abc031904e46082e9154dd077a335b1ad951"
+    },
+    {
+      "id": "I0786",
+      "title": "Triangle tool",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "ad63f1a51ffd153613d5b4a59e7890637bdd59d3037d3ec49980d66ad60af9d9"
+    },
+    {
+      "id": "I0787",
+      "title": "Polygon tool",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "f1418f8cae28e3bc89d944d43d63ac6f164edaf35de232382cba4fe5679146db"
+    },
+    {
+      "id": "I0788",
+      "title": "Arrow tool",
+      "clearance": [
+        3.75,
+        3.75,
+        3.75,
+        3.75
+      ],
+      "sha256": "8a76e2cbcfaecc31ae81d1f564669bda1f624ab1c9fc601d524f6d072a7ebe34"
+    },
+    {
+      "id": "I0789",
+      "title": "Dashed line",
+      "clearance": [
+        4.5,
+        4.5,
+        4.5,
+        4.5
+      ],
+      "sha256": "3ff87185ea68f4a56bb5b05e1a4918ee6a2138a0b349c1225b4075402c5708d3"
+    },
+    {
+      "id": "I0790",
+      "title": "Lasso selection",
+      "clearance": [
+        2.0,
+        3.0,
+        2.25,
+        2.75
+      ],
+      "sha256": "aed23e7c7acbbfc2bab1f036a3d7636ef7a87004b6bcb24284b34cdcf05ee20d"
+    },
+    {
+      "id": "I0791",
+      "title": "Marquee selection",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "21a636eb91b844af9f0f36dc5d6fc1830b3298fbb284ea4f18553737335db5d6"
+    },
+    {
+      "id": "I0792",
+      "title": "Move selected shape",
+      "clearance": [
+        3.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "08c2d47fcb66a78a73b6996537b966601f2ce647110aeb385323512b81d0d256"
+    },
+    {
+      "id": "I0793",
+      "title": "Rotate shape",
+      "clearance": [
+        2.0,
+        3.0,
+        3.0,
+        7.0
+      ],
+      "sha256": "a10e65dd88ea991e4a516d2717e0796f08e1d0ca87432fa54e2964fcc119d97f"
+    },
+    {
+      "id": "I0794",
+      "title": "Resize shape",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "3299ad393eb9339f09b135a4a349dca6002b97c1648b956255bfbad14d0576bb"
+    },
+    {
+      "id": "I0795",
+      "title": "Crop canvas",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "8dd1ecf0456ea5d6086b9c2e60cb90f842c9b276d4a2bcd325d1ed4fcaea185c"
+    },
+    {
+      "id": "I0796",
+      "title": "Align objects",
+      "clearance": [
+        3.0,
+        2.25,
+        3.0,
+        2.0
+      ],
+      "sha256": "f1af55ecdd9f2f6823eee0a7c7a611eefddac748e6dcbc016f786fcfff0836cd"
+    },
+    {
+      "id": "I0797",
+      "title": "Distribute objects",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "94189f6a9c297b43e8334d9af5d558a1aa331dc23468236f82720a418b6a158c"
+    },
+    {
+      "id": "I0798",
+      "title": "Bring forward",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "5baa0146715c925ac256b52afd65719702ddb5627964164465a05c34d2f55151"
+    },
+    {
+      "id": "I0799",
+      "title": "Send backward",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "d04a3db3d1438f2c02652f5e7ca31e513deac3fde82e7baacfd0f13f8802e6e4"
+    },
+    {
+      "id": "I0800",
+      "title": "Drawing layers",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "4e76934a6606fec90450f641ccedc5eda7936aadaab466b31170b31946af52e7"
+    },
+    {
+      "id": "I0801",
+      "title": "Color palette",
+      "clearance": [
+        2.0,
+        2.0,
+        3.0,
+        3.25
+      ],
+      "sha256": "07f1af13f9cb419133d86dcb14b09916fa9814b401606869226bfcc251483769"
+    },
+    {
+      "id": "I0802",
+      "title": "Light appearance",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "47de559765b566cf305369575d250aae330248f7342f02aba51299cdb0c8e065"
+    },
+    {
+      "id": "I0803",
+      "title": "Dark appearance",
+      "clearance": [
+        6.25,
+        2.5,
+        3.0,
+        3.25
+      ],
+      "sha256": "b480919f5bdb4bc71efe434aa0c5b5c05117de873c4df0c34d9b51dbacca87d9"
+    },
+    {
+      "id": "I0804",
+      "title": "System appearance",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "c8100940eb61c1f0cbce40ee29ba1f2adb1dd6619b88ebda5540856290ed3314"
+    },
+    {
+      "id": "I0805",
+      "title": "Raise brightness",
+      "clearance": [
+        4.0,
+        2.0,
+        4.0,
+        3.0
+      ],
+      "sha256": "859abfdfbbff3e2b2837c9b9732fc72d2eef7938fd871bf384ab581de79e1223"
+    },
+    {
+      "id": "I0806",
+      "title": "Lower brightness",
+      "clearance": [
+        4.0,
+        2.0,
+        4.0,
+        2.0
+      ],
+      "sha256": "9d2e558655d295bd2dbfb60a8e0c4d85f0fdfb87e8fb2892b6256d0f82e1943a"
+    },
+    {
+      "id": "I0807",
+      "title": "Contrast disc",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "ee0dd83f31f9995ba6b6b524e6ae02d652037f611ab4fb0188c05408fe8a911c"
+    },
+    {
+      "id": "I0808",
+      "title": "Compare light and dark",
+      "clearance": [
+        2.0,
+        9.0,
+        2.0,
+        9.0
+      ],
+      "sha256": "4a5448226eaf7b1c47289e3806cd438ff377ad3097ba918c4c6f5830637916ec"
+    },
+    {
+      "id": "I0809",
+      "title": "Invert colors",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "e81a8ef944b81fc20f9e0d72ce1e890cdafa56630a1c7d137a00fe335aef306d"
+    },
+    {
+      "id": "I0810",
+      "title": "Warm palette",
+      "clearance": [
+        6.0,
+        2.5,
+        5.0,
+        2.5
+      ],
+      "sha256": "c5c316b78834b82db43675a223b2ed56bdb666f5b4866061215a1618c3df0938"
+    },
+    {
+      "id": "I0811",
+      "title": "Cool palette",
+      "clearance": [
+        3.0,
+        2.5,
+        4.0,
+        2.5
+      ],
+      "sha256": "831d22b75af62b16b3548c7c12579c3a8007aeca56d694df69b75ec870662201"
+    },
+    {
+      "id": "I0812",
+      "title": "Hue wheel",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "c4f972a08385c23dc3500b7c8e8c18a04ffa7d3ab189e82b4694064b1a23e50a"
+    },
+    {
+      "id": "I0813",
+      "title": "Color saturation",
+      "clearance": [
+        5.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "c366b984e291b337e4cf8eaf397b4efacd5d32b4cc1699645669c4168a156de0"
+    },
+    {
+      "id": "I0814",
+      "title": "Color opacity",
+      "clearance": [
+        2.0,
+        7.0,
+        2.0,
+        7.0
+      ],
+      "sha256": "0067a05cbb1b0b0d5ab96bdc0108d0e547a51bbcf1e8281d16e181158473f958"
+    },
+    {
+      "id": "I0815",
+      "title": "Transparent ground",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "952d8c9d57dd6da3412f6e21e3a4e384455a4359d0937f9a08a0c9f4853e4d60"
+    },
+    {
+      "id": "I0816",
+      "title": "Tonal gradient",
+      "clearance": [
+        4.0,
+        7.0,
+        4.0,
+        7.0
+      ],
+      "sha256": "aaa36673e4a52e43dd050ac7d570c968a1ccbf2e21111704cc72140061c595ad"
+    },
+    {
+      "id": "I0817",
+      "title": "Color swatches",
+      "clearance": [
+        2.0,
+        3.0,
+        4.0,
+        3.0
+      ],
+      "sha256": "66584fd6045476a9c890837364d44ae888d5bf6505e19081bad8152603ccc73b"
+    },
+    {
+      "id": "I0818",
+      "title": "Sample a color",
+      "clearance": [
+        3.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "a3fa32d9bc4aa0ef8dd29571a1d2143b17f1e86526efe4a20fd52e5d17d7aaf3"
+    },
+    {
+      "id": "I0819",
+      "title": "Edit appearance",
+      "clearance": [
+        3.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "343f4ddaab4821c85d91db61f87c377efb888131e201f85e6033eebe3e1e3124"
+    },
+    {
+      "id": "I0820",
+      "title": "Rounded corners",
+      "clearance": [
+        3.25,
+        3.25,
+        4.0,
+        4.0
+      ],
+      "sha256": "de618f1e169c79ad7190f10f45161ba8ae302ff2ad3be5e0f38e1eb26feea64e"
+    },
+    {
+      "id": "I0821",
+      "title": "Square corners",
+      "clearance": [
+        3.25,
+        3.25,
+        4.0,
+        4.0
+      ],
+      "sha256": "6c583937969266df857eaad740735187f7fa903ac873edfa929b796f888b478c"
+    },
+    {
+      "id": "I0822",
+      "title": "Surface shadow",
+      "clearance": [
+        3.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "a46b66c462c81fc46de9fdc105f72c6f5f56bd0a8dea9ab39be686f7d46fd8be"
+    },
+    {
+      "id": "I0823",
+      "title": "Paper texture",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "531e21504b71b801fb9b136559a370dc7c6947aaa65b1e72aa0422264427acd2"
+    },
+    {
+      "id": "I0824",
+      "title": "Plain paper surface",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "180f95952ca3f5c23a3b70e87a741c6775f56efb2fb5ca1ff51ef5b24a3f805f"
+    },
+    {
+      "id": "I0825",
+      "title": "Ruled paper surface",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "593c577183866f836056cefd599618bcba5393f6accc2a33b0573ffe3f29698f"
+    },
+    {
+      "id": "I0826",
+      "title": "Information status",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "883128fd9c678b9cae59806b7a64173e681fa4dd01b808ca122a634ba7b77d43"
+    },
+    {
+      "id": "I0827",
+      "title": "Warning status",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "2d933c986d5d2c9d0121b9751210b778b7351ea9ad81189493bc74040752af90"
+    },
+    {
+      "id": "I0828",
+      "title": "Error status",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "5f4ca9cc7c4fbbf9eceb5140a6a744df71a29a9c157afb5dd3b55e3f336f3242"
+    },
+    {
+      "id": "I0829",
+      "title": "Success status",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "ee29267a023773473e3fed9feabf46c0225405b392edbb268ac8c2631dbf9714"
+    },
+    {
+      "id": "I0830",
+      "title": "Pending status",
+      "clearance": [
+        2.0,
+        9.0,
+        2.0,
+        9.0
+      ],
+      "sha256": "73d172a2ed18bd66e9c6423ea8d5e731a369b309dca721fbe37c127fb9ca31ad"
+    },
+    {
+      "id": "I0831",
+      "title": "Loading status",
+      "clearance": [
+        4.0,
+        3.5,
+        4.0,
+        4.25
+      ],
+      "sha256": "ee426fd1c689dc7b615e8fd7a989f79e31cbae1fd60c55dfe10f8be5e7205a0f"
+    },
+    {
+      "id": "I0832",
+      "title": "Partial completion",
+      "clearance": [
+        3.0,
+        9.0,
+        2.0,
+        9.0
+      ],
+      "sha256": "b7c99dd5cbf049eb57942ae6d8022fa04be6600bb8f8ad97a7d86cd13763650d"
+    },
+    {
+      "id": "I0833",
+      "title": "Completed progress",
+      "clearance": [
+        3.0,
+        10.5,
+        2.0,
+        11.5
+      ],
+      "sha256": "73d5f7be3b1c602afb951750534fc31364633df7ed7b8dc238b2bdd26d3e06a1"
+    },
+    {
+      "id": "I0834",
+      "title": "Step progress",
+      "clearance": [
+        2.0,
+        12.0,
+        2.0,
+        12.0
+      ],
+      "sha256": "6035df306c347f68389735e4101fbf74c2378c1e7ee9419dfa959698e7194532"
+    },
+    {
+      "id": "I0835",
+      "title": "Bar progress",
+      "clearance": [
+        3.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      "sha256": "b48aed7fda3eca85ba1bef195f708823fca287181c58de768b476cef7fe86fa1"
+    },
+    {
+      "id": "I0836",
+      "title": "Milestone reached",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "d3b41b8bf279fd060e850900c862ab85388893d9094b24209e1a9e18ae1e3398"
+    },
+    {
+      "id": "I0837",
+      "title": "Retry this item",
+      "clearance": [
+        4.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "8a9e0c8e711acc10b4bc744f6cc97c22ec0e5fe945a9f22f6c86fc308a7298cc"
+    },
+    {
+      "id": "I0838",
+      "title": "Help status",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "3f8f9932356d94b28bb908bfcb8c9b451fd1c0254c7d8662e9e883acf8d475b1"
+    },
+    {
+      "id": "I0839",
+      "title": "New notice",
+      "clearance": [
+        6.0,
+        3.0,
+        4.0,
+        2.5
+      ],
+      "sha256": "718f97afb92ae5f6652cfdd0f396b37d2646427fa9a0dcc9133e240d74947f5d"
+    },
+    {
+      "id": "I0840",
+      "title": "Notice group",
+      "clearance": [
+        6.0,
+        5.0,
+        6.0,
+        3.5
+      ],
+      "sha256": "29675e02c78036a9b980a9b4e0811eb719572789a66fffdf0c19f80534b00c60"
+    },
+    {
+      "id": "I0841",
+      "title": "Toast message",
+      "clearance": [
+        2.0,
+        6.0,
+        2.0,
+        6.0
+      ],
+      "sha256": "2ad9de7c713fac40adf601bd81304728ec97ee449e8b2183e0de710c8fa1ea89"
+    },
+    {
+      "id": "I0842",
+      "title": "Context hint",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        3.0
+      ],
+      "sha256": "9f46288130b157518b2560be6f584c9f4c57c9aebdb8bbc6604f8c1402c562f9"
+    },
+    {
+      "id": "I0843",
+      "title": "Several errors",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "6b5e53f51a9bd54c002d220f433c0c35fbb34aa485169a39e109a18dfb51ebe6"
+    },
+    {
+      "id": "I0844",
+      "title": "Empty result tray",
+      "clearance": [
+        3.0,
+        6.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "6a02660d11c7aebcaf1d1fc871e2d80d332690e75da1a80ec80b0a5265d5f0a5"
+    },
+    {
+      "id": "I0845",
+      "title": "Unavailable item",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "8db5b35e842e8babf9762b63e0ad423c1e888db430d8102af76d5936c2d98ced"
+    },
+    {
+      "id": "I0846",
+      "title": "Locked status",
+      "clearance": [
+        5.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "7a4f2a9f93a279769739d94442c06aad4e7fd08039f7beb99f478b4673500e81"
+    },
+    {
+      "id": "I0847",
+      "title": "Unlocked status",
+      "clearance": [
+        4.0,
+        3.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "d2465063de7e1916165782e624fe19f79fba791085de8b319ab1c9d7daff2f68"
+    },
+    {
+      "id": "I0848",
+      "title": "Offline status",
+      "clearance": [
+        2.75,
+        2.75,
+        2.75,
+        2.75
+      ],
+      "sha256": "51fa9d5099569eb1ee0d78f96e3516f47c95cccbb30bbdd10035ad7d52af1cf5"
+    },
+    {
+      "id": "I0849",
+      "title": "Online status",
+      "clearance": [
+        3.0,
+        5.5,
+        2.5,
+        2.5
+      ],
+      "sha256": "012ce244fac80c75e618c91061382d4e6eaedf04e78b9ac73c9d06973c763b18"
+    },
+    {
+      "id": "I0850",
+      "title": "Reconciled status",
+      "clearance": [
+        4.0,
+        3.0,
+        4.0,
+        3.0
+      ],
+      "sha256": "9bf74a7f3ef3f8ee41e7cd01428967d8fc804fa0e53c15298d469e782794a1b5"
+    },
+    {
+      "id": "I0851",
+      "title": "Accessibility options",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "07302cfe0466ee7fdbfed1dfb84af4d4425f6112752dde7454356b9d49c900d2"
+    },
+    {
+      "id": "I0852",
+      "title": "Visible content",
+      "clearance": [
+        2.0,
+        6.5,
+        2.0,
+        6.5
+      ],
+      "sha256": "b2c7c9e1d7df24770aa697b66a2fc1d06813a440b00da4f0c2700c8dada8c6fe"
+    },
+    {
+      "id": "I0853",
+      "title": "Hidden content",
+      "clearance": [
+        2.0,
+        2.75,
+        2.0,
+        2.75
+      ],
+      "sha256": "d0f9e98556b15486a770ba16d23ac52ca3991603a0ec00c0867a3edf19bf079e"
+    },
+    {
+      "id": "I0854",
+      "title": "Hearing support",
+      "clearance": [
+        6.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "34b32bb63168c4d091249d5a980d195f07f11b7143b0745f1ac56f75d08c688b"
+    },
+    {
+      "id": "I0855",
+      "title": "Closed captions",
+      "clearance": [
+        2.0,
+        6.0,
+        2.0,
+        6.0
+      ],
+      "sha256": "c9a836b1d1bed4b0d52f7273720a531223878ba640a8eb5e274378f6608c2a97"
+    },
+    {
+      "id": "I0856",
+      "title": "Keyboard input",
+      "clearance": [
+        3.0,
+        6.0,
+        3.0,
+        6.0
+      ],
+      "sha256": "665caf367bb0900f6570628aa7af8beb729e8acb9149de27f35b61e9b1f96825"
+    },
+    {
+      "id": "I0857",
+      "title": "Keyboard focus",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "c8de60c801c7a89157369e215065c87001c807d3ee0dc077762d51b2d55a1f52"
+    },
+    {
+      "id": "I0858",
+      "title": "Tab key",
+      "clearance": [
+        3.0,
+        6.0,
+        3.0,
+        6.0
+      ],
+      "sha256": "3b1f1ad4c65160f041f7c9b14f4261809f9be9f3659d18bb37060ff60c33a7ce"
+    },
+    {
+      "id": "I0859",
+      "title": "Return key",
+      "clearance": [
+        3.0,
+        5.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "fd929c3848bfd6038c31f04165aea4b7fa88d3623aaf2e2287d4e6137bfce9cb"
+    },
+    {
+      "id": "I0860",
+      "title": "Space key",
+      "clearance": [
+        2.0,
+        10.0,
+        2.0,
+        8.0
+      ],
+      "sha256": "fad70f17e7dc4e71e7adab0f19baca7fc9668dcdcdfcf4b8c3cf33eec63704da"
+    },
+    {
+      "id": "I0861",
+      "title": "Mouse input",
+      "clearance": [
+        7.0,
+        2.0,
+        7.0,
+        2.0
+      ],
+      "sha256": "d27e3c5b98f61bb03c8455bae78e45257c7ada3005811de426cbca2b84b01a31"
+    },
+    {
+      "id": "I0862",
+      "title": "Trackpad input",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "85104fb9f217dcbdd9767b4f1498630842da19485f31847800b2b9865e3bbf02"
+    },
+    {
+      "id": "I0863",
+      "title": "Touch input",
+      "clearance": [
+        3.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "44ebfe27c7dfc8b32f6afe81f0226d7a89369da3beae38c2382767e64c3459c8"
+    },
+    {
+      "id": "I0864",
+      "title": "Stylus hover",
+      "clearance": [
+        4.25,
+        3.0,
+        2.0,
+        2.25
+      ],
+      "sha256": "f805e4a06f39b45a283309e27bc53f7d489c718fcfbd0e7771201ea0fb813fea"
+    },
+    {
+      "id": "I0865",
+      "title": "Focus outline",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "d63ad850e438c2de67c9480d24b6e90dab2aacf6d094ab96704a119b4f5b1138"
+    },
+    {
+      "id": "I0866",
+      "title": "High-contrast text",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "5a539c0b324f1fbde22ddc1968a9214d7ca80675cc8842926d447fee33ba12b6"
+    },
+    {
+      "id": "I0867",
+      "title": "Large print",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "b189b3bde0df824e728afa33b3ebf2c546eb523b3b4500002b0a2d2cf4afcd1c"
+    },
+    {
+      "id": "I0868",
+      "title": "Reduce motion",
+      "clearance": [
+        3.0,
+        6.0,
+        3.0,
+        6.0
+      ],
+      "sha256": "4cd3cc75f2a192b6f1166ae46fb9d1a01a0713502f40cb74872deb17dfb4e4fe"
+    },
+    {
+      "id": "I0869",
+      "title": "Sound on",
+      "clearance": [
+        2.25,
+        5.0,
+        2.25,
+        5.0
+      ],
+      "sha256": "e5c4920603c7bc3e3f9b310493f57df9ed1936b4a72ab0bb31e5173cacb68689"
+    },
+    {
+      "id": "I0870",
+      "title": "Quiet sound",
+      "clearance": [
+        3.0,
+        5.0,
+        7.5,
+        5.0
+      ],
+      "sha256": "6eef4c3b7e119e53e8def96c902e29caae9feb820defefedbb273f17d5fd76aa"
+    },
+    {
+      "id": "I0871",
+      "title": "Sound muted",
+      "clearance": [
+        3.0,
+        5.0,
+        2.0,
+        5.0
+      ],
+      "sha256": "a17a23175cfd0b735df2a5cd318d103cc20bb3bcb5107b2c3774512ec499bfcc"
+    },
+    {
+      "id": "I0872",
+      "title": "Headphone listening",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "05615f20a57de3b925b373c951bac9d12dc976821a449b5e31c232ca31a54eb3"
+    },
+    {
+      "id": "I0873",
+      "title": "Audio balance",
+      "clearance": [
+        2.0,
+        2.5,
+        2.0,
+        2.5
+      ],
+      "sha256": "36f97dc5d98b9a4edb4a5c9e165b6f18af6ac3b674abde6532a3df978b0202c5"
+    },
+    {
+      "id": "I0874",
+      "title": "Mono audio",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "e50ae4c9376c765d8a3147aea0e597dd028dba114efbf0a2611e981ac712badc"
+    },
+    {
+      "id": "I0875",
+      "title": "Hide keyboard",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "852bf4521f28c4144680c8c4a58d1bbeb353e30b731ff66653b769017b11b8d5"
+    },
+    {
+      "id": "I0876",
+      "title": "Search",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        2.5
+      ],
+      "sha256": "75c1b1dd16c75626133ce6180eac577ab83244e1a09e42103e14453d93979674"
+    },
+    {
+      "id": "I0877",
+      "title": "Zoom in",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        2.5
+      ],
+      "sha256": "fcf2e205204a53242ea3061fa196c65279e6db98423f39fb9e63a3a13613b8ce"
+    },
+    {
+      "id": "I0878",
+      "title": "Zoom out",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        2.5
+      ],
+      "sha256": "64cb694ba58402f1d28f07838c5670909d40f3e73b96a457577aa634435dac0c"
+    },
+    {
+      "id": "I0879",
+      "title": "Search history",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        2.5
+      ],
+      "sha256": "4b57544beca2760770727a208a6c12dfff9f957f02a6487d4ac37dcfdbd97c03"
+    },
+    {
+      "id": "I0880",
+      "title": "Search within",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        2.5
+      ],
+      "sha256": "cdc6e45de2e65ff9e180a08a38c5a91866ca77ed1d543e05a5fa9090b0f354ed"
+    },
+    {
+      "id": "I0881",
+      "title": "Next search match",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        2.5
+      ],
+      "sha256": "e0a738549c982770bd16843826e5449e86930d48b9e299274e6a63871cec6ac1"
+    },
+    {
+      "id": "I0882",
+      "title": "Previous search match",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        2.5
+      ],
+      "sha256": "e30204956df49603b6c71bad6ad2cc1909a0df3a486eb4ff35f414e6d993a1d0"
+    },
+    {
+      "id": "I0883",
+      "title": "Filter results",
+      "clearance": [
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "3f7648b95105c50324fedeeb91489913106955c4fce2be9a543ca68a72a5a04e"
+    },
+    {
+      "id": "I0884",
+      "title": "Add filter",
+      "clearance": [
+        4.0,
+        5.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "ca17e02b664c5db0cf5ef758990d9cb5c525e5d53ba467924d84e1662b9c0a61"
+    },
+    {
+      "id": "I0885",
+      "title": "Remove filter",
+      "clearance": [
+        4.0,
+        5.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "c4b98ed9cf2e76786c97391c0e09409e1d942b65aef1a8dda74b009c9956072b"
+    },
+    {
+      "id": "I0886",
+      "title": "Applied filter",
+      "clearance": [
+        2.75,
+        4.25,
+        2.75,
+        4.25
+      ],
+      "sha256": "e372a85f3f2b161878415952221de33e2b991474c87a2434245cb5caaa61228c"
+    },
+    {
+      "id": "I0887",
+      "title": "Clear filters",
+      "clearance": [
+        2.75,
+        2.75,
+        2.75,
+        2.75
+      ],
+      "sha256": "d6d7906750cc0d2da4cb6ae4ba3b5c0beed9384484e871acf000b219972067ff"
+    },
+    {
+      "id": "I0888",
+      "title": "Sort ascending",
+      "clearance": [
+        2.25,
+        4.5,
+        2.25,
+        4.5
+      ],
+      "sha256": "011e99d7b892d8502f459d173866cd27f4414a8ace3bc811b355a4ce66b8493e"
+    },
+    {
+      "id": "I0889",
+      "title": "Sort descending",
+      "clearance": [
+        2.25,
+        4.5,
+        2.25,
+        4.5
+      ],
+      "sha256": "c3984ba3a001afcccb886affc1ac8160129954f0d4416bb3170ec34bb0c3b1dd"
+    },
+    {
+      "id": "I0890",
+      "title": "Sort alphabetically",
+      "clearance": [
+        3.0,
+        2.0,
+        3.5,
+        2.0
+      ],
+      "sha256": "52a34859005bd27b5c1545e66e2d7c2c70ef74def7e8423c8731b4e6607a1500"
+    },
+    {
+      "id": "I0891",
+      "title": "Sort by time",
+      "clearance": [
+        3.0,
+        3.0,
+        2.5,
+        3.0
+      ],
+      "sha256": "4c7eb36692c67bbd9d23105978a2423274950baad8c138879e1b059b2812a728"
+    },
+    {
+      "id": "I0892",
+      "title": "Sort by size",
+      "clearance": [
+        3.0,
+        11.0,
+        2.0,
+        11.0
+      ],
+      "sha256": "15fbff94da0bc025ce8e64e062ce9c49f59c1bd0cd6295c35a4dced5dd7d7ea7"
+    },
+    {
+      "id": "I0893",
+      "title": "Exact phrase",
+      "clearance": [
+        3.0,
+        5.0,
+        2.0,
+        5.0
+      ],
+      "sha256": "9d4ed4903cd8e527a30cd2fd375f845313420b65c7fd6b88612abd4714201ac7"
+    },
+    {
+      "id": "I0894",
+      "title": "Match case",
+      "clearance": [
+        2.0,
+        4.0,
+        3.0,
+        4.75
+      ],
+      "sha256": "bfde384307efddc55048db38bca68f22318665f50f5aab1f426cae9e9c6989f9"
+    },
+    {
+      "id": "I0895",
+      "title": "Whole word",
+      "clearance": [
+        3.0,
+        5.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "c783e41b0449eafc1cdfb04079c2c7c463ae602e9baf35c0185a089df639f4db"
+    },
+    {
+      "id": "I0896",
+      "title": "Include term",
+      "clearance": [
+        2.0,
+        6.0,
+        2.0,
+        6.0
+      ],
+      "sha256": "88ea80bde5b5417c894b73de2f117ceae938fde4ea3c6c57e44987fa72732be3"
+    },
+    {
+      "id": "I0897",
+      "title": "Exclude term",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "82111e856380abacec88fe47b7659949c9c0a7de1bd823134beb453bb272c1a9"
+    },
+    {
+      "id": "I0898",
+      "title": "Recent query",
+      "clearance": [
+        2.0,
+        3.75,
+        4.0,
+        2.0
+      ],
+      "sha256": "c5bc4156716cfead9985f7850096e3295c16411d5eb85558779d92281feb23d5"
+    },
+    {
+      "id": "I0899",
+      "title": "Saved query",
+      "clearance": [
+        3.0,
+        2.0,
+        2.0,
+        3.75
+      ],
+      "sha256": "2edf114828ad236490156bbadc9b5e477ca88c5be9f0ae261abfb2093af153c2"
+    },
+    {
+      "id": "I0900",
+      "title": "Reset search",
+      "clearance": [
+        2.0,
+        3.0,
+        3.0,
+        7.0
+      ],
+      "sha256": "e0cd79bfa0556bb0ad53e207080ab32b117a764ff7fbc44f34e8a07f1bcc49d8"
+    },
+    {
+      "id": "I0901",
+      "title": "Line chart",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "754f77778a172cb51e523cbeb86360df3c619841f880599d0eab3726ec57c6c3"
+    },
+    {
+      "id": "I0902",
+      "title": "Area chart",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "5cef0b3d89706cf7dcf658885d0da49478680969aa6e5280aed75cfed66018a9"
+    },
+    {
+      "id": "I0903",
+      "title": "Bar chart",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "71483fe8c0fb7cb0b787084a7139562d3448bb135545fdd3d29e5c76f148a73d"
+    },
+    {
+      "id": "I0904",
+      "title": "Stacked bars",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "c57e3718fffad41bb1b5907d82196acddefdbde6bdf4d3bb20f707ad33841038"
+    },
+    {
+      "id": "I0905",
+      "title": "Grouped bars",
+      "clearance": [
+        2.0,
+        5.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "776f39b250e46ed36a47f08276d18fc2c619ce62b98bae36ec3beacb4db22d42"
+    },
+    {
+      "id": "I0906",
+      "title": "Pie chart",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "3ca9d3b2a1d7311f53ea15b07c1a6ece35ee256f790015178f6932496821be26"
+    },
+    {
+      "id": "I0907",
+      "title": "Donut chart",
+      "clearance": [
+        3.5,
+        2.0,
+        2.0,
+        3.5
+      ],
+      "sha256": "b8f9f07873542fced423d9360e1caaf8da94df1515d15d5314721f553d1caedc"
+    },
+    {
+      "id": "I0908",
+      "title": "Scatter plot",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "a3856429c9767ee3acc8a478e34b5b327efa1373803fae6031bbb32d4ce852bf"
+    },
+    {
+      "id": "I0909",
+      "title": "Histogram",
+      "clearance": [
+        2.0,
+        5.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "8eab914a75d7f44b4c05a2c8d7cff0edff1f59cf06cd68c75b29603a60f56b69"
+    },
+    {
+      "id": "I0910",
+      "title": "Box plot",
+      "clearance": [
+        3.0,
+        6.5,
+        3.0,
+        6.5
+      ],
+      "sha256": "4e7bf85f82a21a84920039070ff10d6031650fc0554177ff328f520944d9c71e"
+    },
+    {
+      "id": "I0911",
+      "title": "Heat map",
+      "clearance": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "bd4f56576911d8f67391af3421ef692aced075d1f3afbdab42e662686ad10906"
+    },
+    {
+      "id": "I0912",
+      "title": "Radar chart",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "sha256": "f6e1b4d226e777361389eb11ebc6ae8f5004d249d43eafffe943fc0da8bb0188"
+    },
+    {
+      "id": "I0913",
+      "title": "Rising trend",
+      "clearance": [
+        2.5,
+        3.5,
+        3.5,
+        6.5
+      ],
+      "sha256": "fbbf633cb6494a58e8498a0a69904c1f9d165cd0081b11631f253a0d4f87f4f5"
+    },
+    {
+      "id": "I0914",
+      "title": "Falling trend",
+      "clearance": [
+        2.5,
+        6.5,
+        3.5,
+        3.5
+      ],
+      "sha256": "3307e231deae015e1aa3b3cd590379d33eb0b24b5267be84c10a44bbaf152ed5"
+    },
+    {
+      "id": "I0915",
+      "title": "Stable trend",
+      "clearance": [
+        3.0,
+        11.5,
+        3.0,
+        11.5
+      ],
+      "sha256": "2acde165f28ebcfbc7c5648d7f77654b8eb32645923d291305ba77fb768c48ce"
+    },
+    {
+      "id": "I0916",
+      "title": "Chart axes",
+      "clearance": [
+        2.5,
+        3.0,
+        3.0,
+        2.5
+      ],
+      "sha256": "53ffffee59359a8d74a5643ad93df8e6b4370620067d50cfa184f9ee9ea88a67"
+    },
+    {
+      "id": "I0917",
+      "title": "Target threshold",
+      "clearance": [
+        2.0,
+        5.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "7d1ac5527e83dd7d3b2375367927601a4bbbab5ef2de206bcde3d200a85ea648"
+    },
+    {
+      "id": "I0918",
+      "title": "Maximum range",
+      "clearance": [
+        2.25,
+        4.0,
+        2.25,
+        4.0
+      ],
+      "sha256": "4d71825d2cdea65a76c023971371057b0715cfc0f05f82d739df4c9c59c9c2cb"
+    },
+    {
+      "id": "I0919",
+      "title": "Median marker",
+      "clearance": [
+        2.25,
+        3.5,
+        2.25,
+        3.5
+      ],
+      "sha256": "768bcf1668afeaa5dd6cad39e0070569b5667c0b1dd552034408fcfc9a9ab85e"
+    },
+    {
+      "id": "I0920",
+      "title": "Confidence band",
+      "clearance": [
+        2.0,
+        5.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "0e216911dd9c2b61d37dcbe46dcc93f4fea005465ad3bba7802d9f48cc3bbfda"
+    },
+    {
+      "id": "I0921",
+      "title": "Measure distance",
+      "clearance": [
+        3.0,
+        6.0,
+        3.0,
+        3.25
+      ],
+      "sha256": "e7f7ffe0c914cb935221da7f2dcf3cffe8f01c330f48f1cb02db5c2e7d9772b9"
+    },
+    {
+      "id": "I0922",
+      "title": "Percentage",
+      "clearance": [
+        4.0,
+        3.75,
+        4.0,
+        3.75
+      ],
+      "sha256": "bbb1e765d14a3f5ffc7005c9538b1da3f691bc612ed3e8327a8411b54229d265"
+    },
+    {
+      "id": "I0923",
+      "title": "Ratio balance",
+      "clearance": [
+        2.0,
+        10.0,
+        4.0,
+        10.0
+      ],
+      "sha256": "7a2e8dd62e0146db553a2ec695e7ba1f3fd1a6971e34a3a5335f2305db98aaba"
+    },
+    {
+      "id": "I0924",
+      "title": "Compare bars",
+      "clearance": [
+        3.0,
+        3.0,
+        4.0,
+        3.0
+      ],
+      "sha256": "39f52cb9ef80671949b801335148eece3e20497a13a41c0af47301eb54b90165"
+    },
+    {
+      "id": "I0925",
+      "title": "Distribution curve",
+      "clearance": [
+        2.0,
+        3.75,
+        2.0,
+        4.0
+      ],
+      "sha256": "93555c7643205ba286ba836c381ae9ce289313ba7376409c3718e0289988cb6f"
+    },
+    {
+      "id": "I0926",
+      "title": "Closed folder",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "fe442d9e3f65a7c2cbd366ddc60cdc8074acfe8e5418aa4ce3345c6c7fed0887"
+    },
+    {
+      "id": "I0927",
+      "title": "Open folder",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "a264c0ac8c322ac7f7eec4ff9f08b626ac0dbb674c44c8bbef151324f1057e8c"
+    },
+    {
+      "id": "I0928",
+      "title": "New folder",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "383b1aa597c732285edbf59e3cbda54dd743935755e52c20a869e76e6e88d915"
+    },
+    {
+      "id": "I0929",
+      "title": "Ready folder",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "9db116f02fa22bdc051e4da8dfb686cb49972d951df3438943092c26eaf58bb7"
+    },
+    {
+      "id": "I0930",
+      "title": "Collection stack",
+      "clearance": [
+        3.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "447be7dd4fadf44a90e3fb8be7f2c91081e4e8d9e4d6a00069314bf360f12de5"
+    },
+    {
+      "id": "I0931",
+      "title": "Notebook",
+      "clearance": [
+        5.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "f3fe587b0725f8af835b1bff6c3e377d853e8ebd28f5a3b6b672342beb7168ad"
+    },
+    {
+      "id": "I0932",
+      "title": "Bound book",
+      "clearance": [
+        2.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "943a5a81d707adc780776ba32d8fc48170bb082f1a68e656c30e61501bf968b1"
+    },
+    {
+      "id": "I0933",
+      "title": "Text document",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "24fd0a776e2bc267ecdef0b8bf2188c8fc66122cbce2a6ab377fa1a192a4a771"
+    },
+    {
+      "id": "I0934",
+      "title": "Blank sheet",
+      "clearance": [
+        5.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "0efb5f0c62b66478e0b10c8147e44a63f8f671c73ec57d4fea4859273c930d01"
+    },
+    {
+      "id": "I0935",
+      "title": "Note card",
+      "clearance": [
+        3.0,
+        6.0,
+        3.0,
+        5.0
+      ],
+      "sha256": "e19535df67c7a2b9c2e3514f17ffabe3904e7bb73428064b63b367b5873d5e90"
+    },
+    {
+      "id": "I0936",
+      "title": "Image frame",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "d8f87a2bddd64a42fb2974879663095a4d9091741b824f64f4469ea473d6f779"
+    },
+    {
+      "id": "I0937",
+      "title": "Audio file",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "e46c8d3f472e4001e190d153ea895a762c8229372222b0efda24bffda3563b2d"
+    },
+    {
+      "id": "I0938",
+      "title": "Video file",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "6aacfa973b1114153f6dcf2128043f1a1cf85afb5143c53740d286cc5346ce97"
+    },
+    {
+      "id": "I0939",
+      "title": "Link card",
+      "clearance": [
+        2.0,
+        5.0,
+        2.0,
+        5.0
+      ],
+      "sha256": "a1d66b2e1827eb64f11a7b82ca03f0f1d075650530205ccd1c7c7a01828faa5f"
+    },
+    {
+      "id": "I0940",
+      "title": "Attachment clip",
+      "clearance": [
+        2.0,
+        2.25,
+        2.0,
+        2.25
+      ],
+      "sha256": "7661d69a16ea8c1402bad775ee8f7797bb923dfa0e8cd41263d7d026001a7dcd"
+    },
+    {
+      "id": "I0941",
+      "title": "Storage archive",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "0a46fd3a6a08936b5e8752661a77a6885e6a4bccb1b8b3b7c77d105c1a7ca9de"
+    },
+    {
+      "id": "I0942",
+      "title": "Inbox tray",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "7bb092db73c1e01c4dfd99e1cebcbed1478d6a83af43b2661ecf8d6beca60c00"
+    },
+    {
+      "id": "I0943",
+      "title": "Outbox tray",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "c1119ad731d38ec20e26eecb398b7f888c1493267bf9d9523fe02f77d90bef71"
+    },
+    {
+      "id": "I0944",
+      "title": "Table file",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "9357b776bb7a1da98cc1496fa8c2b30683f97f50b31b62268fe38a82939358c9"
+    },
+    {
+      "id": "I0945",
+      "title": "Code file",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "95897b2d889ff921686998a75503ba068ef577d0868e96e6f0a495bda1b64d9d"
+    },
+    {
+      "id": "I0946",
+      "title": "Formula file",
+      "clearance": [
+        6.0,
+        3.0,
+        6.0,
+        3.0
+      ],
+      "sha256": "f38e549c2347e0d71ed1cff745fa3c2e0fb5d45d4c896d9e8a9398cbf722ff50"
+    },
+    {
+      "id": "I0947",
+      "title": "Calendar entry",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "b8727b7ba51cf335139181171da4ec4675e1b2a7e6dc85dfa654b74fbdf0025b"
+    },
+    {
+      "id": "I0948",
+      "title": "Checklist page",
+      "clearance": [
+        4.0,
+        2.0,
+        4.0,
+        2.0
+      ],
+      "sha256": "797152bd692ce367d09595e856f7dfd556e8b5edc3ef91100adba39b6ab07ae1"
+    },
+    {
+      "id": "I0949",
+      "title": "Content tag",
+      "clearance": [
+        3.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "62c3459854486b3b9542a6fa0b90da64ba41c598c66c0e10ec5c17cd851ff5cf"
+    },
+    {
+      "id": "I0950",
+      "title": "Wrapped package",
+      "clearance": [
+        2.5,
+        2.0,
+        2.5,
+        2.0
+      ],
+      "sha256": "a1b92ed5308aae1ed2579e5b38b15ab0d587015c761d99593400006b058e94bb"
+    },
+    {
+      "id": "I0951",
+      "title": "Action menu",
+      "clearance": [
+        4.0,
+        2.0,
+        4.0,
+        2.0
+      ],
+      "sha256": "d6d635b8e62cf64c070c7dfa14591a7917ffdd75184ab2bd4206471e9a4ebb41"
+    },
+    {
+      "id": "I0952",
+      "title": "Context menu",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "040c35fd8793c6405ba00690c1c1cb518b99a6def8fffe88f7dbf44e5ec09e00"
+    },
+    {
+      "id": "I0953",
+      "title": "Tabbed surface",
+      "clearance": [
+        2.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "sha256": "7deaa72a5ffdbc944a72f50cb8567b4632c20c40adc1d5aa1167576854f96a1c"
+    },
+    {
+      "id": "I0954",
+      "title": "Accordion rows",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "0d91e6c00c551ec1684228c4a05093d9408b366d66f7b0a914842747bfc388eb"
+    },
+    {
+      "id": "I0955",
+      "title": "Tooltip bubble",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "52acd3611a2d9551d6bffeb2a4e5921176b6d7716931b22fb757b52ff9cb6934"
+    },
+    {
+      "id": "I0956",
+      "title": "Dialog window",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "sha256": "0730769b2ca90fce2540ae24be5a4b940c96696162eaaae9ec75c1e956647634"
+    },
+    {
+      "id": "I0957",
+      "title": "Modal focus",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "3f3250dfc1d717c2f3596062a7f3d6b89d843fe65a59ce330aea827a79a71949"
+    },
+    {
+      "id": "I0958",
+      "title": "Bottom sheet",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "8860a9b598d79ce9ea30690de26fef03916ab0c4e6d199029505ce9b27cd85df"
+    },
+    {
+      "id": "I0959",
+      "title": "Side drawer",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "79ae6cc6706549e1378613a54658c4122a6db362f307ead6158e8d5b979316ce"
+    },
+    {
+      "id": "I0960",
+      "title": "Value slider",
+      "clearance": [
+        2.5,
+        11.0,
+        3.0,
+        11.0
+      ],
+      "sha256": "72c472a9490e16ae9b16208f63dc929046202e99334e520b9bf9cd2aff463a51"
+    },
+    {
+      "id": "I0961",
+      "title": "Toggle off",
+      "clearance": [
+        2.0,
+        7.0,
+        2.0,
+        7.0
+      ],
+      "sha256": "1ec922f80321b7e6cffe7f43c1d15d000b69ed6dcc0e1475db839302d25bd8f4"
+    },
+    {
+      "id": "I0962",
+      "title": "Toggle on",
+      "clearance": [
+        2.0,
+        7.0,
+        2.0,
+        7.0
+      ],
+      "sha256": "3a7ded73537a26ce690cc1e0b82a5b8ffdf9a189ee911d63f5c8bc46f6a61c60"
+    },
+    {
+      "id": "I0963",
+      "title": "Number stepper",
+      "clearance": [
+        2.0,
+        6.0,
+        2.0,
+        6.0
+      ],
+      "sha256": "8f00d18f562c4765f563ece5cf088f78c57c9816d2e7129f71d6ebabc8afbdb2"
+    },
+    {
+      "id": "I0964",
+      "title": "Segmented control",
+      "clearance": [
+        2.0,
+        7.0,
+        2.0,
+        7.0
+      ],
+      "sha256": "d8d1e2a9b830d3c8a0aee783a8df02692d55b9c6a9355dee97232751a66d7ed5"
+    },
+    {
+      "id": "I0965",
+      "title": "Dropdown choice",
+      "clearance": [
+        2.0,
+        7.0,
+        2.0,
+        7.0
+      ],
+      "sha256": "17a7d974dbcf85271bfcade34165d0bff8e50a66802e90a063ddeab73904b150"
+    },
+    {
+      "id": "I0966",
+      "title": "Radio row",
+      "clearance": [
+        2.0,
+        10.0,
+        2.0,
+        10.0
+      ],
+      "sha256": "edfc1ebde3162d14fa4201ae27105d2f633f7ae82890253b1c5a27a13ba3211e"
+    },
+    {
+      "id": "I0967",
+      "title": "Checkbox row",
+      "clearance": [
+        2.0,
+        10.0,
+        2.0,
+        10.0
+      ],
+      "sha256": "c9365f526dfc00db1b0279d994c1082e6fbda6ef8ab8176f821e1de9f4368e8a"
+    },
+    {
+      "id": "I0968",
+      "title": "Tool strip",
+      "clearance": [
+        2.0,
+        5.0,
+        2.0,
+        5.0
+      ],
+      "sha256": "8daef9f3a6d3c789419fa4f1fd0af8479dcf1ed0efc8383d7cffef7bc1963991"
+    },
+    {
+      "id": "I0969",
+      "title": "Command palette",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "eac7619aefb042276439dfa7e094add3d2deb420b52171414de425f06bc6268c"
+    },
+    {
+      "id": "I0970",
+      "title": "Scrollable panel",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "03217cf18514d983b47b4435eecaac9590c9c60ee036b669607d96b349e8dea3"
+    },
+    {
+      "id": "I0971",
+      "title": "Move window",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "bf0cd45539e89c0d8ca46e5434efc3073b9507d94c1b9516f1ebd3bd279f4797"
+    },
+    {
+      "id": "I0972",
+      "title": "Drag separator",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        4.0
+      ],
+      "sha256": "4a797a0fbe1fed45570f48d78669e5517d9226279e52ed5320adce7189993604"
+    },
+    {
+      "id": "I0973",
+      "title": "Skeleton placeholder",
+      "clearance": [
+        4.0,
+        5.0,
+        4.0,
+        4.0
+      ],
+      "sha256": "b14ba623e198dc42f4ace2d97137ff0850391ebfab715be10619fabd79e380e5"
+    },
+    {
+      "id": "I0974",
+      "title": "Pop-out panel",
+      "clearance": [
+        3.0,
+        3.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "165c6974c52b0fe30a689731248a8f5cf89e7efa7925474d0485cc47d05a6cec"
+    },
+    {
+      "id": "I0975",
+      "title": "Dismiss overlay",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "f3b5b66ff72cc08eacdfbb604819a9a22aa3a0cffbfe8745ffec6fd6c65ac99c"
+    },
+    {
+      "id": "I0976",
+      "title": "Tap",
+      "clearance": [
+        5.5,
+        2.0,
+        5.5,
+        2.0
+      ],
+      "sha256": "a6067b457f346c312c292224962423ded4e249c0c48ed0edc36e698a330357eb"
+    },
+    {
+      "id": "I0977",
+      "title": "Double tap",
+      "clearance": [
+        3.75,
+        2.0,
+        3.75,
+        2.0
+      ],
+      "sha256": "8c01f5eaaa2a78e3404e17f3fdf99078921cb09927ce4e480d2d04f729b02817"
+    },
+    {
+      "id": "I0978",
+      "title": "Long press",
+      "clearance": [
+        3.5,
+        2.0,
+        3.75,
+        2.0
+      ],
+      "sha256": "862777f059b4f5cbe389fc3c83567ce32bc030a2a4b00d15e68bcf3259a47cca"
+    },
+    {
+      "id": "I0979",
+      "title": "Swipe left",
+      "clearance": [
+        3.75,
+        3.25,
+        3.75,
+        3.0
+      ],
+      "sha256": "7500ee3844eaaa287427dfe061627ad836c85fcbc68b1aa9f0a1fc75abb7dbd0"
+    },
+    {
+      "id": "I0980",
+      "title": "Swipe right",
+      "clearance": [
+        3.75,
+        3.25,
+        3.75,
+        3.0
+      ],
+      "sha256": "e1a1cd7f35a7fa95ffbd80e2679db30957110223ae595ec633348cf16c4f8693"
+    },
+    {
+      "id": "I0981",
+      "title": "Swipe up",
+      "clearance": [
+        3.0,
+        3.75,
+        3.25,
+        3.75
+      ],
+      "sha256": "bf6a765c76a02da38c905b9ebe820af24a736c71796341eae029c5ab084b6d0f"
+    },
+    {
+      "id": "I0982",
+      "title": "Swipe down",
+      "clearance": [
+        3.0,
+        3.75,
+        3.25,
+        3.75
+      ],
+      "sha256": "1a8554c4df6eca20acb349b3c35c9c562799eca4e0c8346192f10ef1fbed243f"
+    },
+    {
+      "id": "I0983",
+      "title": "Drag object",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "3b865923728560b1f30a56c5e8cf5abf1ad20d7296354d95e4b4906cbe907a2e"
+    },
+    {
+      "id": "I0984",
+      "title": "Drop object",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "bff101ead3658636fd48f4d7c309cb59da4bc47a7465907ab0e51bf65e59f15a"
+    },
+    {
+      "id": "I0985",
+      "title": "Two-finger tap",
+      "clearance": [
+        5.0,
+        2.0,
+        5.0,
+        2.0
+      ],
+      "sha256": "bce9f12333a49579868354f166173b8f5403e9a24fdb5576b0290fafbd1e4229"
+    },
+    {
+      "id": "I0986",
+      "title": "Pinch inward",
+      "clearance": [
+        2.75,
+        8.75,
+        2.75,
+        8.75
+      ],
+      "sha256": "b0cd2f60bafa215121559ad31d878582341b7dae3f1e789b80e09509f1bb589f"
+    },
+    {
+      "id": "I0987",
+      "title": "Pinch outward",
+      "clearance": [
+        3.75,
+        3.75,
+        3.75,
+        3.75
+      ],
+      "sha256": "cc46849b07291f39d2e892ff13473780ed7d8d651eae2635591c0a35b0bdd869"
+    },
+    {
+      "id": "I0988",
+      "title": "Rotate clockwise",
+      "clearance": [
+        4.0,
+        5.25,
+        4.0,
+        4.0
+      ],
+      "sha256": "98454ffd757f02b323bf8ba31f782919dd788c5c7d81b61b7bf34c4c8d92069e"
+    },
+    {
+      "id": "I0989",
+      "title": "Rotate counterclockwise",
+      "clearance": [
+        4.0,
+        5.25,
+        4.0,
+        4.0
+      ],
+      "sha256": "fb83425136cae0144eed5ce57d4427060b41e89f274fa61386b01a49a450c4b3"
+    },
+    {
+      "id": "I0990",
+      "title": "Pan canvas",
+      "clearance": [
+        2.75,
+        2.0,
+        2.75,
+        2.0
+      ],
+      "sha256": "fc20b7171a8edf5b39e44a7b8247915138ae9911d57468e02afa8a0aa01e253d"
+    },
+    {
+      "id": "I0991",
+      "title": "Scroll vertically",
+      "clearance": [
+        7.0,
+        2.0,
+        7.0,
+        2.0
+      ],
+      "sha256": "24ec9222205e6a386d8444ef41d4ccf9b92ada8fea6c4bca308ae63a2c4e60b5"
+    },
+    {
+      "id": "I0992",
+      "title": "Scroll horizontally",
+      "clearance": [
+        2.0,
+        7.0,
+        2.0,
+        7.0
+      ],
+      "sha256": "eb0ed7c394a8a12bda375ddf31a25c9e0fa43c18d713ab1462edece33b94ef68"
+    },
+    {
+      "id": "I0993",
+      "title": "Grab object",
+      "clearance": [
+        2.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "befa8a56d647eba3308e9ecb4dbbd562d0e8c6b83226fef496f2ef5084b9276a"
+    },
+    {
+      "id": "I0994",
+      "title": "Release object",
+      "clearance": [
+        3.0,
+        2.5,
+        3.0,
+        3.0
+      ],
+      "sha256": "74ccaab78641256b5d942548c7c9068cdd9beec4d2271f443bf18b8ebbb12cde"
+    },
+    {
+      "id": "I0995",
+      "title": "Keyboard shortcut",
+      "clearance": [
+        2.0,
+        3.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "62b5dce791ca0acf8052d26ae9b0de6813df461cbb52ed63d75a5908d344fc14"
+    },
+    {
+      "id": "I0996",
+      "title": "Press return",
+      "clearance": [
+        4.0,
+        2.75,
+        3.75,
+        2.0
+      ],
+      "sha256": "b0239dd06afd5222fd146e7a56ea4a181bb886fb21e332373be67988e1f5376c"
+    },
+    {
+      "id": "I0997",
+      "title": "Escape key",
+      "clearance": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "sha256": "b61b2a227f624a33f56938a9fcceba1eb7f0650222a23c59425df66e46134931"
+    },
+    {
+      "id": "I0998",
+      "title": "Focus next",
+      "clearance": [
+        2.0,
+        6.0,
+        2.0,
+        6.0
+      ],
+      "sha256": "822836d595ccf679ecb06a1720a67f6d5dc1cfe6121adbb6b347d72ff7b39946"
+    },
+    {
+      "id": "I0999",
+      "title": "Focus previous",
+      "clearance": [
+        2.0,
+        6.0,
+        2.0,
+        6.0
+      ],
+      "sha256": "c9581d9e1d4282bad94a87ca5aef2ae4c13fc15b6418d1f0bf46ecbd358dd321"
+    },
+    {
+      "id": "I1000",
+      "title": "Gesture help",
+      "clearance": [
+        3.0,
+        2.0,
+        3.0,
+        2.0
+      ],
+      "sha256": "5282089f7ac412bca1f7dd627bc2bed238dc676557c14e6500bde9253e300da6"
+    }
+  ]
+}
