@@ -1934,3 +1934,35 @@ tasks:
     lock: false
     lane: "bugs"
     priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 4 verdict(s) with notes
+  - id: AB46
+    repo: "lemma-android"
+    title: "bug #46 Back minimises the floating mini browser (lemma-android issue #46)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
+  - id: AB47
+    repo: "lemma-android"
+    title: "bug #47 One launcher icon: Browser and Phone data in the Canary shortcut menu (lemma-android issue #47)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
+  - id: BB77
+    repo: "lemma-browser"
+    title: "bug #77 A single word in the address bar searches with the default engine (lemma-browser issue #77)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
+  - id: BB78
+    repo: "lemma-browser"
+    title: "bug #78 Mini browser shows the error page when a site cannot load (lemma-browser issue #78)"
+    wave: 9
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
