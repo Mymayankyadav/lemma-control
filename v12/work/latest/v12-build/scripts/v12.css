@@ -1,0 +1,334 @@
+/* Lemma v12 shell and design language.
+   One header system (hub, detail, focus, sheet), one mark in one place, one bottom
+   navigation and one rail, one tab style, one token table for day and night.
+   Loaded after the v9.4 styles; every rule is scoped to html[data-v12]. */
+
+/* ---------- 1. Tokens ---------- */
+html[data-v12] {
+  --v12-page: #FAF9F5; --v12-surface: #FFFFFF; --v12-sunken: #F0EEE6;
+  --v12-border: #D4D1C9; --v12-hairline: #E3E0D7; --v12-control-border: #73726C;
+  --v12-text: #141413; --v12-muted: #5E5D59; --v12-tertiary: #6C6B66;
+  --v12-accent: #A8476D; --v12-accent-soft: #F3E4E8; --v12-accent-ink: #7E3150; --v12-on-accent: #FFFFFF;
+  --v12-focus: #A8476D;
+  --v12-danger: #B83A2E; --v12-danger-soft: #F9EFEE;
+  --v12-info: #2F6DB5; --v12-info-soft: #E6EEFA;
+  --v12-success: #3C744A; --v12-success-soft: #EFF4F1;
+  --v12-warning: #935F04; --v12-warning-soft: #FBF0DC;
+  --v12-mark-tile: #F3E4E8; --v12-mark-ink: #A8476D;
+  --v12-art-panel: transparent; --v12-art-filter: none;
+  --v12-scrim: rgb(20 20 19 / .36);
+  --v12-shadow-nav: 0 2px 9px rgb(20 20 19 / .09), 0 6px 18px rgb(20 20 19 / .05);
+  --v12-shadow-sheet: 0 -6px 24px rgb(20 20 19 / .12);
+
+  --v12-status-h: 36px; --v12-bar-h: 56px; --v12-bar-h-lg: 64px;
+  --v12-inset: 8px; --v12-inset-lg: 24px; --v12-slot: 44px; --v12-icon: 22px;
+  --v12-mark-bar: 28px; --v12-mark-rail: 40px;
+  --v12-tab-h: 44px; --v12-tab-underline: 2.5px; --v12-strip-h: 52px;
+  --v12-nav-h: 64px; --v12-nav-inset: 20px; --v12-nav-side: 12px; --v12-nav-space: 92px; --v12-fab: 56px;
+  --v12-gesture-h: 18px;
+  --v12-rail-w: 80px; --v12-rail-w-xl: 240px;
+  --v12-r-xs: 8px; --v12-r-sm: 12px; --v12-r-md: 16px; --v12-r-lg: 20px; --v12-r-xl: 24px; --v12-r-pill: 999px;
+
+  --v12-font-ui: "Lemma v7 Instrument Sans", "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --v12-font-display: "Lemma v7 Newsreader", "Newsreader", Georgia, serif;
+  --v12-font-mono: "Lemma v7 IBM Plex Mono", "IBM Plex Mono", ui-monospace, monospace;
+  --v12-font-math: "Lemma v7 STIX Two Text", "Lemma v7 STIX Two Math", "STIX Two Text", serif;
+}
+html[data-v12][data-v12-mode="night"] {
+  --v12-page: #262624; --v12-surface: #30302E; --v12-sunken: #1F1E1D;
+  --v12-border: #50504D; --v12-hairline: #3D3D3A; --v12-control-border: #9C9A92;
+  --v12-text: #FAF9F5; --v12-muted: #C2C0B6; --v12-tertiary: #9C9A92;
+  --v12-accent: #D885A2; --v12-accent-soft: #443138; --v12-accent-ink: #F2B8CB; --v12-on-accent: #141413;
+  --v12-focus: #D885A2;
+  --v12-danger: #F28570; --v12-danger-soft: #403733;
+  --v12-info: #96BDE6; --v12-info-soft: #333C47;
+  --v12-success: #8BAF78; --v12-success-soft: #373A34;
+  --v12-warning: #E0A84F; --v12-warning-soft: #3C3629;
+  --v12-mark-tile: #443138; --v12-mark-ink: #F2B8CB;
+  --v12-art-panel: #30302E; --v12-art-filter: brightness(.85);
+  --v12-scrim: rgb(0 0 0 / .52);
+  --v12-shadow-nav: 0 2px 9px rgb(0 0 0 / .35), 0 6px 18px rgb(0 0 0 / .25);
+  --v12-shadow-sheet: 0 -6px 24px rgb(0 0 0 / .4);
+}
+
+/* ---------- 2. Page ---------- */
+html[data-v12], html[data-v12] body {
+  background: var(--v12-page) !important; background-image: none !important;
+}
+html[data-v12] body { margin: 0; overflow: hidden !important; }
+
+/* ---------- 3. Retired v9.4 chrome (kept in the DOM for traceability, never shown) ---------- */
+html[data-v12] [data-v12-retired],
+html[data-v12] .v91-app-status, html[data-v12] .v91-app-gesture,
+html[data-v12] .deck-quiet-ground, html[data-v12] .deck-ground-plane {
+  display: none !important;
+}
+
+/* ---------- 4. The content viewport ----------
+   The v9.4 page renders inside .v12-viewport, which is sized to the content area
+   between the v12 chrome. transform makes it the containing block for the page's own
+   fixed elements, and --v12-vh1 (1% of its height) replaces vh units in the page CSS. */
+html[data-v12] .v12-viewport {
+  position: fixed; z-index: 1; overflow: hidden; box-sizing: border-box;
+  top: var(--v12-vp-top); bottom: var(--v12-vp-bottom); left: var(--v12-vp-left); right: 0;
+  transform: translateZ(0); background: var(--v12-page);
+  --v91-status-height: 0px; --v91-dock-space: 0px; --v91-dock-inset: 0px; --v91-dock-height: 0px;
+  --v91-rail-width: 0px; --v91-gesture-height: var(--v12-vp-gesture, 0px);
+  --v7-rail-width: 0px; --v8-shell-rail-size: 0px; --pr-rail-width: 0px; --mn-rail-width: 0px;
+  --v7-safe-top: 0px; --v7-safe-bottom: 0px; --v7-dock-height: 0px; --v7-bottom-chrome: 0px;
+}
+html[data-v12] .v12-viewport > * { --v12-in-viewport: 1; }
+
+/* ---------- 5. Status bar (phone) ---------- */
+html[data-v12] .v12-status {
+  position: fixed; z-index: 60; inset: 0 0 auto 0; height: var(--v12-status-h); box-sizing: border-box;
+  display: flex; align-items: center; justify-content: space-between; padding: 0 20px 0 24px;
+  color: var(--v12-text); background: var(--v12-page); font: 600 14px/1 var(--v12-font-ui);
+  pointer-events: none; user-select: none;
+}
+html[data-v12] .v12-status-icons { display: inline-flex; gap: 6px; align-items: center; }
+html[data-v12] .v12-status-icons svg { display: block; width: 16px; height: 16px; }
+
+/* ---------- 6. App bar: one component, four tiers ---------- */
+html[data-v12] .v12-appbar {
+  position: fixed; z-index: 50; top: var(--v12-bar-top, var(--v12-status-h)); left: var(--v12-bar-left, 0px); right: 0;
+  height: var(--v12-bar-h); box-sizing: border-box; padding: 0 var(--v12-inset);
+  display: flex; align-items: center; gap: 4px;
+  background: var(--v12-page); color: var(--v12-text);
+  border-bottom: 1px solid var(--v12-hairline); font-family: var(--v12-font-ui);
+}
+html[data-v12] .v12-slot {
+  flex: 0 0 var(--v12-slot); width: var(--v12-slot); height: var(--v12-slot); min-width: var(--v12-slot);
+  display: inline-grid; place-items: center; position: relative; box-sizing: border-box;
+  margin: 0; padding: 0; border: 0; border-radius: var(--v12-r-sm); background: transparent;
+  color: var(--v12-text); text-decoration: none; cursor: pointer;
+}
+html[data-v12] .v12-slot .v12-icon { width: var(--v12-icon); height: var(--v12-icon); }
+html[data-v12] .v12-slot .v12-mark { width: var(--v12-mark-bar); height: var(--v12-mark-bar); display: block; }
+html[data-v12] .v12-badge {
+  position: absolute; top: 3px; left: 24px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px;
+  border-radius: var(--v12-r-pill); background: var(--v12-accent); color: var(--v12-on-accent);
+  font: 700 12px/18px var(--v12-font-ui); text-align: center; letter-spacing: 0;
+  box-shadow: 0 0 0 2px var(--v12-page);
+}
+html[data-v12] .v12-titles { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 4px; }
+html[data-v12] .v12-title {
+  margin: 0; font: 600 18px/24px var(--v12-font-ui); letter-spacing: 0; color: var(--v12-text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+html[data-v12] .v12-sub {
+  margin: 0; font: 400 12px/16px var(--v12-font-ui); color: var(--v12-muted);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+html[data-v12] .v12-actions { display: flex; align-items: center; gap: 0; margin-left: auto; flex: 0 0 auto; }
+html[data-v12] .v12-appbar[data-tier="detail"] .v12-title { font-size: 17px; line-height: 22px; }
+html[data-v12] .v12-appbar[data-tier="focus"] .v12-titles { align-items: center; text-align: center; }
+html[data-v12] .v12-appbar[data-tier="focus"] .v12-title { font-size: 15px; line-height: 20px; }
+html[data-v12] .v12-appbar[data-tier="focus"] .v12-actions { min-width: var(--v12-slot); justify-content: flex-end; }
+html[data-v12] .v12-action-chip {
+  height: 32px; box-sizing: border-box; padding: 0 10px; border-radius: var(--v12-r-pill);
+  border: 1px solid var(--v12-border); display: inline-flex; align-items: center; gap: 6px;
+  font: 500 13px/1 var(--v12-font-mono); color: var(--v12-text); background: var(--v12-surface);
+}
+html[data-v12] .v12-action-chip .v12-icon { width: 16px; height: 16px; }
+
+/* Sheet tier: the bar sits on the sheet itself */
+html[data-v12] .v12-sheet-head {
+  position: relative; height: var(--v12-bar-h); box-sizing: border-box; display: flex; align-items: center;
+  padding: 0 var(--v12-inset) 0 16px; gap: 4px; background: var(--v12-surface); color: var(--v12-text);
+  border-bottom: 1px solid var(--v12-hairline); font-family: var(--v12-font-ui);
+  border-radius: var(--v12-r-xl) var(--v12-r-xl) 0 0;
+}
+html[data-v12] .v12-sheet-head .v12-title { font-size: 18px; }
+html[data-v12] .v12-grabber {
+  position: absolute; top: 6px; left: 50%; width: 36px; height: 4px; margin-left: -18px;
+  border-radius: 2px; background: var(--v12-border);
+}
+html[data-v12] .v12-sheet {
+  position: fixed; z-index: 55; left: 0; right: 0; bottom: 0; top: var(--v12-sheet-top, 260px);
+  display: flex; flex-direction: column; background: var(--v12-surface);
+  border-radius: var(--v12-r-xl) var(--v12-r-xl) 0 0; box-shadow: var(--v12-shadow-sheet); overflow: hidden;
+}
+html[data-v12] .v12-sheet-body { flex: 1 1 auto; overflow: hidden; position: relative; }
+html[data-v12] .v12-scrim { position: fixed; z-index: 54; inset: 0; background: var(--v12-scrim); }
+
+/* ---------- 7. Top bar on tablet and desktop (64 px, no mark) ---------- */
+html[data-v12][data-v12-device="tablet"] .v12-appbar,
+html[data-v12][data-v12-device="desktop"] .v12-appbar {
+  top: 0; left: var(--v12-rail-actual); height: var(--v12-bar-h-lg); padding: 0 calc(var(--v12-inset-lg) - 10px) 0 var(--v12-inset-lg);
+}
+html[data-v12][data-v12-device="tablet"] .v12-appbar .v12-title,
+html[data-v12][data-v12-device="desktop"] .v12-appbar .v12-title { font-size: 21px; line-height: 28px; }
+html[data-v12][data-v12-device="tablet"] .v12-appbar[data-tier="focus"] .v12-title,
+html[data-v12][data-v12-device="desktop"] .v12-appbar[data-tier="focus"] .v12-title { font-size: 17px; line-height: 22px; }
+html[data-v12][data-v12-device="tablet"] .v12-appbar[data-lead="none"],
+html[data-v12][data-v12-device="desktop"] .v12-appbar[data-lead="none"] { padding-left: var(--v12-inset-lg); }
+
+/* ---------- 8. Bottom navigation (phone) ---------- */
+html[data-v12] .v12-nav {
+  position: fixed; z-index: 50; left: var(--v12-nav-side); right: var(--v12-nav-side); bottom: var(--v12-nav-inset);
+  height: var(--v12-nav-h); display: flex; align-items: center; gap: 8px; font-family: var(--v12-font-ui);
+}
+html[data-v12] .v12-nav-bar {
+  flex: 1 1 auto; height: 100%; box-sizing: border-box; display: grid; grid-template-columns: repeat(5, 1fr);
+  align-items: center; padding: 0 4px; background: var(--v12-surface); border: 1px solid var(--v12-hairline);
+  border-radius: var(--v12-r-xl); box-shadow: var(--v12-shadow-nav);
+}
+html[data-v12] .v12-nav-item {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  height: 56px; min-width: 44px; color: var(--v12-muted); text-decoration: none; border-radius: var(--v12-r-md);
+}
+html[data-v12] .v12-nav-pill {
+  position: relative; width: 48px; height: 28px; display: grid; place-items: center; border-radius: var(--v12-r-pill);
+}
+html[data-v12] .v12-nav-item .v12-icon { width: var(--v12-icon); height: var(--v12-icon); }
+html[data-v12] .v12-nav-label { font: 500 12px/14px var(--v12-font-ui); letter-spacing: 0; white-space: nowrap; }
+html[data-v12] .v12-nav-item[aria-current="page"] { color: var(--v12-accent-ink); }
+html[data-v12] .v12-nav-item[aria-current="page"] .v12-nav-pill { background: var(--v12-accent-soft); }
+html[data-v12] .v12-nav-item[aria-current="page"] .v12-nav-label { font-weight: 600; }
+html[data-v12] .v12-nav-count {
+  position: absolute; top: -5px; left: 29px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px;
+  border-radius: var(--v12-r-pill); background: var(--v12-accent); color: var(--v12-on-accent);
+  font: 700 12px/18px var(--v12-font-ui); text-align: center; box-shadow: 0 0 0 2px var(--v12-surface);
+}
+html[data-v12] .v12-fab {
+  flex: 0 0 var(--v12-fab); width: var(--v12-fab); height: var(--v12-fab); border: 0; padding: 0;
+  display: grid; place-items: center; border-radius: 18px; background: var(--v12-accent); color: var(--v12-on-accent);
+  box-shadow: var(--v12-shadow-nav);
+}
+html[data-v12] .v12-fab .v12-icon { width: var(--v12-icon); height: var(--v12-icon); }
+html[data-v12] .v12-gesture {
+  position: fixed; z-index: 61; left: 0; right: 0; bottom: 0; height: var(--v12-gesture-h);
+  display: flex; align-items: center; justify-content: center; pointer-events: none;
+}
+html[data-v12] .v12-gesture::after { content: ""; width: 108px; height: 4px; border-radius: 2px; background: var(--v12-text); opacity: .55; }
+
+/* Browser: the browser toolbar takes the navigation band (same position, height, radius and items) */
+html[data-v12] .v12-nav[data-kind="browser"] .v12-nav-bar { grid-template-columns: repeat(5, 1fr); }
+html[data-v12] .v12-nav[data-kind="browser"] .v12-nav-item[aria-disabled="true"] { color: var(--v12-tertiary); opacity: .6; }
+html[data-v12] .v12-tabcount {
+  position: absolute; inset: 0; display: grid; place-items: center; font: 700 11.5px/1 var(--v12-font-ui); color: currentColor;
+}
+html[data-v12] .v12-omnibox {
+  position: fixed; z-index: 50; left: var(--v12-nav-side); right: var(--v12-nav-side);
+  bottom: calc(var(--v12-nav-inset) + var(--v12-nav-h) + 8px); height: 48px; box-sizing: border-box;
+  display: flex; align-items: center; gap: 10px; padding: 0 6px 0 14px; border-radius: var(--v12-r-pill);
+  background: var(--v12-sunken); border: 1px solid var(--v12-hairline); color: var(--v12-text);
+  font: 500 15px/1 var(--v12-font-ui);
+}
+html[data-v12] .v12-omnibox .v12-icon { width: 18px; height: 18px; color: var(--v12-muted); flex: 0 0 auto; }
+html[data-v12] .v12-omnibox span { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html[data-v12] .v12-omnibox .v12-slot { width: 40px; height: 40px; min-width: 40px; flex-basis: 40px; }
+html[data-v12] .v12-omnibox .v12-slot .v12-icon { width: 18px; height: 18px; }
+
+/* ---------- 9. Rail (tablet 80 px) and expanded rail (desktop 240 px) ---------- */
+html[data-v12] .v12-rail {
+  position: fixed; z-index: 50; top: 0; bottom: 0; left: 0; width: var(--v12-rail-actual); box-sizing: border-box;
+  display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0 16px;
+  background: var(--v12-page); border-right: 1px solid var(--v12-hairline); font-family: var(--v12-font-ui);
+}
+html[data-v12] .v12-rail-home { width: 56px; height: 56px; display: grid; place-items: center; border-radius: var(--v12-r-md); }
+html[data-v12] .v12-rail-home .v12-mark { width: var(--v12-mark-rail); height: var(--v12-mark-rail); display: block; }
+html[data-v12] .v12-rail .v12-fab { margin: 8px 0 12px; }
+html[data-v12] .v12-rail-item {
+  width: 72px; height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  color: var(--v12-muted); text-decoration: none; border-radius: var(--v12-r-md); position: relative;
+}
+html[data-v12] .v12-rail-item .v12-nav-pill { width: 56px; height: 32px; }
+html[data-v12] .v12-rail-item .v12-icon { width: var(--v12-icon); height: var(--v12-icon); }
+html[data-v12] .v12-rail-item .v12-nav-label { font: 500 12px/14px var(--v12-font-ui); }
+html[data-v12] .v12-rail-item[aria-current="page"] { color: var(--v12-accent-ink); }
+html[data-v12] .v12-rail-item[aria-current="page"] .v12-nav-pill { background: var(--v12-accent-soft); }
+html[data-v12] .v12-rail-item[aria-current="page"] .v12-nav-label { font-weight: 600; }
+html[data-v12] .v12-rail-item .v12-nav-count { left: 34px; top: -4px; box-shadow: 0 0 0 2px var(--v12-page); }
+html[data-v12] .v12-rail-lockup { display: none; }
+html[data-v12][data-v12-device="desktop"] .v12-rail { align-items: stretch; padding: 16px 16px 20px; }
+html[data-v12][data-v12-device="desktop"] .v12-rail-home { display: none; }
+html[data-v12][data-v12-device="desktop"] .v12-rail-lockup {
+  display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 8px; color: var(--v12-text); text-decoration: none;
+}
+html[data-v12][data-v12-device="desktop"] .v12-rail-lockup .v12-mark { width: var(--v12-mark-rail); height: var(--v12-mark-rail); display: block; }
+html[data-v12][data-v12-device="desktop"] .v12-rail-lockup span { font: 500 24px/1 var(--v12-font-display); letter-spacing: -.01em; }
+html[data-v12][data-v12-device="desktop"] .v12-rail .v12-fab {
+  width: auto; height: 48px; margin: 12px 0 16px; border-radius: var(--v12-r-md); display: flex; gap: 10px;
+  justify-content: flex-start; padding: 0 16px; font: 600 15px/1 var(--v12-font-ui);
+}
+html[data-v12][data-v12-device="desktop"] .v12-rail .v12-fab .v12-fab-label { display: inline; }
+html[data-v12] .v12-fab-label { display: none; }
+html[data-v12][data-v12-device="desktop"] .v12-rail-item {
+  width: auto; height: 48px; flex-direction: row; justify-content: flex-start; gap: 12px; padding: 0 12px;
+}
+html[data-v12][data-v12-device="desktop"] .v12-rail-item .v12-nav-pill { width: 24px; height: 24px; background: transparent !important; }
+html[data-v12][data-v12-device="desktop"] .v12-rail-item .v12-nav-label { font: 500 15px/1 var(--v12-font-ui); }
+html[data-v12][data-v12-device="desktop"] .v12-rail-item[aria-current="page"] { background: var(--v12-accent-soft); }
+html[data-v12][data-v12-device="desktop"] .v12-rail-item[aria-current="page"] .v12-nav-label { font-weight: 600; }
+html[data-v12][data-v12-device="desktop"] .v12-rail-item .v12-nav-count { position: static; margin-left: auto; box-shadow: none; }
+
+/* ---------- 10. One tab style (underline row, 44 high, 15 px) ---------- */
+html[data-v12] :is(.v7-hub-tabs, .v8-shell-money-tabs, .v12-tabs, .pr-tabs, .br-tabs, .v7-path-tabs, [role="tablist"]):not([data-v12-chips]) {
+  display: flex !important; align-items: stretch !important; gap: 20px !important; height: var(--v12-tab-h) !important;
+  min-height: var(--v12-tab-h) !important; box-sizing: border-box !important; padding: 0 16px !important; margin: 0 !important;
+  border: 0 !important; border-bottom: 1px solid var(--v12-hairline) !important; border-radius: 0 !important;
+  background: transparent !important; box-shadow: none !important; overflow-x: auto; overflow-y: hidden; scrollbar-width: none;
+  flex-wrap: nowrap !important;
+}
+html[data-v12] :is(.v7-hub-tabs, .v8-shell-money-tabs, .v12-tabs, .pr-tabs, .br-tabs, .v7-path-tabs, [role="tablist"]):not([data-v12-chips]) > :is(a, button, [role="tab"]) {
+  position: relative !important; display: inline-flex !important; align-items: center !important; gap: 6px !important;
+  height: var(--v12-tab-h) !important; min-height: var(--v12-tab-h) !important; padding: 0 !important; margin: 0 !important;
+  flex: 0 0 auto !important; border: 0 !important; border-radius: 0 !important; background: transparent !important;
+  box-shadow: none !important; color: var(--v12-muted) !important; font: 500 15px/20px var(--v12-font-ui) !important;
+  letter-spacing: 0 !important; text-decoration: none !important; white-space: nowrap !important; min-width: 0 !important; width: auto !important;
+}
+html[data-v12] :is(.v7-hub-tabs, .v8-shell-money-tabs, .v12-tabs, .pr-tabs, .br-tabs, .v7-path-tabs, [role="tablist"]):not([data-v12-chips]) > :is(a, button, [role="tab"]):is([aria-current="page"], [aria-selected="true"], .is-active, .active) {
+  color: var(--v12-text) !important; font-weight: 600 !important;
+}
+html[data-v12] :is(.v7-hub-tabs, .v8-shell-money-tabs, .v12-tabs, .pr-tabs, .br-tabs, .v7-path-tabs, [role="tablist"]):not([data-v12-chips]) > :is(a, button, [role="tab"]):is([aria-current="page"], [aria-selected="true"], .is-active, .active)::after {
+  content: "" !important; position: absolute !important; left: 0 !important; right: 0 !important; bottom: 0 !important; top: auto !important;
+  height: var(--v12-tab-underline) !important; border-radius: 2px 2px 0 0 !important; background: var(--v12-accent) !important;
+  display: block !important; width: auto !important; transform: none !important; opacity: 1 !important;
+}
+/* Filters under tabs are chips, never a second tab row */
+html[data-v12] [data-v12-chips] {
+  display: flex !important; gap: 8px !important; padding: 8px 16px !important; margin: 0 !important; border: 0 !important;
+  background: transparent !important; overflow-x: auto; scrollbar-width: none; flex-wrap: nowrap !important; box-shadow: none !important;
+}
+html[data-v12] [data-v12-chips] > :is(a, button, [role="tab"]) {
+  display: inline-flex !important; align-items: center !important; height: 36px !important; min-height: 36px !important;
+  padding: 0 14px !important; border-radius: var(--v12-r-pill) !important; border: 1px solid var(--v12-border) !important;
+  background: var(--v12-surface) !important; color: var(--v12-text) !important; font: 500 14px/1 var(--v12-font-ui) !important;
+  text-decoration: none !important; white-space: nowrap !important; flex: 0 0 auto !important; box-shadow: none !important;
+}
+html[data-v12] [data-v12-chips] > :is(a, button, [role="tab"]):is([aria-current="page"], [aria-selected="true"], .is-active, .active) {
+  background: var(--v12-accent-soft) !important; border-color: transparent !important; color: var(--v12-accent-ink) !important; font-weight: 600 !important;
+}
+html[data-v12] [data-v12-chips] > *::after { display: none !important; }
+
+/* ---------- 11. Design-language normalisation inside pages ---------- */
+html[data-v12] .v12-viewport {
+  --v91-page: var(--v12-page); --v91-surface: var(--v12-surface); --v91-sunken: var(--v12-sunken);
+  --v91-border: var(--v12-border); --v91-control-border: var(--v12-control-border); --v91-text: var(--v12-text);
+  --v91-muted: var(--v12-muted); --v91-tertiary: var(--v12-tertiary); --v91-accent: var(--v12-accent);
+  --v91-accent-soft: var(--v12-accent-soft); --v91-accent-ink: var(--v12-accent-ink); --v91-on-accent: var(--v12-on-accent);
+  --v91-focus: var(--v12-focus); --v91-danger: var(--v12-danger); --v91-danger-soft: var(--v12-danger-soft);
+  --v91-info: var(--v12-info); --v91-info-soft: var(--v12-info-soft); --v91-success: var(--v12-success);
+  --v91-success-soft: var(--v12-success-soft); --v91-warning: var(--v12-warning); --v91-warning-soft: var(--v12-warning-soft);
+  font-family: var(--v12-font-ui);
+}
+/* Text never under 12 px in the shell */
+html[data-v12] :is(.v12-appbar, .v12-nav, .v12-rail, .v12-sheet-head) * { min-height: 0; }
+
+/* ---------- 12. Artwork ---------- */
+html[data-v12] .v12-art {
+  display: block; margin: 16px auto; max-width: 100%; height: auto; border-radius: var(--v12-r-md);
+  background: var(--v12-art-panel); filter: var(--v12-art-filter);
+}
+html[data-v12] .v12-art-hero { width: 240px; max-height: 180px; }
+html[data-v12] .v12-art-empty { width: 180px; }
+html[data-v12] .v12-art-accent { width: 108px; margin: 0; }
+html[data-v12][data-v12-mode="night"] .v12-art { padding: 8px; box-sizing: border-box; }
+html[data-v12][data-v12-show-artwork="off"] .v12-art { display: none !important; }
+html[data-v12][data-v12-show-artwork="off"] [data-v12-art="decorative"] { display: none !important; }
+html[data-v12] [data-v12-art="behind-text"] { display: none !important; }
+
+/* ---------- 13. Focus ring ---------- */
+html[data-v12] :is(.v12-slot, .v12-nav-item, .v12-rail-item, .v12-fab):focus-visible { outline: 2px solid var(--v12-focus); outline-offset: 2px; }
