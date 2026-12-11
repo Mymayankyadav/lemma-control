@@ -24,7 +24,7 @@ Mayank, 7 Dec 2026: every check that needs Mayank goes here, and he runs them to
 - [x] P1/P2: private release repo and signing key; install the private release over the current app and confirm your data stays. (8 Dec 2026: release-v1, Lemma 3.0.1, installed over the old app with your data kept)
 
 ## Beta 2 (v9 features and the new look; Mayank, 8 Dec 2026)
-Run these once Beta 2 is feature-complete, in the canary app on the POCO and on the website or iPad (Settings › Beta testing on, so `v8Look` and the other Beta 2 flags are on).
+Run these once Beta 2 is feature-complete, in the canary app on the POCO and on the website or iPad (Settings › Beta testing on, so `v8Look` and the other Beta 2 flags are on). Feature-complete on 11 Dec 2026: Lemma Canary 2.0.10 (canary-20261211-10, lemma-android e12f69b) has every Beta 2 task.
 
 ### POCO, beta app
 - [ ] OS-F5 and A23: search an open tab and a bookmark in the Lemma bar; turn Search suggestions off in Settings › Browser and check suggestions stop; long-press the app icon › Search Lemma. (OS-F5 merged 9 Dec, #2053; A23 merged 8 Dec.)
@@ -43,6 +43,10 @@ Run these once Beta 2 is feature-complete, in the canary app on the POCO and on 
 - [ ] A24 and B39: open a link from the tutor, dock it, type to the tutor, minimise to a bubble, restore. (A24 merged 9 Dec, lemma-android #29; B39 merged 10 Dec in BF5, lemma-browser #51.)
 - [ ] OS-L48: Reader › select a word › Look up (opens in the mini browser). (OS-L48 merged 9 Dec, #2056.)
 - [ ] B40: start a Drive task, check the band and Stop, approve a step with the countdown, and compare with the v8 Drive screens (lemma-control branch assets-v9, plan/v9/v8-reference/screens/native-drive-phone-*.png). (B40 merged 9 Dec, lemma-browser #28.)
+- [ ] B41 and OS-L59: share a photo from Gallery to Lemma; the question waits as a draft until Send, Discard clears it for good, and multi-line text keeps its line breaks. (B41 merged 11 Dec, lemma-browser #75; OS-L59 merged 11 Dec, #2168.)
+- [ ] A27 and B34: start a Drive session on the website, open the Watch view on the phone and see it follow the selected session; open the chat from the Companion. (A27 merged 11 Dec, lemma-android #45.)
+- [ ] A27, B37 and OS-L60: ask where a photo comes from on an allowed site; start or change a Drive session and check that access the new rules no longer allow is refused. (OS-L60 merged 11 Dec, #2169.)
+- [ ] A27: share a link, text and a photo to Lemma from other apps; each appears in captures.
 
 - [ ] OS-L50: Settings › Appearance: turn Muted background off and on; look at Money, Settings, Life and the Reader in day and night (no grid anywhere). Approve or reject the v8 golden candidates (Control sends the images).
 - [ ] OS-L51: the dock shows Today · Study · Money · Browser · More; Browser opens your last tab; switch to Option A in Settings › Beta and back. (OS-L51 merged 9 Dec, #2061.)
