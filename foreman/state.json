@@ -1101,12 +1101,9 @@
   "date": "2026-12-11"
  },
  "digest": {
-  "escalations": [
-   "claude:A27:ready:",
-   "claude:B41:fixing:2ab1cdc"
-  ],
-  "last_at": "2026-12-11T03:31:33.060918+00:00",
-  "last_slot": "2026-12-11T09:00:00+05:30",
+  "escalations": [],
+  "last_at": "2026-12-11T15:31:06.075640+00:00",
+  "last_slot": "2026-12-11T21:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -1124,6 +1121,7 @@
    "after:A24",
    "after:A25",
    "after:A26",
+   "after:A27",
    "after:B28",
    "after:B29",
    "after:B30",
@@ -1136,6 +1134,7 @@
    "after:B37",
    "after:B38",
    "after:B40",
+   "after:B41",
    "after:OS-L50",
    "after:OS-L51",
    "after:OS-L52",
@@ -1144,13 +1143,14 @@
    "after:OS-L56",
    "after:OS-L57",
    "after:OS-L58",
-   "after:OS-L59"
+   "after:OS-L59",
+   "after:OS-L60"
   ],
   "urgent": {}
  },
  "hashes": {
-  "board": "6a15ab14ce389fa7",
-  "prompts": "47aa1e5f0a96fb73"
+  "board": "27f934d310b7480f",
+  "prompts": "5e99cb411a5115a0"
  },
  "main_red_since": {},
  "merged": {
@@ -14649,6 +14649,14 @@
    "since": "2026-12-10T10:04:59.408562+00:00",
    "state": "done"
   },
+  "AB46": {
+   "since": "2026-12-11T15:31:06.075640+00:00",
+   "state": "ready"
+  },
+  "AB47": {
+   "since": "2026-12-11T15:31:06.075640+00:00",
+   "state": "ready"
+  },
   "AF1": {
    "since": "2026-12-07T16:21:46.557346+00:00",
    "state": "done"
@@ -14884,6 +14892,14 @@
   "BB62": {
    "since": "2026-12-10T12:10:42.212282+00:00",
    "state": "red"
+  },
+  "BB77": {
+   "since": "2026-12-11T15:31:06.075640+00:00",
+   "state": "building"
+  },
+  "BB78": {
+   "since": "2026-12-11T15:31:06.075640+00:00",
+   "state": "building"
   },
   "BF1": {
    "since": "2026-12-06T12:37:02.915895+00:00",

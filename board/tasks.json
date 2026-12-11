@@ -714,6 +714,48 @@
    ],
    "title": "Harden A19: reviewers' notes from #24 (lemma-android issue #34) 🔒"
   },
+  "AB46": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/MainActivity.java",
+    "app/browser/src/main/java/io/github/mymayankyadav/lemma/browser/mini/MiniBrowserLayer.java",
+    "tests/android/java/io/github/mymayankyadav/lemma/browser/mini/MiniBackTest.java",
+    "docs/current/bug-46.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #46 Back minimises the floating mini browser (lemma-android issue #46)"
+  },
+  "AB47": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/main/AndroidManifest.xml",
+    "android/app/src/canary/AndroidManifest.xml",
+    "android/app/src/canary/res/xml/shortcuts.xml",
+    "android/app/src/canary/res/values/strings.xml",
+    "android/app/build.gradle",
+    "app/browser/test/manifest_test.py",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/BrowserEntryInstrumentation.java",
+    "docs/current/A12.md",
+    "docs/current/A13.md",
+    "docs/current/A14.md",
+    "docs/current/AF2.md",
+    "docs/current/bug-47.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #47 One launcher icon: Browser and Phone data in the Canary shortcut menu (lemma-android issue #47)"
+  },
   "AF1": {
    "dependencies": [
     "androidx.room:room-common 2.7.2",
@@ -2233,6 +2275,39 @@
     "outside protected paths"
    ],
    "title": "Harden BF1: reviewers' notes from #14 (lemma-browser issue #62)"
+  },
+  "BB77": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/ask/src/main/java/org/lemma/browser/shell/omnibox/SuggestionProvider.kt",
+    "browser-shell/src/test/java/org/lemma/browser/shell/omnibox/OmniboxInputTest.kt",
+    "docs/current/bug-77.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #77 A single word in the address bar searches with the default engine (lemma-browser issue #77)"
+  },
+  "BB78": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/mini/src/main/java/org/lemma/browser/shell/mini/MiniTabBinding.kt",
+    "browser-shell/mini/src/main/java/org/lemma/browser/shell/mini/MiniBrowserView.kt",
+    "browser-shell/src/test/java/org/lemma/browser/shell/mini/MiniLoadFailureTest.kt",
+    "docs/current/bug-78.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #78 Mini browser shows the error page when a site cannot load (lemma-browser issue #78)"
   },
   "BF1": {
    "dependencies": [
