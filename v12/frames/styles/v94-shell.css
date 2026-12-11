@@ -1,0 +1,15 @@
+/* The illustration is large; the action glyph is an ordinary 18 px icon.
+   The original overbroad art selector is also corrected in the build input. */
+html[data-v94] .v93-empty-home > [data-v94-empty-art] > svg {
+  inline-size: 100px;
+  block-size: 90px;
+}
+html[data-v94] .v93-empty-home > [data-v94-capture-action] {
+  min-block-size: 44px;
+  margin-block-start: 6px;
+}
+html[data-v94] .v93-empty-home > [data-v94-capture-action] > svg {
+  inline-size: 18px;
+  block-size: 18px;
+  flex: none;
+}

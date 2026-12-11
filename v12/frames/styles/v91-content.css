@@ -1,0 +1,24 @@
+html[data-v91] :is(.v7-card-title,.mn-panel>h2,.mn-panel>h3,.pr-card>h2,.pr-card>h3,.cp-card>h2,.cp-card>h3) {
+ font-family:var(--v91-ui)!important;font-size:1.0625rem;line-height:1.35;font-weight:600;
+}
+html[data-v91] .v91-navigation-summary {display:grid;gap:12px;min-width:0}
+html[data-v91] .v91-navigation-summary>p {margin:0}
+html[data-v91] .v91-navigation-title {font-weight:600;color:var(--v91-text)}
+html[data-v91] .v91-navigation-summary>.pr-btn {justify-self:start}
+html[data-v91] .v91-local-pan {max-width:100%;min-width:0;overflow-x:auto!important;overscroll-behavior-inline:contain;scrollbar-width:thin}
+html[data-v91] .v91-facts {min-width:0;max-width:100%}
+html[data-v91] .v91-facts>div {min-width:0;gap:12px}
+html[data-v91] .v91-facts :is(dt,dd) {min-width:0;max-width:100%;overflow-wrap:break-word}
+html[data-v91] .v91-facts dd {font-family:var(--v91-ui);line-height:1.4}
+html[data-v91] :is(.pr-rows,.mn-rows) {min-width:0;max-width:100%}
+html[data-v91] :is(.pr-row-copy,.mn-row-copy,.pr-row-copy>strong,.mn-row-main,.mn-row-copy>strong) {min-width:0;overflow-wrap:break-word}
+html[data-v91] :is(.pr-row-end,.mn-row-end) {flex-shrink:0}
+html[data-v91] :is(.pr-card,.mn-panel,.cp-card)>.v91-action-group {margin-top:12px}
+html[data-v91] .pr-card .pr-tools {max-width:100%}
+html[data-v91][data-v91-device=phone] .v91-action-group.v91-memory-actions {
+ grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,.8fr)!important;
+}
+html[data-v91][data-v4-area="money"] .mn-metric>strong {
+ font-size:clamp(1.25rem,calc(5.3 * var(--v12-vw1, 1vw)),1.75rem);line-height:1.2;font-variant-numeric:tabular-nums;
+}
+html[data-v91] .v91-overlap-caption {margin:12px 0 8px;color:var(--v91-muted);font:400 14px/1.5 var(--v91-ui)}
