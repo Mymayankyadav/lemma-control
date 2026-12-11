@@ -11,7 +11,7 @@ Control, 11 Dec 2026. A27's provenance chat (`docs/current/A27-provenance.md` on
 ## Specification
 
 Done =
-- **Epoch.** New table `lemma_life.site_access_epochs (user_id uuid primary key references auth.users on delete cascade, epoch bigint not null default 1 check (epoch >= 1), changed_at timestamptz not null default now())`. It revokes insert, update, delete and truncate from `anon, authenticated` (bug #1094). It has one RLS select policy for the first-party owner (`user_id = (select lemma_life.first_party_owner())`).
+- **Epoch.** New table `lemma_life.site_access_epochs (user_id uuid primary key references auth.users on delete cascade, epoch bigint not null default 1 check (epoch >= 1), changed_at timestamptz not null default now())`. It lives in the private `lemma_life` schema, which the Data API never exposes. Follow os_l38's pattern for `lemma_life.site_access_requests`: `alter table … enable row level security`, no policies, no grants and no revoke. `scope`'s MIGRATION-ADDITIVE check accepts a revoke only on a new `public` table. Only security-definer functions read the table.
 - **Advancing.** The owner's epoch advances (`epoch + 1`, `changed_at = now()`) in the same transaction as each of these, by new `after` triggers that call one new `lemma_life.advance_site_access_epoch(uuid)` function:
   - an insert or update on `lemma_life.rule_policy_revisions`. This already covers site-rule edits, legacy `life_site_rules` writes and group membership edits, which call `lemma_life.advance_rule_edit_revision`;
   - an insert or delete on `public.life_site_groups`, and an update of its `sites`;
@@ -40,7 +40,7 @@ Done =
 - `docs/current/OS-L60.md` records the table, the triggers, the RPC, the contract and the `site_access_epoch` broadcast A27 listens for.
 
 Tests:
-- SQL tests in the existing harness: every advancing case; a change that must not advance (another owner, a `device` key insert); RLS (another owner and anon cannot read the row); the RPC's refusals (wrong owner, another owner's phone, no active rules key, revoked device key); the broadcast call when a `realtime.send` stub exists;
+- SQL tests in the existing harness: every advancing case; a change that must not advance (another owner, a `device` key insert); no direct table access for `anon` or `authenticated`; the RPC's refusals (wrong owner, another owner's phone, no active rules key, revoked device key); the broadcast call when a `realtime.send` stub exists;
 - a contract test in `tests/unit/contracts/`.
 
 Never delete, skip or loosen a test.
