@@ -2160,6 +2160,7 @@ tasks:
     needs: []
     lock: true   # it moves the entry to Watch with Claude and Let Claude drive into the menu; approvals must stay as they are
     lane: "roadmap"
+    pr: 60
     priority: 1   # Mayank, 12 Dec 2026: "Yes, file it" (the browser's grey Picture in picture button and session pane, emulator walk run 48981509361); built by Control (owner-setup-control), code may come from a main-chat helper
     crew: "claude"   # Owner's workflow, 12 Dec 2026: a main-chat helper builds, Control integrates and starts the Claude reviewers; no GPT orders
     owner_after_merge: "In the Canary with Beta testing on, open the browser: only the v12 bar, the address bar and the band show. Menu has Picture-in-picture, Watch with Claude and Let Claude drive, and each works"
