@@ -547,6 +547,23 @@
    "scope_unreadable": [],
    "title": "The app uses the v12 browser kit"
   },
+  "A31": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/kit.sha",
+    "app/browser/session/*.patch",
+    "android/gradle/verification-metadata.xml",
+    "docs/current/A31.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The app uses lemma-browser main (BB78, BB77)"
+  },
   "A4": {
    "dependencies": [],
    "done": true,
@@ -2362,7 +2379,7 @@
   },
   "BB77": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": 79,
