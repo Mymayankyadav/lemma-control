@@ -490,6 +490,27 @@
    "scope_unreadable": [],
    "title": "The v12 look on the native screens: the app's switch and the settings screens' bar"
   },
+  "A29": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/**",
+    "bridge/native/src/main/java/io/github/mymayankyadav/lemma/bridge/**",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/lifedata/PhoneDataProvider.java",
+    "android/app/src/canary/java/io/github/mymayankyadav/lemma/lifedata/**",
+    "android/app/src/test/**",
+    "android/app/src/testCanary/**",
+    "bridge/native/src/test/**",
+    "docs/current/A29.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Phone data opens from the app"
+  },
   "A3": {
    "dependencies": [],
    "done": true,
@@ -5879,6 +5900,24 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Site-access epoch and lease for live provenance"
+  },
+  "OS-L61": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/flags.ts",
+    "src/features/browser-hub/**",
+    "src/platform/**",
+    "tests/unit/**",
+    "docs/current/OS-L61.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Phone data in More"
   },
   "OS-L7": {
    "bundle": "OS-F1",
