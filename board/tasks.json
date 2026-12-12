@@ -530,6 +530,23 @@
    ],
    "title": "`artifacts.lock` and bridge version"
   },
+  "A30": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/kit.sha",
+    "app/browser/session/*.patch",
+    "android/gradle/verification-metadata.xml",
+    "docs/current/A30.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The app uses the v12 browser kit"
+  },
   "A4": {
    "dependencies": [],
    "done": true,
