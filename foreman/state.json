@@ -1096,10 +1096,10 @@
   "R-OS-L58-e005b17": 1,
   "R-OS-L6-4b8250a": 2,
   "R-OS-L6-937d9f7": 2,
-  "R-OS-L61-8418513": 1
+  "R-OS-L61-8418513": 2
  },
  "daily": {
-  "count": 2,
+  "count": 3,
   "date": "2026-12-12"
  },
  "digest": {
@@ -1151,7 +1151,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "63f24d109198fb2a",
+  "board": "05ed13eb2310a262",
   "prompts": "6eef4e0b1fd9b27c"
  },
  "main_red_since": {},
@@ -14541,12 +14541,22 @@
    "task": "OS-L6"
   },
   "R-OS-L61-8418513-1": {
+   "closed": "2026-12-12T10:02:34.653664+00:00",
    "filed": "2026-12-12T09:27:21.651262+00:00",
    "head": "8418513e3847bd4cc669de72eec31f03d9a04caf",
    "issue": 1256,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
+   "task": "OS-L61"
+  },
+  "R-OS-L61-8418513-2": {
+   "filed": "2026-12-12T10:02:34.653664+00:00",
+   "head": "8418513e3847bd4cc669de72eec31f03d9a04caf",
+   "issue": 1258,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-OS-L61-8418513-1",
    "task": "OS-L61"
   }
  },
