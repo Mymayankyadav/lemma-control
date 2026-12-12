@@ -36,6 +36,8 @@ Also in this PR (Owner's Canary walk, 11 Dec 2026), with `v12Look` on: the Welco
 
 End-to-end specs that test the v8 look with Beta testing on pin `-v12Look`, as OS-L50 pinned `-v8Look`. No assertion changes.
 
+The tutor's focus bar has one action (Owner, 12 Dec 2026: "Move Pop out into the session sheet"). With `v12Look` on, Pop out Tutor is not in the bar: it is an item in the study session sheet that the timer chip opens (for an exam tutor, in the menu its More opens), with the same name and behaviour. The bar keeps Close, the centred context over its step line, and that one action. `tests/e2e/v12-tutor.spec.ts` covers the v12 pop-out through the sheet; `tests/e2e/popout.spec.ts`, which tests the v7 tutor's pop-out with Beta testing on, pins `-v12Look` like the specs above.
+
 Paths: the union of the members' Scopes, plus the paths below. `scope` and the gate enforce that union (board/tasks.json).
 
 Scope: docs/current/V12.md, docs/v7/golden-candidates/v12/**
