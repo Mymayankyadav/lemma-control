@@ -1,4 +1,4 @@
-# V12 · The v12 look: tokens, mark, one app bar, navigation, tabs, screens, calendar strip and artwork
+# OS-F7 · The v12 look: tokens, mark, one app bar, navigation, tabs, screens, calendar strip and artwork
 
 Repo: `lemma` · Lane: roadmap · 🔒 needs two approvals: no
 
@@ -15,7 +15,7 @@ The v12 design package is the source:
 
 ## What this task is
 
-One builder builds every member below in this one PR, with no merge between them. The PR is titled `V12 The v12 look: tokens, mark, one app bar, navigation, tabs, screens, calendar strip and artwork`, and its body starts with `Task: V12 · Agent: <your name>`. Never open a PR for a single member.
+One builder builds every member below in this one PR, with no merge between them. The PR is titled `OS-F7 The v12 look: tokens, mark, one app bar, navigation, tabs, screens, calendar strip and artwork`, and its body starts with `Task: OS-F7 · Agent: <your name>`. (The bundle was first filed as V12; CI's titles take `OS-F<n>` bundle ids, so it is OS-F7. Its record stays `docs/current/V12.md`.) Never open a PR for a single member.
 
 Members (each spec as written, with the readings below): V11-01, V11-02, V11-03, V11-05, V11-04a, V11-04b, V11-04c, V11-04d, V11-06, V11-07, V11-08, V11-09. Each is at `specs/<id>.md`.
 
