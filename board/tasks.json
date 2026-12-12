@@ -498,13 +498,11 @@
    "pr": null,
    "repo": "lemma-android",
    "scope": [
-    "android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/**",
-    "bridge/native/src/main/java/io/github/mymayankyadav/lemma/bridge/**",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/LifeBridgeFacade.java",
     "android/app/src/main/java/io/github/mymayankyadav/lemma/lifedata/PhoneDataProvider.java",
-    "android/app/src/canary/java/io/github/mymayankyadav/lemma/lifedata/**",
-    "android/app/src/test/**",
-    "android/app/src/testCanary/**",
-    "bridge/native/src/test/**",
+    "android/app/src/canary/java/io/github/mymayankyadav/lemma/lifedata/CanaryLemmaApplication.java",
+    "android/app/src/test/java/io/github/mymayankyadav/lemma/HostVersionTest.java",
+    "tests/android/java/io/github/mymayankyadav/lemma/bridge/LifePhoneDataFacadeTest.java",
     "docs/current/A29.md"
    ],
    "scope_open": false,
@@ -5913,6 +5911,7 @@
     "src/features/browser-hub/**",
     "src/platform/**",
     "tests/unit/**",
+    "tests/e2e/**",
     "docs/current/OS-L61.md"
    ],
    "scope_open": false,
