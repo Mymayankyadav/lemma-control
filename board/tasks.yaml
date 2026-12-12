@@ -2099,5 +2099,6 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
+    pr: 53
     priority: 1   # Mayank, 12 Dec 2026: "Now do the lemma-browser and lemma-android v12 PRs"; built by Control (owner-setup-control); one PR per repo
     owner_after_merge: "With Beta testing on in the Canary app, open Settings, Phone data, Screen time and IMSc mail and check the v12 bar; the browser chrome follows once the kit pin includes B42"
