@@ -6632,6 +6632,440 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "v11 QA gate"
+  },
+  "VP00": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "scripts/ci/phone-walk.mjs",
+    ".github/workflows/phone-walk.yml",
+    "docs/current/VP00.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: walk-v12"
+  },
+  "VP01": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/app/v12/**",
+    "src/ui/v12/**",
+    "src/ui/v8/AppBar*",
+    "src/app/v7/PageHeaders.tsx",
+    "src/app/v7/V7Shell.tsx",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP01.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-chrome"
+  },
+  "VP02": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/VP02.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: kit-chrome-sheets"
+  },
+  "VP03": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/VP03.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: kit-pages-tools"
+  },
+  "VP04": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/VP04.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: kit-library"
+  },
+  "VP05": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "memory-signals/**",
+    "docs/current/VP05.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: kit-ask-memories"
+  },
+  "VP06": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/VP06.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: kit-companion"
+  },
+  "VP07": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/**",
+    "docs/current/VP07.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: app-drive"
+  },
+  "VP08": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/**",
+    "docs/current/VP08.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: app-mini"
+  },
+  "VP09": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/src/**",
+    "health/**",
+    "usage/**",
+    "mail/**",
+    "docs/current/VP09.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: app-native"
+  },
+  "VP10": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/home/**",
+    "src/app/v7/CaptureSheet.tsx",
+    "src/app/v7/CaptureMenu*",
+    "src/features/life/brief/**",
+    "src/features/ritual/**",
+    "src/features/exam/TodayExams.tsx",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP10.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-today"
+  },
+  "VP11": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/search/**",
+    "src/app/v7/V7Shell.tsx",
+    "src/app/v7/LazyOverlay.tsx",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP11.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-search"
+  },
+  "VP12": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/review/v7/**",
+    "src/features/projects/**",
+    "src/features/cards/**",
+    "src/features/card/**",
+    "src/features/practice/**",
+    "src/features/atlas/**",
+    "src/features/plan-proposal/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP12.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-study-hub"
+  },
+  "VP13": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/project/**",
+    "src/features/session/**",
+    "src/features/exam/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP13.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-path"
+  },
+  "VP14": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/review/**",
+    "src/features/tutor/**",
+    "src/features/focus/**",
+    "src/features/pad/**",
+    "src/features/popout/**",
+    "src/features/sign-in/v7/WelcomeV7.tsx",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP14.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-round-tutor"
+  },
+  "VP15": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/reader/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP15.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-reader"
+  },
+  "VP16": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/life/**",
+    "src/features/insights/**",
+    "src/features/time-log/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP16.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-life-progress"
+  },
+  "VP17": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/settings/**",
+    "src/features/security/**",
+    "src/features/sign-in/**",
+    "src/features/oauth-consent/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP17.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-settings"
+  },
+  "VP18": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/money/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP18.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-money"
+  },
+  "VP19": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/calendar/**",
+    "src/features/tasks/**",
+    "src/features/planner/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP19.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-calendar"
+  },
+  "VP20": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/calendar/**",
+    "src/app/App.tsx",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP20.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-calendar-new"
+  },
+  "VP21": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/insights/**",
+    "src/features/goals/**",
+    "src/app/App.tsx",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP21.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-goals-habits"
+  },
+  "VP22": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/features/mindful/**",
+    "src/app/App.tsx",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/VP22.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "v12 parity: core-mindful"
   }
  },
  "version": 1
