@@ -1979,6 +1979,16 @@ tasks:
     lane: "bugs"
     pr: 52
     priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
+  - id: AB58
+    repo: "lemma-android"
+    title: "bug #58 No blank panel over Today (lemma-android issue #58)"
+    wave: 10
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Mayank, 12 Dec 2026: "What is this floating blank panel it was present even in the current version" (Owner sees it on the POCO; emulator walks 48981509361, 48985494184)
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: a main-chat helper builds, Control integrates and starts the Claude reviewers; no GPT orders
+    owner_after_merge: "Open the Canary cold, relaunch it and share a PDF to it: Today (or the share screen) shows at once, with no blank panel over it"
   - id: V11-01
     repo: "lemma"
     title: "Tokens and the v11Look flag"
