@@ -2120,5 +2120,6 @@ tasks:
     lock: false
     lane: "roadmap"
     pr: 2172
+    crew: "claude"   # Control, 12 Dec 2026 (Mayank: "Start reviewer using sonnet"): GPT order R-OS-L61-8418513-1 was not launched within 30 minutes, so Control files the reviewer order and a Claude session reviews
     priority: 1   # Mayank, 12 Dec 2026: "Yes add Phone data in More"; the web half of A29; built by Control (owner-setup-control)
     owner_after_merge: "With Beta testing on in a Canary that has A29, open More and tap Phone data"
