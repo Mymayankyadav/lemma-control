@@ -444,6 +444,11 @@
    "fast-gate": [
     "51a348f6ef969de12b78081043215b44eb5be716"
    ]
+  },
+  "OS-F7": {
+   "fast-gate": [
+    "d66f3db2d616da258a9e80639e4ae5b1224595dd"
+   ]
   }
  },
  "counters": {
@@ -1151,7 +1156,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "da3478712247202d",
+  "board": "a1d36dc45d9752c8",
   "prompts": "47aa1e5f0a96fb73"
  },
  "main_red_since": {},
@@ -15353,8 +15358,8 @@
    "state": "done"
   },
   "OS-F7": {
-   "since": "2026-12-12T14:34:25.099266+00:00",
-   "state": "merging"
+   "since": "2026-12-12T14:59:22.993302+00:00",
+   "state": "red"
   },
   "OS-L1": {
    "since": "2026-12-04T11:37:24.793483+00:00",
