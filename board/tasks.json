@@ -476,7 +476,7 @@
   },
   "A28": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": false,
    "pr": 53,
@@ -495,7 +495,7 @@
    "done": false,
    "lane": "roadmap",
    "lock": false,
-   "pr": null,
+   "pr": 54,
    "repo": "lemma-android",
    "scope": [
     "android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/LifeBridgeFacade.java",
@@ -5904,7 +5904,7 @@
    "done": false,
    "lane": "roadmap",
    "lock": false,
-   "pr": null,
+   "pr": 2172,
    "repo": "lemma",
    "scope": [
     "src/flags.ts",
