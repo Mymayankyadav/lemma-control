@@ -2112,6 +2112,15 @@ tasks:
     pr: 54
     priority: 1   # Mayank, 12 Dec 2026: "Yes add Phone data in More" (after AB47 removes the phone data icon); built by Control (owner-setup-control)
     owner_after_merge: "In a Canary with A29 and Beta testing on, open More, tap Phone data and check Health Connect, Screen time and IMSc mail open"
+  - id: A30
+    repo: "lemma-android"
+    title: "The app uses the v12 browser kit"
+    wave: 10
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Mayank, 12 Dec 2026: "Yes, move the app onto the new browser kit" (after B42 and A28 merged); built by Control (owner-setup-control)
+    owner_after_merge: "In the app with Beta testing on, open the browser: the v12 bar (Close, title over domain, Site information) and the bottom band show; turn Beta testing off and the earlier browser returns"
   - id: OS-L61
     repo: "lemma"
     title: "Phone data in More"
