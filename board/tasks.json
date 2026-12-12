@@ -474,6 +474,22 @@
    "scope_unreadable": [],
    "title": "Companion connection, B37 and capture routes in the app"
   },
+  "A28": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/src/main/**",
+    "android/app/src/test/**",
+    "docs/current/A28.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The v12 look on the native screens: the app's switch and the settings screens' bar"
+  },
   "A3": {
    "dependencies": [],
    "done": true,
@@ -1933,6 +1949,22 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Companion hand-off entry for shared text and photo"
+  },
+  "B42": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": 81,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/B42.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The v12 browser chrome: focus bar, omnibox, navigation band and browser row"
   },
   "B5": {
    "dependencies": [],
