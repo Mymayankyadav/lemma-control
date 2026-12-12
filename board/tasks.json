@@ -564,6 +564,22 @@
    "scope_unreadable": [],
    "title": "The app uses lemma-browser main (BB78, BB77)"
   },
+  "A32": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/**",
+    "app/browser/session/src/**",
+    "docs/current/A32.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The browser screen without the grey buttons"
+  },
   "A4": {
    "dependencies": [],
    "done": true,
