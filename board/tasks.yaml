@@ -2129,6 +2129,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
+    pr: 56
     priority: 1   # after BB77 merged (lemma-browser c376588); release plan Mayank saw on 12 Dec 2026; built by Control (owner-setup-control)
     owner_after_merge: "In the app's mini browser, open a site that cannot load: the error page shows. In the address bar, type one word (for example lemma) and press Go: it searches with the default engine"
   - id: OS-L61
