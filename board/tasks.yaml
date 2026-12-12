@@ -2090,6 +2090,7 @@ tasks:
     needs: []
     lock: false
     lane: "roadmap"
+    pr: 81
     priority: 1   # Mayank, 12 Dec 2026: "Now do the lemma-browser and lemma-android v12 PRs"; built by Control (owner-setup-control); one PR per repo
   - id: A28
     repo: "lemma-android"
