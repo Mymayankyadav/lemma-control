@@ -2133,6 +2133,16 @@ tasks:
     pr: 56
     priority: 1   # after BB77 merged (lemma-browser c376588); release plan Mayank saw on 12 Dec 2026; built by Control (owner-setup-control)
     owner_after_merge: "In the app's mini browser, open a site that cannot load: the error page shows. In the address bar, type one word (for example lemma) and press Go: it searches with the default engine"
+  - id: A32
+    repo: "lemma-android"
+    title: "The browser screen without the grey buttons"
+    wave: 10
+    needs: []
+    lock: true   # it moves the entry to Watch with Claude and Let Claude drive into the menu; approvals must stay as they are
+    lane: "roadmap"
+    priority: 1   # Mayank, 12 Dec 2026: "Yes, file it" (the browser's grey Picture in picture button and session pane, emulator walk run 48981509361); built by Control (owner-setup-control), code may come from a main-chat helper
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: a main-chat helper builds, Control integrates and starts the Claude reviewers; no GPT orders
+    owner_after_merge: "In the Canary with Beta testing on, open the browser: only the v12 bar, the address bar and the band show. Menu has Picture-in-picture, Watch with Claude and Let Claude drive, and each works"
   - id: OS-L61
     repo: "lemma"
     title: "Phone data in More"
