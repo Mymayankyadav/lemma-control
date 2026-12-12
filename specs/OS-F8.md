@@ -26,3 +26,10 @@ Scope: src/**, public/artwork/v12/**, tests/e2e/**, tests/unit/**, docs/v7/golde
 Not: `supabase/**` (no migrations), `docs/v7/golden/`.
 
 No skipping, retrying or loosening tests; no new dependencies.
+
+## Method (Owner, 12 Dec 2026)
+Work in passes, not screen by screen:
+1. Compare first: screenshot every screen this task covers (day and night, each device size) and set each next to its v12 frame. Write one gap list of every difference, with its frame id and screenshot, before changing any code.
+2. Fix pass: fix everything on the gap list in one pass.
+3. Re-check: build again, screenshot again, compare again, and write the remaining list.
+4. Repeat 2 and 3 until the remaining list holds only the Owner's accepted differences (Mindful and Goals "Coming soon"). Push after each pass. The PR body lists each pass, its gap count and the remaining list.
