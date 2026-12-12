@@ -1989,6 +1989,16 @@ tasks:
     priority: 1   # Mayank, 12 Dec 2026: "What is this floating blank panel it was present even in the current version" (Owner sees it on the POCO; emulator walks 48981509361, 48985494184)
     crew: "claude"   # Owner's workflow, 12 Dec 2026: a main-chat helper builds, Control integrates and starts the Claude reviewers; no GPT orders
     owner_after_merge: "Open the Canary cold, relaunch it and share a PDF to it: Today (or the share screen) shows at once, with no blank panel over it"
+  - id: BB83
+    repo: "lemma-browser"
+    title: "bug #83 The address sheet in the v12 look (lemma-browser issue #83)"
+    wave: 10
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Mayank, 12 Dec 2026, on the address bar frame next to the emulator: "Just tell me one thing in which world they are same?"
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: a main-chat helper builds, Control integrates and starts the Claude reviewers; no GPT orders
+    owner_after_merge: "After lemma-android moves onto this kit: with Beta testing on, tap the address in the browser; the sheet matches the v9-b02-omnibox-phone frame, day and night"
   - id: V11-01
     repo: "lemma"
     title: "Tokens and the v11Look flag"
