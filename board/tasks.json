@@ -857,6 +857,24 @@
    "scope_unreadable": [],
    "title": "bug #50 Browser: the session pane sits above the gesture bar (lemma-android issue #50)"
   },
+  "AB58": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/MainActivity.java",
+    "app/browser/src/main/java/io/github/mymayankyadav/lemma/browser/mini/**",
+    "app/browser/src/androidTest/**",
+    "tests/android/java/io/github/mymayankyadav/lemma/browser/mini/**",
+    "docs/current/bug-58.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #58 No blank panel over Today (lemma-android issue #58)"
+  },
   "AF1": {
    "dependencies": [
     "androidx.room:room-common 2.7.2",
