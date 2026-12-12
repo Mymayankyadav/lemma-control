@@ -32,4 +32,5 @@ Work in passes, not screen by screen:
 1. Compare first: screenshot every screen this task covers (day and night, each device size) and set each next to its v12 frame. Write one gap list of every difference, with its frame id and screenshot, before changing any code.
 2. Fix pass: fix everything on the gap list in one pass.
 3. Re-check: build again, screenshot again, compare again, and write the remaining list.
-4. Repeat 2 and 3 until the remaining list holds only the Owner's accepted differences (Mindful and Goals "Coming soon"). Push after each pass. The PR body lists each pass, its gap count and the remaining list.
+4. Repeat 2 and 3 until what remains is small: the same layout, structure, components, colours, type and spacing as the frame, give or take a few pixels. Push after each pass. The PR body lists each pass, its gap count and the remaining list.
+Not gaps (Owner, 12 Dec 2026): different data or content (names, numbers, dates, text length, how many items), anything the platform draws (status bar, keyboard, system sheets), and Mindful and Goals staying "Coming soon". Many frames have their own rendering or layout bugs (clipped or overlapping text, misaligned items, broken spacing, missing icons): do not copy those. Follow the frame's evident intent and note each such frame in the remaining list as "frame bug".
