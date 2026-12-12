@@ -2122,6 +2122,15 @@ tasks:
     pr: 55
     priority: 1   # Mayank, 12 Dec 2026: "Yes, move the app onto the new browser kit" (after B42 and A28 merged); built by Control (owner-setup-control)
     owner_after_merge: "In the app with Beta testing on, open the browser: the v12 bar (Close, title over domain, Site information) and the bottom band show; turn Beta testing off and the earlier browser returns"
+  - id: A31
+    repo: "lemma-android"
+    title: "The app uses lemma-browser main (BB78, BB77)"
+    wave: 10
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # after BB77 merged (lemma-browser c376588); release plan Mayank saw on 12 Dec 2026; built by Control (owner-setup-control)
+    owner_after_merge: "In the app's mini browser, open a site that cannot load: the error page shows. In the address bar, type one word (for example lemma) and press Go: it searches with the default engine"
   - id: OS-L61
     repo: "lemma"
     title: "Phone data in More"
