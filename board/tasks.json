@@ -2444,6 +2444,22 @@
    "scope_unreadable": [],
    "title": "bug #78 Mini browser shows the error page when a site cannot load (lemma-browser issue #78)"
   },
+  "BB83": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/BB83.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #83 The address sheet in the v12 look (lemma-browser issue #83)"
+  },
   "BF1": {
    "dependencies": [
     "androidx.room:room-runtime:2.7.2",
