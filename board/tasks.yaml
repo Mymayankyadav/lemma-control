@@ -1999,6 +1999,236 @@ tasks:
     priority: 1   # Mayank, 12 Dec 2026, on the address bar frame next to the emulator: "Just tell me one thing in which world they are same?"
     crew: "claude"   # Owner's workflow, 12 Dec 2026: a main-chat helper builds, Control integrates and starts the Claude reviewers; no GPT orders
     owner_after_merge: "After lemma-android moves onto this kit: with Beta testing on, tap the address in the browser; the sheet matches the v9-b02-omnibox-phone frame, day and night"
+  - id: VP00
+    repo: "lemma-android"
+    title: "v12 parity: walk-v12"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP01
+    repo: "lemma"
+    title: "v12 parity: core-chrome"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP02
+    repo: "lemma-browser"
+    title: "v12 parity: kit-chrome-sheets"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP18
+    repo: "lemma"
+    title: "v12 parity: core-money"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP17
+    repo: "lemma"
+    title: "v12 parity: core-settings"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP15
+    repo: "lemma"
+    title: "v12 parity: core-reader"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP19
+    repo: "lemma"
+    title: "v12 parity: core-calendar"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP16
+    repo: "lemma"
+    title: "v12 parity: core-life-progress"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP14
+    repo: "lemma"
+    title: "v12 parity: core-round-tutor"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP10
+    repo: "lemma"
+    title: "v12 parity: core-today"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP05
+    repo: "lemma-browser"
+    title: "v12 parity: kit-ask-memories"
+    wave: 11
+    needs: [VP02]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP04
+    repo: "lemma-browser"
+    title: "v12 parity: kit-library"
+    wave: 11
+    needs: [VP02]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP13
+    repo: "lemma"
+    title: "v12 parity: core-path"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP12
+    repo: "lemma"
+    title: "v12 parity: core-study-hub"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP03
+    repo: "lemma-browser"
+    title: "v12 parity: kit-pages-tools"
+    wave: 11
+    needs: [VP02]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP06
+    repo: "lemma-browser"
+    title: "v12 parity: kit-companion"
+    wave: 11
+    needs: [VP02]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP09
+    repo: "lemma-android"
+    title: "v12 parity: app-native"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP11
+    repo: "lemma"
+    title: "v12 parity: core-search"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP07
+    repo: "lemma-android"
+    title: "v12 parity: app-drive"
+    wave: 11
+    needs: [A32]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP08
+    repo: "lemma-android"
+    title: "v12 parity: app-mini"
+    wave: 11
+    needs: [A32]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP20
+    repo: "lemma"
+    title: "v12 parity: core-calendar-new"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP21
+    repo: "lemma"
+    title: "v12 parity: core-goals-habits"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
+  - id: VP22
+    repo: "lemma"
+    title: "v12 parity: core-mindful"
+    wave: 11
+    needs: [VP01]
+    lock: false
+    lane: "roadmap"
+    priority: 2   # Owner, 12 Dec 2026: v12 parity, "match screens from web and app exactly"; parity/v12.md section 4
+    crew: "claude"   # Owner's workflow, 12 Dec 2026: the main-chat Opus helper builds, Control integrates and starts the Claude reviewers
+    owner_after_merge: "With Beta testing on, compare this task's screens with their v12 frames (parity/v12.md), day and night"
   - id: V11-01
     repo: "lemma"
     title: "Tokens and the v11Look flag"
