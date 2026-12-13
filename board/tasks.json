@@ -2096,6 +2096,23 @@
    "scope_unreadable": [],
    "title": "v12 parity in the browser kit: every browser screen as its frame"
   },
+  "B44": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/B44.md",
+    "docs/current/bug-tablet-browser.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Tablet browser fixes before the v12 release: crash, Menu, sidebar and rail"
+  },
   "B5": {
    "dependencies": [],
    "done": true,
