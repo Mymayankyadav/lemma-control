@@ -2163,6 +2163,24 @@
    "scope_unreadable": [],
    "title": "The whole browser in the v12 look, one row of chrome and the Companion: tabs, private tabs, menus, dialogs, pages, the ⋮ menu and Claude in the chat box"
   },
+  "B47": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "approvals-ui/**",
+    "sample/src/androidTest/**",
+    "docs/current/B46.md",
+    "docs/current/B47.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The browser in the v12 look, rebuilt in parts: one row of chrome, the ⋮ menu, the Drive pill, the Companion and every browser screen"
+  },
   "B5": {
    "dependencies": [],
    "done": true,
@@ -6820,24 +6838,6 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "v12 parity: walk-v12"
-  },
-  "B47": {
-   "dependencies": [],
-   "done": false,
-   "lane": "roadmap",
-   "lock": true,
-   "pr": null,
-   "repo": "lemma-browser",
-   "scope": [
-    "browser-shell/**",
-    "approvals-ui/**",
-    "sample/src/androidTest/**",
-    "docs/current/B46.md",
-    "docs/current/B47.md"
-   ],
-   "scope_open": false,
-   "scope_unreadable": [],
-   "title": "The browser in the v12 look, rebuilt in parts: one row of chrome, the ⋮ menu, the Drive pill, the Companion and every browser screen"
   }
  },
  "version": 1
