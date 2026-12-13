@@ -637,6 +637,25 @@
    "scope_unreadable": [],
    "title": "The mini browser in the app, in the v12 look: the host layer around the kit's mini browser"
   },
+  "A36": {
+   "dependencies": [
+    "B48"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A36.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive any website, the app side: the full page map for Claude, wire v3 steps and screenshots"
+  },
   "A4": {
    "dependencies": [],
    "done": true,
@@ -2198,6 +2217,26 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "The browser in the v12 look, rebuilt in parts: one row of chrome, the ⋮ menu, the Drive pill, the Companion and every browser screen"
+  },
+  "B48": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/**",
+    "guard-extension/**",
+    "approvals-ui/**",
+    "testing/**",
+    "tests/**",
+    "sample/src/androidTest/**",
+    "docs/current/B48.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive any website, the kit side: every control, every frame, screenshots, point and key steps"
   },
   "B5": {
    "dependencies": [],
@@ -6209,6 +6248,31 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Phone data in More"
+  },
+  "OS-L62": {
+   "dependencies": [
+    "A36"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/v3/**",
+    "contracts/manifest.json",
+    "src/contracts/index.ts",
+    "supabase/functions/mcp/**",
+    "supabase/migrations/*_os_l62_*.sql",
+    "supabase/tests/os_l62_*.sql",
+    "src/features/security/**",
+    "tests/mcp/**",
+    "tests/unit/security/**",
+    "docs/current/OS-L62.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive any website, the MCP side: the full page map, screenshots for Claude and wire v3 steps"
   },
   "OS-L7": {
    "bundle": "OS-F1",

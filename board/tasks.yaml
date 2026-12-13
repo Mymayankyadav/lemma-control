@@ -2072,6 +2072,36 @@ tasks:
     priority: 1   # Owner, 14 Dec 2026: "give me prompts for again splitting across many branches then close b46"
     crew: "claude"   # GPT chats build Parts A-H on task/B47-<letter>-<name> from task/B47-browser; Control merges, verifies, opens the one PR and files two reviewer orders
     owner_after_merge: "On the Canary with Beta testing on: one row of browser chrome, the new ⋮ menu, the Drive pill and the Companion as in R19 and R20, and every browser screen like its v12 frame"
+  - id: B48
+    repo: "lemma-browser"
+    title: "Drive any website, the kit side: every control, every frame, screenshots, point and key steps"
+    wave: 11
+    needs: []
+    lock: true   # agent/StepRunner*, agent/classify/, guard-extension/, approvals-ui/
+    lane: "roadmap"
+    priority: 1   # Owner, 14 Dec 2026: "it should be able to navigate any website no matter how complex the site is ... visual fallback that screenshots are sent to claude"
+    crew: "claude"   # GPT chats build Parts A-F on task/B48-<letter>-<name> from task/B48-drive, one reply each; Control merges, verifies, opens the one PR, files two reviewer orders
+    owner_after_merge: "On the Canary: the real-site checklist (twenty everyday tasks on real sites) with Let Claude drive"
+  - id: A36
+    repo: "lemma-android"
+    title: "Drive any website, the app side: the full page map for Claude, wire v3 steps and screenshots"
+    wave: 11
+    needs: ["B48"]
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 14 Dec 2026 (see B48)
+    crew: "claude"   # GPT chats build Parts A-B on task/A36-<letter>-<name> from task/A36-drive; Control pins the kit, merges, walks the hard sites and opens the one PR
+    owner_after_merge: "On the Canary: Let Claude drive on the walk's hard-site pages and on two real sites"
+  - id: OS-L62
+    repo: "lemma"
+    title: "Drive any website, the MCP side: the full page map, screenshots for Claude and wire v3 steps"
+    wave: 11
+    needs: ["A36"]
+    lock: true   # supabase/** deploys on merge; widens what Claude can do in the browser
+    lane: "roadmap"
+    priority: 1   # Owner, 14 Dec 2026 (see B48)
+    crew: "claude"   # GPT chats build Parts A-B on task/OS-L62-<letter>-<name> from task/OS-L62-drive; Control regenerates contracts, merges, verifies and opens the one PR after A36 is on the Canary
+    owner_after_merge: "In Claude with the Lemma connector: Drive a real site that needs Enter, a checkbox and a screenshot tap; check What Claude saw lists each step"
   - id: A35
     repo: "lemma-android"
     title: "The mini browser in the app, in the v12 look: the host layer around the kit's mini browser"
