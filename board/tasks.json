@@ -4061,6 +4061,12 @@
     "src/**",
     "tests/e2e/**",
     "tests/unit/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "supabase/migrations/**",
+    "supabase/functions/**",
+    "supabase/tests/**",
+    "contracts/**",
     "docs/v7/golden-candidates/v12/**",
     "docs/current/OS-F10.md"
    ],
