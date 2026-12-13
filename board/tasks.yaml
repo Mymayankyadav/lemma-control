@@ -2053,7 +2053,7 @@ tasks:
     owner_after_merge: "On the Canary: Ask and Let Claude drive work start to finish, every browser dialog looks like Lemma"
   - id: B46
     repo: "lemma-browser"
-    title: "The whole browser as the v12 frames: tabs, private tabs, menus, drawers, sheets and pages"
+    title: "The whole browser in the v12 look, one row of chrome and the Companion: tabs, private tabs, menus, dialogs, pages, the ⋮ menu and Claude in the chat box"
     wave: 11
     needs: []
     lock: false
@@ -2073,7 +2073,7 @@ tasks:
     owner_after_merge: "Install the Canary and run Ask and Let Claude drive; then tag release-v2"
   - id: OS-F10
     repo: "lemma"
-    title: "Phone review fixes, phase 1 (bundle): Study status, Today and chrome, Calendar and Money, local cache"
+    title: "Phone review: fixes and the settled redesign (bundle): Study, Today, Calendar and Tasks, Life, Mail, Money, Progress, the AI Inbox, local cache"
     wave: 11
     needs: []
     lock: false

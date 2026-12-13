@@ -1,4 +1,4 @@
-# OS-F10 · Phone review fixes, phase 1 (bundle): Study status, Today and chrome, Calendar and Money, local cache
+# OS-F10 · Phone review: fixes and the settled redesign (bundle): Study, Today, Calendar and Tasks, Life, Mail, Money, Progress, the AI Inbox, local cache
 
 Repo: `lemma` · Lane: roadmap · one approval · builders: GPT chats, one per part, each on its own branch (`chat-<n>#<tag>`); Control (`owner-setup-control`) merges the part branches into the one PR and files the reviewer order
 
@@ -6,9 +6,9 @@ Repo: `lemma` · Lane: roadmap · one approval · builders: GPT chats, one per p
 
 The Owner's UI review of 13–14 Dec 2026 (items R1–R20, summarised in `notes/ui-review-2026-12-14.md`) settled these items as fixes that need no design decision. Core main already has OS-F9 (merged 13 Dec, 77c7ce2): the `--v7-safe-top` inset on v12 bars and sheets, chevron Needs you rows, the Today … menu, the Review guard (re-read when Today counts cards due but the decks come back empty), the Calendar 1.5 s grace and the today-loading card.
 
-How this bundle is built (Owner, 14 Dec 2026): each part is built by its own chat on its own branch `task/OS-F10-<part letter lowercase>-<short name>` from `main` (or stacked on another part's branch where the part says so). A chat opens no PR. Control merges every part branch into `task/OS-F10-phase1` and opens the one PR `OS-F10 Phone review fixes, phase 1` (body line 1 `Task: OS-F10 · Agent: owner-setup-control`). Commits keep their author's `Agent:` trailer; each part's commits start with `OS-F10<letter>`.
+How this bundle is built (Owner, 14 Dec 2026): each part is built by its own chat on its own branch `task/OS-F10-<part letter lowercase>-<short name>` from `main` (or stacked on another part's branch where the part says so). A chat opens no PR. Control merges every part branch into `task/OS-F10-phase1` and opens the one PR `OS-F10 Phone review: fixes and the settled redesign` (body line 1 `Task: OS-F10 · Agent: owner-setup-control`). Commits keep their author's `Agent:` trailer; each part's commits start with `OS-F10<letter>`.
 
-Parts touch different files on purpose: A owns `src/features/review/**`, `src/features/cards/**` and the Review forecast key; B owns Today (`src/features/home/**`), Settings diagnostics, `src/app/v12/**` and `src/ui/v12/**`; C owns `src/features/calendar/**` and `src/features/money/**`; D owns `src/app/App.tsx`, `src/lib/offline-cache.ts`, `src/app/useNotebookSnapshot.ts` and `src/data/sync/**`. E, stacked on the integration branch after A, B and C, owns `src/features/calendar/**` and `src/features/tasks/**`. A part that must touch another part's files says so in its hand-off.
+Parts touch different files on purpose: A owns `src/features/review/**`, `src/features/cards/**` and the Review forecast key; B owns Today (`src/features/home/**`), Settings diagnostics, `src/app/v12/**` and `src/ui/v12/**`; C owns `src/features/calendar/**` and `src/features/money/**`; D owns `src/app/App.tsx`, `src/lib/offline-cache.ts`, `src/app/useNotebookSnapshot.ts` and `src/data/sync/**`. E, stacked on the integration branch after A, B and C, owns `src/features/calendar/**` and `src/features/tasks/**`. F to M (Owner, 14 Dec: build every settled design of the review now, without waiting for new frames) are also stacked on the integration branch; each part lists its files. Where a v12 frame disagrees with a part's Done lines, the Done lines win. A part that must touch another part's files says so in its hand-off.
 
 ## Part A · Study screens settle once: one status on Review and Cards
 
@@ -115,6 +115,132 @@ Done, Tasks (R14):
 
 Files: `src/features/calendar/**`, `src/features/tasks/**`, and `src/ui/v12/**` / `src/app/v12/**` only to let a hub supply its own ⋯ menu and to show the amber dot. Visual changes only under `v12Look`; with it off, Calendar and Tasks keep working as before (behaviour fixes such as counts that agree apply to both).
 
+## Part F · Today below the search bar: Now, Needs you, Your day, Your paths (R9–R12 settled design)
+
+Branch: `task/OS-F10-f-today` from `task/OS-F10-phase1` (not `main`).
+
+The top of Today stays as built: the hub bar with Search, Inbox and More; the date row with Schedule; the "Search Lemma and the web" bar. Everything below it answers three questions in order. Today now draws Study details, glance chips, Daily targets, a ruler, Continue tiles, "Your goals & habits · Coming soon", Your spaces, Money and Life cards and more, and shows the same facts in several places (cards due five times).
+
+Done:
+- **Now card** (what do I do now?): one card with one primary action, "Why this" and Quick focus (labelled, never a bare stopwatch); title in Newsreader. Its state is picked by priority: (1) a running focus session → timer, Pause, Return; (2) a calendar block happening now → Start focus; (3) an exam approaching → the exam step; (4) cards due → "Review 20 of 23 cards", Begin review with the count and minutes; (5) the next checkpoint → Continue (study-plan items land here, not in Needs you); (6) nothing planned → Plan my day; (7) evening with study done → title "Wrap up today", line "50 min studied · look back, set up tomorrow", button "Close the day".
+- **Needs you** (what needs me?): a count pill, "See all", and at most 3 rows (`todayNeedsYouLimit` becomes 3). Each row: a 32 px icon tile, a one-line title, one reason line, a chevron; the whole row is the tap target; no inline buttons and no ⋯. Plain titles ("Allow read access to lemma-notes.example?", "Claude is watching your reading list"). It holds approvals, tasks due today or overdue, rechecks, practice due and proposals, never what the Now card already shows; things due in 2 or more days go to Coming up. A plan that has fallen behind shows one row "Plan is behind · Re-plan". The morning brief shows as a row before noon, if enabled. Tasks overdue by more than 7 days show one row "<n> old tasks · Move to No date?"; one tap moves them all (their due date is cleared, with Undo); if the Owner dismisses it, Lemma does not ask again about those tasks.
+- **Your day** (how does my day look?): "50 min planned · 0 done"; an 8–22 h strip with the now line and today's blocks; "Next · 10:00 Solve analysis problems · 50 min"; then Coming up: bills and deadlines in the next few days (amounts respect Hide).
+- **Your paths**: one row per path with today's minutes ("0 of 65 min") and one status chip: On track; Behind ("about 224 h of work left"); Deadline passed ("was 20 Nov · move it"). Plain words: "Sun 13 Dec", hours and minutes, never "core", "fit" or "units".
+- Moved off Today: Your spaces (bottom nav and More); "Your goals & habits · Coming soon" (hidden until it ships); Money and Life cards (the Life hub; a bill due soon shows in Coming up); glance chips (into Needs you); Daily targets and the ruler (into Your day); Continue tiles (into Your paths).
+- States: first run ("Begin with one question", "Make it yours"), empty day, all done, offline (with the "as of" time), exam mode, and loading as one skeleton shaped like the final layout.
+- Compact rules: rows 52 px with a 32 px icon tile; one-line rows 40 px; cards radius 16 with 12–14 px padding; 10 px between cards; buttons 36–40 px; chips 32 px with a 44 px hit area; v12 tokens; Instrument Sans and Newsreader.
+- **Search open**: a full-height sheet with scope chips (All, Study, Life, Web), then In your study, Do something (Ask Claude, start a focus), Web and Recent.
+
+Files: `src/features/home/**`, `src/features/search/**`, `src/app/v7/SearchSheet.tsx` and their tests.
+
+## Part G · Study as a landing; Path page and Reader without tabs (R1, R4)
+
+Branch: `task/OS-F10-g-study-landing` from `task/OS-F10-phase1`.
+
+Study draws a sideways-scrolling tab row (Review 23 · Paths · Cards · Atlas · Practice · Library, `src/app/v7/StudyTabs.tsx`) with clipped labels and a full-width search box under it. The Owner: a system with no tabs.
+
+Done:
+- Under `v12Look` Study has no tab row. Study opens on a landing: a Review card (count, minutes, Begin review), a Practice row, then a Browse group with Paths, Cards, Atlas and Library, each with a count.
+- Review, Paths, Cards, Atlas, Practice and Library each open as a detail screen: Back, the title, and "Study" as the parent line. A section page has its own search icon in its header, or the search field with the filter icon inside it where the list is long. Every existing route keeps working and lands on its detail screen.
+- "Library" and "Reader" name the same place: it is Library everywhere.
+- The Path page has no tab row: the Plan is the page; Sessions, Sources and Cards are rows with counts that open detail screens; Exam is a card on the Plan when an exam is set.
+- Reader modes (Original · Explained · Crash plan; Reading · Original PDF): one mode button in the reader's header, naming the current mode ("Explained ▾"), opens a small sheet listing the modes; no segmented control.
+
+Files: `src/app/v7/StudyTabs.tsx`, `src/app/v7/LibrarySplit.tsx`, a new Study landing under `src/features/study-hub/**`, `src/features/project/**`, `src/features/reader/**`, and only the headers of the Review, Cards, Atlas and Practice pages (Part A owns their bodies). Not the bottom navigation or the rail (Part H).
+
+## Part H · Life and Progress as landings, More, the navigation and the rail (R4)
+
+Branch: `task/OS-F10-h-hubs-nav` from `task/OS-F10-phase1`.
+
+Life draws a tab row (Activity · Mail · Money · Web · Memory); Progress draws one (Overview · Learning · Life · Log · Goals & habits), whose "Life" clashes with the Life hub and whose Goals & habits screen does not exist. More repeats places that already have a home (Tasks, Memory, Cards, Atlas, Practice, Inbox, Time log).
+
+Done:
+- Under `v12Look` no hub has a tab row. Life opens on a landing: the Needs-you activity feed, then rows to Mail, Money, Web, Memory, Mindful practice, Browser and Companion, each with a count or a status line; each opens a detail screen with "Life" as its parent line (Part I builds Mail's page and Part J Money's; this part builds the landing and the routes).
+- Progress opens on a landing that is the Overview, then rows to Learning, Life stats (renamed from "Life"), Time log, and Goals and habits only once that screen exists; each is a detail screen with "Progress" as its parent line.
+- More holds only the workspace items (Settings, Connections, Security) and the Browser. Every other place has one home: Tasks under Calendar, Memory under Life, Cards, Atlas and Practice under Study, the Inbox in the bar, Time log under Progress.
+- The bottom navigation keeps a hub current on its detail screens; tapping the current hub again returns to its landing.
+- Tablet and desktop: the rail lists the current hub's sections under it (Study: Review, Paths, Cards, Atlas, Practice, Library; Calendar: Tasks; Life: Mail, Money and Money's areas, Web, Memory, Mindful practice; Progress: Learning, Life stats, Time log).
+
+Files: `src/app/v12/**`, `src/app/v7/V7Shell.tsx`, `src/app/v7/routeScreens.ts`, `routeKinds.ts`, `PageHeaders.tsx`, `src/features/life/Page.tsx`, `Layout.tsx`, `NavigationPages.tsx`, `src/features/progress-v6/**`, `src/features/insights/**` (landing and names only), the More page, and their tests.
+
+## Part I · Life › Mail as a detail screen (R15, without the AI data)
+
+Branch: `task/OS-F10-i-mail` from `task/OS-F10-phase1`.
+
+Mail sits under Life's tab row with a big "Mail" heading, two search boxes (the global "Search or ask Lemma… ⌘K" and "Search mail"), a 5-option segmented filter (All, Deadlines, Deliveries, Seminars, Unread) wrapping to two rows, a full Gmail connection card, and message rows of 3–4 lines with a chip row and ⋯.
+
+Done:
+- Mail is a detail screen: Back, "Mail" over "Life"; no repeated heading.
+- One "Search mail" field with the filter icon inside it; no second search box and no ⌘K hint on a phone.
+- The filter sheet replaces the segmented box: Tags (today's kinds: Deadlines, Deliveries, Seminars, Orders) and State (Unread); a dot on the filter icon when filters differ from the default.
+- The Gmail connection is a one-line banner with Reconnect, not a card.
+- Rows: an unread dot; sender and time; the subject with up to two tag chips; one line of summary when there is one; no ⋯ (swipe for the main actions, hold for more, each also reachable without gestures). Today's tags come from the sync's rules, so their chips use the grey "rule" style; the AI and "you" origins, the AI status line and the AI filters come in Part L.
+- The empty state ("No indexed mail … Manage integrations") is one compact block.
+
+Files: `src/features/life/Mail.tsx` and the mail rows, filters and banner it uses, and their tests.
+
+## Part J · Money home and area pages, no tabs (R18)
+
+Branch: `task/OS-F10-j-money-home` from `task/OS-F10-phase1`.
+
+Money has two levels of tabs: Overview · Spend · Invest · Decisions · Stock, and inside them Spend (Entries · To check · Budgets · Bills), Invest (Portfolio · What you own · Goals · Rebalance · Tax), Decisions (Journal · Wishlist · Experiments), Stock (By area · Shopping list · Use first) (`src/features/money/Page.tsx`).
+
+Done:
+- Under `v12Look` no Money screen has a tab row. Money home (what Life › Money opens): the balances card with the Hide eye; a Forecast row; "Needs you" only when something waits (entries to check, bills due, decisions); then rows to every area: Spending, Budgets, Bills, Investments, Decisions, Stock, Accounts. Every page below home is a detail screen (Back, title, "Money" as the parent line).
+- Spending: entries with the search field and a filter (date, category, account, source); a top row "3 entries to check · Review" that opens the review flow, plus a "To check" filter.
+- Budgets: its own page; Money rules from its ⋯. Bills: Upcoming, then Paid.
+- Investments: the total and the holdings, then a Tools block with rows What you own, Goals, Rebalance (Investment plans under it) and Tax.
+- Decisions: one page with Waiting to decide (wishlist), Trials running (experiments) and Decided (journal).
+- Stock: one page with sections Use first, Shopping list, By area.
+- Accounts and Forecast are rows on Money home. Import, Settings, Chat connections, Saved payees and Handoffs are in Money home's ⋯. Log money is the + button; Ask Lemma is the search bar and "Ask Lemma before you buy".
+- Every existing Money route keeps working and lands on its new page. Export Money's area list so the rail (Part H) can list it.
+
+Files: `src/features/money/**`, `src/app/v7/MoneyInbox.tsx`, `MoneyCalendar.tsx`, `moneySearch.ts` and their tests.
+
+## Part K · AI processing contracts and one approval Inbox: data (R16, R16b)
+
+Branch: `task/OS-F10-k-ai-contracts` from `task/OS-F10-phase1`.
+
+This part changes `supabase/**`, which deploys to production when the PR merges: follow every Safety rule in AGENTS.md (additive migrations only; a new table revokes `insert, update, delete, truncate` from `anon, authenticated` and has owner-only row-level security; command functions reset `lemma.source`, `lemma.tool` and `lemma.summary` unless `current_setting('role',true)='service_role'`). Control checks the migrations against a database before merging.
+
+Found: a scheduled AI task (ChatGPT or Claude) runs hourly through the Lemma connector, processes mail and quick captures, tags them and keeps track of what it watches; what it produces must land in the approval Inbox. Today mail tags are one `life_activity_items.kind` set by regex in `supabase/functions/life-sync/providers.ts`; requests live in five places (`proposals`, `life_proposals`, `money_proposals`, `life_access_requests`, browser step approvals); there is no spending kind, no auto-approval and no link from a quick capture to what was made from it.
+
+Done:
+- New tables: `ai_tags` (id, name, description: an instruction to the AI about what belongs, color, ai_applies, watch, created_by owner | AI-suggested-and-approved; seeded from today's rule kinds Seminar, Deadline, Delivery, Order); `ai_item_tags` (item_ref such as `mail:…`, `capture:…`, `activity:…`, tag_id, source rule | ai | owner, confidence 0–1, rationale ≤ 140, run_id, created_at; the owner's add or remove wins and is never overwritten); `ai_item_state` (item_ref, state new | leased | processed | needs_owner | skipped, lease_id, lease_until, processed_at, run_id, summary ≤ 200; no row means not processed yet); `ai_watches` (id, title, criteria text and tag ids, status ≤ 200, linked item_refs, last_checked_at, next_check_hint, active); `ai_runs` (run_id, client claude | chatgpt | other, trigger schedule | manual, started_at, finished_at, cursor, counts seen/tagged/proposed/auto_applied, status, error); `approval_policies` ((family, kind, origin, tag?) → ask | auto | auto_and_tell, daily cap, expires_at, created_from settings | chat request).
+- New columns: `origin_item_ref`, `run_id`, `confidence`, `decided_by` (owner | policy:<id> | ai_on_request) on `proposals`, `life_proposals` and `money_proposals`; `proposal_ids` on `quick_captures`. New kinds: spending (money; recording a spending is bookkeeping, not paying), clarify (any family: one question with options), tag and watch (life).
+- An `approval_inbox` view (request_id, family, kind, title, summary, origin_item_ref, origin label, run_id, created_by_client, confidence, status pending | approved | rejected | expired | applied_by_rule, live, expires_at, decided_by, undo_until, a typed preview) over all five sources; access requests and browser steps are shown only, keeping their fingerprint and device rules. One `decide(request_id, approve | reject, edits?)` routes to the right table and its existing checks.
+- Auto-approval: a policy can apply a request only when its confidence is at least 0.9; a spending only when its amount, date and merchant come from one receipt or bank message. Write-time rejection, whatever the policy says: access requests and browser steps, sending or replying, paying or moving money, deleting, sharing or changing access, and anything that cannot be undone. Default policies: Auto for tags, categories, tasks from mail and spending records; Ask for everything else. An auto-applied request is `approved` with `decided_by = policy:<id>` and can be undone for 7 days.
+- Connector calls for the scheduled task (client-agnostic MCP, in `supabase/functions/mcp`): `runs.start(client, trigger)` returns run_id, cursor, the tags, active watches and approval policies, or "paused" when processing is paused; `intake.next(run_id, limit, kinds)` leases up to N unprocessed items for 15 minutes (so two clients never process the same item) and returns item_ref, kind, provider and provider_message_id, sender, subject, snippet, received_at, rule and owner tags; `intake.annotate(run_id, lease_id, item_ref, tags[], summary, state)` is idempotent on (item_ref, run_id) and never removes owner tags; `watches.update`; `tags.suggest` (a new tag becomes a request of kind tag); `propose(run_id, kind, payload, origin_item_ref, reason, confidence, idempotency_key)` returns the proposal id and status (pending, or approved by policy); `runs.finish(run_id, cursor, counts, status)`. "Just do it" in chat: the AI may call the existing decide(approve) on its own pending request, recorded as `ai_on_request`, within the same exclusions. Lemma never stores mail bodies: the task reads the full message with its own Gmail connector.
+- A pause switch the Settings screen (Part L) can set, which `runs.start` honours.
+- Tests: SQL tests in `supabase/tests/**` for the tables' row-level security, the revoke, the view and decide(); MCP tests in `tests/mcp/**` for every call, including leases, idempotency, owner tags never removed, the 0.9 threshold and every write-time exclusion.
+
+Files: new files in `supabase/migrations/**`, `supabase/functions/mcp/**`, `supabase/functions/_shared/**`, `supabase/tests/**`, `contracts/**`, `src/data/**` types for the new view, `tests/mcp/**`, `tests/node/**`.
+
+## Part L · The one Inbox, Approval rules, Settings › AI and Mail's AI pieces (R16b, R15)
+
+Branch: `task/OS-F10-l-inbox` from `task/OS-F10-phase1` **after Control has merged Parts I and K into it** (Control says when).
+
+Done:
+- The Inbox (from the bar's Inbox icon) replaces the old Inbox (Cards · Plans) and lists every request from `approval_inbox`, in this order: Live (a site visit with "Expires in 1:42", Deny / Allow once); capture groups ("From your quick capture · photo, 10:12" with Approve both / Approve all); Waiting for you (approve or dismiss in the row); Applied by AI (with Undo for 7 days). Family labels in colour: Study pink, Money green, Life grey, Access amber. Tapping a request shows its preview: card faces or the plan diff; the fields and the source item; for money the amount (respecting Hide), merchant, date, category and receipt; for access the site, what it may read or do, the duration and why.
+- Approval rules (its own screen, from the Inbox's ⋯): Ask or Auto per kind; Access locked to "Always ask"; the line "Never automatic: sending messages, paying or moving money, deleting, sharing"; Pause AI processing.
+- Settings › AI: the tag editor (name, description for the AI, apply, watch), watches, approval rules, run history and the pause switch.
+- Mail: tag chips show their origin (✦ AI, grey rule, outlined you) and the owner can add or remove a tag; one line of AI analysis on a row; the status line "AI last ran at 08:00 · 1 not processed yet"; unprocessed mail still shows, marked "Not processed yet". Mail's filter sheet gains Suggested by AI (views the AI proposes, dashed until tapped; hold to pin), Tags (+ Edit tags), State (Unread, Not processed yet, Needs you) and Tagged by (AI, Rules, You).
+- Quick captures show what became of them ("3 requests · 2 applied").
+
+Files: `src/features/proposals/**`, `src/features/settings/**` (the AI section only), `src/features/life/Mail.tsx` and its rows and filters, `src/features/capture/**`, `src/app/v7/QuickCaptureSheet.tsx` and their tests.
+
+## Part M · Companion contracts: Claude asks, and tab links (R20, core side)
+
+Branch: `task/OS-F10-m-companion-contracts` from `task/OS-F10-phase1`.
+
+Done:
+- An `ask_owner` step from the chat: question ≤ 200 characters, choices ≤ 3 (label ≤ 40), allow_text, expires_in ≤ 30 minutes, an optional tab_ref. The reply comes back as an `owner-message` with `answer_to` = the step id. An ignored or expired question returns "no answer"; Claude must not guess.
+- `say` gains `links[]`: a tab_ref or a url, a label ≤ 40 and an optional seek_seconds. A tab_ref is stable for the life of the tab group.
+- Each turn carries the thread's tab list (`{tab_ref, title, origin, active}`) so Claude can refer to tabs by number.
+- Schemas, fixtures and validators in `contracts/v2` (regenerate with `contracts/generate.mjs`), the relay and tools in `supabase/functions/mcp/**` that carry them, and tests in `tests/mcp/**` and `tests/node/**`. The browser side is B46 Part E.
+
+Files: `contracts/**`, `supabase/functions/mcp/**`, `tests/mcp/**`, `tests/node/**`.
+
 ## Every part
 
 Done:
@@ -124,6 +250,6 @@ Done:
 
 Tests: the affected unit tests and e2e specs, `npx tsc -b`, and the fast gate on the PR.
 
-Scope: src/**, tests/e2e/**, tests/unit/**, docs/v7/golden-candidates/v12/**, docs/current/OS-F10.md
+Scope: src/**, tests/e2e/**, tests/unit/**, tests/mcp/**, tests/node/**, supabase/migrations/**, supabase/functions/**, supabase/tests/**, contracts/**, docs/v7/golden-candidates/v12/**, docs/current/OS-F10.md
 
 No skipping, retrying or loosening tests; no new dependencies.
