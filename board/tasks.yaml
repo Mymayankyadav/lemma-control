@@ -2072,6 +2072,16 @@ tasks:
     priority: 1   # Owner, 14 Dec 2026: "give me prompts for again splitting across many branches then close b46"
     crew: "claude"   # GPT chats build Parts A-H on task/B47-<letter>-<name> from task/B47-browser; Control merges, verifies, opens the one PR and files two reviewer orders
     owner_after_merge: "On the Canary with Beta testing on: one row of browser chrome, the new ⋮ menu, the Drive pill and the Companion as in R19 and R20, and every browser screen like its v12 frame"
+  - id: A35
+    repo: "lemma-android"
+    title: "The mini browser in the app, in the v12 look: the host layer around the kit's mini browser"
+    wave: 11
+    needs: ["B47"]
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 14 Dec 2026: "Yes write the mini browser spec and prompt now"
+    crew: "claude"   # a GPT chat builds task/A35-mini-browser from main; Control adds the kit hook on B47, re-pins the kit, merges, walks the mini screens and opens the one PR
+    owner_after_merge: "On the Canary with Beta testing on: open a link from the Tutor and a Reader book in the mini browser; docked, floating, bubble, keyboard up, its menu and the tablet side browser match v9-m01 to v9-m06, by day and by night"
   - id: A34
     repo: "lemma-android"
     title: "Ask and Let Claude drive work end to end in the app: host fixes, an emulator simulation, and the move onto OS-F9 and B45"

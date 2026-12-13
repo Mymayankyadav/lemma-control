@@ -620,6 +620,25 @@
    "scope_unreadable": [],
    "title": "Ask and Let Claude drive work end to end in the app: host fixes, an emulator simulation, and the move onto OS-F9 and B45"
   },
+  "A35": {
+   "dependencies": [
+    "B47"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "tests/android/**",
+    "walk/screens.json",
+    "docs/current/A35.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The mini browser in the app, in the v12 look: the host layer around the kit's mini browser"
+  },
   "A4": {
    "dependencies": [],
    "done": true,
