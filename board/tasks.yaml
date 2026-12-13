@@ -2061,6 +2061,17 @@ tasks:
     priority: 1   # Owner, 13 Dec 2026: "the ui of browser like opening private tabs and every other shit like drawer the menus ... Everything needs to fixed"
     crew: "claude"   # Owner, 14 Dec 2026: GPT chats build Parts A-C on branches stacked on PR #92; Control merges them into #92, files the reviewer order and starts the reviewer. Toolbar, address pill and the ⋮ menu wait for R19 (phase 2)
     owner_after_merge: "On the Canary with Beta testing on: every browser screen looks like its v12 frame"
+    parked: "Control, 14 Dec 2026: replaced by B47 (Owner: split again and close B46). PR #92 closed unmerged; its branch and every task/B46-* branch stay, and all their work is in B47's base task/B47-browser"
+  - id: B47
+    repo: "lemma-browser"
+    title: "The browser in the v12 look, rebuilt in parts: one row of chrome, the ⋮ menu, the Drive pill, the Companion and every browser screen"
+    wave: 11
+    needs: []
+    lock: true   # Part C changes approvals-ui/
+    lane: "roadmap"
+    priority: 1   # Owner, 14 Dec 2026: "give me prompts for again splitting across many branches then close b46"
+    crew: "claude"   # GPT chats build Parts A-H on task/B47-<letter>-<name> from task/B47-browser; Control merges, verifies, opens the one PR and files two reviewer orders
+    owner_after_merge: "On the Canary with Beta testing on: one row of browser chrome, the new ⋮ menu, the Drive pill and the Companion as in R19 and R20, and every browser screen like its v12 frame"
   - id: A34
     repo: "lemma-android"
     title: "Ask and Let Claude drive work end to end in the app: host fixes, an emulator simulation, and the move onto OS-F9 and B45"
