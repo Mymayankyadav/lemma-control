@@ -2031,6 +2031,36 @@ tasks:
     priority: 1   # Owner, 12 Dec 2026: "Figure out way to fix everything by tommorow. Maybe all issues fixed in one pr each repo ... verify them in single emulator run"
     crew: "claude"
     owner_after_merge: "After the app moves onto this kit: compare every browser screen with parity/v12.md, day and night"
+  - id: OS-F9
+    repo: "lemma"
+    title: "Phone fixes before release-v2: tutor keyboard, header under the status bar, Needs you and the More sheet"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 13 Dec 2026, checking the release-v2 Canary: keyboard "has missing keys", "the header collides with the top the notifications", Needs you "completely different than v12 screens"
+    crew: "claude"
+    owner_after_merge: "On the Canary with Beta testing on: the tutor keyboard shows every key like Gboard, no header under the status bar, Needs you as frame today-after"
+  - id: B45
+    repo: "lemma-browser"
+    title: "Browser Claude surfaces that work: Ask drawer, Add context, Let Claude drive, the Lemma look, and a workflow simulation"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 13 Dec 2026: "Our main focus has to fixing lot of browser bugs ... You have design a simulation to see if the workflow actually works"
+    crew: "claude"
+    owner_after_merge: "On the Canary: Ask and Let Claude drive work start to finish, every browser dialog looks like Lemma"
+  - id: A34
+    repo: "lemma-android"
+    title: "Ask and Let Claude drive work end to end in the app: host fixes, an emulator simulation, and the move onto OS-F9 and B45"
+    wave: 11
+    needs: ["OS-F9", "B45"]
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 13 Dec 2026, before release-v2
+    crew: "claude"
+    owner_after_merge: "Install the Canary and run Ask and Let Claude drive; then tag release-v2"
   - id: B44
     repo: "lemma-browser"
     title: "Tablet browser fixes before the v12 release: crash, Menu, sidebar and rail"
