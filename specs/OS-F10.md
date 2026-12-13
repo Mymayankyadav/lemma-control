@@ -8,7 +8,7 @@ The Owner's UI review of 13–14 Dec 2026 (items R1–R20, summarised in `notes/
 
 How this bundle is built (Owner, 14 Dec 2026): each part is built by its own chat on its own branch `task/OS-F10-<part letter lowercase>-<short name>` from `main` (or stacked on another part's branch where the part says so). A chat opens no PR. Control merges every part branch into `task/OS-F10-phase1` and opens the one PR `OS-F10 Phone review fixes, phase 1` (body line 1 `Task: OS-F10 · Agent: owner-setup-control`). Commits keep their author's `Agent:` trailer; each part's commits start with `OS-F10<letter>`.
 
-Parts touch different files on purpose: A owns `src/features/review/**`, `src/features/cards/**` and the Review forecast key; B owns Today (`src/features/home/**`), Settings diagnostics, `src/app/v12/**` and `src/ui/v12/**`; C owns `src/features/calendar/**` and `src/features/money/**`; D owns `src/app/App.tsx`, `src/lib/offline-cache.ts`, `src/app/useNotebookSnapshot.ts` and `src/data/sync/**`. A part that must touch another part's files says so in its hand-off.
+Parts touch different files on purpose: A owns `src/features/review/**`, `src/features/cards/**` and the Review forecast key; B owns Today (`src/features/home/**`), Settings diagnostics, `src/app/v12/**` and `src/ui/v12/**`; C owns `src/features/calendar/**` and `src/features/money/**`; D owns `src/app/App.tsx`, `src/lib/offline-cache.ts`, `src/app/useNotebookSnapshot.ts` and `src/data/sync/**`. E, stacked on the integration branch after A, B and C, owns `src/features/calendar/**` and `src/features/tasks/**`. A part that must touch another part's files says so in its hand-off.
 
 ## Part A · Study screens settle once: one status on Review and Cards
 
@@ -86,6 +86,34 @@ Done:
 - Life and Money data stay network-only (kept out of the snapshot for privacy; an encrypted store is an open Owner question).
 - Do not change the Review forecast's query key: OS-F10 owns it.
 - Tests: (a) warm start with the network held: cached Today and Study content renders before any response arrives; (b) a start with no changes makes one feed request and no journal replay, and invalidates nothing; (c) sign-out clears the snapshot and the cursor, and a second owner on the same device never sees the first owner's cache; (d) after a simulated crash between the two writes the cursor is never ahead of the data. Timing (cached content in under 300 ms) is reported, not a blocking check.
+
+## Part E · Calendar is one row, and Tasks is a detail screen (R13 and R14 settled designs)
+
+Branch: `task/OS-F10-e-calendar-row` from `task/OS-F10-phase1` (the integration branch, which already has Parts A, B and C), not from `main`.
+
+The Owner, 14 Dec: the Calendar screen must match the review's settled design; Part C fixed only the bugs. These designs are settled in the review and come before the v12 frames: where a v12 frame (cal10-01, cal10-40, the Tasks frames) disagrees, the Done lines below win.
+
+Found (phone, Day view, from the top): the hub bar "Calendar"; a tab row Schedule · Tasks; a control strip "Sat 7 Nov ▾", ‹ ›, "Day ▾"; an "⚠ 1 overdue" chip and "4 good times · Add all"; a card head with the date and a "0 timed blocks" pill; a "GMT+5:30" label and a day-column header "Sat 7" in a pink outline. The first hour line starts about 40% down the screen. The date shows three times; a one-day view needs no day-column header. Calendar › Tasks: above the first task sit the hub bar, the tab row, a "⚠ 8 overdue · Tasks, deadlines and practice · Triage" banner, "Search tasks", a To do / Doing / Done segmented control, a full-width "Filter" button and a card head "OVERDUE · 2"; the first task is about 59% down. Each task row takes about 290 px (checkbox, a title wrapping to two lines beside a drag handle and ⋯, an "⚠ Overdue · Sat" chip on its own line, "25 min · λ Linear Algebra"). The counts disagree: 8 overdue in the banner, 2 in the list.
+
+Done, Calendar (R13):
+- No tab row. Calendar is the schedule. Under the bar there is one row: ‹ date › (tapping the date opens the date picker; month picker on Month), a muted status ("Nothing planned" / "2 h 40 planned"), and icon buttons with tooltips: Plan my day (wand), and Go to today (calendar with a dot), shown only when another day is shown. Each icon button keeps its label as its accessible name; tooltips appear on long-press on phone and on hover on desktop.
+- The date label names the view: "Sun 13 Dec" (Day) · "13–15 Dec" (3 days) · "7–13 Dec" (Week) · "December 2026" (Month) · "Agenda".
+- Calendar's ⋯ (the bar's ⋯ on the Calendar hub) opens a menu: Tasks first, with the overdue count in amber ("73 overdue"); then View (Day, 3 days, Week, Month, Agenda, the current one checked; the choice is remembered); Time zone; Calendar settings. An amber dot on ⋯ shows when tasks are overdue. The "Day ▾" view pill, the overdue chip and the "good times · Add all" row are gone: Plan my day (the wand) is where suggestions are offered and added.
+- Shortcuts: pinch the grid to switch Day ↔ 3 days ↔ Week; tap the date for the picker.
+- Removed: the card head, the "0 timed blocks" pill, the day-column header in Day view, and the GMT label (shown only when the calendar's zone differs from the device's).
+- Grid: 56 px per hour; it opens on the now line (about a third of the way down) on today; the empty hint stays in the next free slot and artwork is never drawn over the hours (Part C's behaviour, kept).
+- Result to check: on a 390 × 844 phone the first hour line starts at about 14% of the screen height (one bar and one row), not about 40%.
+- Part C's test `tests/e2e/os-f10c-calendar-money.spec.ts` fails at present: it opens today in the `first-use` demo, where suggestions are shown, so the empty hint (correctly) never appears. Make it test both cases: today with suggestions shows them and no hint; a day with nothing planned shows the hint in the next free slot, tappable. Update its header assertions to the one-row design.
+
+Done, Tasks (R14):
+- Tasks is a detail screen opened from Calendar's ⋯: Back, "Tasks" over "Calendar"; the Calendar item stays current in the navigation. Its old route keeps working and lands on this screen.
+- One row under the bar: "Search tasks" with the filter icon inside it (a dot on the icon when the filters differ from the default), and under it a muted line saying what is shown ("Open tasks · To do and Doing · by due date").
+- The filter sheet holds Status (To do, Doing, Done), Show (Tasks, Deadlines, Practice), Path, and Sort (Due date, Priority, My order); filters apply live; Reset sits in the sheet's head. The default is open tasks, so Done is hidden without a control on screen. Doing shows as a half-filled checkbox. The To do / Doing / Done segmented control and the Filter button are gone.
+- Overdue is a section header with "Reschedule all" on its right, replacing the banner and the card. Sections: Overdue, Today, This week, Later, No date, as flat lists. Counts agree everywhere (the ⋯ menu, the amber dot and the Overdue section count the same things, and say so if deadlines and practice are included).
+- Rows are 60 px: checkbox, a one-line title, one meta line (the due date in amber when overdue · minutes · the path's symbol and name). No chip line, no drag handle, no ⋯ on rows: swipe right to complete, swipe left to reschedule, hold to reorder or for more. Every swipe action also has a non-gesture route (the hold menu) for keyboard and screen-reader users. Deadlines show a flag and a "Plan" button instead of a checkbox.
+- Result to check: on a 390 × 844 phone the first task starts at about 22% of the screen height, and 5–6 tasks fit on one screen.
+
+Files: `src/features/calendar/**`, `src/features/tasks/**`, and `src/ui/v12/**` / `src/app/v12/**` only to let a hub supply its own ⋯ menu and to show the amber dot. Visual changes only under `v12Look`; with it off, Calendar and Tasks keep working as before (behaviour fixes such as counts that agree apply to both).
 
 ## Every part
 
