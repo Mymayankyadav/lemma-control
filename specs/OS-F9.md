@@ -17,6 +17,7 @@ Done:
 - No page header is drawn under the status bar: every hub, sub-page, tab row and sheet that pins to the top honours the top safe-area inset in the Android app (edge-to-edge WebView) and in a browser. Check every route of the v12 audit list, not only Progress.
 - Needs you rows match frame `today-after-phone` (and `-ipad`, `-web`); the frame wins on looks, actions are kept.
 - The Today "…" menu becomes what the frames draw (look for it in the v12 frames; if no frame draws it, a v12 menu with the actions Today really has, not a sheet with a single row).
+- From the Owner's screen recording (13 Dec 2026, his real account): Study › Review shows "Loading review decks…" then "No cards yet" although Today says "Review 20 cards" and Paths shows 36 overdue: the Review tab shows the due cards. Calendar's Day view finishes loading (no lasting grey skeleton). App start goes splash → a loading state like frame `today-loading` without a full-screen bare skeleton or a long "Finding your next step…".
 - Fix any other layout bug of the same kind you find on the way (a header or control under a system bar, clipped controls).
 - With `v12Look` off nothing changes. Each fix has a regression test (unit or e2e) that fails without it. Never skip, retry or loosen a test; no new dependencies; never raise the ui-lint ratchet.
 - Golden candidates: update only `docs/v7/golden-candidates/v12/**` for changed screens.
