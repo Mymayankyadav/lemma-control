@@ -72,3 +72,13 @@ Do not mark Ready. After 90 minutes without a push the foreman orders a continua
 ## If CI fails after Ready
 
 You are probably gone; the foreman orders a continuation. If you are still in the session: fix it, push, and post a fresh Ready for the new head.
+
+## Part builds by a chat (Owner, 14 Dec 2026)
+
+When your prompt gives you one part of a task (the spec has "Part A", "Part B", …), this replaces Claim, Self-review and Ready above:
+
+1. Branch `task/<ID>-<part letter lowercase>-<short name>` from the base your prompt names (`main`, or the task's PR branch when the spec says the parts stack on it). Never push to `main` or to the base branch, and open no PR: Control merges your branch into the task's one PR.
+2. Build only your part's Done lines, inside the spec's Scope and your part's files. Every commit starts with `<ID><part letter>` and carries the trailer `Agent: <your name>`. Push at least once an hour.
+3. You have no subagents. Self-review yourself in a separate pass: re-read the whole diff of your branch against its base as the reviewer would, by `REVIEW.md`'s blocking bar, fix every blocking finding with a regression test, and repeat at most 3 passes.
+4. Run your part's tests and every affected test your environment can run. List what you could not run and why.
+5. Finish with a hand-off: write your part's section in `docs/current/<ID>.md` (what changed, how each Done line was verified, what is left), push, and end your reply with: branch, head sha, tests run and results, the files you touched outside your part's list (if any), and notes for Control.

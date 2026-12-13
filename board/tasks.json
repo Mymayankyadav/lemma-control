@@ -4050,6 +4050,24 @@
    ],
    "title": "Life data layer: migrations L2 to L5, L8, L9, embeddings and capture 🔒"
   },
+  "OS-F10": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/OS-F10.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Phone review fixes, phase 1 (bundle): Study status, Today and chrome, Calendar and Money, local cache"
+  },
   "OS-F2": {
    "dependencies": [],
    "done": true,
