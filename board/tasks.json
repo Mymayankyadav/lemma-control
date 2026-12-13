@@ -604,7 +604,11 @@
    "title": "v12 parity in the Android app: native screens, Watch and Drive, the mini browser and the known app bugs"
   },
   "A34": {
-   "dependencies": [],
+   "dependencies": [
+    "OS-F9",
+    "B45",
+    "B46"
+   ],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -2146,6 +2150,22 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Browser Claude surfaces that work: Ask drawer, Add context, Let Claude drive, the Lemma look, and a workflow simulation"
+  },
+  "B46": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/src/androidTest/**",
+    "docs/current/B46.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The whole browser as the v12 frames: tabs, private tabs, menus, drawers, sheets and pages"
   },
   "B5": {
    "dependencies": [],

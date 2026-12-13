@@ -2051,11 +2051,21 @@ tasks:
     priority: 1   # Owner, 13 Dec 2026: "Our main focus has to fixing lot of browser bugs ... You have design a simulation to see if the workflow actually works"
     crew: "claude"
     owner_after_merge: "On the Canary: Ask and Let Claude drive work start to finish, every browser dialog looks like Lemma"
+  - id: B46
+    repo: "lemma-browser"
+    title: "The whole browser as the v12 frames: tabs, private tabs, menus, drawers, sheets and pages"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Owner, 13 Dec 2026: "the ui of browser like opening private tabs and every other shit like drawer the menus ... Everything needs to fixed"
+    crew: "claude"
+    owner_after_merge: "On the Canary with Beta testing on: every browser screen looks like its v12 frame"
   - id: A34
     repo: "lemma-android"
     title: "Ask and Let Claude drive work end to end in the app: host fixes, an emulator simulation, and the move onto OS-F9 and B45"
     wave: 11
-    needs: ["OS-F9", "B45"]
+    needs: ["OS-F9", "B45", "B46"]
     lock: false
     lane: "roadmap"
     priority: 1   # Owner, 13 Dec 2026, before release-v2
