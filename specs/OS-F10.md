@@ -91,7 +91,7 @@ Done:
 
 Done:
 - The behaviour fixes apply with `v12Look` on and off; visual changes only under `v12Look`. Each fix has a regression test (unit or e2e) that fails without it. Never delete, skip, retry or loosen a test; when the Owner's decision changes behaviour an existing test asserts, update only that assertion to the new behaviour and name it in the hand-off. No new dependencies; never raise the ui-lint ratchet.
-- Golden candidates: update only `docs/v7/golden-candidates/v12/**` for the screens the part changed (`tests/e2e/v12-golden.spec.ts`).
+- Golden candidates: parts do not touch `docs/v7/golden-candidates/v12/**`; Control regenerates them once after merging the parts (`tests/e2e/v12-golden.spec.ts`).
 - Record the part in `docs/current/OS-F10.md` under the heading `## Part <letter>` (Control joins the parts).
 
 Tests: the affected unit tests and e2e specs, `npx tsc -b`, and the fast gate on the PR.
