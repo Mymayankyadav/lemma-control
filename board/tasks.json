@@ -638,9 +638,7 @@
    "title": "The mini browser in the app, in the v12 look: the host layer around the kit's mini browser"
   },
   "A36": {
-   "dependencies": [
-    "B48"
-   ],
+   "dependencies": [],
    "done": false,
    "lane": "roadmap",
    "lock": false,
@@ -6250,9 +6248,7 @@
    "title": "Phone data in More"
   },
   "OS-L62": {
-   "dependencies": [
-    "A36"
-   ],
+   "dependencies": [],
    "done": false,
    "lane": "roadmap",
    "lock": true,
