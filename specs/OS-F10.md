@@ -241,10 +241,27 @@ Done:
 
 Files: `contracts/**`, `supabase/functions/mcp/**`, `tests/mcp/**`, `tests/node/**`.
 
+## Part N · Planner facts that contradict each other (R8 data checks)
+
+Branch: `task/OS-F10-n-planner-facts` from `task/OS-F10-phase1`.
+
+Found on the Owner's account (Stats for nerds, formerly Study details): two paths whose deadline (20 Nov) has passed still report "short by 1600 min" and "short by 3663 min"; a path's "Last study day" (22 Nov) falls after its deadline (20 Nov); two different paths both require exactly 13459 min; today's capacity is 65 min, but the queue says "0 min available" and nothing explains why. Starting points: `src/features/adaptive/Views.tsx` (shows `feasibility.slack`, `time.lastStudyOn`, `q.minutes.available`), `supabase/functions/mcp/adaptive.ts` (already knows `mode === 'post_deadline'`), and the scheduler that computes `feasibility` and the queue minutes (find it). Reproduce each with fixtures; the account's data is not available to builders.
+
+Done:
+- A path whose deadline has passed reports no shortfall anywhere: Stats for nerds says "Deadline passed (was 20 Nov)" with a way to set a new deadline or archive the path, and the scheduler does not plan against the passed deadline.
+- A last study day after the deadline is either prevented when it is set, or shown plainly ("Last study day 22 Nov is after the deadline 20 Nov") with the fix one tap away. Choose the one the scheduler's model supports and say why in the hand-off.
+- Required minutes that come from a default or placeholder estimate are labelled as an estimate, with what they are based on. If two paths' identical figures come from a bug, fix it. Say which it was.
+- When capacity is above zero but nothing is available to the queue, the queue says why ("0 min available: every path is past its last study day", or the real reason).
+- A regression test for each, with fixtures. If a database function must change, do it in a new migration that replaces the function compatibly, and add the PR-body line AGENTS.md asks for ("Replaces function: <name> …") to your hand-off so Control can carry it.
+
+Files: `src/features/adaptive/**`, the scheduler code you find, `supabase/functions/mcp/adaptive.ts`, new files in `supabase/migrations/**` only if a function must change, and their tests.
+
 ## Every part
 
 Done:
 - The behaviour fixes apply with `v12Look` on and off; visual changes only under `v12Look`. Each fix has a regression test (unit or e2e) that fails without it. Never delete, skip, retry or loosen a test; when the Owner's decision changes behaviour an existing test asserts, update only that assertion to the new behaviour and name it in the hand-off. No new dependencies; never raise the ui-lint ratchet.
+- Every screen a part builds or changes follows the review's rule R5: one status per screen (loading, empty, ready or error), decided only after every input that decides the layout has settled; "pending" is never "empty" (empty means the query that owns the list succeeded with zero rows); the loading skeleton has the shape and height of the final layout; child panels take their state from the parent.
+- Control checks the header and bars (R2) on an Android 15+ emulator, day and night, on every hub and detail screen, after merging the parts.
 - Golden candidates: parts do not touch `docs/v7/golden-candidates/v12/**`; Control regenerates them once after merging the parts (`tests/e2e/v12-golden.spec.ts`).
 - Record the part in `docs/current/OS-F10.md` under the heading `## Part <letter>` (Control joins the parts).
 
