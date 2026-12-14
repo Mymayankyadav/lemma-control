@@ -818,7 +818,8 @@
   "R-B40-2342eb1": 2,
   "R-B40-bc2f3f3": 2,
   "R-B40-c48adea": 2,
-  "R-B51-a89c46d": 2,
+  "R-B51-a89c46d": 4,
+  "R-B52-726a1aa": 2,
   "R-B6-75e9f48": 1,
   "R-B6-b23a026": 1,
   "R-B6-ca5762e": 1,
@@ -1152,7 +1153,7 @@
   "R-OS-L66-17c70f2": 2
  },
  "daily": {
-  "count": 57,
+  "count": 61,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1237,7 +1238,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "23b0f9b7c71c3505",
+  "board": "23d5a5c7989d1401",
   "prompts": "1f90469b79951316"
  },
  "main_red_since": {},
@@ -2330,6 +2331,7 @@
    "task": "B51"
   },
   "B-B52-1": {
+   "closed": "2026-12-14T22:32:37.506813+00:00",
    "filed": "2026-12-14T22:22:36.199249+00:00",
    "head": null,
    "issue": 1332,
@@ -10251,6 +10253,42 @@
    "refile_of": null,
    "task": "B51"
   },
+  "R-B51-a89c46d-3": {
+   "filed": "2026-12-14T22:32:37.506813+00:00",
+   "head": "a89c46db5bc1304c57701b70d9cb05abfd02e6af",
+   "issue": 1345,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B51"
+  },
+  "R-B51-a89c46d-4": {
+   "filed": "2026-12-14T22:32:37.506813+00:00",
+   "head": "a89c46db5bc1304c57701b70d9cb05abfd02e6af",
+   "issue": 1346,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B51"
+  },
+  "R-B52-726a1aa-1": {
+   "filed": "2026-12-14T22:32:37.506813+00:00",
+   "head": "726a1aabb8fe88c4995919a4ceb2a057a42907d6",
+   "issue": 1347,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-726a1aa-2": {
+   "filed": "2026-12-14T22:32:37.506813+00:00",
+   "head": "726a1aabb8fe88c4995919a4ceb2a057a42907d6",
+   "issue": 1348,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
   "R-B6-75e9f48-1": {
    "closed": "2026-12-05T08:51:44.971884+00:00",
    "filed": "2026-12-05T08:36:38.958230+00:00",
@@ -15723,8 +15761,8 @@
    "state": "review"
   },
   "B52": {
-   "since": "2026-12-14T19:11:39.954169+00:00",
-   "state": "early"
+   "since": "2026-12-14T22:32:37.506813+00:00",
+   "state": "review"
   },
   "B6": {
    "since": "2026-12-05T17:14:33.634805+00:00",
