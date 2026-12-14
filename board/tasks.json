@@ -654,6 +654,57 @@
    "scope_unreadable": [],
    "title": "Drive any website, the app side: the full page map for Claude, wire v3 steps and screenshots"
   },
+  "A37": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A37.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Private by default in the app: the host side of B49 and the kit pin"
+  },
+  "A38": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A38.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive tasks in the app: the Drive group, native decisions with screen lock, the Inbox, Security on the phone and the full journey"
+  },
+  "A39": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A39.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Claude in Private tabs in the app: the live-only relay (only if D36 says yes)"
+  },
   "A4": {
    "dependencies": [],
    "done": true,
@@ -2238,6 +2289,26 @@
    "scope_unreadable": [],
    "title": "Drive any website, the kit side: every control, every frame, screenshots, point and key steps"
   },
+  "B49": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "browser-core/src/main/java/org/lemma/browser/core/ProfileManager.kt",
+    "browser-core/src/main/java/org/lemma/browser/core/BrowserRuntime.kt",
+    "sample/**",
+    "testing/**",
+    "tests/**",
+    "docs/current/B49.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Private by default, the kit side: one profile per tab, the switch beside the star, link actions and Save to this device"
+  },
   "B5": {
    "dependencies": [],
    "done": true,
@@ -2251,6 +2322,63 @@
     "the repository skeleton"
    ],
    "title": "Repository bootstrap"
+  },
+  "B50": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/**",
+    "approvals-ui/**",
+    "browser-shell/**",
+    "sample/**",
+    "testing/**",
+    "tests/**",
+    "docs/current/B50.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive tasks, the kit side: the task thread in the Companion, roles and workers, decision cards, and the Drive group with tab versions"
+  },
+  "B51": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/**",
+    "sample/**",
+    "testing/**",
+    "tests/**",
+    "docs/current/B51.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Claude in Private tabs, the kit side: the Companion in Private tabs with a live-only thread (only if D36 says yes)"
+  },
+  "B52": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/**",
+    "approvals-ui/**",
+    "sample/**",
+    "testing/**",
+    "tests/**",
+    "docs/current/B52.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Personal tabs in a Drive, the kit side: the Owner switches one Drive tab to the signed-in profile (only if D37 says yes)"
   },
   "B6": {
    "dependencies": [],
@@ -6297,6 +6425,99 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Drive any website, the MCP side: the full page map, screenshots for Claude and wire v3 steps"
+  },
+  "OS-L63": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/v2/**",
+    "contracts/manifest.json",
+    "src/contracts/index.ts",
+    "supabase/migrations/*_os_l63_*.sql",
+    "supabase/tests/os_l63_*.sql",
+    "supabase/functions/mcp/drive/**",
+    "supabase/functions/push/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "tests/unit/contracts/**",
+    "docs/current/OS-L63.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive tasks in core: task records, participants and grants, and the task workspace"
+  },
+  "OS-L64": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/v2/**",
+    "contracts/manifest.json",
+    "src/contracts/index.ts",
+    "supabase/migrations/*_os_l64_*.sql",
+    "supabase/tests/os_l64_*.sql",
+    "supabase/functions/mcp/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "tests/unit/contracts/**",
+    "docs/current/OS-L64.md",
+    "docs/current/drive-v7/**"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive task conversation, decisions and the Security appointment, core side"
+  },
+  "OS-L65": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/v3/**",
+    "contracts/manifest.json",
+    "src/contracts/index.ts",
+    "src/flags.ts",
+    "supabase/migrations/*_os_l65_*.sql",
+    "supabase/tests/os_l65_*.sql",
+    "supabase/functions/mcp/**",
+    "tests/mcp/**",
+    "tests/unit/contracts/**",
+    "docs/current/OS-L65.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Drive task tools for Claude: drive_task, drive_workspace, drive_review, and tab_open with its opener"
+  },
+  "OS-L66": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/v2/**",
+    "contracts/manifest.json",
+    "src/contracts/index.ts",
+    "supabase/migrations/*_os_l66_*.sql",
+    "supabase/tests/os_l66_*.sql",
+    "supabase/functions/mcp/**",
+    "tests/mcp/**",
+    "tests/unit/contracts/**",
+    "docs/current/OS-L66.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Claude in Private tabs, core side: live-only Companion turns that Lemma never saves (only if D36 says yes)"
   },
   "OS-L7": {
    "bundle": "OS-F1",
