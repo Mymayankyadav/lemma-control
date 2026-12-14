@@ -6282,6 +6282,7 @@
    "scope": [
     "contracts/v3/**",
     "contracts/manifest.json",
+    "contracts/generate.mjs",
     "src/contracts/index.ts",
     "supabase/functions/mcp/**",
     "supabase/migrations/*_os_l62_*.sql",
