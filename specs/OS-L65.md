@@ -28,9 +28,14 @@ Revision 7, page 46 (Proposed tool behavior), row `drive_task`: "Join, request a
 8. **Task binding.** A browser call made inside a Drive task names its `task_ref`; the relay checks the task's live session generation and the caller's grants before relaying.
 9. **Private steps.** A phone that reported `tab_profiles_v1` names the tab's profile in each result's `page` (B50 Part E, A38 Part A); a result from such a phone with no profile counts as Private. For a step on a Private tab, OS-L62's step details keep the kind, outcome, time and the site's registrable domain, and no screenshot, page text or values (RULES invariant 7; Revision 7 page 18; work packages K4: "Verify masking and no stored Private screenshot."). The screenshot still reaches Claude as the step's result: the stored copy that carries it from the phone's result to the waiting read is deleted as soon as that read returns, and by a sweep within 5 minutes if the read never comes. Results from phones without the capability are recorded exactly as OS-L62 does today.
 
-## How each part is built
+## How the task is built (Owner, 14 Dec 2026: one chat, one branch, one PR)
 
-As `specs/B48.md` § How each part is built (commit messages start with `OS-L65<letter>`) with `specs/OS-L62.md` § Rules that apply here (AGENTS.md).
+- **One chat builds the whole task** in one reply: every Part below, in order, on the one task branch named in § The base. The Parts are the order of work and the review checklist, not separate branches or chats (split Parts took longer to merge than to build).
+- **The chat also does the setup and joining** that § The base and § Control give to Control: it creates the task branch from the stated base (the parent's open branch when stacked), adds `docs/current/OS-L65.md` with a heading per Part, writes any skeleton, fixture copy or migration file named there, and joins the Parts itself. Control keeps only the `rules:` kit-pin PRs, the reviewer orders, and updating a stacked branch from `main` after its parent merges.
+- **Name** `chat-<n>#<tag>`. Every commit message starts with `OS-L65` and ends with the line `Agent: <your name>`. Commit after each Part, so nothing is lost if the session ends.
+- **You cannot build or run anything.** Read every file you change in full, and the callers of anything you change. Use only names that exist or that you add; every import, none unused.
+- Stay inside Scope. Never delete, skip, retry or loosen a test; no new dependencies; never edit `AGENTS.md`, `.github/**`, `ci/**`, `scripts/ci/**` or test thresholds. Core: follow `specs/OS-L62.md` § Rules that apply here as well (migrations additive only; a new table revokes `insert, update, delete, truncate` from `anon, authenticated`; provenance settings trusted only for `service_role`; the flag off by default).
+- **PR.** Open one normal PR from the task branch to `main`, titled and with body line 1 as § Control gives them, signed with your own name. Body: what you built, a table of every Done line (done / done, unverified / not done, and why), the tests you added, Needs, Questions. Then add the `ready` label and comment `Ready · Head: <full 40-character sha>` with `Agent: <your name>` on the next line, so CI's checks run. If your base is still a parent's open branch, or a Part is not done, do not add `ready`: say so in the body and stop; Control orders a continuation on the same branch.
 
 ## The base
 
@@ -40,9 +45,9 @@ As `specs/B48.md` § How each part is built (commit messages start with `OS-L65<
 
 | Part | Branch | Edits | New files |
 |---|---|---|---|
-| A · `drive_task` and the tool list | `task/OS-L65-a-task` | `supabase/functions/mcp/life-edge.ts` (dispatch and admit for all three tools), `life-schema.ts` (the three tool schemas), `src/flags.ts` (`driveTasks`) | `supabase/functions/mcp/drive/tool-task.ts`, `tests/mcp/life/drive-task-tool.test.mjs` |
-| B · `drive_workspace` and `drive_review` | `task/OS-L65-b-workspace-review` | none | `supabase/functions/mcp/drive/tool-workspace.ts`, `tool-review.ts`, `tests/mcp/life/drive-workspace-tool.test.mjs`, `drive-review-tool.test.mjs` |
-| C · The opening context, capabilities and Private steps | `task/OS-L65-c-browser` | `contracts/manifest.json` (its entries), `supabase/functions/mcp/browser-wire.ts`, `browser-v3.ts`, `browser-relay.ts`, `browser-screenshot.ts` (the Private branch only), `life-device-edge.ts` (the `capabilities_json` branch only) | `contracts/v3/browser-opening.schema.json`, `contracts/v3/device-capabilities.schema.json` and their fixtures, `supabase/migrations/<timestamp>_os_l65_device_capabilities.sql`, `supabase/tests/os_l65_device_capabilities.sql`, `supabase/functions/mcp/drive/capabilities.ts`, `supabase/functions/mcp/drive/browser-task.ts`, `tests/mcp/life/browser-opening.test.mjs`, `device-capabilities.test.mjs`, `browser-private-audit.test.mjs` |
+| A · `drive_task` and the tool list | task branch | `supabase/functions/mcp/life-edge.ts` (dispatch and admit for all three tools), `life-schema.ts` (the three tool schemas), `src/flags.ts` (`driveTasks`) | `supabase/functions/mcp/drive/tool-task.ts`, `tests/mcp/life/drive-task-tool.test.mjs` |
+| B · `drive_workspace` and `drive_review` | task branch | none | `supabase/functions/mcp/drive/tool-workspace.ts`, `tool-review.ts`, `tests/mcp/life/drive-workspace-tool.test.mjs`, `drive-review-tool.test.mjs` |
+| C · The opening context, capabilities and Private steps | task branch | `contracts/manifest.json` (its entries), `supabase/functions/mcp/browser-wire.ts`, `browser-v3.ts`, `browser-relay.ts`, `browser-screenshot.ts` (the Private branch only), `life-device-edge.ts` (the `capabilities_json` branch only) | `contracts/v3/browser-opening.schema.json`, `contracts/v3/device-capabilities.schema.json` and their fixtures, `supabase/migrations/<timestamp>_os_l65_device_capabilities.sql`, `supabase/tests/os_l65_device_capabilities.sql`, `supabase/functions/mcp/drive/capabilities.ts`, `supabase/functions/mcp/drive/browser-task.ts`, `tests/mcp/life/browser-opening.test.mjs`, `device-capabilities.test.mjs`, `browser-private-audit.test.mjs` |
 
 Part A calls Part B's handlers by these names: `driveWorkspace(db, caller, key, args, signal)` and `driveReview(db, caller, key, args, signal)`.
 
@@ -68,7 +73,9 @@ Tests: a report with a wrong signature, an unknown capability or extra fields re
 
 ## Control
 
-Merges A–C; runs `npm run contracts:gen`, `npx tsc -b`, the affected vitest and node tests, `supabase/tests/os_l65_device_capabilities.sql` on a branch database; opens the PR `OS-L65 Drive task tools for Claude`, body line 1 `Task: OS-L65 · Agent: owner-setup-control`; two reviewer orders.
+The builder does every step below that leads to the PR and Ready (§ How the task is built); Control files the reviewer orders and any `rules:` pin PR.
+
+Merges A–C; runs `npm run contracts:gen`, `npx tsc -b`, the affected vitest and node tests, `supabase/tests/os_l65_device_capabilities.sql` on a branch database; opens the PR `OS-L65 Drive task tools for Claude`, body line 1 `Task: OS-L65 · Agent: <your name>`; two reviewer orders.
 
 Owner after merge: "In Claude with the Lemma connector and Beta testing on: create a Drive task with a public brief, post a report, and see both in the task."
 

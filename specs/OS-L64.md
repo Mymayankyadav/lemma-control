@@ -41,9 +41,14 @@ From the protocol (Revision 7 attachment, sections 1 to 6), unchanged in substan
 6. **Server-side binding** (protocol §6): each case binds owner, task and goal revision, scope, appointment epoch, verified principal, provider, request digest and revision, site and frame, target, recipient, artifact versions, policy version, evidence digest, session generation and deadline. Holding a reference grants nothing.
 7. **Audit**: actor refs, task revision, times, rule version, scope class, reasons, decisions and receipt refs; transient case bodies deleted on completion, revocation or expiry.
 
-## How each part is built
+## How the task is built (Owner, 14 Dec 2026: one chat, one branch, one PR)
 
-As `specs/B48.md` § How each part is built (commit messages start with `OS-L64<letter>`) with `specs/OS-L62.md` § Rules that apply here (AGENTS.md). Read the protocol and schema in `docs/current/drive-v7/` (Control copies them from the Revision 7 PDF's attachments into the base).
+- **One chat builds the whole task** in one reply: every Part below, in order, on the one task branch named in § The base. The Parts are the order of work and the review checklist, not separate branches or chats (split Parts took longer to merge than to build).
+- **The chat also does the setup and joining** that § The base and § Control give to Control: it creates the task branch from the stated base (the parent's open branch when stacked), adds `docs/current/OS-L64.md` with a heading per Part, writes any skeleton, fixture copy or migration file named there, and joins the Parts itself. Control keeps only the `rules:` kit-pin PRs, the reviewer orders, and updating a stacked branch from `main` after its parent merges.
+- **Name** `chat-<n>#<tag>`. Every commit message starts with `OS-L64` and ends with the line `Agent: <your name>`. Commit after each Part, so nothing is lost if the session ends.
+- **You cannot build or run anything.** Read every file you change in full, and the callers of anything you change. Use only names that exist or that you add; every import, none unused.
+- Stay inside Scope. Never delete, skip, retry or loosen a test; no new dependencies; never edit `AGENTS.md`, `.github/**`, `ci/**`, `scripts/ci/**` or test thresholds. Core: follow `specs/OS-L62.md` § Rules that apply here as well (migrations additive only; a new table revokes `insert, update, delete, truncate` from `anon, authenticated`; provenance settings trusted only for `service_role`; the flag off by default).
+- **PR.** Open one normal PR from the task branch to `main`, titled and with body line 1 as § Control gives them, signed with your own name. Body: what you built, a table of every Done line (done / done, unverified / not done, and why), the tests you added, Needs, Questions. Then add the `ready` label and comment `Ready · Head: <full 40-character sha>` with `Agent: <your name>` on the next line, so CI's checks run. If your base is still a parent's open branch, or a Part is not done, do not add `ready`: say so in the body and stop; Control orders a continuation on the same branch.
 
 ## The base
 
@@ -53,10 +58,10 @@ As `specs/B48.md` § How each part is built (commit messages start with `OS-L64<
 
 | Part | Branch | Edits | New files |
 |---|---|---|---|
-| A · Events, mentions, questions and reports | `task/OS-L64-a-events` | `contracts/manifest.json` (its entry) | `supabase/migrations/<ts>_os_l64_drive_events.sql`, `supabase/tests/os_l64_drive_events.sql`, `supabase/functions/mcp/drive/events.ts`, `contracts/v2/drive-event.schema.json` and fixtures, `tests/mcp/drive/events.test.mjs` |
-| B · One decision for chat and Inbox | `task/OS-L64-b-decisions` | `contracts/manifest.json` (its entry), `supabase/functions/mcp/life-device-edge.ts` (the four statement domains), `supabase/functions/mcp/drive/owner-statements.ts` | `supabase/migrations/<ts>_os_l64_drive_decisions.sql`, `supabase/tests/os_l64_drive_decisions.sql`, `supabase/functions/mcp/drive/decisions.ts`, `contracts/v2/drive-decision.schema.json` and fixtures, `tests/mcp/drive/decisions.test.mjs` |
-| C · Security routes and the appointment | `task/OS-L64-c-security` | none | `supabase/migrations/<ts>_os_l64_security.sql`, `supabase/tests/os_l64_security.sql`, `supabase/functions/mcp/drive/security-route.ts`, `security-appointment.ts`, `tests/mcp/drive/security-appointment.test.mjs` |
-| D · The redacted case and assessment | `task/OS-L64-d-case` | `contracts/manifest.json` (its entries) | `supabase/functions/mcp/drive/security-case.ts`, `security-assess.ts`, `contracts/v2/security-request.schema.json`, `security-join.schema.json`, `security-appointment-status.schema.json`, `security-case.schema.json`, `security-assess.schema.json` and their fixtures, `tests/mcp/drive/security-case.test.mjs`, `tests/unit/contracts/os-l64-security.test.ts` |
+| A · Events, mentions, questions and reports | task branch | `contracts/manifest.json` (its entry) | `supabase/migrations/<ts>_os_l64_drive_events.sql`, `supabase/tests/os_l64_drive_events.sql`, `supabase/functions/mcp/drive/events.ts`, `contracts/v2/drive-event.schema.json` and fixtures, `tests/mcp/drive/events.test.mjs` |
+| B · One decision for chat and Inbox | task branch | `contracts/manifest.json` (its entry), `supabase/functions/mcp/life-device-edge.ts` (the four statement domains), `supabase/functions/mcp/drive/owner-statements.ts` | `supabase/migrations/<ts>_os_l64_drive_decisions.sql`, `supabase/tests/os_l64_drive_decisions.sql`, `supabase/functions/mcp/drive/decisions.ts`, `contracts/v2/drive-decision.schema.json` and fixtures, `tests/mcp/drive/decisions.test.mjs` |
+| C · Security routes and the appointment | task branch | none | `supabase/migrations/<ts>_os_l64_security.sql`, `supabase/tests/os_l64_security.sql`, `supabase/functions/mcp/drive/security-route.ts`, `security-appointment.ts`, `tests/mcp/drive/security-appointment.test.mjs` |
+| D · The redacted case and assessment | task branch | `contracts/manifest.json` (its entries) | `supabase/functions/mcp/drive/security-case.ts`, `security-assess.ts`, `contracts/v2/security-request.schema.json`, `security-join.schema.json`, `security-appointment-status.schema.json`, `security-case.schema.json`, `security-assess.schema.json` and their fixtures, `tests/mcp/drive/security-case.test.mjs`, `tests/unit/contracts/os-l64-security.test.ts` |
 
 Parts touching `contracts/manifest.json` add only their own entries; Control merges them.
 
@@ -86,7 +91,9 @@ Tests: a case never contains a name, URL, file name or free text; each outcome's
 
 ## Control
 
-Copies the attachments; gives the migration timestamps; merges A–D; runs `npm run contracts:gen`, `npx tsc -b`, the affected vitest and node tests and the pgTAP files on a branch database; copies the thread fixture to B50 and A38; opens the PR `OS-L64 Drive task conversation, decisions and the Security appointment`, body line 1 `Task: OS-L64 · Agent: owner-setup-control`; two reviewer orders.
+The builder does every step below that leads to the PR and Ready (§ How the task is built); Control files the reviewer orders and any `rules:` pin PR.
+
+Copies the attachments; gives the migration timestamps; merges A–D; runs `npm run contracts:gen`, `npx tsc -b`, the affected vitest and node tests and the pgTAP files on a branch database; copies the thread fixture to B50 and A38; opens the PR `OS-L64 Drive task conversation, decisions and the Security appointment`, body line 1 `Task: OS-L64 · Agent: <your name>`; two reviewer orders.
 
 ## Out of scope
 

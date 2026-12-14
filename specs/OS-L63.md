@@ -35,9 +35,14 @@ Owner operations (confirm a participant, revoke, stop) arrive from the phone as 
 
 The contract for these records is `contracts/v2/drive-task.schema.json` (title `DriveTaskRecords`; a closed union of `task`, `participant`, `grant`, `file_version`, tagged by `kind`) with `contracts/v2/drive-task.fixtures.json` (the PDF's "task_identity_examples": an owner-only planning task, Main and a Reviewer, a revoked worker, a stopped task, a staged and an admitted file version; one invalid example per bound).
 
-## How each part is built
+## How the task is built (Owner, 14 Dec 2026: one chat, one branch, one PR)
 
-As `specs/B48.md` § How each part is built (one chat per part, one reply; commit messages start with `OS-L63<letter>`; stay in your files; no new dependencies), with `specs/OS-L62.md` § Rules that apply here (AGENTS.md): migrations are additive only and a new table revokes `insert, update, delete, truncate` from `anon, authenticated`; changes are recorded in `docs/current/OS-L63.md`; Control runs `npm run contracts:gen`. Name migrations `<timestamp>_os_l63_<name>.sql` with the timestamps Control gives in the base.
+- **One chat builds the whole task** in one reply: every Part below, in order, on the one task branch named in § The base. The Parts are the order of work and the review checklist, not separate branches or chats (split Parts took longer to merge than to build).
+- **The chat also does the setup and joining** that § The base and § Control give to Control: it creates the task branch from the stated base (the parent's open branch when stacked), adds `docs/current/OS-L63.md` with a heading per Part, writes any skeleton, fixture copy or migration file named there, and joins the Parts itself. Control keeps only the `rules:` kit-pin PRs, the reviewer orders, and updating a stacked branch from `main` after its parent merges.
+- **Name** `chat-<n>#<tag>`. Every commit message starts with `OS-L63` and ends with the line `Agent: <your name>`. Commit after each Part, so nothing is lost if the session ends.
+- **You cannot build or run anything.** Read every file you change in full, and the callers of anything you change. Use only names that exist or that you add; every import, none unused.
+- Stay inside Scope. Never delete, skip, retry or loosen a test; no new dependencies; never edit `AGENTS.md`, `.github/**`, `ci/**`, `scripts/ci/**` or test thresholds. Core: follow `specs/OS-L62.md` § Rules that apply here as well (migrations additive only; a new table revokes `insert, update, delete, truncate` from `anon, authenticated`; provenance settings trusted only for `service_role`; the flag off by default).
+- **PR.** Open one normal PR from the task branch to `main`, titled and with body line 1 as § Control gives them, signed with your own name. Body: what you built, a table of every Done line (done / done, unverified / not done, and why), the tests you added, Needs, Questions. Then add the `ready` label and comment `Ready · Head: <full 40-character sha>` with `Agent: <your name>` on the next line, so CI's checks run. If your base is still a parent's open branch, or a Part is not done, do not add `ready`: say so in the body and stop; Control orders a continuation on the same branch.
 
 ## The base
 
@@ -47,9 +52,9 @@ As `specs/B48.md` § How each part is built (one chat per part, one reply; commi
 
 | Part | Branch | Edits | New files |
 |---|---|---|---|
-| A · Task records | `task/OS-L63-a-records` | `contracts/manifest.json` (its v2 entry) | `supabase/migrations/<ts>_os_l63_drive_tasks.sql`, `supabase/tests/os_l63_drive_tasks.sql`, `contracts/v2/drive-task.schema.json`, `contracts/v2/drive-task.fixtures.json`, `tests/unit/contracts/os-l63-drive-task.test.ts` |
-| B · The task workspace | `task/OS-L63-b-workspace` | `supabase/functions/push/index.ts` (one `driveWorkspaceCleanup` branch) | `supabase/migrations/<ts>_os_l63_drive_workspace.sql`, `supabase/tests/os_l63_drive_workspace.sql`, `supabase/functions/push/drive-workspace-cleanup.ts`, `tests/node/drive-workspace-cleanup.test.mjs` |
-| C · The service layer | `task/OS-L63-c-service` | none | `supabase/functions/mcp/drive/records.ts`, `workspace.ts`, `refs.ts`, `tests/mcp/drive/records.test.mjs`, `tests/mcp/drive/workspace.test.mjs` |
+| A · Task records | task branch | `contracts/manifest.json` (its v2 entry) | `supabase/migrations/<ts>_os_l63_drive_tasks.sql`, `supabase/tests/os_l63_drive_tasks.sql`, `contracts/v2/drive-task.schema.json`, `contracts/v2/drive-task.fixtures.json`, `tests/unit/contracts/os-l63-drive-task.test.ts` |
+| B · The task workspace | task branch | `supabase/functions/push/index.ts` (one `driveWorkspaceCleanup` branch) | `supabase/migrations/<ts>_os_l63_drive_workspace.sql`, `supabase/tests/os_l63_drive_workspace.sql`, `supabase/functions/push/drive-workspace-cleanup.ts`, `tests/node/drive-workspace-cleanup.test.mjs` |
+| C · The service layer | task branch | none | `supabase/functions/mcp/drive/records.ts`, `workspace.ts`, `refs.ts`, `tests/mcp/drive/records.test.mjs`, `tests/mcp/drive/workspace.test.mjs` |
 
 ## Part A · Task records
 
@@ -80,7 +85,9 @@ Tests: `tests/mcp/drive/records.test.mjs` and `workspace.test.mjs` with the exis
 
 ## Control
 
-Gives the migration timestamps; merges A–C into `task/OS-L63-drive-tasks`; runs `npm run contracts:gen` and commits it; runs `npx tsc -b`, the affected vitest and node tests and the pgTAP files on a branch database; opens the PR `OS-L63 Drive tasks in core: task records, participants and the task workspace`, body line 1 `Task: OS-L63 · Agent: owner-setup-control`; two reviewer orders.
+The builder does every step below that leads to the PR and Ready (§ How the task is built); Control files the reviewer orders and any `rules:` pin PR.
+
+Gives the migration timestamps; merges A–C into `task/OS-L63-drive-tasks`; runs `npm run contracts:gen` and commits it; runs `npx tsc -b`, the affected vitest and node tests and the pgTAP files on a branch database; opens the PR `OS-L63 Drive tasks in core: task records, participants and the task workspace`, body line 1 `Task: OS-L63 · Agent: <your name>`; two reviewer orders.
 
 ## Out of scope
 
