@@ -64,6 +64,6 @@ Merges A and B into `task/OS-L62-drive`; runs `npm run contracts:gen` and commit
 
 Tests: `tests/mcp/life/browser*.test.mjs`, `tests/unit/security/`, `supabase/tests/os_l62_browser_step_details.sql`, `npx tsc -b`.
 
-Scope: contracts/v3/**, contracts/manifest.json, src/contracts/index.ts, supabase/functions/mcp/**, supabase/migrations/*_os_l62_*.sql, supabase/tests/os_l62_*.sql, src/features/security/**, tests/mcp/**, tests/unit/security/**, docs/current/OS-L62.md
+Scope: contracts/v3/**, contracts/manifest.json, contracts/generate.mjs, src/contracts/index.ts, supabase/functions/mcp/**, supabase/migrations/*_os_l62_*.sql, supabase/tests/os_l62_*.sql, src/features/security/**, tests/mcp/**, tests/unit/security/**, docs/current/OS-L62.md
 
 No skipping, retrying or loosening tests; no new dependencies.
