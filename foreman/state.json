@@ -91,10 +91,6 @@
    "agent": "chat-711724#ln3m",
    "at": "2026-12-10T08:58:13.371947+00:00"
   },
-  "BB52": {
-   "agent": "chat-483927#k7m2",
-   "at": "2026-12-10T09:49:27.308357+00:00"
-  },
   "BB53": {
    "agent": "chat-482731#k9m2",
    "at": "2026-12-10T09:59:27.313690+00:00"
@@ -609,6 +605,7 @@
   "C-BB57": 1,
   "C-BB58": 1,
   "C-BB59": 1,
+  "C-BB60": 1,
   "C-BB61": 1,
   "C-BF1": 9,
   "C-BF2": 10,
@@ -822,6 +819,7 @@
   "R-BB48-286dd92": 1,
   "R-BB52-4fd7d39": 2,
   "R-BB52-83c4dd1": 2,
+  "R-BB52-c14ad87": 2,
   "R-BB53-bb7e26c": 2,
   "R-BB53-dfe12d0": 2,
   "R-BB54-0365d1b": 1,
@@ -1138,7 +1136,7 @@
   "R-OS-L61-8418513": 2
  },
  "daily": {
-  "count": 13,
+  "count": 16,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1223,7 +1221,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "0eeb6189700fc5ae",
+  "board": "e2f9c32b26226748",
   "prompts": "1f90469b79951316"
  },
  "main_red_since": {},
@@ -4854,6 +4852,7 @@
    "task": "BB52"
   },
   "C-BB52-2": {
+   "closed": "2026-12-14T21:07:27.405701+00:00",
    "filed": "2026-12-14T21:02:13.988090+00:00",
    "head": "4fd7d394a9bceb9ec4f2e4adc1e54db3644dbe93",
    "issue": 1294,
@@ -4924,6 +4923,15 @@
    "ready_only": false,
    "refile_of": null,
    "task": "BB59"
+  },
+  "C-BB60-1": {
+   "filed": "2026-12-14T21:07:27.405701+00:00",
+   "head": "9cd3ab59192a76180f6fa22f1c82d3e1d73fecef",
+   "issue": 1297,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB60"
   },
   "C-BB61-1": {
    "filed": "2026-12-14T20:52:05.511247+00:00",
@@ -10037,6 +10045,24 @@
    "filed": "2026-12-10T09:54:31.829746+00:00",
    "head": "83c4dd14f9587ca8e0576407d3b69660cab945d3",
    "issue": 1145,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB52"
+  },
+  "R-BB52-c14ad87-1": {
+   "filed": "2026-12-14T21:07:27.405701+00:00",
+   "head": "c14ad87b417739c6966df901f4e268b345c21a8c",
+   "issue": 1295,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "BB52"
+  },
+  "R-BB52-c14ad87-2": {
+   "filed": "2026-12-14T21:07:27.405701+00:00",
+   "head": "c14ad87b417739c6966df901f4e268b345c21a8c",
+   "issue": 1296,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
@@ -15311,8 +15337,8 @@
    "state": "done"
   },
   "BB52": {
-   "since": "2026-12-13T16:37:21.967559+00:00",
-   "state": "red"
+   "since": "2026-12-14T21:07:27.405701+00:00",
+   "state": "review"
   },
   "BB53": {
    "since": "2026-12-10T12:10:42.212282+00:00",
