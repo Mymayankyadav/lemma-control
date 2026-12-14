@@ -1599,6 +1599,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
   - id: BUG2099
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "Harden bug #1759: reviewers' notes from #2045 (lemma issue #2099)"
     wave: 9
@@ -1639,6 +1640,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 4 verdict(s) with notes
   - id: BUG2104
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "Harden OS-F6: reviewers' notes from #2059 (lemma issue #2104)"
     wave: 9
@@ -1728,6 +1730,7 @@ tasks:
     lane: "bugs"
     priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt W3 (6 findings: 6 High), bughunt/2026-12-10
   - id: BUG2137
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "Calendar and time log keep owner-zone times, DST folds and saved exclusions (lemma issue #2137)"
     wave: 9
@@ -1736,6 +1739,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt W4 (10 findings: 7 High, 3 Medium), bughunt/2026-12-10
   - id: BUG2138
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "Today, Progress and goals count saved exclusions, full windows and owner dates (lemma issue #2138)"
     wave: 9
@@ -1744,6 +1748,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt W5 (5 findings: 4 High, 1 Medium), bughunt/2026-12-10
   - id: BUG2139
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "Reader web: LaTeX dollars, 200% text layout and canonical Hindi search (lemma issue #2139)"
     wave: 9
@@ -1761,6 +1766,7 @@ tasks:
     lane: "bugs"
     priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt K1 (13 findings: 8 High, 5 Medium), bughunt/2026-12-10
   - id: BUG2141
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "MCP sessions, proposals, transcription and generated names stay consistent (lemma issue #2141) 🔒"
     wave: 9
@@ -1769,6 +1775,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt K2 (9 findings: 1 Critical, 2 High, 5 Medium, 1 Low), bughunt/2026-12-10
   - id: BUG2142
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "MCP reads and searches return complete, current results (lemma issue #2142) 🔒"
     wave: 9
@@ -1786,6 +1793,7 @@ tasks:
     lane: "bugs"
     priority: 1   # Control, 10 Dec 2026 10:00 UTC: bug hunt K4 (8 findings: 5 High, 3 Medium), bughunt/2026-12-10
   - id: BUG2144
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "Money broker sync: empty and older snapshots, forecasts, market dates and owner batches (lemma issue #2144) 🔒"
     wave: 9
@@ -1802,6 +1810,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Control, 10 Dec 2026 10:00 UTC: bug hunt K6 (7 findings: 3 High, 3 Medium, 1 Low), bughunt/2026-12-10
   - id: BUG2146
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma"
     title: "Reader import, capture replay, Gmail sync continuation and account deletion (lemma issue #2146) 🔒"
     wave: 9
@@ -1939,6 +1948,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
   - id: BB62
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma-browser"
     title: "Harden BF1: reviewers' notes from #14 (lemma-browser issue #62)"
     wave: 9
