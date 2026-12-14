@@ -447,7 +447,8 @@
   },
   "OS-F10": {
    "fast-gate": [
-    "e822cacc7cef2bd99168c2e61cdfe86a3a210b74"
+    "e822cacc7cef2bd99168c2e61cdfe86a3a210b74",
+    "b0e4d72bf10c186f26619bcdc1187b8bf9556450"
    ]
   }
  },
@@ -1189,7 +1190,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "71ee6f00cbec948d",
+  "board": "f781d712c06aba00",
   "prompts": "47aa1e5f0a96fb73"
  },
  "main_red_since": {},
@@ -15475,8 +15476,8 @@
    "state": "done"
   },
   "OS-F10": {
-   "since": "2026-12-14T09:22:55.286913+00:00",
-   "state": "review"
+   "since": "2026-12-14T09:53:03.936940+00:00",
+   "state": "red"
   },
   "OS-F11": {
    "since": "2026-12-14T06:36:52.946722+00:00",
