@@ -1,0 +1,97 @@
+# OS-L64 · Drive task conversation, decisions and the Security appointment, core side 🔒
+
+Repo: `lemma` (core) · Lane: roadmap · two approvals (🔒: `supabase/**` deploys to production on merge; it decides who may approve what) · builders: one chat per part on `task/OS-L64-<letter>-<name>` from `task/OS-L64-drive-decisions`; Control checks the migrations on a branch database, merges the parts and opens the one PR
+
+This file holds **the thread and the decisions** and **Security** of the programme "Lemma Drive v7". OS-L65, B50 and A38 point here. Task records: `specs/OS-L63.md`. Plan: `/mnt/project-files/drive-v7/PLAN.md`.
+
+## Why
+
+Owner, 14 Dec 2026: "we need to plan new tasks for lemma control task board so that the new proposed features drop asap" (Revision 7 of the Lemma Drive design, with its attached "Security agent appointment protocol" v1.0 and its JSON Schema).
+
+Revision 7, page 46, row Requests and decisions: "Bind the revision and digest to tab, profile, context version, effect, target and expiry. Keep the assessment, assessor and model version separate." Row Events and receipts: "Filter by participant. Link each receipt to its request. Keep private tab messages, mentions, decisions and outcomes transient." Page 38: "Ship the policy checks without an AI dependency. Let the owner add @Security for an unfamiliar step."
+
+## Current state
+
+- OS-F10 Part M (merged) gives Claude `ask_owner` (question ≤ 200 characters, ≤ 3 choices, expiry ≤ 30 minutes, optional `tab_ref`) with replies as owner messages carrying `answer_to`, and `say.links`.
+- OS-F11 (ready, not built) makes the one approval Inbox (`approval_inbox`, one `decide`) with new kinds added as an additive sidecar.
+- Device-signed statements: `life-device-signature.ts` `deviceStatementFrame`, keys of OS-L40; the phone sends them through `life-device-edge.ts`.
+- OS-L63 (this programme) gives tasks, participants, grants, invitations and files.
+- Nothing exists for task events, drive decisions, receipts or Security.
+
+## The thread and the decisions
+
+1. **Events.** `drive_task_events`: task, sequence, from participant, to (participant refs, or the task), kind (`message`, `question`, `answer`, `report`, `participant`, `security_status`, `assessment`, `handover`), body (validated by `contracts/v2/drive-event.schema.json`), `tab_ref`, profile, created, expires. A participant reads only events addressed to it or to the task within its scope; a worker sees only its job; Security sees only its case.
+2. **Mentions** resolve to participant ids (never to a role when two participants share it) and change no permission. A question to the Owner uses the OS-F10 Part M carrier (`ask_owner`, `answer_to`); a worker's question names the worker as its source.
+3. **Reports** carry provider, claim (≤ 300 characters), a source link reduced to scheme, host and path, observed date and trust (`reported_by_chat`). "Treat search findings as reports from the host, never as phone receipts."
+4. **Private is transient.** An event, request, decision or receipt for a Private tab is kept only in an `unlogged` table (`drive_task_transient`), never in `drive_task_events`, never in notifications (`notify` gets the kind only), never in Inbox history. It is deleted when its tab closes, at Drive end, on Stop, and 30 minutes after its last activity at the latest. RULES invariant 7 still holds: the audit row of every action keeps the kind, outcome, time and the site's registrable domain, and no page text, values or screenshots.
+5. **Requests.** `drive_task_requests`: task, revision, digest (SHA-256 of the canonical binding), tier (`tap_once`, `screen_lock`), effect, binding (`tab_ref`, profile, tab version, site origin, frame, field, recipient, file ref and version, session generation), consequence (from a fixed template list), expires, state (`waiting`, `approved`, `denied`, `cancelled`, `replaced`, `expired`, `stale`, `claimed`, `done`, `uncertain`). A changed tab version, profile, site, recipient, field or file version makes a waiting request `stale`; a new request with the next revision `replaces` it. A device approval for an old revision or digest is refused.
+6. **One decision.** `drive_task_decisions` (one per request revision) is written only from a device-signed statement with domain `drive-decision-v1` whose frame names the request ref, revision and digest. The same request appears in the chat (B50 card) and in OS-F11's Inbox (family `drive_request`, added through Part K's sidecar); the Inbox row has no approve button: it opens the phone's card (A38). A second decision for the same revision returns the first.
+7. **Claims and receipts.** Before dispatch the phone takes one execution claim for the approved revision; the receipt (`confirmed`, `failed`, `uncertain`) links to it. "A device approval alone cannot prove the site received the file." An uncertain receipt is reconciled, never retried.
+8. **Owner operations** come only as device-signed statements through the device channel: `drive-decision-v1`, `drive-participant-v1` (confirm or revoke a participant, OS-L63), `security-appointment-v1`, `security-case-release-v1`. No MCP tool can do them.
+
+## Security
+
+From the protocol (Revision 7 attachment, sections 1 to 6), unchanged in substance:
+
+1. **Routes**, first match: Deny (prohibited destination, revoked grant, raw secrets, off-task disclosure, instruction only from untrusted content); Owner only (payment, order, final declaration or submission, human check, unsupported sign-in, unverifiable effect); Elevated (a trigger: `private_transfer`, `combined_disclosure`, `untrusted_influence`, `conflicting_evidence`, `owner_request`); Routine. Rules only: no model. Security can never overrule Deny or Owner only.
+2. **Appointment.** Hold the request revision → reuse an active assignment only for the same purpose, phase, provider, evidence classes and task revision → invite (single-use reference, 5 minutes) → the candidate joins under its own verified connection (atomic reservation; a candidate whose principal is Main, the Reviewer or the Workspace Manager is refused) → the Owner confirms on the phone (`security-appointment-v1`) → activate in one transaction (one active assignment per task, a new epoch each time) → end on completion, expiry, revocation, task closure, Stop or loss of isolation. Assignment: one case and its outcome, at most one clarification round, 15 minutes from activation at most, no silent renewal.
+3. **Case.** Built from live state with enumerated fields only (the schema's `goal`, `operation`, `sources`, `target_relation`, `data_class`, `scope_match`, `observations`, `unknowns`): no names, files, URLs, account ids, mail, chat history or pixels. Released only by the Owner's `security-case-release-v1` statement naming the preview's digest. Response window: 2 minutes from release.
+4. **Assessments**: `no_objection` (marks only the review satisfied for this revision; the request still needs every other check and its own decision), `need_fact` (one fact from the closed list, turned into an owner-safe question; one round), `concern` (stops this version), `owner_only` (ends automated handling). Missing, malformed, late or unverified: no clearance. One accepted assessment per case revision; an identical retry returns the first receipt; a different second answer is a conflict.
+5. **States** (protocol §5): nomination, appointment, case and original action, each in its own table. Pause, Revoke or Replace, and Stop behave as §5 says.
+6. **Server-side binding** (protocol §6): each case binds owner, task and goal revision, scope, appointment epoch, verified principal, provider, request digest and revision, site and frame, target, recipient, artifact versions, policy version, evidence digest, session generation and deadline. Holding a reference grants nothing.
+7. **Audit**: actor refs, task revision, times, rule version, scope class, reasons, decisions and receipt refs; transient case bodies deleted on completion, revocation or expiry.
+
+## How each part is built
+
+As `specs/B48.md` § How each part is built (commit messages start with `OS-L64<letter>`) with `specs/OS-L62.md` § Rules that apply here (AGENTS.md). Read the protocol and schema in `docs/current/drive-v7/` (Control copies them from the Revision 7 PDF's attachments into the base).
+
+## The base
+
+`task/OS-L64-drive-decisions` from core `main` after OS-F11 and OS-L63 merge. Control adds `docs/current/OS-L64.md` (one heading per part), `docs/current/drive-v7/lemma-security-appointment-v1.md` and `.schema.json` (the attachments, unchanged), the migration timestamps, and an empty `supabase/functions/mcp/drive/owner-statements.ts` exporting `verifyOwnerStatement(domain, statement)` for Part B to fill.
+
+## File ownership
+
+| Part | Branch | Edits | New files |
+|---|---|---|---|
+| A · Events, mentions, questions and reports | `task/OS-L64-a-events` | `contracts/manifest.json` (its entry) | `supabase/migrations/<ts>_os_l64_drive_events.sql`, `supabase/tests/os_l64_drive_events.sql`, `supabase/functions/mcp/drive/events.ts`, `contracts/v2/drive-event.schema.json` and fixtures, `tests/mcp/drive/events.test.mjs` |
+| B · One decision for chat and Inbox | `task/OS-L64-b-decisions` | `contracts/manifest.json` (its entry), `supabase/functions/mcp/life-device-edge.ts` (the four statement domains), `supabase/functions/mcp/drive/owner-statements.ts` | `supabase/migrations/<ts>_os_l64_drive_decisions.sql`, `supabase/tests/os_l64_drive_decisions.sql`, `supabase/functions/mcp/drive/decisions.ts`, `contracts/v2/drive-decision.schema.json` and fixtures, `tests/mcp/drive/decisions.test.mjs` |
+| C · Security routes and the appointment | `task/OS-L64-c-security` | none | `supabase/migrations/<ts>_os_l64_security.sql`, `supabase/tests/os_l64_security.sql`, `supabase/functions/mcp/drive/security-route.ts`, `security-appointment.ts`, `tests/mcp/drive/security-appointment.test.mjs` |
+| D · The redacted case and assessment | `task/OS-L64-d-case` | `contracts/manifest.json` (its entries) | `supabase/functions/mcp/drive/security-case.ts`, `security-assess.ts`, `contracts/v2/security-request.schema.json`, `security-join.schema.json`, `security-appointment-status.schema.json`, `security-case.schema.json`, `security-assess.schema.json` and their fixtures, `tests/mcp/drive/security-case.test.mjs`, `tests/unit/contracts/os-l64-security.test.ts` |
+
+Parts touching `contracts/manifest.json` add only their own entries; Control merges them.
+
+## Part A · Events, mentions, questions and reports
+
+Done: § The thread and the decisions 1 to 4: the tables (`drive_task_events`, the `unlogged` `drive_task_transient`), the sweep (`pg_cron`, every 5 minutes), `events.ts` (post and read with the participant filter; mention resolution; the `ask_owner` carrier for worker questions; reports), the contract and fixtures. The fixtures are the PDF's `thread_and_case_examples` for the fictional PhD application (Control copies them to B50 and A38).
+
+Tests: pgTAP: a worker reads only its job's events; transient rows never appear in `drive_task_events`; the sweep removes a Private row after its tab closes. Node: two workers share a role and a mention by role is refused; a mention changes no grant; `notify` receives only the kind for a Private event.
+
+## Part B · One decision for chat and Inbox
+
+Done: § The thread and the decisions 5 to 8: requests, decisions, claims and receipts; `verifyOwnerStatement` for the four domains in `life-device-edge.ts`; the OS-F11 sidecar registration of `drive_request` with no approve action.
+
+Tests: a decision arriving from chat and from the Inbox route is recorded once; a statement for an old revision or digest is refused; a new file version makes the waiting request stale and nothing is sent; one claim per revision; an uncertain receipt is never retried; an MCP caller cannot decide.
+
+## Part C · Security routes and the appointment
+
+Done: § Security 1, 2, 5 and 7: `security-route.ts` (pure; the first matching route; a fixture per route and per trigger), the nomination, appointment, case-state and claim tables, the state machine with the limits, the race and retry rules.
+
+Tests: shared identity refused; an expired invitation and a second candidate refused; replacement needs a fresh invitation and confirmation; revocation wins over a pending claim; a late answer is refused; Deny and Owner only never invite Security.
+
+## Part D · The redacted case and assessment
+
+Done: § Security 3, 4 and 6: the five schemas split from the attachment (one closed schema per payload, every field, enum and bound unchanged; the attachment's examples become valid fixtures, plus one invalid fixture per bound; if the generator refuses a construct, express the same constraint another way and say so in the hand-off); `security-case.ts` builds a case from the live binding with enumerated fields only; `security-assess.ts` validates the expected kind for the operation, checks the binding and applies the outcome.
+
+Tests: a case never contains a name, URL, file name or free text; each outcome's consequence; "A favorable review never sends a file": after `no_objection` the request is still waiting for the Owner's decision.
+
+## Control
+
+Copies the attachments; gives the migration timestamps; merges A–D; runs `npm run contracts:gen`, `npx tsc -b`, the affected vitest and node tests and the pgTAP files on a branch database; copies the thread fixture to B50 and A38; opens the PR `OS-L64 Drive task conversation, decisions and the Security appointment`, body line 1 `Task: OS-L64 · Agent: owner-setup-control`; two reviewer orders.
+
+## Out of scope
+
+The MCP tools themselves (OS-L65); any on-device or hosted model (deferred: Revision 7 pages 41 to 45); phone UI (B50, A38).
+
+Scope: contracts/v2/**, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/*_os_l64_*.sql, supabase/tests/os_l64_*.sql, supabase/functions/mcp/**, tests/mcp/**, tests/node/**, tests/unit/contracts/**, docs/current/OS-L64.md, docs/current/drive-v7/**
+
+No skipping, retrying or loosening tests; no new dependencies.
