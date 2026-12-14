@@ -405,6 +405,9 @@
   "BUG2104": {
    "fast-gate": [
     "b4c9eed4a2e67847d83597c71d9daa1736679818"
+   ],
+   "merge-conflict": [
+    "b4c9eed4a2e67847d83597c71d9daa1736679818"
    ]
   },
   "BUG2133": {
@@ -419,6 +422,9 @@
   },
   "BUG2137": {
    "fast-gate": [
+    "d729e0c3e14562f9312af40cde2ff5470fada4f2"
+   ],
+   "merge-conflict": [
     "d729e0c3e14562f9312af40cde2ff5470fada4f2"
    ]
   },
@@ -443,13 +449,6 @@
   "BUG2146": {
    "fast-gate": [
     "51a348f6ef969de12b78081043215b44eb5be716"
-   ]
-  },
-  "OS-F10": {
-   "fast-gate": [
-    "e822cacc7cef2bd99168c2e61cdfe86a3a210b74",
-    "b0e4d72bf10c186f26619bcdc1187b8bf9556450",
-    "46418774e6e804e7fbbd26c6e7a6a9beb0eff7ff"
    ]
   }
  },
@@ -1191,8 +1190,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "4ff21a207d399eba",
-  "prompts": "47aa1e5f0a96fb73"
+  "board": "079c724f7363d7dd",
+  "prompts": "f35103e93e0f61ea"
  },
  "main_red_since": {},
  "merged": {
@@ -1744,6 +1743,11 @@
   "OS-F1": {
    "at": "2026-12-06T11:38:29+00:00",
    "pr": 1987,
+   "repo": "lemma"
+  },
+  "OS-F10": {
+   "at": "2026-12-14T11:07:16+00:00",
+   "pr": 2177,
    "repo": "lemma"
   },
   "OS-F2": {
@@ -14687,11 +14691,6 @@
   }
  },
  "stacked": {
-  "OS-F11": {
-   "bases": [
-    "OS-F10"
-   ]
-  },
   "VP07": {
    "bases": [
     "A32"
@@ -15385,8 +15384,8 @@
    "state": "rework"
   },
   "BUG2104": {
-   "since": "2026-12-10T13:20:41.784916+00:00",
-   "state": "merging"
+   "since": "2026-12-14T11:08:34.604545+00:00",
+   "state": "red"
   },
   "BUG2105": {
    "since": "2026-12-09T22:19:07.927385+00:00",
@@ -15477,12 +15476,12 @@
    "state": "done"
   },
   "OS-F10": {
-   "since": "2026-12-14T10:33:25.957483+00:00",
-   "state": "review"
+   "since": "2026-12-14T11:08:34.604545+00:00",
+   "state": "done"
   },
   "OS-F11": {
-   "since": "2026-12-14T06:36:52.946722+00:00",
-   "state": "early"
+   "since": "2026-12-14T11:08:34.604545+00:00",
+   "state": "ready"
   },
   "OS-F2": {
    "since": "2026-12-06T22:45:26.870656+00:00",
