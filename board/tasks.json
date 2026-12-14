@@ -4145,7 +4145,34 @@
    ],
    "scope_open": false,
    "scope_unreadable": [],
-   "title": "Phone review: fixes and the settled redesign (bundle): Study, Today, Calendar and Tasks, Life, Mail, Money, Progress, the AI Inbox, local cache"
+   "title": "Phone review: fixes and the settled redesign (bundle): Study, Today, Calendar and Tasks, Life, Mail, Money, Progress, local cache"
+  },
+  "OS-F11": {
+   "dependencies": [
+    "OS-F10"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/**",
+    "tests/e2e/**",
+    "tests/unit/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "supabase/migrations/**",
+    "supabase/functions/**",
+    "supabase/tests/**",
+    "contracts/**",
+    "docs/v6/capability-registry/**",
+    "docs/v7/golden-candidates/v12/**",
+    "docs/current/OS-F11.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The AI Inbox and Companion contracts (OS-F10 phase 2: Parts K, L and M)"
   },
   "OS-F2": {
    "dependencies": [],

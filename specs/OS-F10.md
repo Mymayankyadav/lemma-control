@@ -197,6 +197,8 @@ Done:
 
 Files: `src/features/money/**`, `src/app/v7/MoneyInbox.tsx`, `MoneyCalendar.tsx`, `moneySearch.ts` and their tests.
 
+> **Moved to OS-F11 (14 Dec 2026, Control).** Parts K, L and M ship in `specs/OS-F11.md`; OS-F10's PR carries Parts A–J and N.
+
 ## Part K · AI processing contracts and one approval Inbox: data (R16, R16b)
 
 Branch: `task/OS-F10-k-ai-contracts` from `task/OS-F10-phase1`.
