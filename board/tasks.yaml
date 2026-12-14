@@ -2092,7 +2092,7 @@ tasks:
     lock: true   # Part C changes approvals-ui/
     lane: "roadmap"
     priority: 1   # Owner, 14 Dec 2026: "give me prompts for again splitting across many branches then close b46"
-    # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
+    crew: "claude"   # Control, 14 Dec 2026 night: Dot is not running and Mayank said "keep removing any roadblock so that drive v7 is delivered asap"; Claude sessions build and review overnight. Back to codex crew when Dot runs.
     owner_after_merge: "On the Canary with Beta testing on: one row of browser chrome, the new ⋮ menu, the Drive pill and the Companion as in R19 and R20, and every browser screen like its v12 frame"
   - id: B48
     repo: "lemma-browser"
@@ -2102,7 +2102,7 @@ tasks:
     lock: true   # agent/StepRunner*, agent/classify/, guard-extension/, approvals-ui/
     lane: "roadmap"
     priority: 1   # Owner, 14 Dec 2026: "it should be able to navigate any website no matter how complex the site is ... visual fallback that screenshots are sent to claude"
-    # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
+    crew: "claude"   # Control, 14 Dec 2026 night: Dot is not running and Mayank said "keep removing any roadblock so that drive v7 is delivered asap"; Claude sessions build and review overnight. Back to codex crew when Dot runs.
     owner_after_merge: "On the Canary: the real-site checklist (twenty everyday tasks on real sites) with Let Claude drive"
   - id: A36
     repo: "lemma-android"
@@ -2162,7 +2162,7 @@ tasks:
     lock: false
     lane: "roadmap"
     priority: 1   # Control, 14 Dec 2026: K and M were partial and K's SQL failed on PGlite; reverted from OS-F10 so its fixes ship
-    # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
+    crew: "claude"   # Control, 14 Dec 2026 night: Dot is not running and Mayank said "keep removing any roadblock so that drive v7 is delivered asap"; Claude sessions build and review overnight. Back to codex crew when Dot runs.
     owner_after_merge: "In the app with Beta testing on: the one Inbox lists requests from every family; a scheduled Claude or ChatGPT run tags mail and proposes; Approval rules and Settings › AI work; Claude asks shows in the Companion"
   - id: B44
     repo: "lemma-browser"
@@ -2388,7 +2388,7 @@ tasks:
     lock: true   # supabase/** deploys on merge
     lane: "roadmap"
     priority: 1   # Owner, 14 Dec 2026 (see B49)
-    # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
+    crew: "claude"   # Control, 14 Dec 2026 night: Dot is not running and Mayank said "keep removing any roadblock so that drive v7 is delivered asap"; Claude sessions build and review overnight. Back to codex crew when Dot runs.
   - id: OS-L64
     repo: "lemma"
     title: "Drive task conversation, decisions and the Security appointment, core side"
@@ -2446,7 +2446,7 @@ tasks:
     lane: "roadmap"
     # D36 recorded (Mayank, 14 Dec 2026: "Yes to both"): gate cleared
     priority: 1   # Owner, 14 Dec 2026 (see B49)
-    # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
+    crew: "claude"   # Control, 14 Dec 2026 night: Dot is not running and Mayank said "keep removing any roadblock so that drive v7 is delivered asap"; Claude sessions build and review overnight. Back to codex crew when Dot runs.
   - id: A39
     repo: "lemma-android"
     title: "Claude in Private tabs in the app: the live-only relay (only if D36 says yes)"
