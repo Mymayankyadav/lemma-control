@@ -2412,7 +2412,7 @@ tasks:
     needs: ["B49"]
     lock: true   # widens what Claude can read: Private pages reach the live thread
     lane: "roadmap"
-    gate: "D36"   # Owner decision D36 (PLAN.md): the Companion in Private tabs, live only. Revision 7, p. 52: "PrivateSpec is a proposed decision for the owner and Control"
+    # D36 recorded (Mayank, 14 Dec 2026: "Yes to both"): gate cleared
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     crew: "claude"   # GPT chats build Parts A-C on task/B51-<letter>-<name> from task/B51-private-claude, one reply each; Control merges, verifies, opens the one PR, files two reviewer orders
   - id: OS-L66
@@ -2422,7 +2422,7 @@ tasks:
     needs: []
     lock: true   # supabase/** deploys on merge; Claude reads what is sent from Private tabs
     lane: "roadmap"
-    gate: "D36"   # Owner decision D36 (see B51)
+    # D36 recorded (Mayank, 14 Dec 2026: "Yes to both"): gate cleared
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     crew: "claude"   # GPT chats build Parts A-B on task/OS-L66-<letter>-<name> from task/OS-L66-private-companion, one reply each; Control checks the migration on a branch database, regenerates contracts, merges, opens the one PR, files two reviewer orders
   - id: A39
@@ -2432,7 +2432,7 @@ tasks:
     needs: ["B51", "A37", "OS-L66"]
     lock: true   # Private pages reach the connected chat
     lane: "roadmap"
-    gate: "D36"   # Owner decision D36 (see B51)
+    # D36 recorded (Mayank, 14 Dec 2026: "Yes to both"): gate cleared
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     crew: "claude"   # GPT chats build Parts A-B on task/A39-<letter>-<name> from task/A39-private-claude, one reply each; Control pins the kit at B51, merges, opens the one PR after OS-L66 is deployed, files two reviewer orders
     owner_after_merge: "On the Canary: ask Claude from a Private tab; close it; reopen the app; the question is gone from Lemma"
@@ -2443,7 +2443,7 @@ tasks:
     needs: ["B50"]
     lock: true   # agent/ Drive sessions in the signed-in profile widen what Claude can reach
     lane: "roadmap"
-    gate: "D37"   # Owner decision D37 (PLAN.md): a Drive tab in the signed-in profile, Owner's switch only, read access by a 15-minute approval; amends B6/B7-tabs
+    # D37 recorded (Mayank, 14 Dec 2026: "Yes to both"): gate cleared
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     crew: "claude"   # GPT chats build Parts A-B on task/B52-<letter>-<name> from task/B52-personal-drive, one reply each; Control merges, verifies, opens the one PR, files two reviewer orders, then moves the app's kit pin with a rules: pin PR
     owner_after_merge: "On the Canary once the kit pin includes B52: in a Drive, switch the application tab to Personal, allow read-only access, and check Claude cannot upload without its own decision"

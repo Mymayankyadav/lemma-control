@@ -152,6 +152,8 @@ Why B50 C and D first: they add new files only (`DecisionCard`, `SecurityCards` 
 
 ## 6. Questions 1 and 2: decisions for the Owner
 
+**Answered (Mayank, 14 Dec 2026: "Yes to both"):** D36 and D37 are recorded in `DECISIONS.md` with the lines below, and the gates on B51, OS-L66, A39 and B52 are cleared.
+
 Neither blocks the first or second ship. Each gate parks only its own tasks ("Decision D36: unblocks B51, A39, OS-L66" in the owner queue).
 
 **1. D36 · Claude in Private tabs.** Revision 7, page 52: "Resolve the Private Companion decision first. B47 excludes the Companion in Private. PrivateSpec is a proposed decision for the owner and Control." Today B47 hides ✦ in private tabs ("private tabs never get the Companion"), and core refuses any upload marked private. Once B49 makes `+` open Private, ✦ is missing on every new tab until this is answered.
