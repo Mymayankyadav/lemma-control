@@ -30,8 +30,8 @@ The Done lines, Files and tests are those of `specs/OS-F10.md` § Part K, § Par
    - adds Part M's additive SQL carrier for the new question kinds and owner-turn fields;
    - fixes the defects above;
    - runs every SQL, MCP and contract test.
-2. A GPT chat builds Part L on a branch from `task/OS-F11-ai-inbox` (Control gives the prompt).
-3. Control merges, checks on a phone viewport and the Android emulator, regenerates the v12 golden candidates, and opens the PR.
+2. Done by Control: Parts K and M at c7633d57 (`docs/current/OS-F11.md`).
+3. One GPT chat builds Part L on `task/OS-F11-ai-inbox` itself (no separate branch), fixes `tests/mcp/life/tool-schema.test.mjs` test 3, opens the PR and posts Ready (Owner, 14 Dec 2026: one chat, one branch). Control then checks a phone viewport, the emulator and the v12 golden candidates before ordering reviewers.
 
 Scope: src/**, tests/e2e/**, tests/unit/**, tests/mcp/**, tests/node/**, supabase/migrations/**, supabase/functions/**, supabase/tests/**, contracts/**, docs/v6/capability-registry/**, docs/v7/golden-candidates/v12/**, docs/current/OS-F11.md
 
