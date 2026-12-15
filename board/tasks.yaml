@@ -2417,6 +2417,7 @@ tasks:
     wave: 11
     needs: ["B48", "B49"]
     lock: true   # agent/StepRunner*, approvals-ui/; draws the trusted decision card
+    review_rounds_cap: 6   # Control triage, 15 Dec 2026 17:50 UTC: approved on ec8a469; later heads are required base merges plus the Control-assigned question-card work (QUESTION7743603095)
     lane: "roadmap"
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
@@ -2477,6 +2478,7 @@ tasks:
     wave: 11
     needs: ["B50"]
     lock: true   # agent/ Drive sessions in the signed-in profile widen what Claude can reach
+    review_rounds_cap: 6   # Control triage, 15 Dec 2026 17:50 UTC: approved on 2826775; later rounds are required base merges plus the Control-assigned Personal context and live adoption work (QUESTION7742400241), not repeated findings
     lane: "roadmap"
     # D37 recorded (Mayank, 14 Dec 2026: "Yes to both"): gate cleared
     priority: 1   # Owner, 14 Dec 2026 (see B49)
