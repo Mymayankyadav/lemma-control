@@ -1,11 +1,15 @@
 {
  "blocked": {
+  "B47|build": "stalled:2a2f04fc54f890d17f7a0e4b24294bf0e6633d5a",
+  "B48|build": "stalled:815661df0b7a6473d5eba76e091d23a700626b76",
   "B51|build": "rework:a89c46db5bc1304c57701b70d9cb05abfd02e6af",
   "OS-F11|build": "stalled:1575c3c4b0002db5869d9601831c11fd6963ff41",
   "OS-L63|build": "rework:3fc696ccc774f2f334cbc33429573bddafb893d4",
   "OS-L66|review": "review:17c70f22ccc72586aa695f842d7fceb173cf40a0"
  },
  "blocked_at": {
+  "B47|build": "2026-12-15T04:09:30.149073+00:00",
+  "B48|build": "2026-12-15T04:09:30.149073+00:00",
   "B51|build": "2026-12-15T04:04:27.860689+00:00",
   "OS-F11|build": "2026-12-15T03:59:28.461079+00:00",
   "OS-L63|build": "2026-12-15T04:04:27.860689+00:00",
@@ -1247,8 +1251,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "87eea44f249e22b7",
-  "prompts": "87599a1ff0e8e957"
+  "board": "0a95132d17eda31e",
+  "prompts": "54eedda3d03c5e36"
  },
  "main_red_since": {},
  "merged": {
@@ -4721,6 +4725,7 @@
    "task": "B47"
   },
   "C-B47-6": {
+   "closed": "2026-12-15T04:09:30.149073+00:00",
    "filed": "2026-12-15T03:34:20.852513+00:00",
    "head": "2a2f04fc54f890d17f7a0e4b24294bf0e6633d5a",
    "issue": 1385,
@@ -4770,6 +4775,7 @@
    "task": "B48"
   },
   "C-B48-5": {
+   "closed": "2026-12-15T04:09:30.149073+00:00",
    "filed": "2026-12-15T03:34:20.852513+00:00",
    "head": "815661df0b7a6473d5eba76e091d23a700626b76",
    "issue": 1384,
