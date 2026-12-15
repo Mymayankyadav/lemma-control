@@ -1024,6 +1024,7 @@
    "repo": "lemma-android",
    "scope": [
     "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/session/SiteAccessNavigationInstrumentation.kt",
+    "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/siteaccess/SiteAccessApprovalInstrumentation.java",
     "docs/current/bug-74.md"
    ],
    "scope_open": true,
@@ -2279,7 +2280,7 @@
   },
   "B47": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
