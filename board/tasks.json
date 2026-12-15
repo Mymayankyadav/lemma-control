@@ -652,7 +652,9 @@
     "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/CommandGateway.java",
     "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/ResultWire.java",
     "gateway/test/CommandGatewayTest.java",
-    "gateway/test/CoreTransportTest.java"
+    "gateway/test/CoreTransportTest.java",
+    "gateway/keys/src/main/java/io/github/mymayankyadav/lemma/gateway/keys/SignedDeviceResult.java",
+    "gateway/keys/test/host/DeviceResultTest.java"
    ],
    "scope_open": false,
    "scope_unreadable": [],
