@@ -648,7 +648,11 @@
     "app/browser/**",
     "tests/android/**",
     "walk/**",
-    "docs/current/A36.md"
+    "docs/current/A36.md",
+    "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/CommandGateway.java",
+    "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/ResultWire.java",
+    "gateway/test/CommandGatewayTest.java",
+    "gateway/test/CoreTransportTest.java"
    ],
    "scope_open": false,
    "scope_unreadable": [],
