@@ -1,10 +1,14 @@
 {
  "blocked": {
+  "B51|build": "rework:a89c46db5bc1304c57701b70d9cb05abfd02e6af",
   "OS-F11|build": "stalled:1575c3c4b0002db5869d9601831c11fd6963ff41",
+  "OS-L63|build": "rework:3fc696ccc774f2f334cbc33429573bddafb893d4",
   "OS-L66|review": "review:17c70f22ccc72586aa695f842d7fceb173cf40a0"
  },
  "blocked_at": {
+  "B51|build": "2026-12-15T04:04:27.860689+00:00",
   "OS-F11|build": "2026-12-15T03:59:28.461079+00:00",
+  "OS-L63|build": "2026-12-15T04:04:27.860689+00:00",
   "OS-L66|review": "2026-12-15T01:13:43.357985+00:00"
  },
  "builder_slots": 89,
@@ -1243,7 +1247,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6458a91804338836",
+  "board": "87eea44f249e22b7",
   "prompts": "87599a1ff0e8e957"
  },
  "main_red_since": {},
@@ -4854,6 +4858,7 @@
    "task": "B51"
   },
   "C-B51-2": {
+   "closed": "2026-12-15T04:04:27.860689+00:00",
    "filed": "2026-12-15T03:29:17.854512+00:00",
    "head": "a89c46db5bc1304c57701b70d9cb05abfd02e6af",
    "issue": 1382,
@@ -7893,6 +7898,7 @@
    "task": "OS-L63"
   },
   "C-OS-L63-3": {
+   "closed": "2026-12-15T04:04:27.860689+00:00",
    "filed": "2026-12-15T03:29:17.854512+00:00",
    "head": "3fc696ccc774f2f334cbc33429573bddafb893d4",
    "issue": 1383,
