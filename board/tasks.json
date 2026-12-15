@@ -655,7 +655,8 @@
     "gateway/test/CoreTransportTest.java",
     "gateway/keys/src/main/java/io/github/mymayankyadav/lemma/gateway/keys/SignedDeviceResult.java",
     "gateway/keys/test/host/DeviceResultTest.java",
-    "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/CoreCommandBackend.java"
+    "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/CoreCommandBackend.java",
+    "docs/current/kit-pin-b48.md"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -672,7 +673,9 @@
     "app/browser/**",
     "tests/android/**",
     "walk/**",
-    "docs/current/A37.md"
+    "docs/current/A37.md",
+    "docs/current/kit-pin-b47.md",
+    "docs/current/kit-pin-b49.md"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -689,7 +692,11 @@
     "app/browser/**",
     "tests/android/**",
     "walk/**",
-    "docs/current/A38.md"
+    "docs/current/A38.md",
+    "docs/current/kit-pin-b47.md",
+    "docs/current/kit-pin-b48.md",
+    "docs/current/kit-pin-b49.md",
+    "docs/current/kit-pin-b50.md"
    ],
    "scope_open": false,
    "scope_unreadable": [],
