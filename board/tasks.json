@@ -1031,7 +1031,8 @@
     "app/browser/src/main/AndroidManifest.xml",
     "app/browser/src/canary/AndroidManifest.xml",
     "app/browser/build.gradle",
-    "app/browser/session/test/build-wiring.test.mjs"
+    "app/browser/session/test/build-wiring.test.mjs",
+    "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/session/OwnerLinkLoopback.kt"
    ],
    "scope_open": true,
    "scope_unreadable": [],
