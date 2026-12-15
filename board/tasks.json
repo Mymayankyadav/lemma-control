@@ -1029,7 +1029,9 @@
     "app/browser/session/src/main/java/io/github/mymayankyadav/lemma/gateway/keys/AndroidSiteGrantSigner.java",
     "app/browser/session/src/main/java/io/github/mymayankyadav/lemma/gateway/keys/BrowserFillApprovalPrompt.java",
     "app/browser/src/main/AndroidManifest.xml",
-    "app/browser/src/canary/AndroidManifest.xml"
+    "app/browser/src/canary/AndroidManifest.xml",
+    "app/browser/build.gradle",
+    "app/browser/session/test/build-wiring.test.mjs"
    ],
    "scope_open": true,
    "scope_unreadable": [],
