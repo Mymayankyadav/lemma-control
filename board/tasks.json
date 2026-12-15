@@ -6505,7 +6505,8 @@
     "supabase/functions/mcp/**",
     "tests/mcp/**",
     "tests/unit/contracts/**",
-    "docs/current/OS-L65.md"
+    "docs/current/OS-L65.md",
+    "tests/unit/flags.test.ts"
    ],
    "scope_open": false,
    "scope_unreadable": [],
