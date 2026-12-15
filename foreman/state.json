@@ -840,11 +840,13 @@
   "R-B50-97a509a": 2,
   "R-B50-aafb14c": 2,
   "R-B50-ab9f6b1": 2,
+  "R-B50-bc45170": 2,
   "R-B50-c331169": 2,
   "R-B51-a89c46d": 8,
   "R-B51-c051339": 2,
   "R-B52-0ba6a58": 2,
   "R-B52-726a1aa": 10,
+  "R-B52-a8da835": 2,
   "R-B6-75e9f48": 1,
   "R-B6-b23a026": 1,
   "R-B6-ca5762e": 1,
@@ -1178,7 +1180,7 @@
   "R-OS-L66-17c70f2": 8
  },
  "daily": {
-  "count": 132,
+  "count": 136,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1263,7 +1265,7 @@
   }
  },
  "hashes": {
-  "board": "a031017e18690a46",
+  "board": "73ef8cdc3d5e42b9",
   "prompts": "3c337ac279fc7b81"
  },
  "main_red_since": {
@@ -10634,6 +10636,7 @@
    "task": "B50"
   },
   "R-B50-ab9f6b1-1": {
+   "closed": "2026-12-15T10:26:33.684921+00:00",
    "filed": "2026-12-15T10:16:29.923250+00:00",
    "head": "ab9f6b15b88b103bede2f43b4731f4329c926586",
    "issue": 1420,
@@ -10643,9 +10646,28 @@
    "task": "B50"
   },
   "R-B50-ab9f6b1-2": {
+   "closed": "2026-12-15T10:26:33.684921+00:00",
    "filed": "2026-12-15T10:16:29.923250+00:00",
    "head": "ab9f6b15b88b103bede2f43b4731f4329c926586",
    "issue": 1421,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B50"
+  },
+  "R-B50-bc45170-1": {
+   "filed": "2026-12-15T10:26:33.684921+00:00",
+   "head": "bc45170d76909ad3af53770a63bb70c97e02d1a3",
+   "issue": 1422,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B50"
+  },
+  "R-B50-bc45170-2": {
+   "filed": "2026-12-15T10:26:33.684921+00:00",
+   "head": "bc45170d76909ad3af53770a63bb70c97e02d1a3",
+   "issue": 1423,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
@@ -10891,6 +10913,24 @@
    "issue": 1403,
    "kind": "reviewer",
    "launched": "2026-12-15T08:33:53+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-a8da835-1": {
+   "filed": "2026-12-15T10:26:33.684921+00:00",
+   "head": "a8da835c6c8472f28fc84e5efbc60c6d9f8a7c11",
+   "issue": 1424,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-a8da835-2": {
+   "filed": "2026-12-15T10:26:33.684921+00:00",
+   "head": "a8da835c6c8472f28fc84e5efbc60c6d9f8a7c11",
+   "issue": 1425,
+   "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
    "task": "B52"
@@ -16528,8 +16568,8 @@
    "state": "building"
   },
   "B52": {
-   "since": "2026-12-15T10:01:25.638113+00:00",
-   "state": "building"
+   "since": "2026-12-15T10:26:33.684921+00:00",
+   "state": "review"
   },
   "B6": {
    "since": "2026-12-05T17:14:33.634805+00:00",
