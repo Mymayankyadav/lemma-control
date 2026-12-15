@@ -6467,7 +6467,9 @@
     "src/features/security/**",
     "tests/mcp/**",
     "tests/unit/security/**",
-    "docs/current/OS-L62.md"
+    "docs/current/OS-L62.md",
+    "scripts/release/pack-artifacts.mjs",
+    "tests/unit/release/pack-artifacts.test.ts"
    ],
    "scope_open": false,
    "scope_unreadable": [],
