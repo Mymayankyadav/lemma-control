@@ -2091,6 +2091,7 @@ tasks:
     wave: 11
     needs: []
     lock: true   # Part C changes approvals-ui/
+    review_rounds_cap: 5   # Control triage, 15 Dec 2026 15:45 UTC: round 3 (a34278b) had one shared finding (H4: native ChatGPT composer unreachable from the v12 provider route), being fixed on d540904; room for the fix round and one more
     lane: "roadmap"
     priority: 1   # Owner, 14 Dec 2026: "give me prompts for again splitting across many branches then close b46"
     # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
