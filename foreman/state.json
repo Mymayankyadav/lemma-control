@@ -837,7 +837,7 @@
   "R-B49-9ce0e83": 1,
   "R-B49-f5d4fab": 1,
   "R-B50-099ddaa": 2,
-  "R-B50-91a4112": 2,
+  "R-B50-91a4112": 4,
   "R-B50-97a509a": 2,
   "R-B50-aafb14c": 2,
   "R-B50-ab9f6b1": 2,
@@ -1181,7 +1181,7 @@
   "R-OS-L66-17c70f2": 8
  },
  "daily": {
-  "count": 141,
+  "count": 143,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1266,8 +1266,8 @@
   }
  },
  "hashes": {
-  "board": "cc80d385345a56a7",
-  "prompts": "bcd38cb195058753"
+  "board": "45971ad44dfecc2c",
+  "prompts": "6159ac3b27a303fb"
  },
  "main_red_since": {
   "lemma": "2026-12-15T07:10:40.169365+00:00"
@@ -10605,6 +10605,7 @@
    "task": "B50"
   },
   "R-B50-91a4112-1": {
+   "closed": "2026-12-15T11:11:47.707771+00:00",
    "filed": "2026-12-15T10:36:40.959908+00:00",
    "head": "91a4112cb9eff1218a5b5ac29d82949785cdcc80",
    "issue": 1426,
@@ -10614,12 +10615,31 @@
    "task": "B50"
   },
   "R-B50-91a4112-2": {
+   "closed": "2026-12-15T11:11:47.707771+00:00",
    "filed": "2026-12-15T10:36:40.959908+00:00",
    "head": "91a4112cb9eff1218a5b5ac29d82949785cdcc80",
    "issue": 1427,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
+   "task": "B50"
+  },
+  "R-B50-91a4112-3": {
+   "filed": "2026-12-15T11:11:47.707771+00:00",
+   "head": "91a4112cb9eff1218a5b5ac29d82949785cdcc80",
+   "issue": 1431,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-B50-91a4112-2",
+   "task": "B50"
+  },
+  "R-B50-91a4112-4": {
+   "filed": "2026-12-15T11:11:47.707771+00:00",
+   "head": "91a4112cb9eff1218a5b5ac29d82949785cdcc80",
+   "issue": 1432,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-B50-91a4112-1",
    "task": "B50"
   },
   "R-B50-97a509a-1": {
@@ -17327,8 +17347,8 @@
    "state": "waiting"
   },
   "OS-L66": {
-   "since": "2026-12-15T09:51:23.560138+00:00",
-   "state": "building"
+   "since": "2026-12-15T11:11:47.707771+00:00",
+   "state": "stalled"
   },
   "OS-L7": {
    "since": "2026-12-06T11:44:06.923726+00:00",
