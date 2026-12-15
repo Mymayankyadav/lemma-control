@@ -1,6 +1,10 @@
 {
- "blocked": {},
- "blocked_at": {},
+ "blocked": {
+  "A35|review": "review:e1d317ac5de6b2e140ed17c9f84cfc8997368d7f"
+ },
+ "blocked_at": {
+  "A35|review": "2026-12-15T21:00:28.645134+00:00"
+ },
  "builder_slots": 89,
  "chat_claims": {
   "A18": {
@@ -1362,7 +1366,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "7968be62a7741a7b",
+  "board": "d8904af94440500a",
   "prompts": "983169bd94096949"
  },
  "main_red_since": {},
@@ -8503,6 +8507,7 @@
    "task": "A35"
   },
   "R-A35-e1d317a-3": {
+   "closed": "2026-12-15T21:00:28.645134+00:00",
    "filed": "2026-12-15T20:30:16.075091+00:00",
    "head": "e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
    "issue": 1540,
