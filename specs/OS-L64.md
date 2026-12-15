@@ -104,6 +104,17 @@ The builder does every step below that leads to the PR and Ready (§ How the tas
 
 Copies the attachments; gives the migration timestamps; merges A–D; runs `npm run contracts:gen`, `npx tsc -b`, the affected vitest and node tests and the pgTAP files on a branch database; copies the thread fixture to B50 and A38; opens the PR `OS-L64 Drive task conversation, decisions and the Security appointment`, body line 1 `Task: OS-L64 · Agent: <your name>`; two reviewer orders.
 
+- Control note (15 Dec 2026): **the approved upload's production path.** It is required: A38's journey approves one upload, and B50's receipt reads "Upload confirmed". Ownership and contract:
+  1. **B50 (kit, native only):** one operation, `assignApprovedFile`, reachable only from the Owner device's approved-claim path. It is never a v3/MCP step, and generic `UPLOAD` stays blocked in `ClassifiedDrivePolicy`. It is bound to the task and session generation, the request revision and digest, and the live tab, profile, version, origin, frame and field. It also binds the recipient and the exact file version and SHA-256. It re-checks every binding immediately before acting, and refuses on any mismatch without touching the page. It takes the bytes in memory, assigns them to that one file input and fires the input's normal events. It never submits a form, never pays, and never touches another field.
+  2. **OS-L64 (core):** an enrolled-phone-only read-by-claim on the signed phone channel. It returns the approved immutable version's bytes, or a short-lived read URL for those bytes only, after re-checking the live claim, enrollment, generation, grant, expiry and artifact digest. No storage credential reaches MCP. The phone keeps the bytes in memory only and drops them after the operation.
+  3. **Evidence (B50 produces it, A38 signs and reports it):**
+     - **confirmed** only when a fresh guarded read of the same bound field, after the assignment, shows exactly the approved file (name and size). Any site acknowledgement text shown there is recorded as well.
+     - **failed** when the site refuses before any effect: a missing or changed field, a rejected type or size, a binding mismatch, or Stop.
+     - **uncertain** when the effect may have happened but could not be verified: navigation, a detached frame, a crash or a timeout after the assignment. Uncertain reconciles through the existing reconcile path and is never re-sent automatically.
+  4. **policy_facts:** classify the actual target at execution time with B48's guarded classifier (field kind, origin, frame, form-action origin). The receipt's signed policy_facts come from that classification only. Initial tab metadata and earlier page reads carry no upload facts.
+
+  Tests: each binding mismatch refuses with the page untouched; the three outcomes each come only from their own evidence; an uncertain result is not re-sent; a generic v3 upload is still blocked; MCP cannot reach the operation or the bytes.
+
 ## Out of scope
 
 The MCP tools themselves (OS-L65); any on-device or hosted model (deferred: Revision 7 pages 41 to 45); phone UI (B50, A38).
