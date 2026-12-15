@@ -865,6 +865,7 @@
   "R-B49-b671f77": 1,
   "R-B49-d386cd1": 1,
   "R-B49-f32bd7a": 1,
+  "R-B49-f3b0736": 1,
   "R-B49-f5d4fab": 1,
   "R-B49-faedcb0": 1,
   "R-B50-099ddaa": 2,
@@ -1235,7 +1236,7 @@
   "R-OS-L66-96358ab": 2
  },
  "daily": {
-  "count": 193,
+  "count": 194,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1320,8 +1321,8 @@
   }
  },
  "hashes": {
-  "board": "35e0b31078d58e39",
-  "prompts": "38c945342aad9630"
+  "board": "88cc7aedd3f4b1b7",
+  "prompts": "827e86787aff5421"
  },
  "main_red_since": {
   "lemma": "2026-12-15T14:03:03.699324+00:00"
@@ -10686,6 +10687,15 @@
    "refile_of": null,
    "task": "B49"
   },
+  "R-B49-f3b0736-1": {
+   "filed": "2026-12-15T14:48:08.331501+00:00",
+   "head": "f3b0736ef84a7eb6cca95a2ca2c431cf1b4b7c2b",
+   "issue": 1485,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B49"
+  },
   "R-B49-f5d4fab-1": {
    "closed": "2026-12-15T10:01:25.638113+00:00",
    "filed": "2026-12-15T09:56:22.479211+00:00",
@@ -17207,8 +17217,8 @@
    "state": "building"
   },
   "B49": {
-   "since": "2026-12-15T14:28:06.021689+00:00",
-   "state": "rework"
+   "since": "2026-12-15T14:48:08.331501+00:00",
+   "state": "review"
   },
   "B5": {
    "since": "2026-12-04T11:37:24.793483+00:00",
