@@ -66,6 +66,8 @@ Merges A and B into `task/OS-L62-drive`; runs `npm run contracts:gen` and commit
 
 Tests: `tests/mcp/life/browser*.test.mjs`, `tests/unit/security/`, `supabase/tests/os_l62_browser_step_details.sql`, `npx tsc -b`.
 
-Scope: contracts/v3/**, contracts/manifest.json, contracts/generate.mjs, src/contracts/index.ts, supabase/functions/mcp/**, supabase/migrations/*_os_l62_*.sql, supabase/tests/os_l62_*.sql, src/features/security/**, tests/mcp/**, tests/unit/security/**, docs/current/OS-L62.md
+Scope: contracts/v3/**, contracts/manifest.json, contracts/generate.mjs, src/contracts/index.ts, supabase/functions/mcp/**, supabase/migrations/*_os_l62_*.sql, supabase/tests/os_l62_*.sql, src/features/security/**, tests/mcp/**, tests/unit/security/**, docs/current/OS-L62.md, scripts/release/pack-artifacts.mjs (only the contract-path check, to accept v3), tests/unit/release/pack-artifacts.test.ts (a v3 case only)
+
+Control note (15 Dec 2026): the PR gate on 266df3e failed tests/unit/release/pack-artifacts.test.ts with "Unexpected contracts manifest path", because the release packer accepts only v1/v2 paths and OS-L62 adds the first contracts/v3 files. The packer's path check and one v3 test case are in Scope for that only; every other packer rule stays unchanged.
 
 No skipping, retrying or loosening tests; no new dependencies.
