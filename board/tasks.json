@@ -1025,7 +1025,11 @@
    "scope": [
     "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/session/SiteAccessNavigationInstrumentation.kt",
     "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/siteaccess/SiteAccessApprovalInstrumentation.java",
-    "docs/current/bug-74.md"
+    "docs/current/bug-74.md",
+    "app/browser/session/src/main/java/io/github/mymayankyadav/lemma/gateway/keys/AndroidSiteGrantSigner.java",
+    "app/browser/session/src/main/java/io/github/mymayankyadav/lemma/gateway/keys/BrowserFillApprovalPrompt.java",
+    "app/browser/src/main/AndroidManifest.xml",
+    "app/browser/src/canary/AndroidManifest.xml"
    ],
    "scope_open": true,
    "scope_unreadable": [],
