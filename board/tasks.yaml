@@ -1599,7 +1599,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 2 verdict(s) with notes
   - id: BUG2099
-    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume Control, 15 Dec 2026 15:55 UTC: PR #2132 closed (branch kept) to free a core PR slot for OS-L65; reopen it on unpark"
     repo: "lemma"
     title: "Harden bug #1759: reviewers' notes from #2045 (lemma issue #2099)"
     wave: 9
