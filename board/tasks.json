@@ -654,7 +654,8 @@
     "gateway/test/CommandGatewayTest.java",
     "gateway/test/CoreTransportTest.java",
     "gateway/keys/src/main/java/io/github/mymayankyadav/lemma/gateway/keys/SignedDeviceResult.java",
-    "gateway/keys/test/host/DeviceResultTest.java"
+    "gateway/keys/test/host/DeviceResultTest.java",
+    "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/CoreCommandBackend.java"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -6476,7 +6477,12 @@
     "tests/node/**",
     "tests/unit/contracts/**",
     "docs/current/OS-L64.md",
-    "docs/current/drive-v7/**"
+    "docs/current/drive-v7/**",
+    "src/features/proposals/aiInboxModel.ts",
+    "src/features/proposals/AiInbox.tsx",
+    "src/data/approval-inbox.ts",
+    "src/data/live/database.types.ts",
+    "tests/unit/v7/os-l64*.test.tsx"
    ],
    "scope_open": false,
    "scope_unreadable": [],
