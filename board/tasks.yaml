@@ -2002,6 +2002,15 @@ tasks:
     lane: "bugs"
     pr: 52
     priority: 1   # Owner, 11 Dec 2026: "Ok fix all known issues yourself"; built by Control (owner-setup-control)
+  - id: AB74
+    repo: "lemma-android"
+    title: "bug #74 Browser host device tests compile again (lemma-android issue #74)"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Control, 15 Dec 2026: blocks every Android device check of Drive v7 (A35, A37, A38)
+    crew: "claude"   # Control builds; one reviewer by Owner-pasted prompt
   - id: AB58
     repo: "lemma-android"
     title: "bug #58 No blank panel over Today (lemma-android issue #58)"
