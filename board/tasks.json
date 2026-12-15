@@ -2410,7 +2410,12 @@
     "sample/**",
     "testing/**",
     "tests/**",
-    "docs/current/B52.md"
+    "docs/current/B52.md",
+    "browser-core/src/main/java/org/lemma/browser/core/BrowserPage.kt",
+    "browser-core/src/main/java/org/lemma/browser/core/ProfileManager.kt",
+    "browser-core/src/main/java/org/lemma/browser/core/BrowserRuntime.kt",
+    "browser-core/src/test/**",
+    "browser-core/src/androidTest/**"
    ],
    "scope_open": false,
    "scope_unreadable": [],
