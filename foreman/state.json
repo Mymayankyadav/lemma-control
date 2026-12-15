@@ -599,8 +599,8 @@
   "C-B39": 5,
   "C-B4": 4,
   "C-B40": 12,
-  "C-B47": 5,
-  "C-B48": 4,
+  "C-B47": 6,
+  "C-B48": 5,
   "C-B49": 3,
   "C-B50": 2,
   "C-B51": 2,
@@ -1162,17 +1162,15 @@
   "R-OS-L66-17c70f2": 4
  },
  "daily": {
-  "count": 96,
+  "count": 98,
   "date": "2026-12-15"
  },
  "digest": {
   "escalations": [
-   "claude:B47:stalled:a0f63d6",
-   "claude:OS-F11:ready:",
    "claude:VP00:ready:"
   ],
-  "last_at": "2026-12-14T15:30:10.827616+00:00",
-  "last_slot": "2026-12-14T21:00:00+05:30",
+  "last_at": "2026-12-15T03:34:20.852513+00:00",
+  "last_slot": "2026-12-15T09:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -1247,7 +1245,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "fc8b8c14116364e8",
+  "board": "14b28180c7523357",
   "prompts": "1f90469b79951316"
  },
  "main_red_since": {},
@@ -4710,6 +4708,7 @@
    "task": "B47"
   },
   "C-B47-5": {
+   "closed": "2026-12-15T03:34:20.852513+00:00",
    "filed": "2026-12-15T02:39:08.465638+00:00",
    "head": "2a2f04fc54f890d17f7a0e4b24294bf0e6633d5a",
    "issue": 1370,
@@ -4717,6 +4716,15 @@
    "launched": "2026-12-15T02:45:22+00:00",
    "ready_only": false,
    "refile_of": null,
+   "task": "B47"
+  },
+  "C-B47-6": {
+   "filed": "2026-12-15T03:34:20.852513+00:00",
+   "head": "2a2f04fc54f890d17f7a0e4b24294bf0e6633d5a",
+   "issue": 1385,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-B47-5",
    "task": "B47"
   },
   "C-B48-1": {
@@ -4749,6 +4757,7 @@
    "task": "B48"
   },
   "C-B48-4": {
+   "closed": "2026-12-15T03:34:20.852513+00:00",
    "filed": "2026-12-15T02:39:08.465638+00:00",
    "head": "815661df0b7a6473d5eba76e091d23a700626b76",
    "issue": 1371,
@@ -4756,6 +4765,15 @@
    "launched": "2026-12-15T02:45:40+00:00",
    "ready_only": false,
    "refile_of": null,
+   "task": "B48"
+  },
+  "C-B48-5": {
+   "filed": "2026-12-15T03:34:20.852513+00:00",
+   "head": "815661df0b7a6473d5eba76e091d23a700626b76",
+   "issue": 1384,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-B48-4",
    "task": "B48"
   },
   "C-B49-1": {
