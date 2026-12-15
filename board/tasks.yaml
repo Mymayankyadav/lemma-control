@@ -1859,6 +1859,7 @@ tasks:
     lane: "bugs"
     priority: 2   # Harden (Mayank, 9 Dec 2026 ~22:20 UTC: "start hardening tasks overnight"); 1 verdict(s) with notes
   - id: BB52
+    parked: "Mayank, 14 Dec 2026: parked until Drive v7 merges, so its builder slots go to Drive v7. The PR and branch stay; unpark to resume"
     repo: "lemma-browser"
     title: "Harden B25: reviewers' notes from #19 (lemma-browser issue #52) 🔒"
     wave: 9
