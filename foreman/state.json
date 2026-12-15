@@ -5,6 +5,7 @@
   "B49|build": "stalled:5cce82b694ffb5c5fcd7aaab44574d6a39fa28c0",
   "B50|build": "stalled:091f226c6e79930935da3bfb094252f7bd85aa22",
   "B51|build": "rework:a89c46db5bc1304c57701b70d9cb05abfd02e6af",
+  "B52|review": "review:726a1aabb8fe88c4995919a4ceb2a057a42907d6",
   "OS-F11|build": "stalled:1575c3c4b0002db5869d9601831c11fd6963ff41",
   "OS-L63|build": "rework:3fc696ccc774f2f334cbc33429573bddafb893d4",
   "OS-L66|review": "review:17c70f22ccc72586aa695f842d7fceb173cf40a0"
@@ -15,6 +16,7 @@
   "B49|build": "2026-12-15T04:49:41.661976+00:00",
   "B50|build": "2026-12-15T04:49:41.661976+00:00",
   "B51|build": "2026-12-15T04:04:27.860689+00:00",
+  "B52|review": "2026-12-15T05:30:01.741218+00:00",
   "OS-F11|build": "2026-12-15T03:59:28.461079+00:00",
   "OS-L63|build": "2026-12-15T04:04:27.860689+00:00",
   "OS-L66|review": "2026-12-15T05:24:54.037447+00:00"
@@ -1255,7 +1257,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "9589c940b1df5aeb",
+  "board": "225223bcac1d4382",
   "prompts": "54eedda3d03c5e36"
  },
  "main_red_since": {},
@@ -10620,6 +10622,7 @@
    "task": "B52"
   },
   "R-B52-726a1aa-7": {
+   "closed": "2026-12-15T05:30:01.741218+00:00",
    "filed": "2026-12-15T04:54:48.764320+00:00",
    "head": "726a1aabb8fe88c4995919a4ceb2a057a42907d6",
    "issue": 1394,
@@ -10629,6 +10632,7 @@
    "task": "B52"
   },
   "R-B52-726a1aa-8": {
+   "closed": "2026-12-15T05:30:01.741218+00:00",
    "filed": "2026-12-15T04:54:48.764320+00:00",
    "head": "726a1aabb8fe88c4995919a4ceb2a057a42907d6",
    "issue": 1395,
