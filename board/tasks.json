@@ -2352,7 +2352,12 @@
     "sample/**",
     "testing/**",
     "tests/**",
-    "docs/current/B50.md"
+    "docs/current/B50.md",
+    "guard-extension/pagemap/lemma-page-map/bridge.js",
+    "guard-extension/pagemap/lemma-page-map/page-input.js",
+    "guard-extension/pagemap/lemma-page-map/page-map.js",
+    "guard-extension/pagemap/lemma-page-map/frame-input.js",
+    "guard-extension/pagemap/lemma-page-map/frame-hub.js"
    ],
    "scope_open": false,
    "scope_unreadable": [],
