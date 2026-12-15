@@ -26,7 +26,7 @@ CACHE_VERSION = 4  # bump when what fetch_details derives changes, so cached PR 
 # 10 Dec 2026: one of two approvals was edited 6 seconds after posting). Core's CI counts edited comments.
 IGNORE_EDITED_SIGNALS = {"lemma-android", "lemma-browser"}
 # Core reads a v4 Ready apart from a footer after a `---` line (rules PR #2161); android and browser read the whole comment.
-READY_FOOTER_REPOS = {"lemma"}
+READY_FOOTER_REPOS = {"lemma", "lemma-android", "lemma-browser"}  # their merge bots strip a `---` footer too (lib.mjs stripFooter)
 
 
 def is_ci_commit(c: dict) -> bool:
