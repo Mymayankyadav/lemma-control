@@ -603,7 +603,7 @@
   "C-B48": 4,
   "C-B49": 3,
   "C-B50": 2,
-  "C-B51": 1,
+  "C-B51": 2,
   "C-B6": 12,
   "C-B7": 9,
   "C-BB48": 2,
@@ -676,7 +676,7 @@
   "C-OS-L57": 9,
   "C-OS-L58": 4,
   "C-OS-L6": 4,
-  "C-OS-L63": 2,
+  "C-OS-L63": 3,
   "D-B6": 1,
   "D-B7": 3,
   "R-A15-19765ad": 1,
@@ -1162,7 +1162,7 @@
   "R-OS-L66-17c70f2": 4
  },
  "daily": {
-  "count": 94,
+  "count": 96,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1247,7 +1247,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "65222e78f4a441c7",
+  "board": "fc8b8c14116364e8",
   "prompts": "1f90469b79951316"
  },
  "main_red_since": {},
@@ -4810,12 +4810,22 @@
    "task": "B50"
   },
   "C-B51-1": {
+   "closed": "2026-12-15T03:29:17.854512+00:00",
    "filed": "2026-12-15T02:54:06.474918+00:00",
    "head": "a89c46db5bc1304c57701b70d9cb05abfd02e6af",
    "issue": 1379,
    "kind": "continue",
    "ready_only": false,
    "refile_of": null,
+   "task": "B51"
+  },
+  "C-B51-2": {
+   "filed": "2026-12-15T03:29:17.854512+00:00",
+   "head": "a89c46db5bc1304c57701b70d9cb05abfd02e6af",
+   "issue": 1382,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-B51-1",
    "task": "B51"
   },
   "C-B6-1": {
@@ -7838,12 +7848,22 @@
    "task": "OS-L63"
   },
   "C-OS-L63-2": {
+   "closed": "2026-12-15T03:29:17.854512+00:00",
    "filed": "2026-12-15T02:54:06.474918+00:00",
    "head": "3fc696ccc774f2f334cbc33429573bddafb893d4",
    "issue": 1378,
    "kind": "continue",
    "ready_only": false,
    "refile_of": null,
+   "task": "OS-L63"
+  },
+  "C-OS-L63-3": {
+   "filed": "2026-12-15T03:29:17.854512+00:00",
+   "head": "3fc696ccc774f2f334cbc33429573bddafb893d4",
+   "issue": 1383,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-OS-L63-2",
    "task": "OS-L63"
   },
   "D-B6-1": {
