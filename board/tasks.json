@@ -1015,6 +1015,21 @@
    "scope_unreadable": [],
    "title": "bug #58 No blank panel over Today (lemma-android issue #58)"
   },
+  "AB74": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/session/SiteAccessNavigationInstrumentation.kt",
+    "docs/current/bug-74.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug #74 Browser host device tests compile again (lemma-android issue #74)"
+  },
   "AF1": {
    "dependencies": [
     "androidx.room:room-common 2.7.2",
