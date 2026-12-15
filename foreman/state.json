@@ -1250,8 +1250,8 @@
   }
  },
  "hashes": {
-  "board": "ef0f5dcf1eb2dcc1",
-  "prompts": "f3d4ff653e4b4d56"
+  "board": "6d36d613f675d9c4",
+  "prompts": "23a6b9cf59c3bdfa"
  },
  "main_red_since": {
   "lemma": "2026-12-15T07:10:40.169365+00:00"
@@ -10616,10 +10616,12 @@
    "task": "B52"
   },
   "R-B52-726a1aa-10": {
+   "closed": "2026-12-15T08:35:57.183493+00:00",
    "filed": "2026-12-15T08:30:58.819088+00:00",
    "head": "726a1aabb8fe88c4995919a4ceb2a057a42907d6",
    "issue": 1404,
    "kind": "reviewer",
+   "launched": "2026-12-15T08:34:04+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B52"
@@ -10697,10 +10699,12 @@
    "task": "B52"
   },
   "R-B52-726a1aa-9": {
+   "closed": "2026-12-15T08:35:57.183493+00:00",
    "filed": "2026-12-15T08:30:58.819088+00:00",
    "head": "726a1aabb8fe88c4995919a4ceb2a057a42907d6",
    "issue": 1403,
    "kind": "reviewer",
+   "launched": "2026-12-15T08:33:53+00:00",
    "ready_only": false,
    "refile_of": null,
    "task": "B52"
@@ -16338,8 +16342,8 @@
    "state": "stalled"
   },
   "B52": {
-   "since": "2026-12-14T22:32:37.506813+00:00",
-   "state": "review"
+   "since": "2026-12-15T08:35:57.183493+00:00",
+   "state": "rework"
   },
   "B6": {
    "since": "2026-12-05T17:14:33.634805+00:00",
