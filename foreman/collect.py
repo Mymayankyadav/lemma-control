@@ -20,7 +20,7 @@ REVERT = re.compile(r"^revert #(\d+)\b", re.IGNORECASE)
 # they must not reset the stall clock.
 CI_LOGINS = {"lemma-ci", "github-actions[bot]"}
 CI_COMMIT = re.compile(r"^ci: merge main\b", re.IGNORECASE)
-CACHE_VERSION = 4  # bump when what fetch_details derives changes, so cached PR details are fetched again
+CACHE_VERSION = 5  # bump when what fetch_details derives changes, so cached PR details are fetched again
 # Repos whose merge bot ignores an edited Ready or verdict comment (scripts/ci/lib.mjs `unedited`). The foreman must
 # count the same signals, or it reads a PR as merging while the bot waits for an approval nobody will post (BF5,
 # 10 Dec 2026: one of two approvals was edited 6 seconds after posting). Core's CI counts edited comments.
