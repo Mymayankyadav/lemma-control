@@ -100,6 +100,8 @@ Gives the migration timestamps; merges A–C into `task/OS-L63-drive-tasks`; run
 
 Events, questions, decisions and Security (OS-L64); the MCP tools and the browser wire (OS-L65); any phone UI.
 
-Scope: contracts/v2/**, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/*_os_l63_*.sql, supabase/tests/os_l63_*.sql, supabase/functions/mcp/drive/**, supabase/functions/push/**, tests/mcp/**, tests/node/**, tests/unit/contracts/**, docs/current/OS-L63.md
+Scope: contracts/v2/**, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/*_os_l63_*.sql, supabase/tests/os_l63_*.sql, supabase/functions/mcp/drive/**, supabase/functions/push/**, tests/mcp/**, tests/node/**, tests/unit/contracts/**, supabase/functions/account-delete/**, docs/current/OS-L63.md
+
+Control, 15 Dec 2026: Scope now includes `supabase/functions/account-delete/**` so permanent account deletion also sweeps the Drive workspace objects under `staging/` and `admitted/` (Rework B1 on 3fc696c); its regression goes in `tests/mcp/sql/` or `tests/node/`.
 
 No skipping, retrying or loosening tests; no new dependencies.
