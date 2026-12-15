@@ -2157,6 +2157,7 @@ tasks:
     crew: "claude"   # Owner, 14 Dec 2026: GPT chats build the parts on their own branches from Control's prompts; Control merges them into one PR, files the reviewer order and starts the reviewer
     owner_after_merge: "On the Canary with Beta testing on: Review and Cards settle once, Today has no Study details and nothing covers the nav, Calendar Day shows the hours, no sticky Money bar, warm starts draw at once"
   - id: OS-F11
+    review_rounds_cap: 5   # Control triage, 15 Dec 2026 16:20 UTC: each round found one different, narrow, real H4 (round 3: Inbox spending approval cannot add the account); fixes land in review. Room for the fix round and one more
     repo: "lemma"
     title: "The AI Inbox and Companion contracts (OS-F10 phase 2: Parts K, L and M)"
     wave: 11
