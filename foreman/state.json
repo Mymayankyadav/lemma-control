@@ -649,7 +649,7 @@
   "C-BUG2146": 1,
   "C-N239": 4,
   "C-OS-F1": 9,
-  "C-OS-F11": 3,
+  "C-OS-F11": 4,
   "C-OS-F2": 7,
   "C-OS-F3": 10,
   "C-OS-F5": 7,
@@ -1162,7 +1162,7 @@
   "R-OS-L66-17c70f2": 4
  },
  "daily": {
-  "count": 93,
+  "count": 94,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1247,7 +1247,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "9bcfd01e8cf1bcb2",
+  "board": "65222e78f4a441c7",
   "prompts": "1f90469b79951316"
  },
  "main_red_since": {},
@@ -6230,12 +6230,22 @@
    "task": "OS-F11"
   },
   "C-OS-F11-3": {
+   "closed": "2026-12-15T03:24:30.769618+00:00",
    "filed": "2026-12-15T02:49:06.565279+00:00",
    "head": "1575c3c4b0002db5869d9601831c11fd6963ff41",
    "issue": 1377,
    "kind": "continue",
    "ready_only": false,
    "refile_of": null,
+   "task": "OS-F11"
+  },
+  "C-OS-F11-4": {
+   "filed": "2026-12-15T03:24:30.769618+00:00",
+   "head": "1575c3c4b0002db5869d9601831c11fd6963ff41",
+   "issue": 1381,
+   "kind": "continue",
+   "ready_only": false,
+   "refile_of": "C-OS-F11-3",
    "task": "OS-F11"
   },
   "C-OS-F2-1": {
