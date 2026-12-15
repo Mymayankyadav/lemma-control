@@ -101,6 +101,8 @@ Copies the attachments; gives the migration timestamps; merges A–D; runs `npm 
 
 The MCP tools themselves (OS-L65); any on-device or hosted model (deferred: Revision 7 pages 41 to 45); phone UI (B50, A38).
 
-Scope: contracts/v2/**, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/*_os_l64_*.sql, supabase/tests/os_l64_*.sql, supabase/functions/mcp/**, tests/mcp/**, tests/node/**, tests/unit/contracts/**, docs/current/OS-L64.md, docs/current/drive-v7/**
+Scope: contracts/v2/**, contracts/manifest.json, src/contracts/index.ts, supabase/migrations/*_os_l64_*.sql, supabase/tests/os_l64_*.sql, supabase/functions/mcp/**, tests/mcp/**, tests/node/**, tests/unit/contracts/**, docs/current/OS-L64.md, docs/current/drive-v7/**, src/features/proposals/aiInboxModel.ts, src/features/proposals/AiInbox.tsx, src/data/approval-inbox.ts, src/data/live/database.types.ts, tests/unit/v7/os-l64*.test.tsx
+
+*Control, 15 Dec 2026 (wave-2 question on lemma-control #1433):* the Inbox files are only for the `drive_request` family: close the family type union, so `canDecide` no longer treats an unknown family as decidable (it fails closed); show no generic Approve or Decline for `drive_request`; and open the same phone card. Every existing family and its tests stay unchanged.
 
 No skipping, retrying or loosening tests; no new dependencies.
