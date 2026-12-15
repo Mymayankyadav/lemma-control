@@ -83,6 +83,6 @@ Owner after merge: "In Claude with the Lemma connector and Beta testing on: crea
 
 Owner operations (device-signed, OS-L64, A38); any model; Personal profile from Claude (never).
 
-Scope: contracts/v3/**, contracts/manifest.json, src/contracts/index.ts, src/flags.ts, supabase/migrations/*_os_l65_*.sql, supabase/tests/os_l65_*.sql, supabase/functions/mcp/**, tests/mcp/**, tests/unit/contracts/**, docs/current/OS-L65.md
+Scope: contracts/v3/**, contracts/manifest.json, src/contracts/index.ts, src/flags.ts, supabase/migrations/*_os_l65_*.sql, supabase/tests/os_l65_*.sql, supabase/functions/mcp/**, tests/mcp/**, tests/unit/contracts/**, docs/current/OS-L65.md, tests/unit/flags.test.ts
 
 No skipping, retrying or loosening tests; no new dependencies.
