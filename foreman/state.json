@@ -1,8 +1,10 @@
 {
  "blocked": {
+  "OS-F11|build": "stalled:1575c3c4b0002db5869d9601831c11fd6963ff41",
   "OS-L66|review": "review:17c70f22ccc72586aa695f842d7fceb173cf40a0"
  },
  "blocked_at": {
+  "OS-F11|build": "2026-12-15T03:59:28.461079+00:00",
   "OS-L66|review": "2026-12-15T01:13:43.357985+00:00"
  },
  "builder_slots": 89,
@@ -1241,8 +1243,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "7414469b383b6acd",
-  "prompts": "1f90469b79951316"
+  "board": "6458a91804338836",
+  "prompts": "87599a1ff0e8e957"
  },
  "main_red_since": {},
  "merged": {
@@ -6282,6 +6284,7 @@
    "task": "OS-F11"
   },
   "C-OS-F11-4": {
+   "closed": "2026-12-15T03:59:28.461079+00:00",
    "filed": "2026-12-15T03:24:30.769618+00:00",
    "head": "1575c3c4b0002db5869d9601831c11fd6963ff41",
    "issue": 1381,
