@@ -91,6 +91,13 @@ Done: § Security 3, 4 and 6: the five schemas split from the attachment (one cl
 
 Tests: a case never contains a name, URL, file name or free text; each outcome's consequence; "A favorable review never sends a file": after `no_objection` the request is still waiting for the Owner's decision.
 
+
+*Control, 15 Dec 2026 (wave-2 question on lemma-control #1433): native task lifecycle and grants.* These native-only contracts are in this task, never exposed through MCP. All existing SQL authorization, generation, active-seat, role and version checks stay.
+1. **Session start/end**: ordinary signed `drive_json` from the enrolled Owner phone. It links or unlinks the Owner-started live Drive (`browser_session_ref` plus its current generation) to the task through OS-L63's `drive_task_session_start`/`end`. It is refused for any other device, a stale generation, or a Drive the Owner did not start.
+2. **Grants**: per-use approval only. `drive-participant-v1` gains one action, `grant_scope`, signed with the device approval key behind screen lock like the other participant actions. It grants a verified participant of the task either `site`/`read_page` or an exact file version's `read` or `upload` (B50 `stageFile`: `UPLOAD_ONLY` gives `upload`, `MAIN_CAN_READ` gives `read`). Every grant expires at the earlier of the session ending and the task workspace expiring, and is bound to the current generation. No other approval domain is widened.
+3. **Site grant resource**: `resource_ref` is the opaque `browser_session_ref` UUID. The site is the signed registrable `site` from the device metadata, held in the grant's scope. Tab refs (`t1`…) are never a resource_ref.
+Tests: wrong device, stale generation, an unsigned or caller-asserted grant, an expired grant, and a grant for a non-participant are each refused. The full journey runs only with the signed lifecycle and the signed grant.
+
 ## Control
 
 The builder does every step below that leads to the PR and Ready (§ How the task is built); Control files the reviewer orders and any `rules:` pin PR.
