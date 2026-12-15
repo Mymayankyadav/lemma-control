@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "OS-L66|review": "review:8bb82d3b86f30b1321535544d78cb0173ffc1316"
- },
- "blocked_at": {
-  "OS-L66|review": "2026-12-15T17:29:22.453730+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 89,
  "chat_claims": {
   "A18": {
@@ -935,6 +931,7 @@
   "R-B52-89d06b0": 2,
   "R-B52-a8da835": 4,
   "R-B52-b5b0ac8": 2,
+  "R-B52-dcea14d": 2,
   "R-B52-e47bcb7": 2,
   "R-B52-ebab6ad": 2,
   "R-B52-f14a37b": 2,
@@ -1284,7 +1281,7 @@
   "R-OS-L66-96358ab": 2
  },
  "daily": {
-  "count": 232,
+  "count": 234,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1368,8 +1365,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "ceb5e69fafdeeba2",
-  "prompts": "462b9251d7eaac1b"
+  "board": "3f6861f720c7249f",
+  "prompts": "190750521cf80123"
  },
  "main_red_since": {},
  "merged": {
@@ -10911,6 +10908,7 @@
    "task": "B50"
   },
   "R-B50-4041b74-1": {
+   "closed": "2026-12-15T17:49:36.342661+00:00",
    "filed": "2026-12-15T17:34:28.870611+00:00",
    "head": "4041b7492ffb8348f27a96e6ee35350be812b49f",
    "issue": 1532,
@@ -10921,6 +10919,7 @@
    "task": "B50"
   },
   "R-B50-4041b74-2": {
+   "closed": "2026-12-15T17:49:36.342661+00:00",
    "filed": "2026-12-15T17:34:28.870611+00:00",
    "head": "4041b7492ffb8348f27a96e6ee35350be812b49f",
    "issue": 1533,
@@ -11782,6 +11781,24 @@
    "issue": 1525,
    "kind": "reviewer",
    "launched": "2026-12-15T17:34:25+00:00",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-dcea14d-1": {
+   "filed": "2026-12-15T17:49:36.342661+00:00",
+   "head": "dcea14d73f971f86a85ce7a66464486c887fd4a0",
+   "issue": 1535,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-dcea14d-2": {
+   "filed": "2026-12-15T17:49:36.342661+00:00",
+   "head": "dcea14d73f971f86a85ce7a66464486c887fd4a0",
+   "issue": 1536,
+   "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
    "task": "B52"
@@ -17336,6 +17353,7 @@
    "task": "OS-L66"
   },
   "R-OS-L66-8bb82d3-4": {
+   "closed": "2026-12-15T17:49:36.342661+00:00",
    "filed": "2026-12-15T17:44:39+00:00",
    "head": "8bb82d3b86f30b1321535544d78cb0173ffc1316",
    "issue": 1534,
@@ -17789,8 +17807,8 @@
    "state": "done"
   },
   "B50": {
-   "since": "2026-12-15T16:58:55.216633+00:00",
-   "state": "review"
+   "since": "2026-12-15T17:49:36.342661+00:00",
+   "state": "waiting"
   },
   "B51": {
    "since": "2026-12-15T17:44:16.373452+00:00",
@@ -18505,8 +18523,8 @@
    "state": "waiting"
   },
   "OS-L66": {
-   "since": "2026-12-15T14:28:06.021689+00:00",
-   "state": "review"
+   "since": "2026-12-15T17:49:36.342661+00:00",
+   "state": "merging"
   },
   "OS-L7": {
    "since": "2026-12-06T11:44:06.923726+00:00",
