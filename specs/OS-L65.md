@@ -77,6 +77,8 @@ The builder does every step below that leads to the PR and Ready (§ How the tas
 
 Merges A–C; runs `npm run contracts:gen`, `npx tsc -b`, the affected vitest and node tests, `supabase/tests/os_l65_device_capabilities.sql` on a branch database; opens the PR `OS-L65 Drive task tools for Claude`, body line 1 `Task: OS-L65 · Agent: <your name>`; two reviewer orders.
 
+- Control note (15 Dec 2026, #1433 7741186831): `drive_workspace/propose_use` may take an optional bounded `frame`. It defaults to `top`; any other value must be an exact canonical HTTPS origin, matching the shared upload binding in specs/B50.md. It selects only an inert proposal. Nothing is granted until the enrolled phone's native classifier resolves one authenticated live route and signs the exact `policy_request` ref, revision and digest. Ambiguous, stale, unsigned or mismatched targets are refused. `recipient` stays server-derived from the request reference, and caller `policy_facts` and profile stay rejected. Tests: a non-HTTPS, userinfo, path or over-long frame is refused; the default is `top`; a proposal for a child frame grants nothing before the signed classification.
+
 Owner after merge: "In Claude with the Lemma connector and Beta testing on: create a Drive task with a public brief, post a report, and see both in the task."
 
 ## Out of scope
