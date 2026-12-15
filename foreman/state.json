@@ -2,6 +2,8 @@
  "blocked": {
   "B47|build": "stalled:2a2f04fc54f890d17f7a0e4b24294bf0e6633d5a",
   "B48|build": "stalled:815661df0b7a6473d5eba76e091d23a700626b76",
+  "B49|build": "stalled:5cce82b694ffb5c5fcd7aaab44574d6a39fa28c0",
+  "B50|build": "stalled:091f226c6e79930935da3bfb094252f7bd85aa22",
   "B51|review": "review:a89c46db5bc1304c57701b70d9cb05abfd02e6af",
   "B52|review": "review:726a1aabb8fe88c4995919a4ceb2a057a42907d6",
   "BB52|review": "review:c14ad87b417739c6966df901f4e268b345c21a8c",
@@ -12,6 +14,8 @@
  "blocked_at": {
   "B47|build": "2026-12-14T23:38:04.038318+00:00",
   "B48|build": "2026-12-14T23:38:04.038318+00:00",
+  "B49|build": "2026-12-15T00:38:26.393593+00:00",
+  "B50|build": "2026-12-15T00:38:26.393593+00:00",
   "B51|review": "2026-12-14T23:43:19.156977+00:00",
   "B52|review": "2026-12-14T23:43:19.156977+00:00",
   "BB52|review": "2026-12-14T22:17:35.276129+00:00",
@@ -1165,10 +1169,10 @@
   "R-OS-L6-937d9f7": 2,
   "R-OS-L61-8418513": 2,
   "R-OS-L63-3fc696c": 4,
-  "R-OS-L66-17c70f2": 3
+  "R-OS-L66-17c70f2": 4
  },
  "daily": {
-  "count": 75,
+  "count": 76,
   "date": "2026-12-15"
  },
  "digest": {
@@ -1253,7 +1257,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "498428b1f78a8699",
+  "board": "44e6629d55395ba2",
   "prompts": "54eedda3d03c5e36"
  },
  "main_red_since": {},
@@ -4766,6 +4770,7 @@
    "task": "B49"
   },
   "C-B49-3": {
+   "closed": "2026-12-15T00:38:26.393593+00:00",
    "filed": "2026-12-15T00:03:14.314871+00:00",
    "head": "5cce82b694ffb5c5fcd7aaab44574d6a39fa28c0",
    "issue": 1362,
@@ -4785,6 +4790,7 @@
    "task": "B50"
   },
   "C-B50-2": {
+   "closed": "2026-12-15T00:38:26.393593+00:00",
    "filed": "2026-12-15T00:03:14.314871+00:00",
    "head": "091f226c6e79930935da3bfb094252f7bd85aa22",
    "issue": 1361,
@@ -15462,6 +15468,7 @@
    "task": "OS-L63"
   },
   "R-OS-L66-17c70f2-1": {
+   "closed": "2026-12-15T00:38:26.393593+00:00",
    "filed": "2026-12-14T22:07:30.421873+00:00",
    "head": "17c70f22ccc72586aa695f842d7fceb173cf40a0",
    "issue": 1323,
@@ -15489,6 +15496,15 @@
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": "R-OS-L66-17c70f2-2",
+   "task": "OS-L66"
+  },
+  "R-OS-L66-17c70f2-4": {
+   "filed": "2026-12-15T00:38:26.393593+00:00",
+   "head": "17c70f22ccc72586aa695f842d7fceb173cf40a0",
+   "issue": 1363,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-OS-L66-17c70f2-1",
    "task": "OS-L66"
   }
  },
