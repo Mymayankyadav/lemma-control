@@ -1,6 +1,10 @@
 {
- "blocked": {},
- "blocked_at": {},
+ "blocked": {
+  "B52|review": "review:30d92f6a446ea353a79174aa1e7bf4fd242f7229"
+ },
+ "blocked_at": {
+  "B52|review": "2026-12-16T00:31:41.934677+00:00"
+ },
  "builder_slots": 89,
  "chat_claims": {
   "A18": {
@@ -1364,7 +1368,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6a777a95f311bf93",
+  "board": "eeaf8f2a65a44eca",
   "prompts": "e9f795a28e322a58"
  },
  "main_red_since": {},
@@ -11654,6 +11658,7 @@
    "task": "B52"
   },
   "R-B52-30d92f6-3": {
+   "closed": "2026-12-16T00:31:41.934677+00:00",
    "filed": "2026-12-15T23:56:30.586823+00:00",
    "head": "30d92f6a446ea353a79174aa1e7bf4fd242f7229",
    "issue": 1559,
@@ -11663,6 +11668,7 @@
    "task": "B52"
   },
   "R-B52-30d92f6-4": {
+   "closed": "2026-12-16T00:31:41.934677+00:00",
    "filed": "2026-12-15T23:56:30.586823+00:00",
    "head": "30d92f6a446ea353a79174aa1e7bf4fd242f7229",
    "issue": 1560,
