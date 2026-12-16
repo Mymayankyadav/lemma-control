@@ -738,7 +738,7 @@
   },
   "A40": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -756,7 +756,7 @@
   },
   "A40w": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "control",
    "lock": false,
    "pr": null,
@@ -2651,7 +2651,7 @@
   },
   "BB111": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": false,
    "pr": null,
@@ -2671,7 +2671,7 @@
   },
   "BB111w": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "control",
    "lock": false,
    "pr": null,
