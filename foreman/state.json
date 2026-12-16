@@ -414,6 +414,11 @@
     "0a8cde519e161db77d35d26524ee38d97e9d8e36"
    ]
   },
+  "BB110": {
+   "gate": [
+    "611fc6f8584abc19d2cb887d8eacaade095de762"
+   ]
+  },
   "BB52": {
    "full-e2e": [
     "c14ad87b417739c6966df901f4e268b345c21a8c"
@@ -1410,8 +1415,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "676d5ca45d6977e2",
-  "prompts": "e2ee538bccc80f7b"
+  "board": "9909933a46864570",
+  "prompts": "d34cba808ec77a80"
  },
  "main_red_since": {},
  "merged": {
@@ -18745,6 +18750,10 @@
   "BB109": {
    "since": "2026-12-16T11:40:30.267625+00:00",
    "state": "done"
+  },
+  "BB110": {
+   "since": "2026-12-16T13:36:09.677368+00:00",
+   "state": "red"
   },
   "BB42": {
    "since": "2026-12-10T07:12:37.010278+00:00",

@@ -2597,6 +2597,25 @@
    ],
    "title": "bug: the mini browser reads the look live, so host actions survive a switch between the legacy and v12 looks (from the A35 review)"
   },
+  "BB110": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-core/**",
+    "browser-shell/**",
+    "agent/**"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "tests/**` and `docs/current/BB110.md",
+    "limited to the files in the four commits"
+   ],
+   "title": "bug #112 Instrumentation heap grows until out of memory: closed GeckoView sessions stay alive and our delegates pin every old MainActivity (lemma-browser issue #112)"
+  },
   "BB42": {
    "bundle": "BF5",
    "dependencies": [],
