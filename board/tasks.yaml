@@ -2488,6 +2488,14 @@ tasks:
     lock: false
     lane: "bugs"
     priority: 1   # Control, 16 Dec 2026 06:15 UTC: kit-wide crash that blocks the full device runs of B48-B52, AB74, A36 and A37 (Drive v7); built by wave 1 (chat-664746#qxbg)
+  - id: BB110
+    repo: "lemma-browser"
+    title: "bug #112 Instrumentation heap grows until out of memory: closed GeckoView sessions stay alive and our delegates pin every old MainActivity (lemma-browser issue #112)"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # coordinator (Control), 16 Dec 2026: the full device runs of B48-B52, AB74, A36 and A37 run out of memory; fix already built (claude/project-thread-y96lpg, four commits), Control ports it onto main
   - id: BB109
     repo: "lemma-browser"
     title: "bug: the mini browser reads the look live, so host actions survive a switch between the legacy and v12 looks (from the A35 review)"
