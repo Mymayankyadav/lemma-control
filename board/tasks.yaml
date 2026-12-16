@@ -2540,3 +2540,20 @@ tasks:
     lock: false
     lane: "control"
     priority: 1   # Mayank, 16 Dec 2026 (see BB111). Control's rules: PR; merges after the order-dependence trial in specs/BB111w.md passes
+  - id: A40
+    repo: "lemma-android"
+    title: "The browser host's device suite can run one shard"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Mayank, 16 Dec 2026: "As it goes on create shards for lemma android too". First half; A40w turns it on in browser-device
+    crew: "claude"   # built by Claude on lemma-android branch claude/project-thread-f795nx; one reviewer chat
+  - id: A40w
+    repo: "lemma-android"
+    title: "browser-device runs the suite in three shards per device and mode (protected path)"
+    wave: 11
+    needs: ["A40"]
+    lock: false
+    lane: "control"
+    priority: 1   # Mayank, 16 Dec 2026 (see A40). Control's rules: PR from shard-plan/android/a40w/; merges after the order-dependence trial in specs/A40w.md passes
