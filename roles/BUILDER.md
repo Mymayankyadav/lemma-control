@@ -33,7 +33,7 @@ That PR is your claim. No sign-in, no waiting for anyone.
 - Emulator tests (lemma-browser, lemma-android; Mayank, 6 Dec 2026): your environment has no emulator. After you push a change to instrumented or emulator-tested code, add the label `e2e-check` to the PR. GitHub Actions runs the emulator suite on your head and posts a commit status; read its run for failures.
   - In lemma-browser, a PR body line `Emulator tests: FixtureTest#testName, OtherTest` runs only those tests (status `e2e-check`). Without that line the whole `full-e2e` runs, and the merge bot accepts its result for that head.
   - The label removes itself: add it again after your next push. At most one check per push.
-  - Fix any failure before Ready. Run the full suite (no `Emulator tests:` line) once before Ready whenever you changed emulator-tested code.
+  - Fix any failure before Ready. Local gates are focused only (Owner, 16 Dec 2026): unit tests, lint, the build of the modules you changed, and the instrumentation or e2e tests that cover the files you changed. Never run the full device suite or `full-e2e` locally: it runs only in CI on the pushed PR, and Control dispatches it.
 - Push at least once an hour so nothing is lost. Pushes before Ready run only a one-minute scope check.
 
 ## Self-review (before Ready)
