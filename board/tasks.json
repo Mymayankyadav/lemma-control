@@ -769,6 +769,25 @@
    "scope_unreadable": [],
    "title": "browser-device runs the suite in three shards per device and mode (protected path)"
   },
+  "A41": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/session/kit-shared-personal-tabs.patch",
+    "app/browser/session/kit-shell.patch",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/BrowserStateInstrumentation.java",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/CompanionHostInstrumentation.kt",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/mini/MiniBrowserHostInstrumentation.java",
+    "docs/current/A41.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "browser-device: four device-test fixes (BD1 to BD4)"
+  },
   "A5": {
    "dependencies": [],
    "done": true,
