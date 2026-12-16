@@ -2524,3 +2524,19 @@ tasks:
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
     owner_after_merge: "On the Canary once the kit pin includes B52: in a Drive, switch the application tab to Personal, allow read-only access, and check Claude cannot upload without its own decision"
+  - id: BB111
+    repo: "lemma-browser"
+    title: "Shardable device suite: the sample's instrumentation runner can run one shard of the suite"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Mayank, 16 Dec 2026: "Add both, 3 shards". The full device run takes about 37 minutes green and reaches its 45-minute step limit when cases fail; B48-B52, AB74, A36 and A37 all wait on it
+  - id: BB111w
+    repo: "lemma-browser"
+    title: "full-e2e runs the device suite in three shards (protected path)"
+    wave: 11
+    needs: ["BB111"]
+    lock: false
+    lane: "control"
+    priority: 1   # Mayank, 16 Dec 2026 (see BB111). Control's rules: PR; merges after the order-dependence trial in specs/BB111w.md passes
