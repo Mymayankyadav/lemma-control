@@ -2435,7 +2435,7 @@ tasks:
     repo: "lemma-android"
     title: "Drive tasks in the app: the Drive group, native decisions with screen lock, the Inbox, Security on the phone and the full journey"
     wave: 11
-    needs: ["A36", "A37", "B50", "OS-L65"]
+    needs: ["A36", "A37", "B50", "OS-L65", "OS-L67"]
     lock: true   # native approvals sign Drive decisions, appointments and participant scopes; widens what Claude can do
     lane: "roadmap"
     priority: 1   # Owner, 14 Dec 2026 (see B49)
@@ -2461,6 +2461,14 @@ tasks:
     # D36 recorded (Mayank, 14 Dec 2026: "Yes to both"): gate cleared
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
+  - id: OS-L67
+    repo: "lemma"
+    title: "Original question bindings in the signed Owner event read (generation and tab version for A38)"
+    wave: 11
+    needs: ["OS-L65"]
+    lock: true   # supabase/** deploys on merge
+    lane: "roadmap"
+    priority: 1   # coordinator (Control), 16 Dec 2026: answer to QUESTION A38; A38 needs it
   - id: A39
     repo: "lemma-android"
     title: "Claude in Private tabs in the app: the live-only relay (only if D36 says yes)"
