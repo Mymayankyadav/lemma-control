@@ -2422,7 +2422,10 @@
     "browser-core/src/main/java/org/lemma/browser/core/ProfileManager.kt",
     "browser-core/src/main/java/org/lemma/browser/core/BrowserRuntime.kt",
     "browser-core/src/test/**",
-    "browser-core/src/androidTest/**"
+    "browser-core/src/androidTest/**",
+    "guard-extension/pagemap/lemma-page-map/bridge.js",
+    "guard-extension/pagemap/lemma-page-map/frame-hub.js",
+    "guard-extension/pagemap/lemma-page-map/page-map.js"
    ],
    "scope_open": false,
    "scope_unreadable": [],
