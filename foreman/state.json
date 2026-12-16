@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "B52|review": "review:bf9e1c48ac4327a89407bf739c76b1dc4bdd2726"
- },
- "blocked_at": {
-  "B52|review": "2026-12-16T06:58:47.626292+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 89,
  "chat_claims": {
   "A18": {
@@ -533,6 +529,11 @@
    "fast-gate": [
     "51a348f6ef969de12b78081043215b44eb5be716"
    ]
+  },
+  "OS-L65": {
+   "scope": [
+    "c3a0facbf3bf6711b71e5a219d2d352dc1308728"
+   ]
   }
  },
  "counters": {
@@ -950,7 +951,7 @@
   "R-B52-89d06b0": 2,
   "R-B52-a8da835": 4,
   "R-B52-b5b0ac8": 2,
-  "R-B52-bf9e1c4": 4,
+  "R-B52-bf9e1c4": 6,
   "R-B52-dcea14d": 2,
   "R-B52-e47bcb7": 2,
   "R-B52-ebab6ad": 2,
@@ -1308,7 +1309,7 @@
   "R-OS-L66-96358ab": 2
  },
  "daily": {
-  "count": 55,
+  "count": 57,
   "date": "2026-12-16"
  },
  "digest": {
@@ -1394,8 +1395,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "080fb0c0d12252d2",
-  "prompts": "c1d37e060ce21bc2"
+  "board": "37b8d2ad0f111723",
+  "prompts": "5348ce8c58062bfe"
  },
  "main_red_since": {},
  "merged": {
@@ -8619,6 +8620,7 @@
    "head": "e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
    "issue": 1626,
    "kind": "reviewer",
+   "launched": "2026-12-16T09:26:08+00:00",
    "ready_only": false,
    "refile_of": "R-A35-e1d317a-8",
    "task": "A35"
@@ -12247,6 +12249,24 @@
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": "R-B52-bf9e1c4-1",
+   "task": "B52"
+  },
+  "R-B52-bf9e1c4-5": {
+   "filed": "2026-12-16T09:29:49.430739+00:00",
+   "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
+   "issue": 1630,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-bf9e1c4-6": {
+   "filed": "2026-12-16T09:29:49.430739+00:00",
+   "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
+   "issue": 1631,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
    "task": "B52"
   },
   "R-B52-dcea14d-1": {
@@ -18086,12 +18106,6 @@
     "B50"
    ]
   },
-  "OS-L65": {
-   "bases": [
-    "OS-L64"
-   ],
-   "unstacked_at": "2026-12-16T08:54:28.133383+00:00"
-  },
   "OS-L67": {
    "bases": [
     "OS-L65"
@@ -19218,8 +19232,8 @@
    "state": "done"
   },
   "OS-L65": {
-   "since": "2026-12-16T08:54:28.133383+00:00",
-   "state": "stalled"
+   "since": "2026-12-16T09:29:49.430739+00:00",
+   "state": "red"
   },
   "OS-L66": {
    "since": "2026-12-15T17:59:01.825630+00:00",
