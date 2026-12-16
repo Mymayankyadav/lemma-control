@@ -2547,6 +2547,21 @@
    "scope_unreadable": [],
    "title": "Downloads, prompts and media"
   },
+  "BB107": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the files the fix needs",
+    "outside protected paths"
+   ],
+   "title": "bug #107 Instrumentation process crash when a WebExtension port disconnects (lemma-browser issue #107)"
+  },
   "BB42": {
    "bundle": "BF5",
    "dependencies": [],
