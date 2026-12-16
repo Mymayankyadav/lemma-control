@@ -2384,7 +2384,8 @@
     "guard-extension/pagemap/lemma-page-map/page-input.js",
     "guard-extension/pagemap/lemma-page-map/page-map.js",
     "guard-extension/pagemap/lemma-page-map/frame-input.js",
-    "guard-extension/pagemap/lemma-page-map/frame-hub.js"
+    "guard-extension/pagemap/lemma-page-map/frame-hub.js",
+    "guard-extension/pagemap/lemma-page-map/manifest.json"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -2429,7 +2430,8 @@
     "browser-core/src/androidTest/**",
     "guard-extension/pagemap/lemma-page-map/bridge.js",
     "guard-extension/pagemap/lemma-page-map/frame-hub.js",
-    "guard-extension/pagemap/lemma-page-map/page-map.js"
+    "guard-extension/pagemap/lemma-page-map/page-map.js",
+    "guard-extension/pagemap/lemma-page-map/manifest.json"
    ],
    "scope_open": false,
    "scope_unreadable": [],
