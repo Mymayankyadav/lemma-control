@@ -1,9 +1,11 @@
 {
  "blocked": {
-  "B52|review": "review:bf9e1c48ac4327a89407bf739c76b1dc4bdd2726"
+  "B52|review": "review:bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
+  "OS-L65|review": "review:f672d0566e3a525bbee29457ef1dc7b864ae7d7a"
  },
  "blocked_at": {
-  "B52|review": "2026-12-16T06:58:47.626292+00:00"
+  "B52|review": "2026-12-16T06:58:47.626292+00:00",
+  "OS-L65|review": "2026-12-16T08:44:21.996184+00:00"
  },
  "builder_slots": 89,
  "chat_claims": {
@@ -1394,7 +1396,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "5e443998c01b500f",
+  "board": "17dcbebcd08085b8",
   "prompts": "7b3a8848b5e81261"
  },
  "main_red_since": {},
@@ -17881,6 +17883,7 @@
    "task": "OS-L65"
   },
   "R-OS-L65-f672d05-3": {
+   "closed": "2026-12-16T08:44:21.996184+00:00",
    "filed": "2026-12-16T08:09:10.068289+00:00",
    "head": "f672d0566e3a525bbee29457ef1dc7b864ae7d7a",
    "issue": 1617,
@@ -17890,6 +17893,7 @@
    "task": "OS-L65"
   },
   "R-OS-L65-f672d05-4": {
+   "closed": "2026-12-16T08:44:21.996184+00:00",
    "filed": "2026-12-16T08:09:10.068289+00:00",
    "head": "f672d0566e3a525bbee29457ef1dc7b864ae7d7a",
    "issue": 1618,
