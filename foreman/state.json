@@ -1303,13 +1303,13 @@
   "R-OS-L64-b647929": 2,
   "R-OS-L64-cbc75d6": 2,
   "R-OS-L64-d1f901e": 4,
-  "R-OS-L65-f672d05": 2,
+  "R-OS-L65-f672d05": 4,
   "R-OS-L66-17c70f2": 8,
   "R-OS-L66-8bb82d3": 3,
   "R-OS-L66-96358ab": 2
  },
  "daily": {
-  "count": 48,
+  "count": 50,
   "date": "2026-12-16"
  },
  "digest": {
@@ -1395,7 +1395,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "14351c2bc96dbcca",
+  "board": "210d70706ee5012e",
   "prompts": "d7d0fd56b99ad54b"
  },
  "main_red_since": {},
@@ -17823,6 +17823,7 @@
    "task": "OS-L65"
   },
   "R-OS-L65-f672d05-1": {
+   "closed": "2026-12-16T08:09:10.068289+00:00",
    "filed": "2026-12-16T07:33:58.753557+00:00",
    "head": "f672d0566e3a525bbee29457ef1dc7b864ae7d7a",
    "issue": 1611,
@@ -17832,12 +17833,31 @@
    "task": "OS-L65"
   },
   "R-OS-L65-f672d05-2": {
+   "closed": "2026-12-16T08:09:10.068289+00:00",
    "filed": "2026-12-16T07:33:58.753557+00:00",
    "head": "f672d0566e3a525bbee29457ef1dc7b864ae7d7a",
    "issue": 1612,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
+   "task": "OS-L65"
+  },
+  "R-OS-L65-f672d05-3": {
+   "filed": "2026-12-16T08:09:10.068289+00:00",
+   "head": "f672d0566e3a525bbee29457ef1dc7b864ae7d7a",
+   "issue": 1617,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-OS-L65-f672d05-2",
+   "task": "OS-L65"
+  },
+  "R-OS-L65-f672d05-4": {
+   "filed": "2026-12-16T08:09:10.068289+00:00",
+   "head": "f672d0566e3a525bbee29457ef1dc7b864ae7d7a",
+   "issue": 1618,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-OS-L65-f672d05-1",
    "task": "OS-L65"
   },
   "R-OS-L66-17c70f2-1": {
