@@ -1,10 +1,8 @@
 {
  "blocked": {
-  "A35|review": "review:e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
   "B52|review": "review:bf9e1c48ac4327a89407bf739c76b1dc4bdd2726"
  },
  "blocked_at": {
-  "A35|review": "2026-12-16T05:18:18.659414+00:00",
   "B52|review": "2026-12-16T06:58:47.626292+00:00"
  },
  "builder_slots": 89,
@@ -769,7 +767,7 @@
   "R-A24-c703304": 1,
   "R-A3-abcdd9b": 1,
   "R-A3-de20b4e": 1,
-  "R-A35-e1d317a": 7,
+  "R-A35-e1d317a": 8,
   "R-A5-036b983": 2,
   "R-A5-c2246d2": 2,
   "R-A7-59a28df": 1,
@@ -1309,7 +1307,7 @@
   "R-OS-L66-96358ab": 2
  },
  "daily": {
-  "count": 50,
+  "count": 51,
   "date": "2026-12-16"
  },
  "digest": {
@@ -1395,7 +1393,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "6cb3d91e5165d3b8",
+  "board": "2524ef25545fb2f1",
   "prompts": "d7d0fd56b99ad54b"
  },
  "main_red_since": {},
@@ -8593,6 +8591,15 @@
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": "R-A35-e1d317a-6",
+   "task": "A35"
+  },
+  "R-A35-e1d317a-8": {
+   "filed": "2026-12-16T08:19:23.772347+00:00",
+   "head": "e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
+   "issue": 1619,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
    "task": "A35"
   },
   "R-A36-698e861-1": {
@@ -18240,8 +18247,8 @@
    "state": "done"
   },
   "AB74": {
-   "since": "2026-12-16T07:33:58.753557+00:00",
-   "state": "building"
+   "since": "2026-12-16T08:19:23.772347+00:00",
+   "state": "stalled"
   },
   "AF1": {
    "since": "2026-12-07T16:21:46.557346+00:00",
