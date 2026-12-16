@@ -1032,7 +1032,9 @@
     "app/browser/src/canary/AndroidManifest.xml",
     "app/browser/build.gradle",
     "app/browser/session/test/build-wiring.test.mjs",
-    "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/session/OwnerLinkLoopback.kt"
+    "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/session/OwnerLinkLoopback.kt",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/BrowserEntryInstrumentation.java",
+    "docs/current/AB74.md"
    ],
    "scope_open": true,
    "scope_unreadable": [],
