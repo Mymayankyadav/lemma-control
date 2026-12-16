@@ -2616,6 +2616,41 @@
    ],
    "title": "bug #112 Instrumentation heap grows until out of memory: closed GeckoView sessions stay alive and our delegates pin every old MainActivity (lemma-browser issue #112)"
   },
+  "BB111": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "sample/src/androidTest/java/org/lemma/browser/sample/ShardingTestRunner.java",
+    "sample/src/sharedTest/java/org/lemma/browser/sample/ShardSelection.java",
+    "sample/src/test/java/org/lemma/browser/sample/ShardSelectionTest.java",
+    "docs/current/BB111.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "the `testInstrumentationRunner` line of `sample/build.gradle",
+    "the registration check in `testing/build.gradle"
+   ],
+   "title": "Shardable device suite: the sample's instrumentation runner can run one shard of the suite"
+  },
+  "BB111w": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    ".github/workflows/full-e2e.yml",
+    "docs/current/BB111w.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "full-e2e runs the device suite in three shards (protected path)"
+  },
   "BB42": {
    "bundle": "BF5",
    "dependencies": [],
