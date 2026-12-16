@@ -2524,6 +2524,14 @@ tasks:
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
     owner_after_merge: "On the Canary once the kit pin includes B52: in a Drive, switch the application tab to Personal, allow read-only access, and check Claude cannot upload without its own decision"
+  - id: BB112
+    repo: "lemma-browser"
+    title: "bug: the B32 clipboard device test reads before its Site information choice is saved, so full runs fail it"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # coordinator (Control), 16 Dec 2026: failed both BB111 full runs and B48's full run on c3d2359; blocks BB111 and with it the shards and caches. Test-only fix built (claude/project-thread-9sdnj3, d91ad01), PR lemma-browser #116
   - id: BB111
     repo: "lemma-browser"
     title: "Shardable device suite: the sample's instrumentation runner can run one shard of the suite"
