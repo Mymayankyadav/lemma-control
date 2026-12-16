@@ -1,8 +1,10 @@
 {
  "blocked": {
+  "A35|review": "review:e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
   "B52|review": "review:30d92f6a446ea353a79174aa1e7bf4fd242f7229"
  },
  "blocked_at": {
+  "A35|review": "2026-12-16T01:07:06.661679+00:00",
   "B52|review": "2026-12-16T00:31:41.934677+00:00"
  },
  "builder_slots": 89,
@@ -1368,7 +1370,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "c40751e68d9aba6a",
+  "board": "470b67aaff35b746",
   "prompts": "26781108ac0c3fd9"
  },
  "main_red_since": {},
@@ -8534,6 +8536,7 @@
    "task": "A35"
   },
   "R-A35-e1d317a-5": {
+   "closed": "2026-12-16T01:07:06.661679+00:00",
    "filed": "2026-12-16T00:36:46.620431+00:00",
    "head": "e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
    "issue": 1562,
