@@ -2480,6 +2480,14 @@ tasks:
     lock: false
     lane: "bugs"
     priority: 1   # Control, 16 Dec 2026 06:15 UTC: kit-wide crash that blocks the full device runs of B48-B52, AB74, A36 and A37 (Drive v7); built by wave 1 (chat-664746#qxbg)
+  - id: BB108
+    repo: "lemma-browser"
+    title: "bug #108 Tab migration test errors on main: KeyError 'notNull' for three v2 columns (lemma-browser issue #108)"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Control, 16 Dec 2026: main test failure; fix already built (claude/project-thread-aiouhh, 4847cea)
   - id: B52
     repo: "lemma-browser"
     title: "Personal tabs in a Drive, the kit side: the Owner switches one Drive tab to the signed-in profile (only if D37 says yes)"
