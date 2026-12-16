@@ -1,9 +1,11 @@
 {
  "blocked": {
+  "A35|review": "review:e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
   "B50|review": "review:593c09ae4325e1a23174b3f9d9bd8bdca7e008fa",
   "B52|review": "review:30d92f6a446ea353a79174aa1e7bf4fd242f7229"
  },
  "blocked_at": {
+  "A35|review": "2026-12-16T05:18:18.659414+00:00",
   "B50|review": "2026-12-16T05:13:17.139461+00:00",
   "B52|review": "2026-12-16T04:43:04.908401+00:00"
  },
@@ -1385,7 +1387,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "3e165a4fec18fad1",
+  "board": "a7af6587e7692fd2",
   "prompts": "4f3c8a5e26485956"
  },
  "main_red_since": {},
@@ -8571,6 +8573,7 @@
    "task": "A35"
   },
   "R-A35-e1d317a-7": {
+   "closed": "2026-12-16T05:18:18.659414+00:00",
    "filed": "2026-12-16T04:43:04.908401+00:00",
    "head": "e1d317ac5de6b2e140ed17c9f84cfc8997368d7f",
    "issue": 1585,
