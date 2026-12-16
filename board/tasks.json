@@ -2562,6 +2562,21 @@
    ],
    "title": "bug #107 Instrumentation process crash when a WebExtension port disconnects (lemma-browser issue #107)"
   },
+  "BB108": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [],
+   "scope_open": true,
+   "scope_unreadable": [
+    "tests/tabs/test_tab_migration.py` only",
+    "plus `docs/current/BB108.md` if the gate asks for it"
+   ],
+   "title": "bug #108 Tab migration test errors on main: KeyError 'notNull' for three v2 columns (lemma-browser issue #108)"
+  },
   "BB42": {
    "bundle": "BF5",
    "dependencies": [],
