@@ -1394,8 +1394,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b73471ceae6b5862",
-  "prompts": "e74864fddc7dd760"
+  "board": "c3f10e2749c71b6b",
+  "prompts": "81c2447e14e3383a"
  },
  "main_red_since": {},
  "merged": {
@@ -11522,6 +11522,7 @@
    "head": "170aa209f1e6970827012ea1227bebee44bbfc24",
    "issue": 1599,
    "kind": "reviewer",
+   "launched": "2026-12-16T06:15:15+00:00",
    "ready_only": false,
    "refile_of": "R-B51-170aa20-1",
    "task": "B51"
@@ -18283,8 +18284,8 @@
    "state": "done"
   },
   "B48": {
-   "since": "2026-12-16T02:37:20.688455+00:00",
-   "state": "red"
+   "since": "2026-12-16T06:18:11.949160+00:00",
+   "state": "rework"
   },
   "B49": {
    "since": "2026-12-16T06:08:45.683323+00:00",
