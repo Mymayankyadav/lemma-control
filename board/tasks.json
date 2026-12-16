@@ -2684,6 +2684,21 @@
    "scope_unreadable": [],
    "title": "full-e2e runs the device suite in three shards (protected path)"
   },
+  "BB112": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "sample/src/androidTest/java/org/lemma/browser/sample/B32BrowserFixture.kt",
+    "docs/current/BB112.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug: the B32 clipboard device test reads before its Site information choice is saved, so full runs fail it"
+  },
   "BB42": {
    "bundle": "BF5",
    "dependencies": [],
