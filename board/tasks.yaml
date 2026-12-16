@@ -2139,7 +2139,7 @@ tasks:
     repo: "lemma-android"
     title: "The mini browser in the app, in the v12 look: the host layer around the kit's mini browser"
     wave: 11
-    needs: ["B47"]
+    needs: ["B47", "BB109"]
     lock: false
     lane: "roadmap"
     priority: 1   # Owner, 14 Dec 2026: "Yes write the mini browser spec and prompt now"
@@ -2488,6 +2488,14 @@ tasks:
     lock: false
     lane: "bugs"
     priority: 1   # Control, 16 Dec 2026 06:15 UTC: kit-wide crash that blocks the full device runs of B48-B52, AB74, A36 and A37 (Drive v7); built by wave 1 (chat-664746#qxbg)
+  - id: BB109
+    repo: "lemma-browser"
+    title: "bug: the mini browser reads the look live, so host actions survive a switch between the legacy and v12 looks (from the A35 review)"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # coordinator (Control), 16 Dec 2026: A35 Rework R-A35-e1d317a-9; A35 needs it
   - id: BB108
     repo: "lemma-browser"
     title: "bug #108 Tab migration test errors on main: KeyError 'notNull' for three v2 columns (lemma-browser issue #108)"
