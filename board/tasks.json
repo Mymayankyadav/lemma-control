@@ -2580,6 +2580,23 @@
    ],
    "title": "bug #108 Tab migration test errors on main: KeyError 'notNull' for three v2 columns (lemma-browser issue #108)"
   },
+  "BB109": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-shell/mini/**",
+    "docs/current/BB109.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "and the kit manifest version field only if the gate requires a raised version"
+   ],
+   "title": "bug: the mini browser reads the look live, so host actions survive a switch between the legacy and v12 looks (from the A35 review)"
+  },
   "BB42": {
    "bundle": "BF5",
    "dependencies": [],
