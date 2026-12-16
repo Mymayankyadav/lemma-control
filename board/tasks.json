@@ -736,6 +736,39 @@
    ],
    "title": "One notification listener"
   },
+  "A40": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/BrowserEntryInstrumentation.java",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/BrowserEntryShards.java",
+    "app/browser/test/BrowserEntryShardsTest.java",
+    "app/browser/test/check.sh",
+    "docs/current/A40.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "The browser host's device suite can run one shard"
+  },
+  "A40w": {
+   "dependencies": [],
+   "done": false,
+   "lane": "control",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    ".github/workflows/browser-device.yml",
+    "docs/current/A40w.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "browser-device runs the suite in three shards per device and mode (protected path)"
+  },
   "A5": {
    "dependencies": [],
    "done": true,
