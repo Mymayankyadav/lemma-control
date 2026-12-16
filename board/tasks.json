@@ -6615,6 +6615,25 @@
    "scope_unreadable": [],
    "title": "Claude in Private tabs, core side: live-only Companion turns that Lemma never saves (only if D36 says yes)"
   },
+  "OS-L67": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "supabase/migrations/*_os_l67_*.sql",
+    "supabase/tests/os_l67_*.sql",
+    "supabase/functions/mcp/drive/events.ts",
+    "supabase/functions/mcp/drive/owner-statements.ts",
+    "tests/mcp/**",
+    "docs/current/OS-L67.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Original question bindings in the signed Owner event read (generation and tab version for A38)"
+  },
   "OS-L7": {
    "bundle": "OS-F1",
    "dependencies": [],
