@@ -960,7 +960,7 @@
   "R-B52-89d06b0": 2,
   "R-B52-a8da835": 4,
   "R-B52-b5b0ac8": 2,
-  "R-B52-bf9e1c4": 6,
+  "R-B52-bf9e1c4": 8,
   "R-B52-dcea14d": 2,
   "R-B52-e47bcb7": 2,
   "R-B52-ebab6ad": 2,
@@ -1324,7 +1324,7 @@
   "R-OS-L67-921bcec": 4
  },
  "daily": {
-  "count": 72,
+  "count": 74,
   "date": "2026-12-16"
  },
  "digest": {
@@ -1410,7 +1410,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "acae3c05ee5784dd",
+  "board": "676d5ca45d6977e2",
   "prompts": "e2ee538bccc80f7b"
  },
  "main_red_since": {},
@@ -12303,6 +12303,7 @@
    "task": "B52"
   },
   "R-B52-bf9e1c4-5": {
+   "closed": "2026-12-16T13:31:05.609165+00:00",
    "filed": "2026-12-16T09:29:49.430739+00:00",
    "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
    "issue": 1630,
@@ -12312,12 +12313,31 @@
    "task": "B52"
   },
   "R-B52-bf9e1c4-6": {
+   "closed": "2026-12-16T13:31:05.609165+00:00",
    "filed": "2026-12-16T09:29:49.430739+00:00",
    "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
    "issue": 1631,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-bf9e1c4-7": {
+   "filed": "2026-12-16T13:31:05.609165+00:00",
+   "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
+   "issue": 1660,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-B52-bf9e1c4-6",
+   "task": "B52"
+  },
+  "R-B52-bf9e1c4-8": {
+   "filed": "2026-12-16T13:31:05.609165+00:00",
+   "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
+   "issue": 1661,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": "R-B52-bf9e1c4-5",
    "task": "B52"
   },
   "R-B52-dcea14d-1": {
