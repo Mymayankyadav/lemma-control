@@ -2565,3 +2565,12 @@ tasks:
     lock: false
     lane: "control"
     priority: 1   # Mayank, 16 Dec 2026 (see A40). Control's rules: PR from shard-plan/android/a40w/; merges after the order-dependence trial in specs/A40w.md passes
+  - id: A41
+    repo: "lemma-android"
+    title: "browser-device: four device-test fixes (BD1 to BD4)"
+    wave: 11
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Control, 16 Dec 2026 (Mayank approved): the browser-device failures on main that sharding does not cause
+    crew: "claude"   # built by Claude on lemma-android branch claude/project-thread-d78gi6 (four commits on main 0c4e4eaa); one reviewer chat
