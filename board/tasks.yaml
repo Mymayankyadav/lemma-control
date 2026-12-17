@@ -2524,6 +2524,14 @@ tasks:
     priority: 1   # Owner, 14 Dec 2026 (see B49)
     # crew: codex (Mayank, 14 Dec 2026: back to foreman auto mode; Dot launches its orders)
     owner_after_merge: "On the Canary once the kit pin includes B52: in a Drive, switch the application tab to Personal, allow read-only access, and check Claude cannot upload without its own decision"
+  - id: B52-K
+    repo: "lemma-browser"
+    title: "Classified ACT in the Kit: GeckoDriveSeat.runClassified and the bound classified entry A38 needs, default off"
+    wave: 11
+    needs: ["B52"]
+    lock: true   # agent/classify/ClassifiedStepRunner, approvals-ui/GeckoDriveSeat: decides what Claude may do between effects
+    lane: "roadmap"
+    priority: 1   # claude-control, 17 Dec 2026 (ORDER KIT-PIN 19:16 UTC, Mayank approved; board entry on Mayank's "Post and start helper", dot ASK D-1): the one Kit pin A36, A37 and A38 build against. Built by wave 1 (chat-405693#y7zy), delivered B52-K-1 at 3022861. Task PR into integration/lemma-browser after B52; no task-PR review (Mayank, 17 Dec 2026)
   - id: BB112
     repo: "lemma-browser"
     title: "bug: the B32 clipboard device test reads before its Site information choice is saved, so full runs fail it"
