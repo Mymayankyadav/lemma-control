@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "B52|review": "review:bf9e1c48ac4327a89407bf739c76b1dc4bdd2726"
- },
- "blocked_at": {
-  "B52|review": "2026-12-17T01:40:30.271875+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 89,
  "chat_claims": {
   "A18": {
@@ -980,7 +976,7 @@
   "R-B52-89d06b0": 2,
   "R-B52-a8da835": 4,
   "R-B52-b5b0ac8": 2,
-  "R-B52-bf9e1c4": 12,
+  "R-B52-bf9e1c4": 14,
   "R-B52-dcea14d": 2,
   "R-B52-e47bcb7": 2,
   "R-B52-ebab6ad": 2,
@@ -1345,7 +1341,7 @@
   "R-OS-L67-921bcec": 4
  },
  "daily": {
-  "count": 5,
+  "count": 7,
   "date": "2026-12-17"
  },
  "digest": {
@@ -1433,7 +1429,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "d2e8886fc9a7b657",
+  "board": "a47275e9933a69da",
   "prompts": "a65794267ea2945c"
  },
  "main_red_since": {},
@@ -12489,6 +12485,24 @@
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": "R-B52-bf9e1c4-9",
+   "task": "B52"
+  },
+  "R-B52-bf9e1c4-13": {
+   "filed": "2026-12-17T01:45:34.916752+00:00",
+   "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
+   "issue": 1688,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "B52"
+  },
+  "R-B52-bf9e1c4-14": {
+   "filed": "2026-12-17T01:45:34.916752+00:00",
+   "head": "bf9e1c48ac4327a89407bf739c76b1dc4bdd2726",
+   "issue": 1689,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
    "task": "B52"
   },
   "R-B52-bf9e1c4-2": {
