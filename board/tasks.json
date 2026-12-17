@@ -782,11 +782,12 @@
     "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/BrowserStateInstrumentation.java",
     "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/CompanionHostInstrumentation.kt",
     "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/mini/MiniBrowserHostInstrumentation.java",
+    "app/browser/session/src/androidTest/java/io/github/mymayankyadav/lemma/browser/session/A32PaneLookInstrumentation.kt",
     "docs/current/A41.md"
    ],
    "scope_open": true,
    "scope_unreadable": [],
-   "title": "browser-device: four device-test fixes (BD1 to BD4)"
+   "title": "browser-device: five device-test fixes (BD1 to BD5)"
   },
   "A5": {
    "dependencies": [],
