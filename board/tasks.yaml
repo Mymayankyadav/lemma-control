@@ -2567,7 +2567,7 @@ tasks:
     priority: 1   # Mayank, 16 Dec 2026 (see A40). Control's rules: PR from shard-plan/android/a40w/; merges after the order-dependence trial in specs/A40w.md passes
   - id: A41
     repo: "lemma-android"
-    title: "browser-device: four device-test fixes (BD1 to BD4)"
+    title: "browser-device: five device-test fixes (BD1 to BD5)"
     wave: 11
     needs: []
     lock: false

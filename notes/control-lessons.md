@@ -16,5 +16,12 @@ Kept as Mayank asked: "always keep track of control lessons". Each entry: what h
 12. **Builder chats can be lost without warning.** Rule: keep each builder's latest RECOVERY checkpoint on Drive, so a new chat can resume from it.
 13. **Relays lag.** Control's summaries can trail QUESTIONS. Rule: read the VERDICT and ORDER lines in QUESTIONS directly before acting on a relay summary.
 
+## 17 Dec 2026
+
+14. **Check the first failed task.** Browser run 50083625442 reported zero failed device cases because the provenance fixture timed out before device tests started. Read the prerequisite logs before assigning a product fix. Do not retry an unchanged head outside the approved exception.
+15. **Choose the intended view.** An Android Button is also a TextView. When a launch button and a form heading share a label, search inside the open form before checking its heading size. Preserve the exact assertion and tolerance.
+16. **Verify the tested commit.** A dispatched run can report the workflow branch as main. Use the input SHA, checkout log or linked commit status before attributing a failure.
+17. **Check the latest delivery before publishing.** Compare the live branch, the bundle prerequisite and the latest handoff. Verify the PR body attribution and focused classes. Check the latest gate again after a body edit.
+
 ## Open items
 - lemma-control had no lessons file (checked 16 Dec 19:36 UTC). Coordinator approved adding `notes/control-lessons.md` by direct commit to lemma-control main (notes/ changes have always landed that way).
