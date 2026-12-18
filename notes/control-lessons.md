@@ -22,6 +22,7 @@ Kept as Mayank asked: "always keep track of control lessons". Each entry: what h
 15. **Choose the intended view.** An Android Button is also a TextView. When a launch button and a form heading share a label, search inside the open form before checking its heading size. Preserve the exact assertion and tolerance.
 16. **Verify the tested commit.** A dispatched run can report the workflow branch as main. Use the input SHA, checkout log or linked commit status before attributing a failure.
 17. **Check the latest delivery before publishing.** Compare the live branch, the bundle prerequisite and the latest handoff. Verify the PR body attribution and focused classes. Check the latest gate again after a body edit.
+18. **Relays must never end a turn to wait.** A chat relay does nothing once its turn ends. dot-control v3 ended its turn at 01:11 UTC on 18 Dec and sat idle; push-relay did the same, leaving A35-11 unpushed from 06:38 until Mayank nudged it at 07:05. Every relay prompt says: post asks in the Control Center and keep working, and ending a turn to wait counts as a stop that needs approval.
 
 ## Open items
 - lemma-control had no lessons file (checked 16 Dec 19:36 UTC). Coordinator approved adding `notes/control-lessons.md` by direct commit to lemma-control main (notes/ changes have always landed that way).
