@@ -16,6 +16,7 @@ Recorded by Control on Mayank's word. Product decisions carried over from `lemma
 | OP8 | The crew account is `mayankyadav1999`: Write on `lemma`, `lemma-android`, `lemma-browser`; no access to `lemma-control` or `lemma-private` |
 | OP9 | Review loops (Mayank, 5 Dec 2026): a cap of three `Rework`/`Fixed, re-review` rounds per PR, then no orders until Control triages (Control may raise it per task); B1 blocks only for the task's own behaviour, a regression against the base, or data loss or a crash on a changed path (REVIEW.md); BUG1760 parked until after the beta |
 | OP10 | Stacked starts for the 8 Dec beta (Mayank, 5 Dec 2026): a task whose unmet needs are open PRs in its own repo starts on their branch and posts Ready only after they merge; up to 12 Codex builders at once; OS-F4 folded into OS-F3 and B18b into BF1; contract-only needs dropped |
+| OP11 | Integration route (Mayank, 18–19 Dec 2026): task PRs merge into `integration/<repo>` on the gate and three focused runs, with no review; the integration PR gets its full run and one review at the end (two approvals in `lemma` when it holds a 🔒 task), and only Mayank merges it into `main`. `integration/lemma` was created from `main` 9eb4b755 on 19 Dec ("yes create integration/lemma and ask dot for the core rules PR"). Replaces OP4's per-task 🔒 reviews on this route |
 
 Mayank confirmed OP1–OP7 as written on 4 December 2026.
 
