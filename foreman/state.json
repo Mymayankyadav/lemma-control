@@ -1495,8 +1495,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "83e424e9755edf1d",
-  "prompts": "f9c44559e2c48eec"
+  "board": "cbb5c581cf9b5d14",
+  "prompts": "1324b06bc754a0c6"
  },
  "main_red_since": {},
  "merged": {
@@ -19029,12 +19029,6 @@
     "A37"
    ]
   },
-  "OS-L72": {
-   "bases": [
-    "OS-L70"
-   ],
-   "unstacked_at": "2026-12-19T22:44:53.218020+00:00"
-  },
   "OS-L73": {
    "bases": [
     "OS-L72",
@@ -20324,8 +20318,8 @@
    "state": "building"
   },
   "OS-L72": {
-   "since": "2026-12-19T14:32:04.531939+00:00",
-   "state": "stalled"
+   "since": "2026-12-19T23:09:58.131156+00:00",
+   "state": "building"
   },
   "OS-L73": {
    "since": "2026-12-19T19:08:43.464633+00:00",
