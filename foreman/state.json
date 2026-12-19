@@ -478,6 +478,10 @@
   "OS-L78": {
    "agent": "chat-731283#c3dy",
    "at": "2026-12-19T04:43:15.297976+00:00"
+  },
+  "OS-L84": {
+   "agent": "chat-912454#wnmf",
+   "at": "2026-12-19T23:25:00.639918+00:00"
   }
  },
  "ci_failures": {
@@ -1496,8 +1500,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "f4f13dabe9e5c5b1",
-  "prompts": "28188e46c47424b8"
+  "board": "90812db26fab321e",
+  "prompts": "9cda92aa44d086cc"
  },
  "main_red_since": {},
  "merged": {
@@ -20380,8 +20384,8 @@
    "state": "waiting"
   },
   "OS-L84": {
-   "since": "2026-12-19T23:05:01.333865+00:00",
-   "state": "ready"
+   "since": "2026-12-19T23:25:00.639918+00:00",
+   "state": "building"
   },
   "OS-L9": {
    "since": "2026-12-06T11:44:06.923726+00:00",
