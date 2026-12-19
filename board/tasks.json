@@ -7434,6 +7434,22 @@
    "scope_unreadable": [],
    "title": "Render interactive components inside Checkpoint Tutor"
   },
+  "OS-L84": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "tests/e2e/v12-audit.spec.ts",
+    "tests/e2e/helpers/v12-import-observation.ts",
+    "tests/unit/app/v12-import-observation.test.ts"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Diagnose the core V12 wide-day audit misses behind lemma issue #2219 (the product bug stays open)"
+  },
   "OS-L9": {
    "bundle": "OS-F1",
    "dependencies": [],
@@ -7465,22 +7481,6 @@
     "docs/guide shortcut page"
    ],
    "title": "Migration L5 and the capture endpoint"
-  },
-  "OS-V12D": {
-   "dependencies": [],
-   "done": false,
-   "lane": "bugs",
-   "lock": false,
-   "pr": null,
-   "repo": "lemma",
-   "scope": [
-    "tests/e2e/v12-audit.spec.ts",
-    "tests/e2e/helpers/v12-import-observation.ts",
-    "tests/unit/app/v12-import-observation.test.ts"
-   ],
-   "scope_open": true,
-   "scope_unreadable": [],
-   "title": "Diagnose the core V12 wide-day audit misses behind lemma issue #2219 (the product bug stays open)"
   },
   "P1": {
    "dependencies": [],
