@@ -1048,6 +1048,38 @@
    "scope_unreadable": [],
    "title": "Bridge methods for Life"
   },
+  "AB128": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/mini/MiniKitInstrumentation.kt",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/mini/MiniWatchCompanionInstrumentation.kt",
+    "app/browser/src/androidTest/AndroidManifest.xml",
+    "app/browser/src/canary/java/io/github/mymayankyadav/lemma/browser/mini/**",
+    "docs/current/AB128.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Restore the Mini Watch journey to gating CI (lemma-android issue #128)"
+  },
+  "AB129": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "docs/current/AB129.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Investigate emulator device loss in browser-device CI (lemma-android issue #129)"
+  },
   "AB30": {
    "dependencies": [],
    "done": true,
@@ -7433,6 +7465,22 @@
     "docs/guide shortcut page"
    ],
    "title": "Migration L5 and the capture endpoint"
+  },
+  "OS-V12D": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "tests/e2e/v12-audit.spec.ts",
+    "tests/e2e/helpers/v12-import-observation.ts",
+    "tests/unit/app/v12-import-observation.test.ts"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Diagnose the core V12 wide-day audit misses behind lemma issue #2219 (the product bug stays open)"
   },
   "P1": {
    "dependencies": [],
