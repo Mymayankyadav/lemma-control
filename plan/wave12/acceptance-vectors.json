@@ -1,0 +1,186 @@
+{
+  "schema": "lemma.wave12.acceptance-draft.1",
+  "synthetic": true,
+  "money": [
+    {
+      "totalMinor": 0,
+      "limitMinor": 20000,
+      "complete": true,
+      "closed": true,
+      "expected": true
+    },
+    {
+      "totalMinor": 19999,
+      "limitMinor": 20000,
+      "complete": true,
+      "closed": true,
+      "expected": true
+    },
+    {
+      "totalMinor": 20000,
+      "limitMinor": 20000,
+      "complete": true,
+      "closed": true,
+      "expected": false
+    },
+    {
+      "totalMinor": 20001,
+      "limitMinor": 20000,
+      "complete": true,
+      "closed": true,
+      "expected": false
+    },
+    {
+      "totalMinor": null,
+      "limitMinor": 20000,
+      "complete": false,
+      "closed": true,
+      "expected": "unknown"
+    }
+  ],
+  "sites": [
+    {
+      "events": [
+        "enter A",
+        "reload A",
+        "fragment A",
+        "move inside A",
+        "enter B",
+        "enter A"
+      ],
+      "countedAlias": "A",
+      "visits": 2
+    },
+    {
+      "activeIntervalsSec": [
+        [
+          0,
+          900
+        ],
+        [
+          420,
+          1260
+        ]
+      ],
+      "activeSeconds": 1260,
+      "minutes": 21
+    },
+    {
+      "source": [
+        "private",
+        "drive",
+        "lookup",
+        "automated"
+      ],
+      "visits": 0,
+      "activeSeconds": 0
+    }
+  ],
+  "workflow": [
+    {
+      "events": [
+        "waiting",
+        "deadline",
+        "late report"
+      ],
+      "expect": "expired",
+      "nextActions": 0
+    },
+    {
+      "events": [
+        "intent persisted",
+        "process death",
+        "no receipt"
+      ],
+      "expect": "needs reconciliation",
+      "redispatches": 0
+    },
+    {
+      "events": [
+        "owner stop",
+        "old epoch report"
+      ],
+      "expect": "stopped",
+      "nextActions": 0
+    },
+    {
+      "events": [
+        "claim by host 1",
+        "claim by host 2 before expiry"
+      ],
+      "validLeases": 1
+    },
+    {
+      "events": [
+        "fixed count zero"
+      ],
+      "bodyPasses": 0
+    },
+    {
+      "events": [
+        "observe",
+        "tab version changed",
+        "old permit presented"
+      ],
+      "dispatches": 0
+    }
+  ],
+  "widget": [
+    {
+      "case": "render fails with valid grant",
+      "expect": "approved native table"
+    },
+    {
+      "case": "calculation over budget",
+      "expect": "unknown"
+    },
+    {
+      "case": "grant revoked",
+      "expect": "hidden, purge derived values"
+    }
+  ],
+  "checkpointTutor": [
+    {
+      "case": "adjust point",
+      "control": 1,
+      "point": [
+        1,
+        1
+      ],
+      "slope": 2,
+      "agentCalls": 0
+    },
+    {
+      "case": "adjust point again",
+      "control": 2,
+      "point": [
+        2,
+        4
+      ],
+      "slope": 4,
+      "agentCalls": 0
+    },
+    {
+      "case": "confirmed Use result",
+      "expected": "append selected text only",
+      "sendCount": 0,
+      "progressWrites": 0
+    },
+    {
+      "case": "changed draft revision",
+      "expected": "refresh preview without overwriting"
+    },
+    {
+      "case": "old client or invalid digest",
+      "expected": "authorized explanation and text alternative"
+    },
+    {
+      "case": "foreign owner or deleted reply",
+      "expected": "no mount or data read"
+    },
+    {
+      "case": "timed exam",
+      "expected": "no interactive controls, existing exam policy preserved"
+    }
+  ]
+}

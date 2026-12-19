@@ -2582,3 +2582,227 @@ tasks:
     lane: "bugs"
     priority: 1   # Control, 16 Dec 2026 (Mayank approved): the browser-device failures on main that sharding does not cause
     crew: "claude"   # built by Claude on lemma-android branch claude/project-thread-d78gi6 (four commits on main 0c4e4eaa); one reviewer chat
+
+  # ── Wave 12 · Workflows, habits and Checkpoint Tutor (Mayank, 19 Dec 2026: "Update the task board with new tasks ... This now makes the full delivery").
+  # Package and pitch: plan/wave12/ (PDF pages 27-30 show this board). Each row was reviewed against the live board: no ID collisions, every need exists.
+  # The six initial candidates are OS-L68, OS-L75, OS-L78, B53, B54 and B55; A42 is prepared against the A38 contract. Reconcile the merged Kit pin before Ready.
+  - id: OS-L68
+    repo: "lemma"
+    title: "Define the workflow language and its limits"
+    wave: 12
+    needs: ["OS-L62", "OS-L63", "OS-L65"]
+    lock: false
+    lane: "roadmap"
+    priority: 1   # Mayank, 19 Dec 2026: wave 12 (Workflows, habits and Checkpoint Tutor), "Update the task board with new tasks ... This now makes the full delivery"
+  - id: OS-L69
+    repo: "lemma"
+    title: "Compile plans and simulate runs deterministically"
+    wave: 12
+    needs: ["OS-L68"]
+    lock: false
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L70
+    repo: "lemma"
+    title: "Persist runs, checkpoints and leased work"
+    wave: 12
+    needs: ["OS-L68", "OS-L64", "OS-L67"]
+    lock: true   # two approvals; see specs/OS-L70.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L71
+    repo: "lemma"
+    title: "Connect scheduled Claude Code and Codex workspaces"
+    wave: 12
+    needs: ["OS-L70", "OS-F11", "OS-L65"]
+    lock: true   # two approvals; see specs/OS-L71.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Connect each available workspace, run Test connection, revoke it and verify pending requests stay visible."
+  - id: OS-L72
+    repo: "lemma"
+    title: "Build the general workflow library and editor"
+    wave: 12
+    needs: ["OS-L69", "OS-L70", "OS-F10"]
+    lock: false
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Open Workflows from Life and move a nested step with TalkBack. Confirm Back restores the draft."
+  - id: OS-L73
+    repo: "lemma"
+    title: "Show the active run, Inbox decisions and recovery"
+    wave: 12
+    needs: ["OS-L72", "OS-L71", "OS-L64"]
+    lock: true   # two approvals; see specs/OS-L73.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Pause mid-run, reopen through Inbox, deny a change and confirm that Stop stays reachable."
+  - id: OS-L74
+    repo: "lemma"
+    title: "Turn selected history into a named routine"
+    wave: 12
+    needs: ["OS-L72", "OS-L71"]
+    lock: true   # two approvals; see specs/OS-L74.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L75
+    repo: "lemma"
+    title: "Expose approved measures from signed-in Lemma data"
+    wave: 12
+    needs: ["OS-F10", "OS-F11", "OS-L63"]
+    lock: true   # two approvals; see specs/OS-L75.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L76
+    repo: "lemma"
+    title: "Evaluate compound goals and corrected periods"
+    wave: 12
+    needs: ["OS-L75", "OS-L78"]
+    lock: true   # two approvals; see specs/OS-L76.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L77
+    repo: "lemma"
+    title: "Ship Goals and habits in Progress"
+    wave: 12
+    needs: ["OS-L76", "OS-F10"]
+    lock: false
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Create a goal in Progress, correct a day, inspect its explanation and hide it from Today."
+  - id: OS-L78
+    repo: "lemma"
+    title: "Run generated calculation code within a fixed budget"
+    wave: 12
+    needs: ["OS-F11"]
+    lock: true   # two approvals; see specs/OS-L78.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L79
+    repo: "lemma"
+    title: "Render shared views for goals, runs and Tutor"
+    wave: 12
+    needs: ["OS-L78", "OS-L75"]
+    lock: true   # two approvals; see specs/OS-L79.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L80
+    repo: "lemma"
+    title: "Let an agent propose, test and revise widgets"
+    wave: 12
+    needs: ["OS-L79", "OS-L71", "OS-L76"]
+    lock: true   # two approvals; see specs/OS-L80.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L81
+    repo: "lemma"
+    title: "Connect habits, workflow results and optional views"
+    wave: 12
+    needs: ["OS-L77", "OS-L80", "OS-L73"]
+    lock: true   # two approvals; see specs/OS-L81.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Attach one view to a goal and one to a run. Remove both and confirm history and controls remain."
+  - id: B53
+    repo: "lemma-browser"
+    title: "Expose versioned browser observations and waits"
+    wave: 12
+    needs: ["B50", "B52-K", "B52", "B48"]
+    lock: true   # two approvals; see specs/B53.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: B54
+    repo: "lemma-browser"
+    title: "Define local file tabs and typed resource operations"
+    wave: 12
+    needs: ["B50", "B49"]
+    lock: true   # two approvals; see specs/B54.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: B55
+    repo: "lemma-browser"
+    title: "Count opted-in site visits and active intervals"
+    wave: 12
+    needs: ["B49", "B50"]
+    lock: true   # two approvals; see specs/B55.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: B56
+    repo: "lemma-browser"
+    title: "Link the Companion and the selected Drive run"
+    wave: 12
+    needs: ["B53", "B54", "B50"]
+    lock: true   # two approvals; see specs/B56.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: A42
+    repo: "lemma-android"
+    title: "Host the checkpointed executor on Android"
+    wave: 12
+    needs: ["A38", "B53", "OS-L69", "OS-L70"]
+    lock: true   # two approvals; see specs/A42.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Interrupt a live run, switch tabs, lock the phone and relaunch. Verify stale steps need fresh review."
+  - id: A43
+    repo: "lemma-android"
+    title: "Resume eligible work and deliver safe notifications"
+    wave: 12
+    needs: ["A42", "OS-L71", "OS-L73", "AF1"]
+    lock: true   # two approvals; see specs/A43.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Leave Watch, lock, then reopen after the deadline. Check the recorded stop reason and one alert at most."
+  - id: A44
+    repo: "lemma-android"
+    title: "Open local tabs and capture bounded media batches"
+    wave: 12
+    needs: ["A42", "B54", "OS-L70"]
+    lock: true   # two approvals; see specs/A44.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Open a PDF and video alongside web tabs. Revoke a file while sampling and confirm its remaining frames are unavailable."
+  - id: A45
+    repo: "lemma-android"
+    title: "Store site totals privately and expose a scoped read"
+    wave: 12
+    needs: ["B55", "AF2", "OS-L75", "A37"]
+    lock: true   # two approvals; see specs/A45.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Enable one site, reload, background and lock. Check the count and time, then clear the source and inspect past periods."
+  - id: A46
+    repo: "lemma-android"
+    title: "Bind optional device signals to scoped goals and runs"
+    wave: 12
+    needs: ["AF2", "OS-L75", "OS-L68", "A42"]
+    lock: true   # two approvals; see specs/A46.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Deny access, grant a single foreground observation where available and confirm later reads expire."
+  - id: A47
+    repo: "lemma-android"
+    title: "Walk the integrated Canary journey and release gates"
+    wave: 12
+    needs: ["A43", "A44", "A45", "A46", "B56", "OS-L74", "OS-L81", "OS-L83"]
+    lock: true   # two approvals; see specs/A47.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "On Canary, walk all three journeys, deny a request, disable widgets and verify Stop, evidence and the baseline Drive experience."
+  - id: OS-L82
+    repo: "lemma"
+    title: "Attach a versioned widget to a Checkpoint Tutor reply"
+    wave: 12
+    needs: ["OS-L80", "OS-F11"]
+    lock: true   # two approvals; see specs/OS-L82.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+  - id: OS-L83
+    repo: "lemma"
+    title: "Render interactive components inside Checkpoint Tutor"
+    wave: 12
+    needs: ["OS-L82", "OS-L79", "OS-F9"]
+    lock: true   # two approvals; see specs/OS-L83.md
+    lane: "roadmap"
+    priority: 1   # wave 12, see OS-L68
+    owner_after_merge: "Open a checkpoint, adjust a value, add it to an existing draft, then disable widgets and confirm the reply remains readable."
