@@ -1403,11 +1403,13 @@
  },
  "digest": {
   "escalations": [
-   "claude:A41:review:ff291fa",
+   "dup:A37:122",
+   "dup:A37:123",
+   "claude:A41:stalled:ae72e74",
    "claude:VP00:ready:"
   ],
-  "last_at": "2026-12-19T03:32:45.265507+00:00",
-  "last_slot": "2026-12-19T09:00:00+05:30",
+  "last_at": "2026-12-19T15:32:36.327234+00:00",
+  "last_slot": "2026-12-19T21:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
