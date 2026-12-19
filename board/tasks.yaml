@@ -2806,3 +2806,27 @@ tasks:
     lane: "roadmap"
     priority: 1   # wave 12, see OS-L68
     owner_after_merge: "Open a checkpoint, adjust a value, add it to an existing draft, then disable widgets and confirm the reply remains readable."
+  - id: AB128
+    repo: "lemma-android"
+    title: "Restore the Mini Watch journey to gating CI (lemma-android issue #128)"
+    wave: 12
+    needs: ["A37"]
+    lock: true
+    lane: "bugs"
+    priority: 1   # Control, 20 Dec 2026 01:40 IST: A37 lands with the Watch journey non-gating under Mayank's 19 Dec 19:01 UTC coverage exception; this restores it. No assertion or limit may be weakened
+  - id: AB129
+    repo: "lemma-android"
+    title: "Investigate emulator device loss in browser-device CI (lemma-android issue #129)"
+    wave: 12
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # Control, 20 Dec 2026 01:40 IST: 3/152 first-attempt Android jobs lost the emulator on 19 Dec, plus A37 run 50530783377; passive health evidence first, no hiding retries
+  - id: BUG2219
+    repo: "lemma"
+    title: "Core V12 wide-day audit can miss the Settings marker or the Kit detail bar (lemma issue #2219)"
+    wave: 12
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 2   # Control, 20 Dec 2026 01:40 IST: dot-control finding; diagnostic Scope tests/e2e/v12-audit.spec.ts, tests/e2e/helpers/v12-import-observation.ts, tests/unit/app/v12-import-observation.test.ts only
