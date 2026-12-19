@@ -2822,11 +2822,11 @@ tasks:
     lock: false
     lane: "bugs"
     priority: 1   # Control, 20 Dec 2026 01:40 IST: 3/152 first-attempt Android jobs lost the emulator on 19 Dec, plus A37 run 50530783377; passive health evidence first, no hiding retries
-  - id: BUG2219
+  - id: OS-V12D
     repo: "lemma"
-    title: "Core V12 wide-day audit can miss the Settings marker or the Kit detail bar (lemma issue #2219)"
+    title: "Diagnose the core V12 wide-day audit misses behind lemma issue #2219 (the product bug stays open)"
     wave: 12
     needs: []
     lock: false
     lane: "bugs"
-    priority: 2   # Control, 20 Dec 2026 01:40 IST: dot-control finding; diagnostic Scope tests/e2e/v12-audit.spec.ts, tests/e2e/helpers/v12-import-observation.ts, tests/unit/app/v12-import-observation.test.ts only
+    priority: 2   # Control, 20 Dec 2026 01:40 IST: dot-control finding; a diagnostic task with its own ID so merging it leaves issue #2219 open; Scope tests/e2e/v12-audit.spec.ts, tests/e2e/helpers/v12-import-observation.ts, tests/unit/app/v12-import-observation.test.ts only
