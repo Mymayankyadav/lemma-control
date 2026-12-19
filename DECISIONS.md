@@ -77,3 +77,11 @@ None open (5 Dec 2026).
 - **New elements.** Introduce new UI elements designed around the expanded workflow (Study, Reader, Life, Browser, Security, Connections), not only restyled study screens.
 - **Today.** Rework it into a calm overview of everything that tells Mayank what to do now. Remove useless and flashy elements. It gives a quick look across study (due reviews, plan, exam), reading, Life, browser and Claude activity (approvals waiting, What it saw), tasks and calendar, and leads with one clear next action.
 - Source: the UI audit and reorganisation proposal (plan/redesign/, design/ui-audit-7dec) follows this direction, and the redesign tasks R1… implement it. Beta 2 (8 Dec 2026): the v9 plan's redesign tasks RC0 to RC8 implement it as OS-L50 to OS-L58, on the v8 look with this direction kept (no grid, themes kept, muted background as on/off).
+
+## WAVE12 · Workflows, habits and Checkpoint Tutor (Mayank, 19 Dec 2026)
+
+- Mayank, 19 Dec 2026: "Update the task board with new tasks. Sorry for keep dumping. This is now makes the full delivery". Wave 12 completes the planned delivery.
+- Added 26 tasks in wave 12, roadmap lane, priority 1, exactly as proposed in `plan/wave12/tasks.proposed.yaml`: OS-L68 to OS-L83 (lemma), B53 to B56 (lemma-browser), A42 to A47 (lemma-android). No ID collided with the 315 live tasks, and every `needs` entry exists on the board.
+- Specs are the package's `specs/<ID>.md`, unchanged except `Dependencies: none added.` became `Dependencies: none`, so the gate reads no packages. Scope lines parse fully. Android and browser Scope paths exist on `main` (only each task's own `docs/current/<ID>.md` is new); core paths are checked when each task starts.
+- Package: `plan/wave12/` (pitch PDF and Markdown, UI screens, acceptance vectors, proposed rows). The acceptance vectors are specification examples, not evidence of a working runtime.
+- Order from the package: the six initial candidates are OS-L68, OS-L75, OS-L78, B53, B54 and B55; prepare A42 against the A38 contract; reconcile the merged Kit pin and cross-repo dependencies before Ready.
