@@ -509,6 +509,11 @@
   }
  },
  "ci_failures": {
+  "A41": {
+   "merge-conflict": [
+    "65a15ab246e22523240e50dfc51fd4a81901a83d"
+   ]
+  },
   "BB52": {
    "full-e2e": [
     "c14ad87b417739c6966df901f4e268b345c21a8c"
@@ -1520,7 +1525,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "830edfe529d281d2",
+  "board": "4b7339c17b1aa1f8",
   "prompts": "0b74b2a92448ac55"
  },
  "main_red_since": {},
@@ -19300,8 +19305,8 @@
    "state": "done"
   },
   "A41": {
-   "since": "2026-12-20T11:03:53.054719+00:00",
-   "state": "stalled"
+   "since": "2026-12-20T12:39:21.284341+00:00",
+   "state": "red"
   },
   "A42": {
    "since": "2026-12-20T11:03:53.054719+00:00",
