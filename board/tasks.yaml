@@ -2540,6 +2540,14 @@ tasks:
     lock: false
     lane: "bugs"
     priority: 1   # coordinator (Control), 16 Dec 2026: failed both BB111 full runs and B48's full run on c3d2359; blocks BB111 and with it the shards and caches. Test-only fix built (claude/project-thread-9sdnj3, d91ad01), PR lemma-browser #116
+  - id: BB113
+    repo: "lemma-browser"
+    title: "bug: the Private runtime hot-loops binding the app-wide GPU service while Personal runs"
+    wave: 12
+    needs: []
+    lock: false
+    lane: "bugs"
+    priority: 1   # claude-control, 21 Dec 2026 01:15 IST (ORDER H-BB113, FINDING GPU-OWNER): GeckoView 145 has one app-wide GPU service and retries a busy start without a pause; A43 run 50667558423 logged up to 8,952 refusals per leg while Private ran beside Personal. A42's Kit pin moves to the BB113 squash
   - id: BB111
     repo: "lemma-browser"
     title: "Shardable device suite: the sample's instrumentation runner can run one shard of the suite"
