@@ -2,7 +2,7 @@
 
 lemma · roadmap · wave 13 · priority 1 · one approval · proposed
 
-**Bundle**  Built in [OS-F13](OS-F13.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L98 alone. Its Done, Tests, Scope and notes below apply in full.
+**Bundle**  Built in [OS-F13](OS-F13.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L98 alone. Its Done, Tests, Scope and notes below apply in full. Where its **Base** line differs from OS-F13's **Stack** section, the Stack section decides.
 
 **Needs**  OS-F6, OS-F10  
 **Base**  `integration/lemma`. Every need is done, so this task can start as soon as BOARD.md lists it.  

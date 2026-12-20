@@ -2,7 +2,7 @@
 
 lemma · roadmap · wave 12 · priority 1 · 🔒 · two approvals · proposed
 
-**Bundle**  Built in [OS-F18](OS-F18.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L81 alone. Its Done, Tests, Scope and notes below apply in full.
+**Bundle**  Built in [OS-F15](OS-F15.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L81 alone. Its Done, Tests, Scope and notes below apply in full. Where its **Base** line differs from OS-F15's **Stack** section, the Stack section decides.
 
 **Needs**  OS-L77, OS-L80, OS-L73  
 **Base**  Prepare against the parent contracts now. Use an eligible open parent branch in the same repository or main once the parent lands. Confirm actual dependencies before Ready.  
