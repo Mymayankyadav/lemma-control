@@ -1522,8 +1522,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "20ec1abddef73c09",
-  "prompts": "a9e1d3660a9acae8"
+  "board": "6c4432ca478d81ce",
+  "prompts": "8c18a268a6024ce2"
  },
  "main_red_since": {},
  "merged": {
@@ -19144,6 +19144,11 @@
     "OS-L76"
    ]
   },
+  "OS-L84": {
+   "bases": [
+    "BUG2219"
+   ]
+  },
   "VP07": {
    "bases": [
     "A32"
@@ -20051,6 +20056,10 @@
   "BUG2146": {
    "since": "2026-12-14T22:22:36.199249+00:00",
    "state": "parked"
+  },
+  "BUG2219": {
+   "since": "2026-12-20T16:15:38.933455+00:00",
+   "state": "stalled"
   },
   "N239": {
    "since": "2026-12-06T14:27:43.726068+00:00",

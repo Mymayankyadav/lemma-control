@@ -4699,6 +4699,24 @@
    ],
    "title": "Reader import, capture replay, Gmail sync continuation and account deletion (lemma issue #2146) 🔒"
   },
+  "BUG2219": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/main.tsx",
+    "src/app/lazyModule.ts",
+    "tests/unit/app/**"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [
+    "docs/current/BUG2219.md`; `src/app/PwaStatus.tsx` and the PWA part of `vite.config.ts` only if the service worker is named"
+   ],
+   "title": "Lemma opens after a chunk fails to load at boot (lemma issue #2219)"
+  },
   "N239": {
    "dependencies": [],
    "done": true,
