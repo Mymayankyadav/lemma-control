@@ -1,0 +1,201 @@
+# Draft for Control. Reconcile IDs and scopes, then append approved rows individually to the current tasks list.
+# Never replace the existing task list or edit generated status.
+tasks:
+  - id: OS-L85
+    repo: "lemma"
+    title: "Register typed actions and safe destinations"
+    wave: 13
+    needs: ["OS-F5", "OS-F10"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Resolve a path from Search. Rename it and verify a fresh lookup before opening."
+  - id: OS-L94
+    repo: "lemma"
+    title: "Bring files into the Lemma bar and capture"
+    wave: 13
+    needs: ["OS-F5", "OS-F10"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Attach two files, remove one and return with the original request intact."
+  - id: OS-L98
+    repo: "lemma"
+    title: "Make Money a rearrangeable workspace"
+    wave: 13
+    needs: ["OS-F6", "OS-F10"]
+    lock: false
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Move Inventory to the top, hide it and find the original stock history from All tools."
+  - id: OS-L101
+    repo: "lemma"
+    title: "Version account terms and interest estimates"
+    wave: 13
+    needs: ["OS-F6"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Compare old and revised estimates. Confirm no Money entry was created."
+  - id: OS-L86
+    repo: "lemma"
+    title: "Extend the existing Lemma bar with one next action"
+    wave: 13
+    needs: ["OS-L85"]
+    lock: false
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Open Search from Today, follow a result and press Back. Verify the same query, selected row and cursor."
+  - id: OS-L89
+    repo: "lemma"
+    title: "Request a scoped plan from Codex or Claude Code"
+    wave: 13
+    needs: ["OS-L85", "OS-L71", "OS-L72"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Inspect exactly what the chosen workspace will receive. Cancel and verify a late answer cannot navigate."
+  - id: A49
+    repo: "lemma-android"
+    title: "Route Android shares to the selected draft"
+    wave: 13
+    needs: ["A23", "OS-L94"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Share a screenshot from Gallery with Lemma locked. Unlock and confirm the draft appears once."
+  - id: OS-L95
+    repo: "lemma"
+    title: "Start one study path from selected sources"
+    wave: 13
+    needs: ["OS-L94"]
+    lock: false
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Create from two sources and retry only the failed source."
+  - id: OS-L96
+    repo: "lemma"
+    title: "Bind a task file to a workflow input"
+    wave: 13
+    needs: ["OS-L94", "OS-L63", "OS-L72"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Select the wrong input, correct it, then revoke before the next read."
+  - id: OS-L97
+    repo: "lemma"
+    title: "Review a payment or check a balance"
+    wave: 13
+    needs: ["OS-L94", "OS-F6", "OS-L98"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Import the same payment twice, then a balance. Verify one expense and zero new income."
+  - id: OS-L99
+    repo: "lemma"
+    title: "Explain available cash, investments and deposits"
+    wave: 13
+    needs: ["OS-L98"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Open the cash calculation and verify that maturing principal is still excluded."
+  - id: OS-L100
+    repo: "lemma"
+    title: "Connect stock forecasts to personal goals"
+    wave: 13
+    needs: ["OS-L98", "BUG2145", "OS-L76"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Log one serving, undo it and compare stock, goal and spend."
+  - id: OS-L87
+    repo: "lemma"
+    title: "Start one focus timer and open the right checkpoint"
+    wave: 13
+    needs: ["OS-L86", "OS-F10"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Start a 25-minute session on Topology. Check the linked checkpoint, return, and confirm there is only one active timer."
+  - id: OS-L88
+    repo: "lemma"
+    title: "Capture notes and tasks in place"
+    wave: 13
+    needs: ["OS-L86", "OS-L94"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Edit a note, save, undo, then try a task. Check that no duplicate item appears."
+  - id: OS-L90
+    repo: "lemma"
+    title: "Show approved widgets directly in search results"
+    wave: 13
+    needs: ["OS-L86", "OS-L79", "OS-L80"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Inspect a day, switch to the table, revoke the source and confirm the data disappears from both."
+  - id: OS-L91
+    repo: "lemma"
+    title: "Resolve saved routines and launch a reviewed Drive run"
+    wave: 13
+    needs: ["OS-L86", "OS-L89", "OS-L73", "OS-L74", "OS-L96"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Open one saved routine, return from the run page and stop it. Confirm no second run or order."
+  - id: OS-L92
+    repo: "lemma"
+    title: "Connect an available agent session for faster pickup"
+    wave: 13
+    needs: ["OS-L89"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Disconnect the workspace while a question waits and finish a local action without losing the request."
+  - id: OS-L102
+    repo: "lemma"
+    title: "Expose scoped Money measures to shared widgets"
+    wave: 13
+    needs: ["OS-L75", "OS-L99", "OS-L101"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Remove the grant and verify that a pinned chart and its text are hidden."
+  - id: OS-L93
+    repo: "lemma"
+    title: "Verify the bar across entry points and failure states"
+    wave: 13
+    needs: ["OS-L87", "OS-L88", "OS-L90", "OS-L91", "OS-L92"]
+    lock: false
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Compare the old route and the bar for the same three requests. Report unnecessary steps or surprises."
+  - id: A48
+    repo: "lemma-android"
+    title: "Connect the search handoff to the visible Drive session"
+    wave: 13
+    needs: ["OS-L91", "A42", "A43", "B56"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Open the phone step, switch tabs, lock, resume and deny the transaction. Check that the run stops safely."
+  - id: OS-L103
+    repo: "lemma"
+    title: "Offer a few views for a plain-language request"
+    wave: 13
+    needs: ["OS-L102", "OS-L79", "OS-L80", "OS-L100", "OS-L89", "OS-L90"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Ask for a daily limit. Compare three views, change the target and undo the layout."
+  - id: OS-L104
+    repo: "lemma"
+    title: "Verify the combined Android and core release"
+    wave: 13
+    needs: ["A49", "OS-L95", "OS-L96", "OS-L97", "OS-L103", "OS-L93", "A48"]
+    lock: true
+    lane: "roadmap"
+    priority: 1
+    owner_after_merge: "Walk both share routes on Canary. Toggle the flags off and reopen the original screens."

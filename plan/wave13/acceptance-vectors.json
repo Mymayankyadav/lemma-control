@@ -1,0 +1,212 @@
+{
+  "schema": "lemma.wave13.acceptance-draft.1",
+  "synthetic": true,
+  "note": "Specification examples from plan/wave13/Lemma-Unified-Execution.md (Synthetic verification cases) and UI.md section 34. Amounts are minor units (paise). They are expected values for builder tests, not results.",
+  "available": [
+    {
+      "case": "base",
+      "liquidMinor": 1880000,
+      "uncoveredBillsMinor": 950000,
+      "reservedMinor": 500000,
+      "expectedAvailableMinor": 430000
+    },
+    {
+      "case": "new debit",
+      "startAvailableMinor": 430000,
+      "debitMinor": 18600,
+      "expectedAvailableMinor": 411400
+    },
+    {
+      "case": "snapshot that already includes the debit",
+      "startAvailableMinor": 411400,
+      "debitAlreadyInSnapshot": true,
+      "expectedAvailableMinor": 411400
+    },
+    {
+      "case": "missing input",
+      "liquidMinor": null,
+      "expected": "Check inputs",
+      "neverZero": true
+    }
+  ],
+  "spending": [
+    {
+      "case": "before",
+      "todayMinor": 16000,
+      "dailyLimitMinor": 20000,
+      "sevenDayMinor": 112000,
+      "expectedLeftTodayMinor": 4000
+    },
+    {
+      "case": "payment saved once",
+      "paymentMinor": 18600,
+      "expectedTodayMinor": 34600,
+      "expectedSevenDayMinor": 130600
+    },
+    {
+      "case": "duplicate of the same payment",
+      "paymentMinor": 18600,
+      "duplicate": true,
+      "expectedTodayMinor": 34600,
+      "expectedSevenDayMinor": 130600
+    }
+  ],
+  "balance": [
+    {
+      "case": "same balance type",
+      "recordedLedgerMinor": 1211400,
+      "screenshotLedgerMinor": 1205000,
+      "expectedDifferenceMinor": -6400,
+      "expectedWords": "₹64 lower than recorded",
+      "incomeDeltaMinor": 0,
+      "spendingDeltaMinor": 0
+    },
+    {
+      "case": "ledger against available",
+      "recordedType": "ledger",
+      "screenshotType": "available",
+      "holdsReconciled": false,
+      "expectedComparable": false
+    }
+  ],
+  "stock": [
+    {
+      "case": "after four events",
+      "purchasedServings": 5,
+      "personalUse": 1,
+      "householdUse": 1,
+      "wasted": 1,
+      "expectedInStock": 2,
+      "expectedTowardGoal": 1
+    },
+    {
+      "case": "one more personal use",
+      "personalUse": 2,
+      "householdUse": 1,
+      "wasted": 1,
+      "purchasedServings": 5,
+      "expectedInStock": 1,
+      "expectedTowardGoal": 2
+    },
+    {
+      "case": "undo the last serving",
+      "expectedInStock": 2,
+      "expectedTowardGoal": 1
+    }
+  ],
+  "depletion": [
+    {
+      "case": "known rate",
+      "levelMl": 600,
+      "useMlPerDay": 300,
+      "refillLevelMl": 300,
+      "expectedDaysToEmpty": 2,
+      "expectedDaysToRefill": 1
+    },
+    {
+      "case": "zero rate",
+      "levelMl": 600,
+      "useMlPerDay": 0,
+      "refillLevelMl": 300,
+      "expectedEstimate": null,
+      "expectedText": "Not enough use recorded to estimate"
+    },
+    {
+      "case": "missing rate",
+      "levelMl": 600,
+      "useMlPerDay": null,
+      "refillLevelMl": 300,
+      "expectedEstimate": null,
+      "expectedText": "Not enough use recorded to estimate"
+    }
+  ],
+  "interest": [
+    {
+      "case": "rate change inside the window",
+      "basis": "actual/365",
+      "closingBalanceMinor": 1000000,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "yearlyRatePercent": 3.65,
+          "expectedMinor": 100
+        },
+        {
+          "date": "2026-12-15",
+          "yearlyRatePercent": 4.38,
+          "expectedMinor": 120
+        },
+        {
+          "date": "2026-12-16",
+          "yearlyRatePercent": 4.38,
+          "expectedMinor": 120
+        }
+      ],
+      "expectedEstimatedMinor": 340
+    },
+    {
+      "case": "matching credit",
+      "creditMinor": 340,
+      "expectedCashMovements": 1,
+      "expectedEstimateAfterCreditMinor": 0
+    }
+  ],
+  "investment": [
+    {
+      "case": "known cost",
+      "marketValueMinor": 8460000,
+      "costBasisMinor": 8000000,
+      "expectedUnrealisedChangeMinor": 460000
+    },
+    {
+      "case": "deposit in two feeds",
+      "depositPrincipalMinor": 2500000,
+      "feeds": 2,
+      "expectedCountedPrincipalMinor": 2500000,
+      "expectedAvailableNowMinor": 0
+    },
+    {
+      "case": "missing cost",
+      "marketValueMinor": 8460000,
+      "costBasisMinor": null,
+      "expectedText": "Add cost to see this"
+    }
+  ],
+  "access": [
+    {
+      "case": "revoke while waiting, then trigger again",
+      "boundFiles": 1,
+      "revokedWhileWaiting": true,
+      "expectedNewReads": 0,
+      "expectedReadiness": "Expired — choose again",
+      "routineKept": true,
+      "earlierReceiptKept": true
+    }
+  ],
+  "studyTime": [
+    {
+      "case": "one week by day",
+      "minutesByDay": {
+        "Mon": 45,
+        "Tue": 30,
+        "Wed": 75,
+        "Thu": 20,
+        "Fri": 65,
+        "Sat": 15,
+        "Sun": 35
+      },
+      "expectedTotalMinutes": 285,
+      "expectedSummary": "4h 45m studied this week",
+      "minutesBySubject": {
+        "Topology": 195,
+        "Analysis": 90
+      },
+      "expectedBySubject": "Topology 3h 15m · Analysis 1h 30m"
+    },
+    {
+      "case": "partial week",
+      "daysRecorded": 4,
+      "expectedText": "4 of 7 days recorded"
+    }
+  ]
+}
