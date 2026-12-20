@@ -19,7 +19,7 @@ lemma · roadmap · wave 12 · priority 1 · 🔒 · two approvals · proposed
 
 **Out of scope**  Raw SQL from a widget, raw ledger exports and browser collection.
 
-Scope: `contracts/v3/**`, `contracts/manifest.json`, `src/contracts/index.ts`, `supabase/migrations/*_os_l75_*.sql`, `supabase/tests/os_l75_*.sql`, `supabase/functions/account-delete/**`, `supabase/functions/mcp/**`, `src/flags.ts`, `src/data/habits/**`, `src/data/money/**`, `src/data/progress/**`, `tests/unit/**`, `tests/mcp/**`, `tests/node/**`, `docs/current/OS-L75.md`
+Scope: `contracts/v3/**`, `contracts/manifest.json`, `src/contracts/index.ts`, `supabase/migrations/*_os_l75_*.sql`, `supabase/tests/os_l75_*.sql`, `supabase/functions/account-delete/**`, `supabase/functions/mcp/**`, `src/flags.ts`, `src/data/habits/**`, `src/data/money/**`, `src/data/progress/**`, `tests/unit/**`, `tests/mcp/**`, `tests/node/**`, `docs/v6/capability-registry/habit_measure_grants.json`, `docs/v6/capability-registry/habit_manual_checkins.json`, `docs/current/OS-L75.md`
 
 Dependencies: none
 
