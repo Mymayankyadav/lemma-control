@@ -3060,3 +3060,61 @@ tasks:
     lane: "roadmap"
     priority: 1   # wave 13, see OS-L85
     owner_after_merge: "Walk both share routes on Canary. Toggle the flags off and reopen the original screens."
+# Fused builds (Control, 21 Dec 2026, on Mayank's word): the unstarted core tasks of waves 12 and 13 as bundles, so one
+# builder session builds a chain at once. Members keep their rows and specs; needs and 🔒 come from the members.
+  - id: OS-F12
+    repo: "lemma"
+    title: "Local action bar: typed actions, file intake, the bar, focus and capture"
+    wave: 13
+    members: [OS-L85, OS-L94, OS-L86, OS-L87, OS-L88]   # one builder, one PR (specs/OS-F12.md)
+    lane: "roadmap"
+    priority: 1   # Mayank, 21 Dec 2026: "I would suggest fusing dependencies into one build so that everything is built all at once"
+    owner_after_merge: "Search for a path and open it, start one focus timer from the bar, and save one note with a file attached; then turn `actionBar` and `fileIntake` off and see today's Search and Quick Capture."
+  - id: OS-F13
+    repo: "lemma"
+    title: "Money home, account terms and explanations"
+    wave: 13
+    members: [OS-L98, OS-L101, OS-L99]   # one builder, one PR (specs/OS-F13.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Reorder Money home and undo it, open Available this week and follow each row to its source, and check one account's terms; then turn `moneyWorkspace` off and open an old Money link."
+  - id: OS-F14
+    repo: "lemma"
+    title: "Files into Study and Money: a path from sources, a payment and a balance"
+    wave: 13
+    members: [OS-L95, OS-L97]   # one builder, one PR (specs/OS-F14.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Start one path from two files, review one payment screenshot and save one balance observation; check that the same payment cannot be saved twice."
+  - id: OS-F15
+    repo: "lemma"
+    title: "Agent plans, workflow inputs and reviewed runs"
+    wave: 13
+    members: [OS-L89, OS-L92, OS-L96, OS-L91]   # one builder, one PR (specs/OS-F15.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Send one request to a workspace and cancel another, bind a file to a routine's input, and start one reviewed run and stop it; check that nothing was sent before `Send request`."
+  - id: OS-F16
+    repo: "lemma"
+    title: "Scoped views: stock goals, Money measures, widgets in search and views from a request"
+    wave: 13
+    members: [OS-L100, OS-L102, OS-L90, OS-L103]   # one builder, one PR (specs/OS-F16.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Log one serving and undo it, add one widget from a request in your own words, see a chart in a search result, and revoke its access; the view must disappear at once."
+  - id: OS-F17
+    repo: "lemma"
+    title: "Shared views, widget proposals and Tutor components"
+    wave: 12
+    members: [OS-L79, OS-L80, OS-L82, OS-L83]   # one builder, one PR (specs/OS-F17.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Open one goal view, approve one proposed widget after reading what it may read, and use one component inside a Tutor reply."
+  - id: OS-F18
+    repo: "lemma"
+    title: "Goals and habits in Progress, connected to runs and views"
+    wave: 12
+    members: [OS-L77, OS-L81]   # one builder, one PR (specs/OS-F18.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Create one goal, log against it and correct yesterday's entry; then link one routine's result to the habit."

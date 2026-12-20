@@ -2,6 +2,8 @@
 
 lemma · roadmap · wave 12 · priority 1 · 🔒 · two approvals · proposed
 
+**Bundle**  Built in [OS-F17](OS-F17.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L79 alone. Its Done, Tests, Scope and notes below apply in full.
+
 **Needs**  OS-L78, OS-L75  
 **Base**  Prepare against the parent contracts now. Use an eligible open parent branch in the same repository or main once the parent lands. Confirm actual dependencies before Ready.  
 **Design**  Core · Shared widget renderer · PDF pages 16, 17, 18, 19, 20  

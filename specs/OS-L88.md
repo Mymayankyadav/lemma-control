@@ -2,6 +2,8 @@
 
 lemma · roadmap · wave 13 · priority 1 · 🔒 · two approvals · proposed
 
+**Bundle**  Built in [OS-F12](OS-F12.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L88 alone. Its Done, Tests, Scope and notes below apply in full.
+
 **Needs**  OS-L86, OS-L94  
 **Base**  `integration/lemma`, or an eligible open parent branch in the same repository within the current stack depth. Prepare against a parent's spec while it is in flight and re-check its landed signatures before Ready.  
 **Design**  Core · Capture · PDF pages 16, 23 · screens `plan/wave13/ui/capture.png`, `plan/wave13/ui/saved.png` · `plan/wave13/UI.md` sections 1, 23 and 4  

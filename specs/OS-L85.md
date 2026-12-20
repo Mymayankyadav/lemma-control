@@ -2,6 +2,8 @@
 
 lemma · roadmap · wave 13 · priority 1 · 🔒 · two approvals · proposed
 
+**Bundle**  Built in [OS-F12](OS-F12.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L85 alone. Its Done, Tests, Scope and notes below apply in full.
+
 **Needs**  OS-F5, OS-F10  
 **Base**  `integration/lemma`. Every need is done, so this task can start as soon as BOARD.md lists it.  
 **Design**  Core · Search primitives · PDF pages 10, 21, 22 · screens `plan/wave13/ui/empty.png`, `plan/wave13/ui/find.png`, `plan/wave13/ui/study.png`, `plan/wave13/ui/darkfocus.png` · `plan/wave13/UI.md` sections 1, 21, 22 and 4  

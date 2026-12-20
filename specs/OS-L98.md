@@ -2,6 +2,8 @@
 
 lemma · roadmap · wave 13 · priority 1 · one approval · proposed
 
+**Bundle**  Built in [OS-F13](OS-F13.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L98 alone. Its Done, Tests, Scope and notes below apply in full.
+
 **Needs**  OS-F6, OS-F10  
 **Base**  `integration/lemma`. Every need is done, so this task can start as soon as BOARD.md lists it.  
 **Design**  Core · Money home · PDF pages 11, 25, 35 · screens `plan/wave13/ui/money.png`, `plan/wave13/ui/available.png`, `plan/wave13/ui/edit.png`, `plan/wave13/ui/add.png` · `plan/wave13/UI.md` sections 1, 25 and 35  
