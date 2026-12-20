@@ -47,7 +47,21 @@ All are roadmap, priority 1, wave 13. Needs, approvals and titles are as propose
 | [OS-L103](../../specs/OS-L103.md) | lemma | Offer a few views for a plain-language request | OS-L102, OS-L79, OS-L80, OS-L100, OS-L89, OS-L90 | 2 | `moneyWidgetProposals` | choices, change, options, terms, edit, add |
 | [OS-L104](../../specs/OS-L104.md) | lemma | Verify the combined Android and core release | A49, OS-L95, OS-L96, OS-L97, OS-L103, OS-L93, A48 | 2 | — | — |
 
-Four tasks have every need done and can start once the board lists them: OS-L85, OS-L94, OS-L98 and OS-L101.
+## Fused builds, stacked
+
+Mayank, 21 Dec 2026: "I would suggest fusing dependencies into one build so that everything is built all at once", and then: "See once I start the agent everything has to built we can't wait for some other things to get merged we can stack the pr so that building one build the other one the stack rather than waiting for merge".
+
+So the 24 core tasks of waves 12 and 13 that had no PR are five bundles: one builder and one PR each, titled with the bundle's ID. They form two stacks and one join. Each build starts on the branch of the build below it and never waits for a merge. The run sheet, with every branch, base and the order of work, is [STACK.md](STACK.md).
+
+| Build | Members, in build order | Branch | PR base | 🔒 |
+| --- | --- | --- | --- | --- |
+| [OS-F12](../../specs/OS-F12.md) · Local action bar: typed actions, file intake, the bar, focus and capture | OS-L85, OS-L94, OS-L86, OS-L87, OS-L88 | `task/OS-F12-action-bar` | `integration/lemma` | yes |
+| [OS-F13](../../specs/OS-F13.md) · Money home, account terms and explanations | OS-L98, OS-L101, OS-L99 | `task/OS-F13-money-home` | `task/OS-F12-action-bar` | yes |
+| [OS-F14](../../specs/OS-F14.md) · Files into Study, workflows and Money, and agent plans with active pickup | OS-L95, OS-L96, OS-L97, OS-L89, OS-L92 | `task/OS-F14-files-plans` | `task/OS-F13-money-home` | yes |
+| [OS-F15](../../specs/OS-F15.md) · Shared views, widget proposals, Tutor components, and goals and habits in Progress | OS-L79, OS-L80, OS-L82, OS-L83, OS-L77, OS-L81 | `task/OS-F15-shared-views-goals` | `task/OS-L76-goal-rules` | yes |
+| [OS-F16](../../specs/OS-F16.md) · Scoped views, the reviewed run and the check of the whole bar | OS-L100, OS-L102, OS-L90, OS-L103, OS-L91, OS-L93 | `task/OS-F16-scoped-views` | `task/OS-F14-files-plans` | yes |
+
+Line A is OS-F12, OS-F13, OS-F14, then OS-F16. Line B is the open wave-12 stack (lemma #2215, #2218, #2207, #2222), then OS-F15. OS-F16 joins both. OS-L104 is the last task of line A and stays a single task. In lemma-android, A49 and A48 start at once and build against the core contracts; their rows no longer wait for the core task. A member spec's Done, Tests and Scope are unchanged: the bundle spec adds the order, the stack and the evidence for the whole.
 
 ## What Control changed from the proposal
 

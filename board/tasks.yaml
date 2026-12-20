@@ -2920,7 +2920,7 @@ tasks:
     repo: "lemma-android"
     title: "Route Android shares to the selected draft"
     wave: 13
-    needs: ["A23", "OS-L94"]
+    needs: ["A23"]   # Control, 21 Dec 2026, on Mayank's word ("everything has to built we can't wait for some other things to get merged"): starts now; builds against specs/OS-L94.md and OS-F12's PR through one adapter and re-checks the landed contract before Ready (plan/wave13/STACK.md). Was ["A23", "OS-L94"]
     lock: true   # two approvals; see specs/A49.md
     lane: "roadmap"
     priority: 1   # wave 13, see OS-L85
@@ -3037,7 +3037,7 @@ tasks:
     repo: "lemma-android"
     title: "Connect the search handoff to the visible Drive session"
     wave: 13
-    needs: ["OS-L91", "A42", "A43", "B56"]
+    needs: ["A42", "A43", "B56"]   # Control, 21 Dec 2026, on Mayank's word ("everything has to built we can't wait for some other things to get merged"): starts now, stacked on A43 (#110); builds against specs/OS-L91.md and OS-F16's PR through one adapter and re-checks the landed contract before Ready (plan/wave13/STACK.md). Was ["OS-L91", "A42", "A43", "B56"]
     lock: true   # two approvals; see specs/A48.md
     lane: "roadmap"
     priority: 1   # wave 13, see OS-L85
@@ -3060,3 +3060,47 @@ tasks:
     lane: "roadmap"
     priority: 1   # wave 13, see OS-L85
     owner_after_merge: "Walk both share routes on Canary. Toggle the flags off and reopen the original screens."
+# Fused builds, stacked (Control, 21 Dec 2026, on Mayank's word): the unstarted core tasks of waves 12 and 13 as five bundles in
+# two stacks and one join, so nothing waits for a merge to be built (plan/wave13/STACK.md). Members keep their rows and
+# specs; needs and 🔒 come from the members.
+  - id: OS-F12
+    repo: "lemma"
+    title: "Local action bar: typed actions, file intake, the bar, focus and capture"
+    wave: 13
+    members: [OS-L85, OS-L94, OS-L86, OS-L87, OS-L88]   # one builder, one PR (specs/OS-F12.md)
+    lane: "roadmap"
+    priority: 1   # Mayank, 21 Dec 2026: "I would suggest fusing dependencies into one build so that everything is built all at once"
+    owner_after_merge: "Search for a path and open it, start one focus timer from the bar, and save one note with a file attached; then turn `actionBar` and `fileIntake` off and see today's Search and Quick Capture."
+  - id: OS-F13
+    repo: "lemma"
+    title: "Money home, account terms and explanations"
+    wave: 13
+    members: [OS-L98, OS-L101, OS-L99]   # one builder, one PR (specs/OS-F13.md)
+    needs: [OS-F12]   # stack order only: OS-F13 is built on OS-F12's branch so one line carries both; no member uses OS-F12's code
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Reorder Money home and undo it, open Available this week and follow each row to its source, and check one account's terms; then turn `moneyWorkspace` off and open an old Money link."
+  - id: OS-F14
+    repo: "lemma"
+    title: "Files into Study, workflows and Money, and agent plans with active pickup"
+    wave: 13
+    members: [OS-L95, OS-L96, OS-L97, OS-L89, OS-L92]   # one builder, one PR (specs/OS-F14.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Start one path from two files, review one payment screenshot, save one balance observation and bind a file to a routine's input; then send one request to a workspace and cancel another, and check that nothing was sent before `Send request`."
+  - id: OS-F15
+    repo: "lemma"
+    title: "Shared views, widget proposals, Tutor components, and goals and habits in Progress"
+    wave: 12
+    members: [OS-L79, OS-L80, OS-L82, OS-L83, OS-L77, OS-L81]   # one builder, one PR (specs/OS-F15.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Open one goal view, approve one proposed widget after reading what it may read, and use one component inside a Tutor reply; then create one goal, log against it, correct yesterday's entry and link one routine's result to the habit."
+  - id: OS-F16
+    repo: "lemma"
+    title: "Scoped views, the reviewed run and the check of the whole bar"
+    wave: 13
+    members: [OS-L100, OS-L102, OS-L90, OS-L103, OS-L91, OS-L93]   # one builder, one PR (specs/OS-F16.md)
+    lane: "roadmap"
+    priority: 1   # fused build, see OS-F12
+    owner_after_merge: "Log one serving and undo it, add one widget from a request in your own words, see a chart in a search result and revoke its access (the view must disappear at once); then start one reviewed run and stop it."

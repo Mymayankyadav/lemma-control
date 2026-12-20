@@ -2,6 +2,8 @@
 
 lemma · roadmap · wave 13 · priority 1 · 🔒 · two approvals · proposed
 
+**Bundle**  Built in [OS-F13](OS-F13.md): one PR for the whole bundle, titled with the bundle's ID. Never open a PR for OS-L99 alone. Its Done, Tests, Scope and notes below apply in full. Where its **Base** line differs from OS-F13's **Stack** section, the Stack section decides.
+
 **Needs**  OS-L98  
 **Base**  `integration/lemma`, or an eligible open parent branch in the same repository within the current stack depth. Prepare against a parent's spec while it is in flight and re-check its landed signatures before Ready.  
 **Design**  Core · Financial views · PDF pages 15, 25, 29 · screens `plan/wave13/ui/money.png`, `plan/wave13/ui/available.png`, `plan/wave13/ui/assets.png`, `plan/wave13/ui/fd.png` · `plan/wave13/UI.md` sections 1, 25 and 29  
