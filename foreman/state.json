@@ -1436,13 +1436,11 @@
  },
  "digest": {
   "escalations": [
-   "dup:A37:122",
-   "dup:A37:123",
-   "claude:A41:stalled:ae72e74",
+   "claude:A41:stalled:4b096c3",
    "claude:VP00:ready:"
   ],
-  "last_at": "2026-12-19T15:32:36.327234+00:00",
-  "last_slot": "2026-12-19T21:00:00+05:30",
+  "last_at": "2026-12-20T03:31:29.502333+00:00",
+  "last_slot": "2026-12-20T09:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -1519,13 +1517,15 @@
    "after:A32",
    "after:OS-L61",
    "after:OS-L65",
-   "after:B52"
+   "after:B52",
+   "after:OS-L71",
+   "after:OS-L72"
   ],
   "urgent": {}
  },
  "hashes": {
-  "board": "1dd92714bfd84156",
-  "prompts": "d9eef0c7dd16331e"
+  "board": "1db9a362d10d968b",
+  "prompts": "6090427f26fd87fb"
  },
  "main_red_since": {},
  "merged": {
@@ -19943,8 +19943,8 @@
    "state": "stalled"
   },
   "BUG2102": {
-   "since": "2026-12-20T02:51:18.838027+00:00",
-   "state": "building"
+   "since": "2026-12-20T03:31:29.502333+00:00",
+   "state": "stalled"
   },
   "BUG2103": {
    "since": "2026-12-14T20:11:53.203207+00:00",
@@ -19963,8 +19963,8 @@
    "state": "ready"
   },
   "BUG2107": {
-   "since": "2026-12-20T02:51:18.838027+00:00",
-   "state": "building"
+   "since": "2026-12-20T03:31:29.502333+00:00",
+   "state": "stalled"
   },
   "BUG2108": {
    "since": "2026-12-20T03:22:09.569786+00:00",
