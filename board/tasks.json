@@ -805,7 +805,8 @@
     "android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/**",
     "tests/android/**",
     "walk/**",
-    "docs/current/A42.md"
+    "docs/current/A42.md",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/CompanionHostInstrumentation.kt"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -3011,6 +3012,24 @@
    "scope_open": true,
    "scope_unreadable": [],
    "title": "bug: the B32 clipboard device test reads before its Site information choice is saved, so full runs fail it"
+  },
+  "BB113": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "browser-core/src/main/java/org/lemma/browser/core/BrowserRuntime.kt",
+    "browser-shell/src/test/java/org/lemma/browser/core/B49MediaPlacementTest.java",
+    "browser-shell/src/test/java/org/lemma/browser/core/BB113PrivateGpuTest.java",
+    "sample/src/androidTest/java/org/lemma/browser/sample/B51PrivateCleanupFixture.kt",
+    "docs/current/BB113.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "bug: the Private runtime hot-loops binding the app-wide GPU service while Personal runs"
   },
   "BB42": {
    "bundle": "BF5",
