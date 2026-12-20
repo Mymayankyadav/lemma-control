@@ -1080,6 +1080,37 @@
    "scope_unreadable": [],
    "title": "Investigate emulator device loss in browser-device CI (lemma-android issue #129)"
   },
+  "AB130": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "docs/current/AB130.md",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/A37ProfilesInstrumentation.kt",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/A37ProfilesRunner.kt"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Diagnose the tablet-day Stay control missing after a Private edit (lemma-android issue #134)"
+  },
+  "AB131": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "docs/current/AB131.md",
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/mini/MiniBrowserHostInstrumentation.java"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Diagnose the tablet-night floating Ask menu missing the Tutor and Claude choices (lemma-android issue #135)"
+  },
   "AB30": {
    "dependencies": [],
    "done": true,
