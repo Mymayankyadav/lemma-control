@@ -618,11 +618,6 @@
     "627fac81395275b97da778fcee8d165e28beded3"
    ]
   },
-  "BUG2136": {
-   "merge-conflict": [
-    "2a4eafdd59fbc4d8c866d646bbbf0a1e911f4fb4"
-   ]
-  },
   "BUG2138": {
    "merge-conflict": [
     "a5ada696c1bae08863207fedcf3f503cebaae7ec"
@@ -1565,7 +1560,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "e53bd6989a51d4ef",
+  "board": "e90eadff9b0c7b8e",
   "prompts": "8c678cd6733d463e"
  },
  "main_red_since": {},
@@ -2263,6 +2258,11 @@
   "BUG2135": {
    "at": "2026-12-10T11:20:21+00:00",
    "pr": 2149,
+   "repo": "lemma"
+  },
+  "BUG2136": {
+   "at": "2026-12-21T18:08:00+00:00",
+   "pr": 2247,
    "repo": "lemma"
   },
   "BUG2137": {
@@ -20719,8 +20719,8 @@
    "state": "done"
   },
   "BUG2136": {
-   "since": "2026-12-14T22:22:36.199249+00:00",
-   "state": "parked"
+   "since": "2026-12-21T18:11:29.964640+00:00",
+   "state": "done"
   },
   "BUG2137": {
    "since": "2026-12-21T17:51:26.556320+00:00",
