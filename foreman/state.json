@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "OS-F16|review": "review:cabdf0ff80d42a1a527b830750c28888df7ffb84"
- },
- "blocked_at": {
-  "OS-F16|review": "2026-12-21T19:47:13.388521+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 89,
  "chat_claims": {
   "A18": {
@@ -1295,15 +1291,17 @@
   "R-OS-F13-1c51c01": 8,
   "R-OS-F13-a1cc05d": 2,
   "R-OS-F13-c2152cb": 2,
+  "R-OS-F13-e0bcc1c": 2,
   "R-OS-F14-0eee343": 2,
   "R-OS-F14-7e6c8e1": 8,
   "R-OS-F14-de4938f": 2,
+  "R-OS-F14-efae0c7": 2,
   "R-OS-F15-3f43779": 2,
   "R-OS-F15-752ebf2": 2,
   "R-OS-F15-793cf81": 2,
   "R-OS-F15-eb10cad": 2,
   "R-OS-F16-7a76a99": 2,
-  "R-OS-F16-cabdf0f": 8,
+  "R-OS-F16-cabdf0f": 10,
   "R-OS-F2-68da339": 1,
   "R-OS-F2-a9a2f1d": 1,
   "R-OS-F2-bf40bf2": 1,
@@ -1464,7 +1462,7 @@
   "R-OS-L76-78b8443": 2
  },
  "daily": {
-  "count": 4,
+  "count": 10,
   "date": "2026-12-22"
  },
  "digest": {
@@ -1566,7 +1564,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "2a38403873d76598",
+  "board": "115ad96c63f47298",
   "prompts": "0decb902a2bb7d96"
  },
  "main_red_since": {},
@@ -16980,6 +16978,24 @@
    "refile_of": null,
    "task": "OS-F13"
   },
+  "R-OS-F13-e0bcc1c-1": {
+   "filed": "2026-12-21T19:58:59.473791+00:00",
+   "head": "e0bcc1c5659ca927eb495284f80f31b0c81af4ce",
+   "issue": 1817,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F13"
+  },
+  "R-OS-F13-e0bcc1c-2": {
+   "filed": "2026-12-21T19:58:59.473791+00:00",
+   "head": "e0bcc1c5659ca927eb495284f80f31b0c81af4ce",
+   "issue": 1818,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F13"
+  },
   "R-OS-F14-0eee343-1": {
    "closed": "2026-12-21T03:36:26.271417+00:00",
    "filed": "2026-12-21T02:56:15.231922+00:00",
@@ -17061,6 +17077,7 @@
    "task": "OS-F14"
   },
   "R-OS-F14-7e6c8e1-7": {
+   "closed": "2026-12-21T19:58:59.473791+00:00",
    "filed": "2026-12-21T16:36:01.882623+00:00",
    "head": "7e6c8e1ad013502379c29ac69e29c50c0ce6ec7f",
    "issue": 1810,
@@ -17070,6 +17087,7 @@
    "task": "OS-F14"
   },
   "R-OS-F14-7e6c8e1-8": {
+   "closed": "2026-12-21T19:58:59.473791+00:00",
    "filed": "2026-12-21T16:36:01.882623+00:00",
    "head": "7e6c8e1ad013502379c29ac69e29c50c0ce6ec7f",
    "issue": 1811,
@@ -17093,6 +17111,24 @@
    "filed": "2026-12-21T03:36:26.271417+00:00",
    "head": "de4938f0624195ba46b78e1b75ff64601b1511af",
    "issue": 1777,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F14"
+  },
+  "R-OS-F14-efae0c7-1": {
+   "filed": "2026-12-21T19:58:59.473791+00:00",
+   "head": "efae0c712e1451472db3b3e358c7e5fd3c067435",
+   "issue": 1819,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F14"
+  },
+  "R-OS-F14-efae0c7-2": {
+   "filed": "2026-12-21T19:58:59.473791+00:00",
+   "head": "efae0c712e1451472db3b3e358c7e5fd3c067435",
+   "issue": 1820,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
@@ -17208,6 +17244,15 @@
    "refile_of": null,
    "task": "OS-F16"
   },
+  "R-OS-F16-cabdf0f-10": {
+   "filed": "2026-12-21T19:58:59.473791+00:00",
+   "head": "cabdf0ff80d42a1a527b830750c28888df7ffb84",
+   "issue": 1822,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F16"
+  },
   "R-OS-F16-cabdf0f-2": {
    "closed": "2026-12-21T07:38:02.704156+00:00",
    "filed": "2026-12-21T03:36:26.271417+00:00",
@@ -17276,6 +17321,15 @@
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": "R-OS-F16-cabdf0f-5",
+   "task": "OS-F16"
+  },
+  "R-OS-F16-cabdf0f-9": {
+   "filed": "2026-12-21T19:58:59.473791+00:00",
+   "head": "cabdf0ff80d42a1a527b830750c28888df7ffb84",
+   "issue": 1821,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
    "task": "OS-F16"
   },
   "R-OS-F2-68da339-1": {
@@ -20846,8 +20900,8 @@
    "state": "done"
   },
   "OS-F13": {
-   "since": "2026-12-21T19:52:13.145016+00:00",
-   "state": "building"
+   "since": "2026-12-21T19:58:59.473791+00:00",
+   "state": "review"
   },
   "OS-F14": {
    "since": "2026-12-21T01:21:04.504044+00:00",
