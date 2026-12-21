@@ -1294,6 +1294,7 @@
   "R-OS-F13-031e0de": 2,
   "R-OS-F13-0ef44d4": 2,
   "R-OS-F13-1c51c01": 8,
+  "R-OS-F13-49684e2": 2,
   "R-OS-F13-6c2ca4b": 2,
   "R-OS-F13-a1cc05d": 2,
   "R-OS-F13-c2152cb": 2,
@@ -1470,7 +1471,7 @@
   "R-OS-L76-78b8443": 2
  },
  "daily": {
-  "count": 16,
+  "count": 18,
   "date": "2026-12-22"
  },
  "digest": {
@@ -1572,8 +1573,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "cb7e835d6369a30e",
-  "prompts": "210bbaa990ff9325"
+  "board": "47dec84ab8e4a333",
+  "prompts": "e5b3880382d621d2"
  },
  "main_red_since": {},
  "merged": {
@@ -16956,6 +16957,24 @@
    "refile_of": "R-OS-F13-1c51c01-5",
    "task": "OS-F13"
   },
+  "R-OS-F13-49684e2-1": {
+   "filed": "2026-12-21T21:27:49.032943+00:00",
+   "head": "49684e228b870350e410e88b347e88dc655e1062",
+   "issue": 1830,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F13"
+  },
+  "R-OS-F13-49684e2-2": {
+   "filed": "2026-12-21T21:27:49.032943+00:00",
+   "head": "49684e228b870350e410e88b347e88dc655e1062",
+   "issue": 1831,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F13"
+  },
   "R-OS-F13-6c2ca4b-1": {
    "closed": "2026-12-21T21:07:39.163580+00:00",
    "filed": "2026-12-21T20:17:26.917092+00:00",
@@ -20985,8 +21004,8 @@
    "state": "done"
   },
   "OS-F13": {
-   "since": "2026-12-21T21:07:39.163580+00:00",
-   "state": "red"
+   "since": "2026-12-21T21:27:49.032943+00:00",
+   "state": "review"
   },
   "OS-F14": {
    "since": "2026-12-21T01:21:04.504044+00:00",
