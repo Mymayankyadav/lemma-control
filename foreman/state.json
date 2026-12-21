@@ -1573,8 +1573,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "b43a09ffd1cc57da",
-  "prompts": "b4603efd5df8b8a6"
+  "board": "5d26d48861cbaf76",
+  "prompts": "d4d8c7bd46382bcf"
  },
  "main_red_since": {},
  "merged": {
@@ -19551,12 +19551,6 @@
     "OS-F14"
    ]
   },
-  "OS-L76": {
-   "bases": [
-    "OS-L78"
-   ],
-   "unstacked_at": "2026-12-21T04:01:31.537912+00:00"
-  },
   "VP07": {
    "bases": [
     "A32"
@@ -20878,8 +20872,8 @@
    "state": "done"
   },
   "OS-L76": {
-   "since": "2026-12-21T04:01:31.537912+00:00",
-   "state": "stalled"
+   "since": "2026-12-21T04:31:48.347223+00:00",
+   "state": "building"
   },
   "OS-L77": {
    "since": "2026-12-20T23:58:10.799817+00:00",
