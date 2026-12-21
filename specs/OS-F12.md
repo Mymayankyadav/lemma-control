@@ -52,7 +52,7 @@ This bundle registers `actionBar` (OS-L85) and `fileIntake` (OS-L94). Each is de
 
 The PR body carries exactly one `Focused tests:` line from the first push. A path that is not in the pushed tree fails the preview of this PR and of every PR above it, so the line starts as `Focused tests: tests/unit/flags.test.ts` (a test that exists today) and grows as each test file is pushed. When the bundle is complete the line is the union of the members' lines, in member order. Each selector is a literal tracked path.
 
-`Focused tests: tests/unit/search/action-registry.test.ts, tests/unit/flags.test.ts, tests/unit/money-files/intake.test.ts, tests/e2e/money-files/intake.spec.ts, tests/unit/search/action-bar.test.tsx, tests/unit/v7/search-privacy.test.tsx, tests/unit/search/action-focus.test.tsx, tests/unit/search/action-capture.test.tsx`
+`Focused tests: tests/unit/search/action-registry.test.ts, tests/unit/flags.test.ts, tests/unit/money-files/intake.test.ts, tests/e2e/money-files/intake.spec.ts, tests/unit/search/action-bar.test.tsx, tests/unit/v7/search-privacy.test.tsx, tests/unit/search/action-focus.test.tsx, tests/unit/search/action-capture.test.tsx, tests/mcp/sql/os-l88-note-undo.mjs`
 
 ## How to build this bundle
 
