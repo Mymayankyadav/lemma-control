@@ -17,7 +17,7 @@ This section decides where the build starts, what it merges and when it lands. W
 - **Keep the base in**: whenever `task/OS-F13-money-home` has new commits, and before you stop, merge it (`git fetch origin task/OS-F13-money-home && git merge FETCH_HEAD`; no rebase, no force-push). The preview needs this branch to contain its base's current head.
 - **Checks while stacked**: `scope` and `fast-gate` are skipped on a PR whose base is a task branch. `preview-scope` checks that the changed paths, compared with the base, are inside this bundle's Scope, and `core-preview` runs the focused tests of every level of the stack on the pushed head. Keep both green.
 - **When the bundle is complete and the base is still a task branch**: push, add the line `Waiting for base: #<PR of the build below>` to the PR body and go on to the next build in `plan/wave13/STACK.md`. No `ready` label and no Ready yet.
-- **Landing**: when the build below has landed in `integration/lemma`, retarget this PR to `integration/lemma` (GitHub does it by itself if the lower branch was deleted), merge `origin/integration/lemma` into the branch (no rebase, no force-push), remove the `Waiting for base` line, re-run the focused tests, push, then add `ready` and post Ready. A continuation does this if your session has ended.
+- **Landing**: this build lands inside OS-F16's PR, lemma #2239 (Mayank, 21 Dec 2026). OS-F16's branch already holds every commit of this one, so both pass one gate instead of two in a row. Control closes this build's own PR, lemma #2238, once #2239 has landed.
 - **Above this build**: OS-F16 starts from `task/OS-F14-files-plans`. Push early and often so it can.
 
 ## What this task is

@@ -3110,7 +3110,6 @@ tasks:
     repo: "lemma"
     title: "Files into Study, workflows and Money, and agent plans with active pickup"
     wave: 13
-    members: [OS-L95, OS-L96, OS-L97, OS-L89, OS-L92]   # one builder, one PR (specs/OS-F14.md)
     lane: "roadmap"
     priority: 1   # fused build, see OS-F12
     owner_after_merge: "Start one path from two files, review one payment screenshot, save one balance observation and bind a file to a routine's input; then send one request to a workspace and cancel another, and check that nothing was sent before `Send request`."
@@ -3126,7 +3125,7 @@ tasks:
     repo: "lemma"
     title: "Scoped views, the reviewed run and the check of the whole bar"
     wave: 13
-    members: [OS-L100, OS-L102, OS-L90, OS-L103, OS-L91, OS-L93]   # one builder, one PR (specs/OS-F16.md)
+    members: [OS-L100, OS-L102, OS-L90, OS-L103, OS-L91, OS-L93, OS-F14, OS-L95, OS-L96, OS-L97, OS-L89, OS-L92]   # one builder, one PR (specs/OS-F16.md)
     lane: "roadmap"
     priority: 1   # fused build, see OS-F12
     owner_after_merge: "Log one serving and undo it, add one widget from a request in your own words, see a chart in a search result and revoke its access (the view must disappear at once); then start one reviewed run and stop it."
