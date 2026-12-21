@@ -35,11 +35,11 @@ lemma · roadmap · wave 13 · priority 1 · 🔒 · two approvals · proposed
 
 **Focused tests**  One line in the PR body, as written. Each selector is a literal tracked path; list only tests this PR owns or extends.
 
-`Focused tests: tests/unit/search/action-capture.test.tsx, tests/unit/v7/search-privacy.test.tsx`
+`Focused tests: tests/unit/search/action-capture.test.tsx, tests/unit/v7/search-privacy.test.tsx, tests/mcp/sql/os-l88-note-undo.mjs`
 
 **Out of scope**  Another storage model or sending unsaved capture text to a host.
 
-Scope: `src/features/search/**`, `src/app/v7/QuickCaptureSheet.tsx`, `src/data/quick-captures/**`, `src/data/tasks/**`, `tests/unit/quick-captures/**`, `src/features/attachments/adapters/**`, `tests/unit/v7/search-privacy.test.tsx`, `tests/unit/search/**`, `tests/e2e/action-bar/**`, `docs/current/OS-L88.md`
+Scope: `src/features/search/**`, `src/app/v7/QuickCaptureSheet.tsx`, `src/data/quick-captures/**`, `src/data/tasks/**`, `tests/unit/quick-captures/**`, `src/features/attachments/adapters/**`, `tests/unit/v7/search-privacy.test.tsx`, `tests/unit/search/**`, `tests/e2e/action-bar/**`, `docs/current/OS-L88.md`, `supabase/migrations/20261224013600_os_l88_note_undo.sql`, `tests/mcp/sql/os-l88-note-undo.mjs`
 
 Dependencies: none
 
