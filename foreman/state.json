@@ -1562,8 +1562,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "0a962fbdd86cb7e7",
-  "prompts": "566a520c73f43b24"
+  "board": "7e621d77455534bd",
+  "prompts": "0decb902a2bb7d96"
  },
  "main_red_since": {},
  "merged": {
@@ -19859,12 +19859,6 @@
     "A46"
    ]
   },
-  "A48": {
-   "bases": [
-    "A43"
-   ],
-   "unstacked_at": "2026-12-21T15:20:33.100552+00:00"
-  },
   "OS-F14": {
    "bases": [
     "OS-F13"
@@ -20067,8 +20061,8 @@
    "state": "stalled"
   },
   "A48": {
-   "since": "2026-12-21T15:20:33.100552+00:00",
-   "state": "stalled"
+   "since": "2026-12-21T19:17:03.123310+00:00",
+   "state": "building"
   },
   "A49": {
    "since": "2026-12-21T19:12:04.011643+00:00",
