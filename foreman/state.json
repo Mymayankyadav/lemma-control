@@ -1458,8 +1458,8 @@
   "R-OS-L76-78b8443": 2
  },
  "daily": {
-  "count": 60,
-  "date": "2026-12-21"
+  "count": 0,
+  "date": "2026-12-22"
  },
  "digest": {
   "escalations": [
@@ -1560,8 +1560,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "e90eadff9b0c7b8e",
-  "prompts": "8c678cd6733d463e"
+  "board": "b3640a7373901456",
+  "prompts": "ef923d3a04ba9982"
  },
  "main_red_since": {},
  "merged": {
@@ -20787,8 +20787,8 @@
    "state": "done"
   },
   "OS-F12": {
-   "since": "2026-12-21T05:21:55.002053+00:00",
-   "state": "stalled"
+   "since": "2026-12-21T18:31:54.584185+00:00",
+   "state": "building"
   },
   "OS-F13": {
    "since": "2026-12-21T01:15:45.186338+00:00",
