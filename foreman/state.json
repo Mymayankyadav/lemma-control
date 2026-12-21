@@ -1,10 +1,6 @@
 {
- "blocked": {
-  "OS-F16|review": "review:cabdf0ff80d42a1a527b830750c28888df7ffb84"
- },
- "blocked_at": {
-  "OS-F16|review": "2026-12-21T11:39:09.158410+00:00"
- },
+ "blocked": {},
+ "blocked_at": {},
  "builder_slots": 89,
  "chat_claims": {
   "A18": {
@@ -1325,7 +1321,7 @@
   "R-OS-F15-793cf81": 2,
   "R-OS-F15-eb10cad": 2,
   "R-OS-F16-7a76a99": 2,
-  "R-OS-F16-cabdf0f": 4,
+  "R-OS-F16-cabdf0f": 6,
   "R-OS-F2-68da339": 1,
   "R-OS-F2-a9a2f1d": 1,
   "R-OS-F2-bf40bf2": 1,
@@ -1486,7 +1482,7 @@
   "R-OS-L76-78b8443": 2
  },
  "daily": {
-  "count": 48,
+  "count": 50,
   "date": "2026-12-21"
  },
  "digest": {
@@ -1582,7 +1578,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "12719c77a9da918a",
+  "board": "261943555e32f2b0",
   "prompts": "6483e3d1adbdf86d"
  },
  "main_red_since": {},
@@ -17083,6 +17079,24 @@
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": "R-OS-F16-cabdf0f-1",
+   "task": "OS-F16"
+  },
+  "R-OS-F16-cabdf0f-5": {
+   "filed": "2026-12-21T11:44:14.067452+00:00",
+   "head": "cabdf0ff80d42a1a527b830750c28888df7ffb84",
+   "issue": 1798,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F16"
+  },
+  "R-OS-F16-cabdf0f-6": {
+   "filed": "2026-12-21T11:44:14.067452+00:00",
+   "head": "cabdf0ff80d42a1a527b830750c28888df7ffb84",
+   "issue": 1799,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
    "task": "OS-F16"
   },
   "R-OS-F2-68da339-1": {
