@@ -41,7 +41,7 @@ lemma · roadmap · wave 13 · priority 1 · one approval · proposed
 
 **Out of scope**  Bank inference, a second financial database and mandatory onboarding.
 
-Scope: `src/flags.ts`, `src/features/money/Page.tsx`, `src/features/money/workspace/**`, `src/features/money/money.css`, `src/data/money/workspace.ts`, `tests/unit/money-files/**`, `tests/e2e/money-files/**`, `tests/unit/flags.test.ts`, `docs/current/OS-L98.md`
+Scope: `src/flags.ts`, `src/features/money/Page.tsx`, `src/features/money/workspace/**`, `src/features/money/money.css`, `src/data/money/workspace.ts`, `tests/unit/money-files/**`, `tests/e2e/money-files/**`, `tests/unit/flags.test.ts`, `tests/e2e/os-f6-money.spec.ts`, `tests/e2e/os-f6-kite.spec.ts`, `tests/e2e/os-f6-live-journal.spec.ts`, `tests/e2e/helpers/v12-audit.ts`, `docs/current/OS-L98.md`
 
 Dependencies: none
 
@@ -49,6 +49,7 @@ Dependencies: none
 
 ## Control notes at registration
 
+- Added 21 Dec 2026, on Mayank's choice: Scope includes `tests/e2e/os-f6-money.spec.ts`, `tests/e2e/os-f6-kite.spec.ts`, `tests/e2e/os-f6-live-journal.spec.ts` and `tests/e2e/helpers/v12-audit.ts`. Their cases run with Beta testing on and check today's Money overview, which `moneyWorkspace` replaces there. The only change allowed in each file is to add `-moneyWorkspace` to its list of flags, so the cases keep opening the overview they were written for. No case, assertion, time limit or budget changes. The workspace keeps its own cases in `tests/e2e/money-files/**`.
 - Scope and the focused line are registered as proposed. `src/features/money/workspace/**` and `src/data/money/workspace.ts` are new.
 - The captures say `Modify` in one place and `Edit` in another; `Edit` is the registered word. They also show the free-text request on Add widget, which belongs to OS-L103.
 - The app titles this page `Stock` today; the plan's screens call it `Inventory`. Registered as the plan shows it, behind one constant, and listed as a question for Mayank in `plan/wave13/README.md`.
