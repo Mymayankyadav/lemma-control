@@ -77,7 +77,7 @@ One builder works down the list. Several builders each take the next free build,
 1. The bottom PR of a line (base `integration/lemma`) lands the usual way: gate, three focused runs, the `ready` label and the two-line Ready comment on the same head (RULES.md row 10).
 2. When it has landed, the PR above it is retargeted to `integration/lemma` (GitHub does this by itself if the lower branch was deleted), merges `origin/integration/lemma` (no rebase, no force-push), removes its `Waiting for base` line, re-runs its focused tests and pushes. Then `ready` and Ready.
 3. Each PR above that one merges its own base again, so its preview stays green.
-4. Repeat up the line. OS-F16 lands after OS-F14, OS-F15 and OS-L74. OS-L104 lands last.
+4. Repeat up the line. OS-F14 lands inside OS-F16's PR (Mayank, 21 Dec 2026), after OS-F13, OS-F15 and OS-L74. OS-L104 lands last.
 
 A builder whose session has ended does not have to come back: the foreman offers the PR to a continuation, which does these steps.
 
