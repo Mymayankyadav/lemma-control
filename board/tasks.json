@@ -894,7 +894,9 @@
     "app/browser/session/**",
     "tests/android/**",
     "walk/**",
-    "docs/current/A46.md"
+    "docs/current/A46.md",
+    "android/app/src/test/java/io/github/mymayankyadav/lemma/A23EntryResourcesTest.java",
+    "app/browser/test/manifest_test.py"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -924,7 +926,7 @@
   },
   "A48": {
    "dependencies": [],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -1156,6 +1158,36 @@
    "scope_open": true,
    "scope_unreadable": [],
    "title": "Diagnose the tablet-night floating Ask menu missing the Tutor and Claude choices (lemma-android issue #135)"
+  },
+  "AB144": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/CompanionHostInstrumentation.kt",
+    "docs/current/AB144.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Open the Private menu in CompanionHostInstrumentation only after the Private page has started (lemma-android issue #144)"
+  },
+  "AB148": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/androidTest/java/io/github/mymayankyadav/lemma/browser/A23SearchInstrumentation.java",
+    "docs/current/AB148.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "Make A23SearchInstrumentation check the Private screen the browser has now (lemma-android issue #148)"
   },
   "AB30": {
    "dependencies": [],
@@ -5019,6 +5051,7 @@
     "supabase/functions/account-delete/**",
     "supabase/tests/os_l101_*.sql",
     "tests/mcp/**",
+    "docs/v6/capability-registry/money_terms_versions.json",
     "docs/current/OS-L101.md",
     "src/features/money/AnswerOverview.tsx",
     "src/features/money/Invest.tsx",
@@ -5188,6 +5221,7 @@
     "tests/mcp/**",
     "tests/unit/money-files/**",
     "tests/e2e/money-files/**",
+    "docs/v6/capability-registry/supply_usage_events.json",
     "docs/current/OS-L100.md",
     "src/data/money/measures/**",
     "src/data/widgets/**",
@@ -5637,6 +5671,7 @@
     "tests/mcp/**",
     "tests/unit/money-files/**",
     "tests/e2e/money-files/**",
+    "docs/v6/capability-registry/supply_usage_events.json",
     "docs/current/OS-L100.md"
    ],
    "scope_open": false,
@@ -5667,6 +5702,7 @@
     "tests/unit/money-files/**",
     "tests/e2e/money-files/**",
     "tests/unit/flags.test.ts",
+    "docs/v6/capability-registry/money_terms_versions.json",
     "docs/current/OS-L101.md"
    ],
    "scope_open": false,
