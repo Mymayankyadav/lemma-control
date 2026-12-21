@@ -1481,8 +1481,8 @@
   "escalations": [
    "claude:VP00:ready:"
   ],
-  "last_at": "2026-12-21T03:36:26.271417+00:00",
-  "last_slot": "2026-12-21T09:00:00+05:30",
+  "last_at": "2026-12-21T15:30:36.205079+00:00",
+  "last_slot": "2026-12-21T21:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -1565,7 +1565,13 @@
    "after:B52",
    "after:OS-L71",
    "after:OS-L72",
-   "after:OS-L73"
+   "after:OS-L73",
+   "after:OS-L77",
+   "after:OS-L81",
+   "after:A42",
+   "after:A43",
+   "after:OS-L83",
+   "after:OS-F15"
   ],
   "urgent": {}
  },
