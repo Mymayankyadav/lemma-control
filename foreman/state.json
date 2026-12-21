@@ -640,6 +640,11 @@
    "fast-gate": [
     "51a348f6ef969de12b78081043215b44eb5be716"
    ]
+  },
+  "OS-F16": {
+   "scope": [
+    "45de9f669f353c2e4467baa3183df16046492947"
+   ]
   }
  },
  "counters": {
@@ -1568,8 +1573,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "41fd556da4c77d37",
-  "prompts": "49eec23903803146"
+  "board": "f491657c7045ab97",
+  "prompts": "aac9e22eaf0d9b32"
  },
  "main_red_since": {},
  "merged": {
@@ -20029,12 +20034,6 @@
   }
  },
  "stacked": {
-  "OS-F16": {
-   "bases": [
-    "OS-F13"
-   ],
-   "unstacked_at": "2026-12-21T22:02:57.628173+00:00"
-  },
   "OS-L104": {
    "bases": [
     "OS-F16"
@@ -21015,8 +21014,8 @@
    "state": "done"
   },
   "OS-F16": {
-   "since": "2026-12-21T22:02:57.628173+00:00",
-   "state": "stalled"
+   "since": "2026-12-21T22:08:13.172017+00:00",
+   "state": "red"
   },
   "OS-F2": {
    "since": "2026-12-06T22:45:26.870656+00:00",
