@@ -4781,6 +4781,26 @@
    ],
    "title": "Lemma opens after a chunk fails to load at boot (lemma issue #2219)"
   },
+  "BUG2237": {
+   "dependencies": [],
+   "done": false,
+   "lane": "bugs",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/app/lazyModule.ts",
+    "src/app/RouteError.tsx",
+    "src/app/PwaStatus.tsx",
+    "vite.config.ts",
+    "tests/unit/app/**",
+    "tests/e2e/bug-2237-chunk-abort.spec.ts",
+    "docs/current/BUG2237.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "A screen opened after mount ends on the error page when chunk loads are aborted (lemma issue #2237)"
+  },
   "N239": {
    "dependencies": [],
    "done": true,
@@ -4957,7 +4977,9 @@
     "tests/unit/quick-captures/**",
     "src/features/attachments/adapters/**",
     "tests/unit/v7/search-privacy.test.tsx",
-    "docs/current/OS-L88.md"
+    "docs/current/OS-L88.md",
+    "supabase/migrations/20261224013600_os_l88_note_undo.sql",
+    "tests/mcp/sql/os-l88-note-undo.mjs"
    ],
    "scope_open": false,
    "scope_unreadable": [],
@@ -8095,7 +8117,9 @@
     "tests/unit/v7/search-privacy.test.tsx",
     "tests/unit/search/**",
     "tests/e2e/action-bar/**",
-    "docs/current/OS-L88.md"
+    "docs/current/OS-L88.md",
+    "supabase/migrations/20261224013600_os_l88_note_undo.sql",
+    "tests/mcp/sql/os-l88-note-undo.mjs"
    ],
    "scope_open": false,
    "scope_unreadable": [],

@@ -1307,6 +1307,7 @@
   "R-OS-F11-e23de9c": 3,
   "R-OS-F13-031e0de": 2,
   "R-OS-F13-0ef44d4": 2,
+  "R-OS-F13-1c51c01": 2,
   "R-OS-F13-a1cc05d": 2,
   "R-OS-F14-0eee343": 2,
   "R-OS-F15-752ebf2": 2,
@@ -1473,7 +1474,7 @@
   "R-OS-L76-78b8443": 2
  },
  "daily": {
-  "count": 26,
+  "count": 28,
   "date": "2026-12-21"
  },
  "digest": {
@@ -1568,8 +1569,8 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "7dc55646e7c86d2f",
-  "prompts": "8d448ef0d6abd79e"
+  "board": "7d794b73c7043629",
+  "prompts": "39841c4dabb69eab"
  },
  "main_red_since": {},
  "merged": {
@@ -16675,6 +16676,7 @@
    "task": "OS-F11"
   },
   "R-OS-F13-031e0de-1": {
+   "closed": "2026-12-21T03:26:35.103338+00:00",
    "filed": "2026-12-21T02:36:08.860336+00:00",
    "head": "031e0deecbdaa6e1369486badbcab67165d509a3",
    "issue": 1762,
@@ -16684,6 +16686,7 @@
    "task": "OS-F13"
   },
   "R-OS-F13-031e0de-2": {
+   "closed": "2026-12-21T03:26:35.103338+00:00",
    "filed": "2026-12-21T02:36:08.860336+00:00",
    "head": "031e0deecbdaa6e1369486badbcab67165d509a3",
    "issue": 1763,
@@ -16707,6 +16710,24 @@
    "filed": "2026-12-21T01:15:45.186338+00:00",
    "head": "0ef44d4ca04aae17d1003662be5786df022b4a1f",
    "issue": 1754,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F13"
+  },
+  "R-OS-F13-1c51c01-1": {
+   "filed": "2026-12-21T03:26:35.103338+00:00",
+   "head": "1c51c01473e43dbc532667ead4c80dcffbc6d879",
+   "issue": 1774,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F13"
+  },
+  "R-OS-F13-1c51c01-2": {
+   "filed": "2026-12-21T03:26:35.103338+00:00",
+   "head": "1c51c01473e43dbc532667ead4c80dcffbc6d879",
+   "issue": 1775,
    "kind": "reviewer",
    "ready_only": false,
    "refile_of": null,
@@ -20389,6 +20410,10 @@
    "since": "2026-12-20T22:12:39.561811+00:00",
    "state": "done"
   },
+  "BUG2237": {
+   "since": "2026-12-21T03:26:35.103338+00:00",
+   "state": "ready"
+  },
   "N239": {
    "since": "2026-12-06T14:27:43.726068+00:00",
    "state": "done"
@@ -20818,8 +20843,8 @@
    "state": "bundled"
   },
   "OS-L84": {
-   "since": "2026-12-20T11:49:04.917768+00:00",
-   "state": "stalled"
+   "since": "2026-12-21T03:26:35.103338+00:00",
+   "state": "waiting"
   },
   "OS-L85": {
    "since": "2026-12-20T23:58:10.799817+00:00",
