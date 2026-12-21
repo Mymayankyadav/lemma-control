@@ -1309,6 +1309,7 @@
   "R-OS-F13-a1cc05d": 2,
   "R-OS-F14-0eee343": 2,
   "R-OS-F15-752ebf2": 2,
+  "R-OS-F15-793cf81": 2,
   "R-OS-F15-eb10cad": 2,
   "R-OS-F16-7a76a99": 2,
   "R-OS-F2-68da339": 1,
@@ -1467,10 +1468,11 @@
   "R-OS-L66-8bb82d3": 3,
   "R-OS-L66-96358ab": 2,
   "R-OS-L67-921bcec": 4,
-  "R-OS-L73-1468d92": 2
+  "R-OS-L73-1468d92": 2,
+  "R-OS-L76-78b8443": 2
  },
  "daily": {
-  "count": 20,
+  "count": 24,
   "date": "2026-12-21"
  },
  "digest": {
@@ -1565,7 +1567,7 @@
   "urgent": {}
  },
  "hashes": {
-  "board": "19ceafb08ea48c70",
+  "board": "08c5f25d716373f9",
   "prompts": "8d448ef0d6abd79e"
  },
  "main_red_since": {},
@@ -16749,7 +16751,26 @@
    "refile_of": null,
    "task": "OS-F15"
   },
+  "R-OS-F15-793cf81-1": {
+   "filed": "2026-12-21T03:16:21.396062+00:00",
+   "head": "793cf814787c8476cbc70719ff55f59e17fedd8c",
+   "issue": 1770,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F15"
+  },
+  "R-OS-F15-793cf81-2": {
+   "filed": "2026-12-21T03:16:21.396062+00:00",
+   "head": "793cf814787c8476cbc70719ff55f59e17fedd8c",
+   "issue": 1771,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-F15"
+  },
   "R-OS-F15-eb10cad-1": {
+   "closed": "2026-12-21T03:16:21.396062+00:00",
    "filed": "2026-12-21T02:41:10.850918+00:00",
    "head": "eb10cad35c8e78426b6e2562c88bb34165fdc87f",
    "issue": 1764,
@@ -16759,6 +16780,7 @@
    "task": "OS-F15"
   },
   "R-OS-F15-eb10cad-2": {
+   "closed": "2026-12-21T03:16:21.396062+00:00",
    "filed": "2026-12-21T02:41:10.850918+00:00",
    "head": "eb10cad35c8e78426b6e2562c88bb34165fdc87f",
    "issue": 1765,
@@ -19351,6 +19373,24 @@
    "ready_only": false,
    "refile_of": null,
    "task": "OS-L73"
+  },
+  "R-OS-L76-78b8443-1": {
+   "filed": "2026-12-21T03:16:21.396062+00:00",
+   "head": "78b84430c2363c67889ca9aa40938d8e5302881b",
+   "issue": 1768,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L76"
+  },
+  "R-OS-L76-78b8443-2": {
+   "filed": "2026-12-21T03:16:21.396062+00:00",
+   "head": "78b84430c2363c67889ca9aa40938d8e5302881b",
+   "issue": 1769,
+   "kind": "reviewer",
+   "ready_only": false,
+   "refile_of": null,
+   "task": "OS-L76"
   }
  },
  "stacked": {
@@ -20731,8 +20771,8 @@
    "state": "bundled"
   },
   "OS-L78": {
-   "since": "2026-12-21T03:06:39.163931+00:00",
-   "state": "stalled"
+   "since": "2026-12-21T03:16:21.396062+00:00",
+   "state": "building"
   },
   "OS-L79": {
    "since": "2026-12-20T23:58:10.799817+00:00",
