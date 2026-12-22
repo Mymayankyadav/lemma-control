@@ -3159,3 +3159,43 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # Mayank, 22 Dec 2026: "Resume your previous work including browser and android and lemma fixes"
     owner_after_merge: "Correct a time entry on an earlier day by typing End first, then Start. Then type a note in Search, close it, open Search again and confirm the text is offered."
+  - id: B58
+    repo: "lemma-browser"
+    title: "Repair the second review's findings on waves 12 and 13"
+    wave: 13
+    needs: []
+    lock: true   # two approvals; see specs/B58.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Rework for browser"
+    owner_after_merge: "In a Drive task, choose a file for a new task and confirm the sheet is still there when you return. Then open Participants and revoke one helper."
+  - id: A51
+    repo: "lemma-android"
+    title: "Repair the second review's findings on waves 12 and 13"
+    wave: 13
+    needs: []
+    lock: true   # two approvals; see specs/A51.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Started both core reviewers, continue with the android repair"
+    owner_after_merge: "Let Claude open an address during Drive and approve it once. Then stop the task with the phone in flight mode, turn the network on again and confirm the task has ended."
+  - id: OS-L106
+    repo: "lemma"
+    title: "Repair the second review's findings on waves 12 and 13"
+    wave: 13
+    needs: []
+    lock: true   # two approvals; see specs/OS-L106.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Resume your previous work including browser and android and lemma fixes"
+    owner_after_merge: "Start a path from seven files and confirm all seven are listed. Then type a note in Search with a photo, close Search, start another note and confirm the photo stays with the first one."
+  - id: A52
+    repo: "lemma-android"
+    title: "A switch that opens new tabs in Private"
+    wave: 13
+    needs: ["A51"]
+    lock: true   # two approvals; see specs/A52.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Where is drive v7? Why it looks nothing like mock design"
+    owner_after_merge: "In the browser open Settings, turn on Open new tabs in Private and press +. Then open a link from another app and one from a Lemma screen: the first opens Private, the second Personal."
