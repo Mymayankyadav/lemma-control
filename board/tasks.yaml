@@ -3229,11 +3229,31 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # Mayank, 22 Dec 2026: "Yes, add the new looks to the three final PRs"
     owner_after_merge: "Turn on Open new tabs in Private, open two Personal and two Private tabs and switch between them. Recents shows one Lemma browser. Leave the browser and return: Private is locked."
+  - id: B61
+    repo: "lemma-browser"
+    title: "Claude can read a page that has blocked pictures"
+    wave: 13
+    needs: ["B60"]
+    lock: true   # two approvals; see specs/B61.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 23 Dec 2026: "Yes to both questions"
+    owner_after_merge: "Nothing to try here on its own; the app gets it with A55."
+  - id: A56
+    repo: "lemma-android"
+    title: "The full device run finds the browser's current screens"
+    wave: 13
+    needs: ["A54"]
+    lock: true   # two approvals; see specs/A56.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # the full device run on #150 must pass before its final review
+    owner_after_merge: "Nothing to try; it changes only tests and test pages."
   - id: A55
     repo: "lemma-android"
     title: "The app uses the browser with the new look"
     wave: 13
-    needs: ["A54", "B59"]
+    needs: ["A54", "B59", "B61"]
     lock: true   # two approvals; see specs/A55.md
     lane: "roadmap"
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
@@ -3249,3 +3269,13 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # Mayank, 22 Dec 2026: "Yes, add the new looks to the three final PRs"
     owner_after_merge: "Open Life, then Workflows. Change between Active, Routines and History, and open one routine in the editor, in light and dark mode."
+  - id: OS-L108
+    repo: "lemma"
+    title: "Layout repairs from the UI audit"
+    wave: 13
+    needs: ["OS-L107"]
+    lock: true   # two approvals; see specs/OS-L108.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "We will wait for ui audit as this will look at every screen and issues with layout"
+    owner_after_merge: "On the phone open Calendar and make a new time block. On the tablet press + and open Settings. Then switch off the connection and open Tasks and Study."
