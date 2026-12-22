@@ -3277,7 +3277,7 @@ tasks:
     lock: true   # two approvals; see specs/A57.md
     lane: "bugs"
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
-    priority: 1   # typed text can be lost, and the full device run on #150 fails with it at times
+    priority: 1   # typed text can be lost in the Canary app
     owner_after_merge: "Type into a web form, let a Drive task take the tab, then stop it. The text is still there."
   - id: A55
     repo: "lemma-android"
