@@ -1098,7 +1098,12 @@
     "android/app/src/canary/**",
     "android/app/src/test/**",
     "tests/android/**",
-    "docs/current/A55.md"
+    "docs/current/A55.md",
+    "android/attestations/web-2026.12.13.2.jsonl",
+    "android/buildSrc/lemma-artifacts.mjs",
+    "android/buildSrc/lemma-artifacts.test.mjs",
+    "android/gradle/artifacts.gradle.kts",
+    "docs/current/web-pin.md"
    ],
    "scope_open": false,
    "scope_unreadable": [],
