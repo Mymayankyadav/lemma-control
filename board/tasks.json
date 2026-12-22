@@ -1086,7 +1086,8 @@
   "A55": {
    "dependencies": [
     "A54",
-    "B59"
+    "B59",
+    "B61"
    ],
    "done": false,
    "lane": "roadmap",
@@ -1108,6 +1109,27 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "The app uses the browser with the new look"
+  },
+  "A56": {
+   "dependencies": [
+    "A54"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/androidTest/**",
+    "app/browser/session/src/androidTest/**",
+    "app/browser/session/test/**",
+    "app/browser/test/**",
+    "walk/fixtures/**",
+    "docs/current/A56.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "The full device run finds the browser's current screens"
   },
   "A6": {
    "bundle": "AF1",
@@ -3160,6 +3182,29 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Private and Personal tabs in one browser window"
+  },
+  "B61": {
+   "dependencies": [
+    "B60"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "guard-extension/pagemap/**",
+    "tests/pagemap/**",
+    "tests/drive/**",
+    "testing/companion/**",
+    "testing/fixtures/**",
+    "sample/src/androidTest/**",
+    "sample/src/debug/**",
+    "docs/current/B61.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Claude can read a page that has blocked pictures"
   },
   "B7": {
    "dependencies": [
@@ -6132,6 +6177,25 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Workflows look like the approved design"
+  },
+  "OS-L108": {
+   "dependencies": [
+    "OS-L107"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/**",
+    "tests/unit/**",
+    "tests/e2e/**",
+    "docs/current/OS-L108.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Layout repairs from the UI audit"
   },
   "OS-L11": {
    "bundle": "OS-F2",
