@@ -3129,3 +3129,33 @@ tasks:
     lane: "roadmap"
     priority: 1   # fused build, see OS-F12
     owner_after_merge: "Log one serving and undo it, add one widget from a request in your own words, see a chart in a search result and revoke its access (the view must disappear at once); then start one reviewed run and stop it."
+  - id: B57
+    repo: "lemma-browser"
+    title: "Repair the final review's findings on waves 12 and 13"
+    wave: 13
+    needs: []
+    lock: true   # two approvals; see specs/B57.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Resume your previous work including browser and android and lemma fixes"
+    owner_after_merge: "In one Personal page, type in an embedded editor and switch profiles: Lemma must ask first. Then let Claude press a list item that opens something, and stop the run."
+  - id: A50
+    repo: "lemma-android"
+    title: "Repair the final review's findings on waves 12 and 13"
+    wave: 13
+    needs: []
+    lock: true   # two approvals; see specs/A50.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Resume your previous work including browser and android and lemma fixes"
+    owner_after_merge: "Share a photo while Lemma is locked, unlock and confirm one draft. Then let Claude press a custom control on a page and answer its question from the task pane."
+  - id: OS-L105
+    repo: "lemma"
+    title: "Repair the final review's findings on waves 12 and 13"
+    wave: 13
+    needs: []
+    lock: true   # two approvals; see specs/OS-L105.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Resume your previous work including browser and android and lemma fixes"
+    owner_after_merge: "Correct a time entry on an earlier day by typing End first, then Start. Then type a note in Search, close it, open Search again and confirm the text is offered."
