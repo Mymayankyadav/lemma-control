@@ -3224,6 +3224,23 @@
    "scope_unreadable": [],
    "title": "The one-window device tests start clean"
   },
+  "B63": {
+   "dependencies": [
+    "B62"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "sample/src/androidTest/**",
+    "docs/current/B63.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "The toolbar case waits until the keyboard gives Back up"
+  },
   "B7": {
    "dependencies": [
     "junit:junit (tests only)"
