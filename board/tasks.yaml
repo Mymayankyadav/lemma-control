@@ -3199,3 +3199,53 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # Mayank, 22 Dec 2026: "Where is drive v7? Why it looks nothing like mock design"
     owner_after_merge: "In the browser open Settings, turn on Open new tabs in Private and press +. Then open a link from another app and one from a Lemma screen: the first opens Private, the second Personal."
+  - id: B60
+    repo: "lemma-browser"
+    title: "Private and Personal tabs in one browser window"
+    wave: 13
+    needs: ["B58"]
+    lock: true   # two approvals; see specs/B60.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Yes, add the new looks to the three final PRs"
+    owner_after_merge: "Nothing to try here on its own; the app turns it on with A54."
+  - id: B59
+    repo: "lemma-browser"
+    title: "Drive looks like the Drive v7 design"
+    wave: 13
+    needs: ["B58", "B60"]
+    lock: true   # two approvals; see specs/B59.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Yes, add the new looks to the three final PRs"
+    owner_after_merge: "Nothing to try here on its own; the app gets the look with A55."
+  - id: A54
+    repo: "lemma-android"
+    title: "Personal and Private are one browser window"
+    wave: 13
+    needs: ["A52", "B60"]
+    lock: true   # two approvals; see specs/A54.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Yes, add the new looks to the three final PRs"
+    owner_after_merge: "Turn on Open new tabs in Private, open two Personal and two Private tabs and switch between them. Recents shows one Lemma browser. Leave the browser and return: Private is locked."
+  - id: A55
+    repo: "lemma-android"
+    title: "The app uses the browser with the new look"
+    wave: 13
+    needs: ["A54", "B59"]
+    lock: true   # two approvals; see specs/A55.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Yes, add the new looks to the three final PRs"
+    owner_after_merge: "Start a Drive task with two tabs, open its tab group, scroll it and press Stop once. Look at it in the dark mode too."
+  - id: OS-L107
+    repo: "lemma"
+    title: "Workflows look like the approved design"
+    wave: 13
+    needs: ["OS-L106"]
+    lock: true   # two approvals; see specs/OS-L107.md
+    lane: "roadmap"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # Mayank, 22 Dec 2026: "Yes, add the new looks to the three final PRs"
+    owner_after_merge: "Open Life, then Workflows. Change between Active, Routines and History, and open one routine in the editor, in light and dark mode."
