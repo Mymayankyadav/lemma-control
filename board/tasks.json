@@ -3262,6 +3262,23 @@
    "scope_unreadable": [],
    "title": "The toolbar case waits until the keyboard gives Back up"
   },
+  "B64": {
+   "dependencies": [
+    "B63"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "sample/src/androidTest/**",
+    "docs/current/B64.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "The Private restart case says what Android recorded"
+  },
   "B7": {
    "dependencies": [
     "junit:junit (tests only)"
