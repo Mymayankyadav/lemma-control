@@ -3259,6 +3259,16 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # the full run on #120 must pass before its final review
     owner_after_merge: "Nothing to try; it changes only a test."
+  - id: B64
+    repo: "lemma-browser"
+    title: "The Private restart case says what Android recorded"
+    wave: 13
+    needs: ["B63"]
+    lock: true   # two approvals; see specs/B64.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # the runs on #120 must pass before its final review
+    owner_after_merge: "Nothing to try; it changes only a test."
   - id: A56
     repo: "lemma-android"
     title: "The full device run finds the browser's current screens"
