@@ -1012,6 +1012,56 @@
    "scope_unreadable": [],
    "title": "Repair the final review's findings on waves 12 and 13"
   },
+  "A51": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/ShareIntake.java",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/LemmaNativePlugin.java",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/MainActivity.java",
+    "android/app/src/main/java/io/github/mymayankyadav/lemma/bridge/**",
+    "android/app/src/canary/**",
+    "android/app/src/test/**",
+    "android/app/src/androidTest/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A8.md",
+    "docs/current/A35.md",
+    "docs/current/A36.md",
+    "docs/current/A38.md",
+    "docs/current/A42.md",
+    "docs/current/A45.md",
+    "docs/current/A49.md",
+    "docs/current/A51.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Repair the second review's findings on waves 12 and 13"
+  },
+  "A52": {
+   "dependencies": [
+    "A51"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A52.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "A switch that opens new tabs in Private"
+  },
   "A6": {
    "bundle": "AF1",
    "dependencies": [
@@ -2915,6 +2965,34 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Repair the final review's findings on waves 12 and 13"
+  },
+  "B58": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/**",
+    "approvals-ui/**",
+    "browser-shell/**",
+    "guard-extension/pagemap/lemma-page-map/**",
+    "guard-extension/view/lemma-view/**",
+    "sample/src/androidTest/**",
+    "testing/**",
+    "tests/**",
+    "secure-fill/page-map-overrides.json",
+    "docs/current/B48.md",
+    "docs/current/B49.md",
+    "docs/current/B50.md",
+    "docs/current/B52.md",
+    "docs/current/B57.md",
+    "docs/current/B58.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Repair the second review's findings on waves 12 and 13"
   },
   "B6": {
    "dependencies": [],
@@ -5861,6 +5939,38 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Repair the final review's findings on waves 12 and 13"
+  },
+  "OS-L106": {
+   "dependencies": [],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/app/v7/**",
+    "src/data/attachments/**",
+    "src/data/habits/**",
+    "src/data/money/**",
+    "src/data/widgets/**",
+    "src/data/workflows/**",
+    "src/features/attachments/**",
+    "src/features/habits/**",
+    "src/features/money/**",
+    "src/features/new-project/**",
+    "src/features/projects/**",
+    "src/features/search/**",
+    "src/features/workflows/**",
+    "supabase/functions/_shared/money/**",
+    "supabase/functions/mcp/**",
+    "supabase/migrations/*_os_l106_*.sql",
+    "docs/v6/capability-registry/**",
+    "docs/current/**",
+    "tests/**"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Repair the second review's findings on waves 12 and 13"
   },
   "OS-L11": {
    "bundle": "OS-F2",
