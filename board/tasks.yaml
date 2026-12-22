@@ -3249,6 +3249,16 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # the full run on #120 must pass before its final review
     owner_after_merge: "Nothing to try; it changes only tests."
+  - id: B63
+    repo: "lemma-browser"
+    title: "The toolbar case waits until the keyboard gives Back up"
+    wave: 13
+    needs: ["B62"]
+    lock: true   # two approvals; see specs/B63.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # the full run on #120 must pass before its final review
+    owner_after_merge: "Nothing to try; it changes only a test."
   - id: A56
     repo: "lemma-android"
     title: "The full device run finds the browser's current screens"
