@@ -3269,6 +3269,16 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # the full device run on #150 must pass before its final review
     owner_after_merge: "Nothing to try; it changes only tests and test pages."
+  - id: A57
+    repo: "lemma-android"
+    title: "A web form keeps what you typed when the browser gives the tab back"
+    wave: 13
+    needs: ["A54"]
+    lock: true   # two approvals; see specs/A57.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # typed text can be lost, and the full device run on #150 fails with it at times
+    owner_after_merge: "Type into a web form, let a Drive task take the tab, then stop it. The text is still there."
   - id: A55
     repo: "lemma-android"
     title: "The app uses the browser with the new look"
