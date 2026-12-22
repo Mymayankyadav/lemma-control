@@ -1131,6 +1131,27 @@
    "scope_unreadable": [],
    "title": "The full device run finds the browser's current screens"
   },
+  "A57": {
+   "dependencies": [
+    "A54"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/kit-host/src/main/kotlin/org/lemma/browser/shell/SharedPersonalTabs.kt",
+    "app/browser/session/**",
+    "app/browser/test/**",
+    "app/browser/src/androidTest/**",
+    "tests/android/**",
+    "docs/current/A57.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "A web form keeps what you typed when the browser gives the tab back"
+  },
   "A6": {
    "bundle": "AF1",
    "dependencies": [
@@ -3228,7 +3249,7 @@
    "dependencies": [
     "B62"
    ],
-   "done": false,
+   "done": true,
    "lane": "bugs",
    "lock": true,
    "pr": null,
