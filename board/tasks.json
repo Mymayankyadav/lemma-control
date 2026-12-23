@@ -3468,7 +3468,7 @@
     "B60",
     "B66"
    ],
-   "done": false,
+   "done": true,
    "lane": "roadmap",
    "lock": true,
    "pr": null,
@@ -6832,6 +6832,37 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "What the phone still needs from the server"
+  },
+  "OS-L117": {
+   "dependencies": [
+    "OS-L113",
+    "OS-L112"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/styles/line-colours.json",
+    "src/styles/line-tokens.css",
+    "scripts/line/**",
+    "src/lib/**",
+    "src/actions/**",
+    "src/app/line/**",
+    "src/ui/line/**",
+    "src/ui/MathText.tsx",
+    "src/features/**",
+    "src/data/**",
+    "src/platform/**",
+    "tests/unit/**",
+    "tests/e2e/line/**",
+    "tests/fixtures/**",
+    "docs/current/OS-L117.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The tutor's first page and chat, in the new look"
   },
   "OS-L12": {
    "bundle": "OS-F2",
