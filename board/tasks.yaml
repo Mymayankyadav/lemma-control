@@ -3369,3 +3369,81 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # Mayank, 22 Dec 2026: "We will wait for ui audit as this will look at every screen and issues with layout"
     owner_after_merge: "On the phone open Calendar and make a new time block. On the tablet press + and open Settings. Then switch off the connection and open Tasks and Study."
+  - id: OS-L109
+    repo: "lemma"
+    title: "The new look: colours, type, the line, the bar and the four places"
+    wave: 13
+    needs: [OS-L107]
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "Nothing to try here on its own; it lands with OS-F17 and stays switched off."
+  - id: OS-L111
+    repo: "lemma"
+    title: "What the browser's new look needs from core"
+    wave: 13
+    needs: [OS-L109]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "Nothing to try here on its own; it lands with OS-F17."
+  - id: OS-F17
+    repo: "lemma"
+    title: "The new look in core, and what the browser needs from it"
+    wave: 13
+    members: [OS-L109, OS-L111]
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the first test build with the new look: open Today, Tutor, Life and Web by day and at night, and tap the bar on each."
+  - id: OS-L112
+    repo: "lemma"
+    title: "Calling an assistant, and a routine's step that reads a group"
+    wave: 13
+    needs: [OS-F17]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "Hold the sign of Lemma, choose Claude Code in the cloud, and see the bar wait and then change when it joins."
+  - id: B68
+    repo: "lemma-browser"
+    title: "The browser's new look"
+    wave: 13
+    needs: [B60, B66]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "Nothing to try here on its own; the app gets it with A61."
+  - id: B69
+    repo: "lemma-browser"
+    title: "The browser's new functions"
+    wave: 13
+    needs: [B68, OS-F17]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "Nothing to try here on its own; the app gets it with A62."
+  - id: A61
+    repo: "lemma-android"
+    title: "One app, with the browser's new look"
+    wave: 13
+    needs: [A58, B68, OS-F17]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: open a page, put it aside, use Today, and open it again from the button. There is one Lemma in Recents."
+  - id: A62
+    repo: "lemma-android"
+    title: "The app's part of the browser's new functions"
+    wave: 13
+    needs: [A61, B69, OS-L112]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: read a group with Start, let the pen lead you through a form, and call Claude from the bar."
