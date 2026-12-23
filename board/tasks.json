@@ -1310,6 +1310,32 @@
    "scope_unreadable": [],
    "title": "The app's part of the browser's new functions"
   },
+  "A63": {
+   "dependencies": [
+    "A62",
+    "OS-L115"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/src/main/**",
+    "android/app/src/canary/**",
+    "android/app/src/test/**",
+    "android/app/src/androidTest/**",
+    "app/browser/session/**",
+    "app/browser/src/**",
+    "usage/**",
+    "health/**",
+    "tests/android/**",
+    "docs/current/A63.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The app's part of Today"
+  },
   "A7": {
    "dependencies": [
     "org.mozilla.geckoview:geckoview:145.0.20251124145406",
@@ -6668,6 +6694,114 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Calling an assistant, and a routine's step that reads a group"
+  },
+  "OS-L113": {
+   "dependencies": [
+    "OS-F17"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/styles/line-colours.json",
+    "src/styles/line-tokens.css",
+    "scripts/line/**",
+    "src/app/routes.tsx",
+    "src/app/v7/**",
+    "src/lib/**",
+    "src/ui/v7/shareImage.ts",
+    "src/actions/**",
+    "src/app/line/**",
+    "src/ui/line/**",
+    "src/features/**",
+    "src/data/**",
+    "src/platform/**",
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "docs/v6/capability-registry/**",
+    "tests/unit/**",
+    "tests/e2e/line/**",
+    "tests/fixtures/**",
+    "tests/mcp/**",
+    "docs/current/OS-L113.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Today and the bar, in the new look"
+  },
+  "OS-L114": {
+   "dependencies": [
+    "OS-L113",
+    "OS-L112"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/lib/**",
+    "src/flags.ts",
+    "src/ui/v7/**",
+    "supabase/functions/mcp/**",
+    "contracts/**",
+    "src/contracts/index.ts",
+    "src/actions/**",
+    "src/app/line/**",
+    "src/ui/line/**",
+    "src/features/**",
+    "src/data/**",
+    "src/platform/**",
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "docs/v6/capability-registry/**",
+    "tests/unit/**",
+    "tests/e2e/line/**",
+    "tests/fixtures/**",
+    "tests/mcp/**",
+    "docs/current/OS-L114.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Steps, assistants and questions, in the new look"
+  },
+  "OS-L115": {
+   "dependencies": [
+    "OS-L114"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/lib/**",
+    "src/habits/**",
+    "src/app/v7/**",
+    "contracts/v3/measure.schema.json",
+    "supabase/functions/mcp/tools/**",
+    "supabase/functions/_shared/**",
+    "tests/node/**",
+    "src/actions/**",
+    "src/app/line/**",
+    "src/ui/line/**",
+    "src/features/**",
+    "src/data/**",
+    "src/platform/**",
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "docs/v6/capability-registry/**",
+    "tests/unit/**",
+    "tests/e2e/line/**",
+    "tests/fixtures/**",
+    "tests/mcp/**",
+    "docs/current/OS-L115.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Calendar, tasks and goals, in the new look"
   },
   "OS-L12": {
    "bundle": "OS-F2",
