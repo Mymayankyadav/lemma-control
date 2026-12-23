@@ -1290,7 +1290,8 @@
    "dependencies": [
     "A61",
     "B69",
-    "OS-L112"
+    "OS-L112",
+    "OS-L116"
    ],
    "done": false,
    "lane": "roadmap",
@@ -6804,6 +6805,33 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Calendar, tasks and goals, in the new look"
+  },
+  "OS-L116": {
+   "dependencies": [
+    "OS-L112"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/**",
+    "src/contracts/index.ts",
+    "supabase/migrations/**",
+    "supabase/functions/mcp/**",
+    "src/data/line/**",
+    "src/platform/bridge.ts",
+    "src/platform/port.ts",
+    "tests/db/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "tests/unit/**",
+    "docs/current/OS-L116.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "What the phone still needs from the server"
   },
   "OS-L12": {
    "bundle": "OS-F2",
