@@ -5873,6 +5873,7 @@
     "vite.config.ts",
     "docs/current/OS-L109.md",
     "contracts/**",
+    "src/contracts/index.ts",
     "supabase/migrations/**",
     "supabase/tests/**",
     "supabase/functions/mcp/**",
@@ -6604,6 +6605,7 @@
    "repo": "lemma",
    "scope": [
     "contracts/**",
+    "src/contracts/index.ts",
     "supabase/migrations/**",
     "supabase/tests/**",
     "supabase/functions/mcp/**",
@@ -6641,6 +6643,7 @@
    "repo": "lemma",
    "scope": [
     "contracts/**",
+    "src/contracts/index.ts",
     "supabase/migrations/**",
     "supabase/tests/**",
     "supabase/config.toml",
