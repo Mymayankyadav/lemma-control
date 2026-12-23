@@ -3289,6 +3289,16 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # typed text can be lost in the Canary app
     owner_after_merge: "Type into a web form, let a Drive task take the tab, then stop it. The text is still there."
+  - id: A58
+    repo: "lemma-android"
+    title: "The app uses the repaired browser"
+    wave: 13
+    needs: ["A54", "A56", "A57", "B61", "B63", "B64"]
+    lock: true   # two approvals; see specs/A58.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # goes into #150 before its final review; the look stays paused in A55
+    owner_after_merge: "In the app, open the browser, switch between Personal and Private, and let Drive work on a page while you watch."
   - id: A55
     repo: "lemma-android"
     title: "The app uses the browser with the new look"
