@@ -1182,6 +1182,25 @@
    "scope_unreadable": [],
    "title": "The app uses the repaired browser"
   },
+  "A59": {
+   "dependencies": [
+    "A57"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/session/kit-pages.patch",
+    "app/browser/session/test/**",
+    "app/browser/src/androidTest/**",
+    "docs/current/A59.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "A web form keeps what you typed when a page comes back slowly"
+  },
   "A6": {
    "bundle": "AF1",
    "dependencies": [
@@ -1221,6 +1240,24 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "Gateway 🔒"
+  },
+  "A60": {
+   "dependencies": [
+    "A56"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/androidTest/**",
+    "app/browser/test/**",
+    "docs/current/A60.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "The two long device walks take the right path"
   },
   "A7": {
    "dependencies": [
@@ -3325,6 +3362,28 @@
    "scope_open": true,
    "scope_unreadable": [],
    "title": "The typed-word case says what the note held"
+  },
+  "B66": {
+   "dependencies": [
+    "B65"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/**",
+    "approvals-ui/DriveChrome.kt",
+    "guard-extension/pagemap/lemma-page-map/page-capture.js",
+    "testing/**",
+    "tests/**",
+    "sample/src/androidTest/**",
+    "docs/current/B66.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "A slow device still gets the picture for a permission card and a tap"
   },
   "B7": {
    "dependencies": [
