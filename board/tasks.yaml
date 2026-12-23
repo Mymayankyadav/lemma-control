@@ -3408,6 +3408,16 @@ tasks:
     crew: chat
     priority: 1
     owner_after_merge: "Hold the sign of Lemma, choose Claude Code in the cloud, and see the bar wait and then change when it joins."
+  - id: OS-L116
+    repo: "lemma"
+    title: "What the phone still needs from the server"
+    wave: 13
+    needs: [OS-L112]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "Nothing to try here on its own; the app gets it with A62."
   - id: B68
     repo: "lemma-browser"
     title: "The browser's new look"
@@ -3442,7 +3452,7 @@ tasks:
     repo: "lemma-android"
     title: "The app's part of the browser's new functions"
     wave: 13
-    needs: [A61, B69, OS-L112]
+    needs: [A61, B69, OS-L112, OS-L116]
     lock: true
     lane: "roadmap"
     crew: chat
