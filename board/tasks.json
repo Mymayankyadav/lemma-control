@@ -1260,6 +1260,54 @@
    "scope_unreadable": [],
    "title": "The two long device walks take the right path"
   },
+  "A61": {
+   "dependencies": [
+    "A58",
+    "B68",
+    "OS-F17"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/main/**",
+    "android/app/src/canary/**",
+    "android/app/src/test/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A61.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "One app, with the browser's new look"
+  },
+  "A62": {
+   "dependencies": [
+    "A61",
+    "B69",
+    "OS-L112"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/main/**",
+    "android/app/src/canary/**",
+    "android/app/src/test/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A62.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The app's part of the browser's new functions"
+  },
   "A7": {
    "dependencies": [
     "org.mozilla.geckoview:geckoview:145.0.20251124145406",
@@ -3385,6 +3433,60 @@
    "scope_open": true,
    "scope_unreadable": [],
    "title": "A slow device still gets the picture for a permission card and a tap"
+  },
+  "B68": {
+   "dependencies": [
+    "B60",
+    "B66"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "approvals-ui/**",
+    "browser-core/build.gradle",
+    "browser-shell/**",
+    "guard-extension/view/**",
+    "memory-signals/**",
+    "sample/**",
+    "testing/**",
+    "tests/**",
+    "docs/current/B68.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The browser's new look"
+  },
+  "B69": {
+   "dependencies": [
+    "B68",
+    "OS-F17"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "agent/watch/**",
+    "approvals-ui/**",
+    "browser-core/build.gradle",
+    "browser-core/src/main/**",
+    "browser-shell/**",
+    "guard-extension/pagemap/**",
+    "guard-extension/view/**",
+    "memory-signals/**",
+    "rules/**",
+    "sample/**",
+    "testing/**",
+    "tests/**",
+    "docs/current/B69.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The browser's new functions"
   },
   "B7": {
    "dependencies": [
@@ -5742,6 +5844,59 @@
    "scope_unreadable": [],
    "title": "Scoped views, the reviewed run and the check of the whole bar"
   },
+  "OS-F17": {
+   "dependencies": [
+    "OS-L107",
+    "OS-L109"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "members": [
+    "OS-L109",
+    "OS-L111"
+   ],
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/ui/line/**",
+    "src/app/**",
+    "src/flags.ts",
+    "src/styles/**",
+    "src/ui/v7/design-tokens.json",
+    "src/features/*/line/**",
+    "scripts/v7/**",
+    "public/fonts/line/**",
+    "tests/unit/line/**",
+    "tests/unit/flags.test.ts",
+    "tests/e2e/line/**",
+    "vite.config.ts",
+    "docs/current/OS-L109.md",
+    "contracts/**",
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "supabase/functions/mcp/**",
+    "supabase/functions/notify/**",
+    "src/app/line/**",
+    "src/data/line/**",
+    "src/features/point/**",
+    "src/features/browser-hub/**",
+    "src/features/research/**",
+    "src/features/workflows/**",
+    "src/features/popout/**",
+    "src/features/life/web/collections.ts",
+    "src/features/calendar/block-sheet/BlockSheetActions.tsx",
+    "tests/db/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "tests/unit/**",
+    "tests/e2e/**",
+    "docs/current/OS-L111.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The new look in core, and what the browser needs from it"
+  },
   "OS-F2": {
    "dependencies": [],
    "done": true,
@@ -6377,6 +6532,35 @@
    "scope_unreadable": [],
    "title": "Layout repairs from the UI audit"
   },
+  "OS-L109": {
+   "bundle": "OS-F17",
+   "dependencies": [
+    "OS-L107"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": false,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/ui/line/**",
+    "src/app/**",
+    "src/flags.ts",
+    "src/styles/**",
+    "src/ui/v7/design-tokens.json",
+    "src/features/*/line/**",
+    "scripts/v7/**",
+    "public/fonts/line/**",
+    "tests/unit/line/**",
+    "tests/unit/flags.test.ts",
+    "tests/e2e/line/**",
+    "vite.config.ts",
+    "docs/current/OS-L109.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "The new look: colours, type, the line, the bar and the four places"
+  },
   "OS-L11": {
    "bundle": "OS-F2",
    "dependencies": [],
@@ -6406,6 +6590,77 @@
     "Today feature files"
    ],
    "title": "Today's Life card and `home_summary.life` (L6)"
+  },
+  "OS-L111": {
+   "bundle": "OS-F17",
+   "dependencies": [
+    "OS-L109"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/**",
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "supabase/functions/mcp/**",
+    "supabase/functions/notify/**",
+    "src/app/line/**",
+    "src/ui/line/**",
+    "src/data/line/**",
+    "src/features/point/**",
+    "src/features/browser-hub/**",
+    "src/features/research/**",
+    "src/features/workflows/**",
+    "src/features/popout/**",
+    "src/features/life/web/collections.ts",
+    "src/features/calendar/block-sheet/BlockSheetActions.tsx",
+    "tests/db/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "tests/unit/**",
+    "tests/e2e/**",
+    "docs/current/OS-L111.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "What the browser's new look needs from core"
+  },
+  "OS-L112": {
+   "dependencies": [
+    "OS-F17"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "contracts/**",
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "supabase/config.toml",
+    "supabase/functions/mcp/**",
+    "supabase/functions/line-wake/**",
+    "src/app/line/**",
+    "src/ui/line/**",
+    "src/data/line/**",
+    "src/features/workflows/**",
+    "src/workflows/interpreter/compiler.ts",
+    "src/platform/bridge.ts",
+    "src/platform/port.ts",
+    "tests/db/**",
+    "tests/mcp/**",
+    "tests/node/**",
+    "tests/unit/**",
+    "tests/e2e/line/**",
+    "docs/current/OS-L112.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Calling an assistant, and a routine's step that reads a group"
   },
   "OS-L12": {
    "bundle": "OS-F2",
