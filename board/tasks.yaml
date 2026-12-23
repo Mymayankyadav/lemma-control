@@ -3448,3 +3448,43 @@ tasks:
     crew: chat
     priority: 1
     owner_after_merge: "In the test build: read a group with Start, let the pen lead you through a form, and call Claude from the bar."
+  - id: OS-L113
+    repo: "lemma"
+    title: "Today and the bar, in the new look"
+    wave: 13
+    needs: [OS-F17]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: tick something on Today, write a short line in the bar, press Enter, then Undo, and close the day in the evening."
+  - id: OS-L114
+    repo: "lemma"
+    title: "Steps, assistants and questions, in the new look"
+    wave: 13
+    needs: [OS-L113, OS-L112]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: write a line with three things in it, say yes once and stop it in the middle. Then hold the sign of Lemma and choose who answers."
+  - id: OS-L115
+    repo: "lemma"
+    title: "Calendar, tasks and goals, in the new look"
+    wave: 13
+    needs: [OS-L114]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: pull a plan to another hour on the phone and on the tablet, and allow all goals for a week."
+  - id: A63
+    repo: "lemma-android"
+    title: "The app's part of Today"
+    wave: 13
+    needs: [A62, OS-L115]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: press Done on a reminder with the phone locked, and use / in the bar on a web page."
