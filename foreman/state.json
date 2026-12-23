@@ -1474,10 +1474,13 @@
  "digest": {
   "escalations": [
    "claude:VP00:ready:",
-   "claude:A52:early:"
+   "claude:B59:stalled:195e38e",
+   "claude:A58:stalled:9a6f547",
+   "claude:A59:ready:",
+   "claude:OS-L108:ready:"
   ],
-  "last_at": "2026-12-22T15:34:24.389918+00:00",
-  "last_slot": "2026-12-22T21:00:00+05:30",
+  "last_at": "2026-12-23T03:34:44.667248+00:00",
+  "last_slot": "2026-12-23T09:00:00+05:30",
   "owner_items": [
    "after:B1",
    "after:B3",
@@ -1600,7 +1603,22 @@
    "after:B57",
    "after:A50",
    "after:OS-L105",
-   "after:OS-L106"
+   "after:B58",
+   "after:A51",
+   "after:OS-L106",
+   "after:A52",
+   "after:B60",
+   "after:A54",
+   "after:B61",
+   "after:B62",
+   "after:B63",
+   "after:B64",
+   "after:B65",
+   "after:B66",
+   "after:A56",
+   "after:A57",
+   "after:A60",
+   "after:OS-L107"
   ],
   "urgent": {}
  },
