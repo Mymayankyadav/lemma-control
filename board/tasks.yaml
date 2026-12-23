@@ -3488,6 +3488,16 @@ tasks:
     crew: chat
     priority: 1
     owner_after_merge: "In the test build: pull a plan to another hour on the phone and on the tablet, and allow all goals for a week."
+  - id: OS-L117
+    repo: "lemma"
+    title: "The tutor's first page and chat, in the new look"
+    wave: 13
+    needs: [OS-L113, OS-L112]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: open Tutor, go on with a subject, write an answer in the bar with the maths keyboard, and grade the card in the chat."
   - id: A63
     repo: "lemma-android"
     title: "The app's part of Today"
