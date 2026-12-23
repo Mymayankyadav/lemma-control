@@ -3322,6 +3322,7 @@ tasks:
   - id: A59
     repo: "lemma-android"
     title: "A web form keeps what you typed when a page comes back slowly"
+    done: true   # Control, 23 Dec 2026: built and merged in A58's PR (lemma-android #159, 280360d); note in docs/current/A58.md
     wave: 13
     needs: ["A57"]
     lock: true   # two approvals; see specs/A59.md
