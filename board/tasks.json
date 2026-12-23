@@ -1273,6 +1273,7 @@
    "repo": "lemma-android",
    "scope": [
     "app/browser/**",
+    "android/app/build.gradle",
     "android/app/src/main/**",
     "android/app/src/canary/**",
     "android/app/src/test/**",
@@ -6653,7 +6654,7 @@
     "src/ui/line/**",
     "src/data/line/**",
     "src/features/workflows/**",
-    "src/workflows/interpreter/compiler.ts",
+    "src/workflows/**",
     "src/platform/bridge.ts",
     "src/platform/port.ts",
     "tests/db/**",
