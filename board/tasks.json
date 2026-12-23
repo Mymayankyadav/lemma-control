@@ -1152,6 +1152,36 @@
    "scope_unreadable": [],
    "title": "A web form keeps what you typed when the browser gives the tab back"
   },
+  "A58": {
+   "dependencies": [
+    "A54",
+    "A56",
+    "A57",
+    "B61",
+    "B63",
+    "B64"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/**",
+    "android/app/src/canary/**",
+    "android/app/src/test/**",
+    "tests/android/**",
+    "docs/current/A58.md",
+    "android/attestations/web-2026.12.13.2.jsonl",
+    "android/buildSrc/lemma-artifacts.mjs",
+    "android/buildSrc/lemma-artifacts.test.mjs",
+    "android/gradle/artifacts.gradle.kts",
+    "docs/current/web-pin.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "The app uses the repaired browser"
+  },
   "A6": {
    "bundle": "AF1",
    "dependencies": [
