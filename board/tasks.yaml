@@ -3279,6 +3279,16 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # the runs on #120 must pass before its final review
     owner_after_merge: "Nothing to try; it changes only a test."
+  - id: B66
+    repo: "lemma-browser"
+    title: "A slow device still gets the picture for a permission card and a tap"
+    wave: 13
+    needs: ["B65"]
+    lock: true   # two approvals; see specs/B66.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # without it a permission card on a slow phone can only be blocked
+    owner_after_merge: "On a slow phone, let Drive ask for a permission that shows a picture. 'Allow once' becomes available."
   - id: A56
     repo: "lemma-android"
     title: "The full device run finds the browser's current screens"
@@ -3309,6 +3319,26 @@ tasks:
     crew: "claude"   # claude-control builds it, so the foreman files no order for it
     priority: 1   # goes into #150 before its final review; the look stays paused in A55
     owner_after_merge: "In the app, open the browser, switch between Personal and Private, and let Drive work on a page while you watch."
+  - id: A59
+    repo: "lemma-android"
+    title: "A web form keeps what you typed when a page comes back slowly"
+    wave: 13
+    needs: ["A57"]
+    lock: true   # two approvals; see specs/A59.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # typed text can be lost in the app
+    owner_after_merge: "Type into a web form on a slow connection, let a Drive task take the tab, then stop it. The text is still there."
+  - id: A60
+    repo: "lemma-android"
+    title: "The two long device walks take the right path"
+    wave: 13
+    needs: ["A56"]
+    lock: true   # two approvals; see specs/A60.md
+    lane: "bugs"
+    crew: "claude"   # claude-control builds it, so the foreman files no order for it
+    priority: 1   # the full run on #150 must pass before its final review
+    owner_after_merge: "Nothing to try; it changes only tests."
   - id: A55
     repo: "lemma-android"
     title: "The app uses the browser with the new look"
