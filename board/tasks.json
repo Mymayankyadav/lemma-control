@@ -1252,6 +1252,7 @@
    "repo": "lemma-android",
    "scope": [
     "app/browser/src/androidTest/**",
+    "app/browser/session/src/androidTest/**",
     "app/browser/test/**",
     "docs/current/A60.md"
    ],
