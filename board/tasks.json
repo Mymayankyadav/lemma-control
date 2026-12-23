@@ -3309,6 +3309,23 @@
    "scope_unreadable": [],
    "title": "The Private restart case says what Android recorded"
   },
+  "B65": {
+   "dependencies": [
+    "B64"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "sample/src/androidTest/java/org/lemma/browser/sample/B52PersonalDriveFixture.kt",
+    "docs/current/B65.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "The typed-word case says what the note held"
+  },
   "B7": {
    "dependencies": [
     "junit:junit (tests only)"
