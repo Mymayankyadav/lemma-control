@@ -3541,6 +3541,8 @@
    "pr": null,
    "repo": "lemma-browser",
    "scope": [
+    "agent/GeckoDriveBrowser.kt",
+    "agent/PageMapper.kt",
     "agent/watch/**",
     "approvals-ui/**",
     "browser-core/build.gradle",
