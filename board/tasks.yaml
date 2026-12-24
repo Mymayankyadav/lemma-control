@@ -3548,3 +3548,23 @@ tasks:
     crew: chat
     priority: 2
     owner_after_merge: "In the test build: update over the last version and look whether your drafts, settings and saved links are still there."
+  - id: OS-L120
+    repo: "lemma"
+    title: "A revised suggestion stays what it was"
+    wave: 13
+    needs: [OS-L113]
+    lock: true
+    lane: "bugs"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: change a waiting suggestion and look at the page of suggestions. It says who revised it."
+  - id: OS-L121
+    repo: "lemma"
+    title: "A file of a task opens again for the Owner"
+    wave: 13
+    needs: [OS-L113]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 2
+    owner_after_merge: "Nothing to try here on its own; comparing two versions of a file comes with the app's next step."
