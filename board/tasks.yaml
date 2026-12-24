@@ -3518,3 +3518,33 @@ tasks:
     crew: chat
     priority: 1
     owner_after_merge: "In the test build: press Done on a reminder with the phone locked, and use / in the bar on a web page."
+  - id: OS-L119
+    repo: "lemma"
+    title: "Beta testing: a day as a test person"
+    wave: 13
+    needs: [OS-L114]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: sign in as the test person, connect an assistant, and watch its steps from a second device."
+  - id: A65
+    repo: "lemma-android"
+    title: "Lemma's window over other apps"
+    wave: 13
+    needs: [A62]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "In the test build: open a web page over another app, fold it, and see that a working assistant pauses."
+  - id: OS-L118
+    repo: "lemma"
+    title: "Only the new look"
+    wave: 13
+    needs: [OS-L115, OS-L117, OS-L119]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 2
+    owner_after_merge: "In the test build: update over the last version and look whether your drafts, settings and saved links are still there."
