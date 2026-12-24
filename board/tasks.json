@@ -3594,6 +3594,28 @@
    "scope_unreadable": [],
    "title": "Shell: toolbar, tabs, pop-ups"
   },
+  "B70": {
+   "dependencies": [
+    "B69"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-browser",
+   "scope": [
+    "guard-extension/pagemap/**",
+    "browser-shell/marks/**",
+    "browser-shell/src/test/**",
+    "tests/pagemap/**",
+    "testing/**",
+    "sample/**",
+    "docs/current/B70.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "\"Put it in\" is noticed by the page"
+  },
   "B8": {
    "bundle": "BF1",
    "dependencies": [],
