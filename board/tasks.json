@@ -1337,6 +1337,24 @@
    "scope_unreadable": [],
    "title": "The app's part of Today"
   },
+  "A64": {
+   "dependencies": [
+    "A61"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "app/browser/src/canary/java/io/github/mymayankyadav/lemma/browser/BrowserActivity.kt",
+    "app/browser/src/androidTest/**",
+    "docs/current/A64.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "A second browser window closes without a crash"
+  },
   "A7": {
    "dependencies": [
     "org.mozilla.geckoview:geckoview:145.0.20251124145406",
