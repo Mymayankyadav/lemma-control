@@ -1355,6 +1355,30 @@
    "scope_unreadable": [],
    "title": "A second browser window closes without a crash"
   },
+  "A65": {
+   "dependencies": [
+    "A62"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma-android",
+   "scope": [
+    "android/app/src/main/**",
+    "android/app/src/canary/**",
+    "android/app/src/test/**",
+    "android/app/build.gradle",
+    "android/scripts/forbidden-permissions.mjs",
+    "app/browser/**",
+    "tests/android/**",
+    "walk/**",
+    "docs/current/A65.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Lemma's window over other apps"
+  },
   "A7": {
    "dependencies": [
     "org.mozilla.geckoview:geckoview:145.0.20251124145406",
@@ -6881,6 +6905,63 @@
    "scope_open": false,
    "scope_unreadable": [],
    "title": "The tutor's first page and chat, in the new look"
+  },
+  "OS-L118": {
+   "dependencies": [
+    "OS-L115",
+    "OS-L117",
+    "OS-L119"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/**",
+    "oauth/**",
+    "public/**",
+    "index.html",
+    "scripts/line/**",
+    "tests/unit/**",
+    "tests/e2e/**",
+    "tests/fixtures/**",
+    "docs/current/OS-L118.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Only the new look"
+  },
+  "OS-L119": {
+   "dependencies": [
+    "OS-L114"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "src/app/**",
+    "src/ui/line/**",
+    "src/features/**",
+    "src/data/**",
+    "src/platform/**",
+    "src/lib/**",
+    "oauth/**",
+    "supabase/functions/**",
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "docs/v6/capability-registry/**",
+    "tests/unit/**",
+    "tests/e2e/line/**",
+    "tests/fixtures/**",
+    "tests/mcp/**",
+    "docs/current/OS-L119.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "Beta testing: a day as a test person"
   },
   "OS-L12": {
    "bundle": "OS-F2",
