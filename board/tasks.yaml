@@ -3448,6 +3448,16 @@ tasks:
     crew: chat
     priority: 1
     owner_after_merge: "In the test build: open a page, put it aside, use Today, and open it again from the button. There is one Lemma in Recents."
+  - id: A64
+    repo: "lemma-android"
+    title: "A second browser window closes without a crash"
+    wave: 13
+    needs: [A61]
+    lock: true
+    lane: "bugs"
+    crew: claude   # claude-control builds it, so the foreman files no order for it
+    priority: 1
+    owner_after_merge: "In the test build: with the browser open, open a link from another app. It opens as a tab and the app stays open."
   - id: A62
     repo: "lemma-android"
     title: "The app's part of the browser's new functions"
