@@ -1300,6 +1300,8 @@
    "repo": "lemma-android",
    "scope": [
     "app/browser/**",
+    "gateway/src/main/java/io/github/mymayankyadav/lemma/gateway/BrowserViewSteps.java",
+    "gateway/test/BrowserViewStepsTest.java",
     "android/app/src/main/**",
     "android/app/src/canary/**",
     "android/app/src/test/**",
