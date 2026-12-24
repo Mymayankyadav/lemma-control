@@ -6997,6 +6997,56 @@
    ],
    "title": "`life-sync`: Gmail index, YouTube, arXiv, GitHub"
   },
+  "OS-L120": {
+   "dependencies": [
+    "OS-L113"
+   ],
+   "done": false,
+   "lane": "bugs",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "supabase/migrations/**",
+    "supabase/functions/mcp/**",
+    "supabase/tests/**",
+    "tests/mcp/**",
+    "tests/unit/**",
+    "src/data/**",
+    "src/features/proposals/**",
+    "contracts/**",
+    "docs/v6/capability-registry/**",
+    "docs/current/OS-L120.md"
+   ],
+   "scope_open": true,
+   "scope_unreadable": [],
+   "title": "A revised suggestion stays what it was"
+  },
+  "OS-L121": {
+   "dependencies": [
+    "OS-L113"
+   ],
+   "done": false,
+   "lane": "roadmap",
+   "lock": true,
+   "pr": null,
+   "repo": "lemma",
+   "scope": [
+    "supabase/migrations/**",
+    "supabase/tests/**",
+    "tests/db/**",
+    "tests/mcp/**",
+    "tests/unit/**",
+    "src/data/**",
+    "contracts/**",
+    "src/contracts/index.ts",
+    "docs/v6/capability-registry/**",
+    "docs/current/OS-L121.md"
+   ],
+   "scope_open": false,
+   "scope_unreadable": [],
+   "title": "A file of a task opens again for the Owner"
+  },
   "OS-L13": {
    "bundle": "OS-F2",
    "dependencies": [],
