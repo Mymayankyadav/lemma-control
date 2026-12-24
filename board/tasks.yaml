@@ -3568,3 +3568,13 @@ tasks:
     crew: chat
     priority: 2
     owner_after_merge: "Nothing to try here on its own; comparing two versions of a file comes with the app's next step."
+  - id: B70
+    repo: "lemma-browser"
+    title: "\"Put it in\" is noticed by the page"
+    wave: 13
+    needs: [B69]
+    lock: true
+    lane: "roadmap"
+    crew: chat
+    priority: 1
+    owner_after_merge: "Nothing to try here on its own; the app gets it with its next step. Then: on a site with a modern form, tap Put it in and see that the words stay."
